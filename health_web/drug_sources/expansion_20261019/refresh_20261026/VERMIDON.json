@@ -1,0 +1,34 @@
+{
+  "draw": 1,
+  "recordsTotal": 15832,
+  "recordsFiltered": 3,
+  "data": [
+    {
+      "name": "VERMIDON 500/30 MG TABLET (ÜRETIM YERI: GENVEON İLAç SAN. VE TIC. A.Ş.)",
+      "element": "PARASETAMOL + KAFEIN",
+      "firmName": "SANDOZ İLAÇ SANAYİ VE TİCARET A.Ş.",
+      "confirmationDateKub": "21/10/2026",
+      "confirmationDateKt": "21/10/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVermidonKUBtemiz_fdd7bc4f-55f8-4aa5-851d-8a8c245dbb95.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVermidonKTgebze1temiz_ceeb7bbe-9137-4c4b-ae95-d605ea81119f.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VERMİDON 500 MG/ 30 MG TABLET (ÜRETİM YERİ: SANDOZ GRUP SAĞLIK ÜRÜNLERİ İLAÇLARI SAN. VE TİC. A.Ş.)",
+      "element": "PARASETAMOL + KAFEİN",
+      "firmName": "SANDOZ İLAÇ SANAYİ VE TİCARET A.Ş.",
+      "confirmationDateKub": "21/10/2026",
+      "confirmationDateKt": "21/10/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVermidonKUBtemiz_f29813a6-7a64-4101-8d50-5612597fab9c.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVermidonKTgebze2temiz_519a619b-fae9-4020-ade8-751ce53efa05.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VERMIDON  PLUS  250/150/50  MG  TABLET",
+      "element": "PARASETAMOL + PROPIFENAZON + KAFEIN",
+      "firmName": "SANDOZ İLAÇ SANAYİ VE TİC.A.Ş.",
+      "confirmationDateKub": "09/10/2026",
+      "confirmationDateKt": "09/10/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/VERMDONPLUSKBTEMZ_7d6eafdc-4d0b-4833-b054-ce3998de3297.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/VERMDONPLUSKTTEMZ_fbf0f438-3d14-42b2-82f7-29b985808267.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

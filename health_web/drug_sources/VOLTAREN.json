@@ -1,0 +1,88 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 9,
+  "data": [
+    {
+      "name": "VOLTAREN 50 MG ENTERIK KAPLI TABLET",
+      "element": "DIKLOFENAK SODYUM",
+      "firmName": "NOVARTİS SAĞLIK GIDA VE TARIM ÜRÜNLERİ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "25/09/2026",
+      "confirmationDateKt": "25/09/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVoltaren50mgkubtemiz_5f1c9cd8-df6c-497d-92d8-494b7ffd4039.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVoltaren50mgkttemiz_b3da81c8-9ff9-43fc-8e47-9d640929fcb1.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VOLTAREN 100 MG UZATILMIŞ SALIMLI TABLET",
+      "element": "DİKLOFENAK SODYUM",
+      "firmName": "NOVARTİS SAĞLIK, GIDA VE TARIM ÜRÜNLERİ SANAYİ",
+      "confirmationDateKub": "25/09/2026",
+      "confirmationDateKt": "25/09/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVoltaren100mgTabletkubtemiz_d8c2edda-76aa-4466-884a-fc634c61e294.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVoltaren100mgTabletkttemiz_4e986f68-2935-4666-9fdc-e2865a14bbbf.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VOLTAREN SR 75 MG FİLM KAPLI TABLET",
+      "element": "DİKLOFENAK SODYUM",
+      "firmName": "NOVARTİS SAĞLIK GIDA VE TARIM ÜRÜNLERİ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "25/09/2026",
+      "confirmationDateKt": "25/09/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVoltarenSR75mgkubtemiz_185d7d47-26b8-4942-8360-ae9c5cbecd5f.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVoltarenSR75mgkttemiz_20cad577-0c03-4a05-baa9-091265a6b234.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VOLTAREN 100 MG SUPPOZITUVAR",
+      "element": "DIKLOFENAK SODYUM",
+      "firmName": "Novartis Sağlık, Gıda ve Tarım Ürünleri San. ve Tic. A.Ş.",
+      "confirmationDateKub": "17/12/2025",
+      "confirmationDateKt": "07/02/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/UYGUNKBVOLTAREN_18_12_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/VoltarenSuppkttemiz_09_02_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VOLTAREN EMULGEL FORTE %2,32 JEL",
+      "element": "DIKLOFENAK DIETILAMIN",
+      "firmName": "GlaxoSmithKline Tüketici Sağlığı A.Ş.",
+      "confirmationDateKub": "05/11/2023",
+      "confirmationDateKt": "05/11/2023",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/kb_0d772a07-7e4b-495f-944f-2723d1fb7a58.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/kt_460eb01f-43da-4260-ab2b-34d4a61efa8f.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VOLTAREN  EMULGEL    %1,16  JEL",
+      "element": "DIKLOFENAK DIETILAMONYUM",
+      "firmName": "GLAXOSMİTHKLİNE TÜKETİCİ SAĞLIĞI A.Ş.",
+      "confirmationDateKub": "03/11/2022",
+      "confirmationDateKt": "03/11/2022",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/Voltarenemulgeltemizkb_2d08a73e-6b89-451b-a152-a157d170f95c.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/Voltarenemulgeltemizkt_51b17746-74d1-427b-b27f-cceb53bdabca.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VOLTAREN EMULGEL",
+      "element": "DİKLOFENAK DİETİLAMONYUM",
+      "firmName": "GLAXOSMİTHKLİNE TÜKETİCİ SAĞLIĞI A.Ş",
+      "confirmationDateKub": "09/09/2021",
+      "confirmationDateKt": "09/09/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/TTCKONAYLIKBVOLTARENEMULGEL_49f0777d-f8ac-4ee7-9c00-468059d4387d.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/TTCKONAYLIKTVOLTARENEMULGEL_a3046b70-fd88-4b48-8edc-254a7d1055de.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VOLTAREN 25 MG ENTERIK KAPLI TABLET",
+      "element": "DIKLOFENAK SODYUM",
+      "firmName": "GSK TÜKETİCİ SAĞLIĞI A.Ş.",
+      "confirmationDateKub": "05/04/2016",
+      "confirmationDateKt": "05/04/2016",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/2AaeJkcbkjL4z.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/M4WrVe5etHit68.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VOLTAREN RETARD 100 MG",
+      "element": "DIKLOFENAK SODYUM",
+      "firmName": "NOVARTİS ÜRÜNLERİ",
+      "confirmationDateKub": "14/10/2014",
+      "confirmationDateKt": "14/10/2014",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/8763dc8013158.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/2c1650ad25387.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

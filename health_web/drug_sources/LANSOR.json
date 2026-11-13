@@ -1,0 +1,25 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 2,
+  "data": [
+    {
+      "name": "LANSOR 15 MG MİKROPELLET KAPSÜL",
+      "element": "LANSOPRAZOL",
+      "firmName": "SANOVEL İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "24/01/2022",
+      "confirmationDateKt": "24/01/2022",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/TTCKOnaylKBLANSOR15MG_362ff5ed-c465-4e97-85f2-e02b7ec3d13a.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/TTCKOnaylKTLANSOR15MG_55669d6e-3a96-40ea-a557-56d1f95a5754.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "LANSOR 30 MG MİKROPELLET KAPSÜL",
+      "element": "LANSOPRAZOL",
+      "firmName": "SANOVEL İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "24/01/2022",
+      "confirmationDateKt": "24/01/2022",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/TTCKOnaylKBLANSOR30MG_4f756b96-3fd9-4639-90ac-b26107ba89c8.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/TTCKOnaylKTLANSOR30MG_47faa2fd-0ca4-412a-a561-654be268a213.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

@@ -1,0 +1,885 @@
+{
+    "default":  {
+                    "department":  "Aile Hekimliği",
+                    "source":  "primary_care"
+                },
+    "version":  1,
+    "sources":  {
+                    "hospital_guide":  {
+                                           "title":  "Araklı Bayram Halil Devlet Hastanesi - Nerede Muayene Olmalıyım?",
+                                           "url":  "https://araklidh.saglik.gov.tr/TR-220805/nerede-muayene-olmaliyim.html",
+                                           "checked_on":  "2026-10-30",
+                                           "id":  "department_hospital_guide",
+                                           "sections":  [
+                                                            "Branşlara göre şikayet ve hastalık listeleri"
+                                                        ]
+                                       },
+                    "neurology":  {
+                                      "title":  "Şile Devlet Hastanesi - Nöroloji",
+                                      "url":  "https://siledh.saglik.gov.tr/TR-86621/noroloji.html",
+                                      "checked_on":  "2026-10-30",
+                                      "id":  "department_neurology",
+                                      "sections":  [
+                                                       "Nöroloji Hangi Hastalıklara Bakar?"
+                                                   ]
+                                  },
+                    "primary_care":  {
+                                         "title":  "Büyükçekmece Devlet Hastanesi - Aile Hekimliği Sıkça Sorulan Sorular",
+                                         "url":  "https://buyukcekmecedh.saglik.gov.tr/TR-1435670/sikca-sorulan-sorular.html",
+                                         "checked_on":  "2026-10-30",
+                                         "id":  "department_primary_care",
+                                         "sections":  [
+                                                          "Acil durum ve ilk başvuru",
+                                                          "Uzman hekime yönlendirme"
+                                                      ]
+                                     },
+                    "dermatology":  {
+                                        "title":  "Kanuni Eğitim ve Araştırma Hastanesi - Dermatoloji Klinik Hakkında",
+                                        "url":  "https://kanunieah.saglik.gov.tr/TR-1468997/klinik-hakkinda.html",
+                                        "checked_on":  "2026-10-30",
+                                        "id":  "department_dermatology",
+                                        "sections":  [
+                                                         "Hizmet Alanları",
+                                                         "Ne Zaman Başvurulmalıdır?"
+                                                     ]
+                                    }
+                },
+    "checked_on":  "2026-10-30",
+    "conditions":  [
+                       {
+                           "disease":  "acne",
+                           "department":  "Dermatoloji (Cildiye)",
+                           "evidence_paraphrase":  "Akne, egzama, alerjik deri hastalıkları, mantar, kaşıntı, tırnak bozuklukları ve sedef listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "actinic keratosis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "acute bronchiolitis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "acute bronchitis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "acute otitis media",
+                           "department":  "Kulak Burun Boğaz",
+                           "evidence_paraphrase":  "Boğaz ağrısı, burun akıntısı, işitme kaybı, kulak iltihabı, sinüzit ve saman nezlesi listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "acute sinusitis",
+                           "department":  "Kulak Burun Boğaz",
+                           "evidence_paraphrase":  "Boğaz ağrısı, burun akıntısı, işitme kaybı, kulak iltihabı, sinüzit ve saman nezlesi listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "allergy",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "anxiety",
+                           "department":  "Psikiyatri",
+                           "evidence_paraphrase":  "Depresyon, kaygı bozukluğu, panik ve uykusuzluk listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "asthma",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "benign prostatic hyperplasia (bph)",
+                           "department":  "Üroloji",
+                           "evidence_paraphrase":  "Böbrek taşı, prostat şikayetleri, idrar yanması, sık idrar ve kanlı idrar listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "blepharitis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "bursitis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "carpal tunnel syndrome",
+                           "department":  "Nöroloji",
+                           "evidence_paraphrase":  "Baş ağrıları, migren, gerilim baş ağrısı ve periferik sinir hastalıkları uzmanlık kapsamındadır.",
+                           "verification_status":  "verified",
+                           "source":  "neurology"
+                       },
+                       {
+                           "disease":  "chalazion",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "cholecystitis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "chronic back pain",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "chronic constipation",
+                           "department":  "Gastroenteroloji",
+                           "evidence_paraphrase":  "Karın ağrısı, ishal, kabızlık, bulantı, kusma, reflü ve irritabl bağırsak sendromu listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "chronic obstructive pulmonary disease (copd)",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "chronic otitis media",
+                           "department":  "Kulak Burun Boğaz",
+                           "evidence_paraphrase":  "Boğaz ağrısı, burun akıntısı, işitme kaybı, kulak iltihabı, sinüzit ve saman nezlesi listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "chronic sinusitis",
+                           "department":  "Kulak Burun Boğaz",
+                           "evidence_paraphrase":  "Boğaz ağrısı, burun akıntısı, işitme kaybı, kulak iltihabı, sinüzit ve saman nezlesi listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "common cold",
+                           "department":  "Kulak Burun Boğaz",
+                           "evidence_paraphrase":  "Boğaz ağrısı, burun akıntısı, işitme kaybı, kulak iltihabı, sinüzit ve saman nezlesi listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "conjunctivitis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "conjunctivitis due to allergy",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "conjunctivitis due to virus",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "contact dermatitis",
+                           "department":  "Dermatoloji (Cildiye)",
+                           "evidence_paraphrase":  "Akne, egzama, alerjik deri hastalıkları, mantar, kaşıntı, tırnak bozuklukları ve sedef listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "cystitis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "degenerative disc disease",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "dental caries",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "depression",
+                           "department":  "Psikiyatri",
+                           "evidence_paraphrase":  "Depresyon, kaygı bozukluğu, panik ve uykusuzluk listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "diaper rash",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "diverticulitis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "diverticulosis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "dry eye of unknown cause",
+                           "department":  "Göz Hastalıkları",
+                           "evidence_paraphrase":  "Arpacık, göz kuruluğu, kızarıklık, çapaklanma ve göz ağrısı listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "ear wax impaction",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "eczema",
+                           "department":  "Dermatoloji (Cildiye)",
+                           "evidence_paraphrase":  "Akne, egzama, alerjik deri hastalıkları, mantar, kaşıntı, tırnak bozuklukları ve sedef listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "esophagitis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "eustachian tube dysfunction (ear disorder)",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "fibromyalgia",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "flu",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "fungal infection of the hair",
+                           "department":  "Dermatoloji (Cildiye)",
+                           "evidence_paraphrase":  "Akne, egzama, alerjik deri hastalıkları, mantar, kaşıntı, tırnak bozuklukları ve sedef listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "fungal infection of the skin",
+                           "department":  "Dermatoloji (Cildiye)",
+                           "evidence_paraphrase":  "Akne, egzama, alerjik deri hastalıkları, mantar, kaşıntı, tırnak bozuklukları ve sedef listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "gallstone",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "ganglion cyst",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "gastritis",
+                           "department":  "İç Hastalıkları (Dahiliye)",
+                           "evidence_paraphrase":  "Gastrit ve ağız kuruluğu dahiliye altında listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "gastroesophageal reflux disease (gerd)",
+                           "department":  "Gastroenteroloji",
+                           "evidence_paraphrase":  "Karın ağrısı, ishal, kabızlık, bulantı, kusma, reflü ve irritabl bağırsak sendromu listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "gout",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "gum disease",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "hemorrhoids",
+                           "department":  "Genel Cerrahi",
+                           "evidence_paraphrase":  "Hemoroid ve yağ bezesi genel cerrahi kapsamında listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "herniated disk",
+                           "department":  "Ortopedi ve Travmatoloji",
+                           "evidence_paraphrase":  "Siyatik, bel/boyun fıtığı, eklem ve kemik şikayetleri listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "hiatal hernia",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "hypoglycemia",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "impetigo",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "infectious gastroenteritis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "ingrown toe nail",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "inguinal hernia",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "iron deficiency anemia",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "irritable bowel syndrome",
+                           "department":  "Gastroenteroloji",
+                           "evidence_paraphrase":  "Karın ağrısı, ishal, kabızlık, bulantı, kusma, reflü ve irritabl bağırsak sendromu listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "itching of unknown cause",
+                           "department":  "Dermatoloji (Cildiye)",
+                           "evidence_paraphrase":  "Akne, egzama, alerjik deri hastalıkları, mantar, kaşıntı, tırnak bozuklukları ve sedef listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "kidney stone",
+                           "department":  "Üroloji",
+                           "evidence_paraphrase":  "Böbrek taşı, prostat şikayetleri, idrar yanması, sık idrar ve kanlı idrar listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "labyrinthitis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "laryngitis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "lipoma",
+                           "department":  "Genel Cerrahi",
+                           "evidence_paraphrase":  "Hemoroid ve yağ bezesi genel cerrahi kapsamında listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "migraine",
+                           "department":  "Nöroloji",
+                           "evidence_paraphrase":  "Baş ağrıları, migren, gerilim baş ağrısı ve periferik sinir hastalıkları uzmanlık kapsamındadır.",
+                           "verification_status":  "verified",
+                           "source":  "neurology"
+                       },
+                       {
+                           "disease":  "molluscum contagiosum",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "muscle spasm",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "neuralgia",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "noninfectious gastroenteritis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "onychomycosis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "oral thrush (yeast infection)",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "osteoarthritis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "otitis externa (swimmer\u0027s ear)",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "otitis media",
+                           "department":  "Kulak Burun Boğaz",
+                           "evidence_paraphrase":  "Boğaz ağrısı, burun akıntısı, işitme kaybı, kulak iltihabı, sinüzit ve saman nezlesi listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "panic disorder",
+                           "department":  "Psikiyatri",
+                           "evidence_paraphrase":  "Depresyon, kaygı bozukluğu, panik ve uykusuzluk listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "peripheral nerve disorder",
+                           "department":  "Nöroloji",
+                           "evidence_paraphrase":  "Baş ağrıları, migren, gerilim baş ağrısı ve periferik sinir hastalıkları uzmanlık kapsamındadır.",
+                           "verification_status":  "verified",
+                           "source":  "neurology"
+                       },
+                       {
+                           "disease":  "pneumonia",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "prostatitis",
+                           "department":  "Üroloji",
+                           "evidence_paraphrase":  "Böbrek taşı, prostat şikayetleri, idrar yanması, sık idrar ve kanlı idrar listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "psoriasis",
+                           "department":  "Dermatoloji (Cildiye)",
+                           "evidence_paraphrase":  "Akne, egzama, alerjik deri hastalıkları, mantar, kaşıntı, tırnak bozuklukları ve sedef listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "pyelonephritis",
+                           "department":  "Nefroloji",
+                           "evidence_paraphrase":  "Piyelonefrit ve idrar yolu enfeksiyonları listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "rheumatoid arthritis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "rosacea",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "sciatica",
+                           "department":  "Ortopedi ve Travmatoloji",
+                           "evidence_paraphrase":  "Siyatik, bel/boyun fıtığı, eklem ve kemik şikayetleri listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "seasonal allergies (hay fever)",
+                           "department":  "Kulak Burun Boğaz",
+                           "evidence_paraphrase":  "Boğaz ağrısı, burun akıntısı, işitme kaybı, kulak iltihabı, sinüzit ve saman nezlesi listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "sebaceous cyst",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "seborrheic dermatitis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "seborrheic keratosis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "sinus bradycardia",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "spinal stenosis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "spondylosis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "sprain or strain",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "strep throat",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "stye",
+                           "department":  "Göz Hastalıkları",
+                           "evidence_paraphrase":  "Arpacık, göz kuruluğu, kızarıklık, çapaklanma ve göz ağrısı listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "tendinitis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "tension headache",
+                           "department":  "Nöroloji",
+                           "evidence_paraphrase":  "Baş ağrıları, migren, gerilim baş ağrısı ve periferik sinir hastalıkları uzmanlık kapsamındadır.",
+                           "verification_status":  "verified",
+                           "source":  "neurology"
+                       },
+                       {
+                           "disease":  "tooth abscess",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "tooth disorder",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "urinary tract infection",
+                           "department":  "Nefroloji",
+                           "evidence_paraphrase":  "Piyelonefrit ve idrar yolu enfeksiyonları listelenir.",
+                           "verification_status":  "verified",
+                           "source":  "hospital_guide"
+                       },
+                       {
+                           "disease":  "urinary tract obstruction",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "vaginal yeast infection",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "vaginitis",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "varicocele of the testicles",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "viral exanthem",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       },
+                       {
+                           "disease":  "vulvodynia",
+                           "department":  null,
+                           "verification_status":  "not_verified",
+                           "source":  null,
+                           "note":  "Hastalığa özel uzmanlık doğrulanmadı. Yalnız acil olmayan durumda genel ilk başvuru kuralı uygulanır."
+                       }
+                   ],
+    "scope_note":  "Uzmanlık kapsamı bilgilendirmesidir; tanı veya zorunlu sevk değildir. Acil triyajın yerine geçmez. not_verified kayıtlar uzmanlık eşleştirmesi sayılmaz.",
+    "complaint_rules":  [
+                            {
+                                "verification_status":  "verified",
+                                "department":  "Nöroloji",
+                                "evidence_paraphrase":  "Baş ağrıları, migren, gerilim baş ağrısı ve periferik sinir hastalıkları uzmanlık kapsamındadır.",
+                                "source":  "neurology",
+                                "any":  [
+                                            "headache",
+                                            "hand_numbness",
+                                            "hand_tingling"
+                                        ]
+                            },
+                            {
+                                "verification_status":  "verified",
+                                "department":  "Dermatoloji (Cildiye)",
+                                "evidence_paraphrase":  "Cilt, saç ve tırnak hastalıkları; kaşıntı, döküntü, akne ve cilt lezyonları dermatoloji kapsamındadır.",
+                                "source":  "dermatology",
+                                "any":  [
+                                            "acne_or_pimples",
+                                            "itching",
+                                            "dischromic_patches",
+                                            "inflammatory_nails",
+                                            "skin_rash"
+                                        ]
+                            },
+                            {
+                                "verification_status":  "verified",
+                                "department":  "Kulak Burun Boğaz",
+                                "evidence_paraphrase":  "Boğaz ağrısı, burun akıntısı, işitme kaybı, kulak iltihabı, sinüzit ve saman nezlesi listelenir.",
+                                "source":  "hospital_guide",
+                                "any":  [
+                                            "sore_throat",
+                                            "runny_nose",
+                                            "ear_discharge",
+                                            "hearing_difficulty",
+                                            "tinnitus"
+                                        ]
+                            },
+                            {
+                                "verification_status":  "verified",
+                                "department":  "Gastroenteroloji",
+                                "evidence_paraphrase":  "Karın ağrısı, ishal, kabızlık, bulantı, kusma, reflü ve irritabl bağırsak sendromu listelenir.",
+                                "source":  "hospital_guide",
+                                "any":  [
+                                            "abdominal_pain",
+                                            "diarrhoea",
+                                            "constipation",
+                                            "nausea",
+                                            "vomiting",
+                                            "acidity"
+                                        ]
+                            },
+                            {
+                                "verification_status":  "verified",
+                                "department":  "İç Hastalıkları (Dahiliye)",
+                                "evidence_paraphrase":  "Gastrit ve ağız kuruluğu dahiliye altında listelenir.",
+                                "source":  "hospital_guide",
+                                "any":  [
+                                            "dry_mouth"
+                                        ]
+                            },
+                            {
+                                "verification_status":  "verified",
+                                "department":  "Ortopedi ve Travmatoloji",
+                                "evidence_paraphrase":  "Siyatik, bel/boyun fıtığı, eklem ve kemik şikayetleri listelenir.",
+                                "source":  "hospital_guide",
+                                "any":  [
+                                            "joint_pain",
+                                            "knee_pain",
+                                            "hip_joint_pain",
+                                            "bone_pain"
+                                        ]
+                            },
+                            {
+                                "verification_status":  "verified",
+                                "department":  "Üroloji",
+                                "evidence_paraphrase":  "Böbrek taşı, prostat şikayetleri, idrar yanması, sık idrar ve kanlı idrar listelenir.",
+                                "source":  "hospital_guide",
+                                "any":  [
+                                            "burning_micturition",
+                                            "frequent_urination",
+                                            "blood_in_urine"
+                                        ]
+                            },
+                            {
+                                "verification_status":  "verified",
+                                "department":  "Göz Hastalıkları",
+                                "evidence_paraphrase":  "Arpacık, göz kuruluğu, kızarıklık, çapaklanma ve göz ağrısı listelenir.",
+                                "source":  "hospital_guide",
+                                "any":  [
+                                            "dry_eyes",
+                                            "red_eye",
+                                            "redness_of_eyes",
+                                            "eye_discharge",
+                                            "eye_pain"
+                                        ]
+                            },
+                            {
+                                "verification_status":  "verified",
+                                "department":  "Psikiyatri",
+                                "evidence_paraphrase":  "Depresyon, kaygı bozukluğu, panik ve uykusuzluk listelenir.",
+                                "source":  "hospital_guide",
+                                "any":  [
+                                            "depression",
+                                            "anxiety",
+                                            "insomnia"
+                                        ]
+                            },
+                            {
+                                "verification_status":  "verified",
+                                "department":  "Göğüs Hastalıkları",
+                                "evidence_paraphrase":  "Öksürük, balgam ve hırıltılı solunum şikayetleri listelenir.",
+                                "source":  "hospital_guide",
+                                "any":  [
+                                            "cough",
+                                            "mucoid_sputum",
+                                            "wheezing"
+                                        ]
+                            }
+                        ]
+}

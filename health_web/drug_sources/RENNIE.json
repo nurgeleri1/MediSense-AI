@@ -1,0 +1,34 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 3,
+  "data": [
+    {
+      "name": "RENNİE 680 MG/80 MG ÇİĞNEME TABLETİ",
+      "element": "KALSIYUM KARBONAT+MAGNEZYUM KARBONAT",
+      "firmName": "BAYER TÜRK KİMYA SAN.LTD.ŞTİ.",
+      "confirmationDateKub": "06/05/2026",
+      "confirmationDateKt": "06/05/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/renniekb_08_05_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/renniekt_08_05_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "RENNIE 680 MG+80 MG/5 ML SÜSPANSIYON",
+      "element": "KALSIYUM KARBONAT+MAGNEZYUM KARBONAT",
+      "firmName": "BAYER TÜRK KİMYA SAN.LTD.ŞTİ.",
+      "confirmationDateKub": "28/02/2024",
+      "confirmationDateKt": "28/02/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/ek2kubtemiz_d03a8431-a8fc-4610-b1b3-9a894c8824d7.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/ek4kttemiz_950e93ab-93ef-4f5a-8841-80a8dd73ee27.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "RENNIE DUO 600 MG+70 MG+ 150 MG SÜSPANSIYON",
+      "element": "KALSIYUM KARBONAT+MAGNEZYUM KARBONAT+SODYUM ALJINAT",
+      "firmName": "BAYER TÜRK KİMYA SAN. LTD. ŞTİ.",
+      "confirmationDateKub": "24/11/2023",
+      "confirmationDateKt": "24/11/2023",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ek3kubtemiz_5653aa8a-96ec-40c4-9a9b-3a464252ecd4.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ek5kttemiz_f661e12e-5162-4a91-af2f-0d6caad157a0.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

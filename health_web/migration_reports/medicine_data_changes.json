@@ -1,0 +1,12 @@
+{
+  "health_web/drug_knowledge.json": {
+    "before_sha256": "83cc6de71dfee826e4be463c21006f7ff4b058000fdaaca49a8f9a39618df32e",
+    "sha256": "b965cc3abfeff25b00a676f168eddd0a0989903f74ddb8e86d35641d5b10b4db",
+    "bytes": 123002
+  },
+  "health_web/data/medicines.csv": {
+    "before_sha256": "70cc123680bba40ffba1498b256c4d7c3b3fa1eafb04713e2ce72c3d5f6c4f90",
+    "sha256": "2a4c20e3790231803348daea1bbd20f9286ed6954a2b2a2e494fc4d8460a0ccc",
+    "bytes": 34822
+  }
+}

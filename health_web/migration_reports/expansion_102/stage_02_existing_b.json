@@ -1,0 +1,23 @@
+{
+  "stage": "stage_02_existing_b",
+  "at": "2026-10-18T15:24:12.298120+00:00",
+  "tests": 195,
+  "failures": 0,
+  "errors": 0,
+  "verified": 12,
+  "incomplete": 90,
+  "verified_conditions": [
+    "common cold",
+    "conjunctivitis",
+    "conjunctivitis due to allergy",
+    "flu",
+    "hypoglycemia",
+    "iron deficiency anemia",
+    "labyrinthitis",
+    "laryngitis",
+    "oral thrush (yeast infection)",
+    "panic disorder",
+    "seasonal allergies (hay fever)",
+    "strep throat"
+  ]
+}

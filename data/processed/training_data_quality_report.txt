@@ -1,0 +1,3638 @@
+
+EĞİTİM VERİSİ KALİTE RAPORU — 17 Ekim 2026
+==========================================
+Yalnız analiz yapıldı; model eğitilmedi, mevcut dosyalar değiştirilmedi. Yeni eğitim örneği üretilmedi.
+Bilgi tabanı 80 kayıt; eğitim 41 sınıf, 304 farklı kombinasyon, 131 normalize belirti. Yeni 39 etiketin tamamı eğitimde eksik.
+Ham 4.920 satır 4.616 tekrar içerir. Her sınıfta tam 120 ham satır fakat yalnız 5–10 benzersiz kombinasyon vardır.
+Veri kökeni BELİRSİZ: gerçek hasta kaydı olduğu doğrulanmadı. Satır sayısı bağımsız hasta sayısı değildir.
+Bütün sınıflarda örnekler aynı hastalığın belirti birleşimi veya bundan tek belirtinin çıkarılması biçimindedir. Bu şablon yapısı oluşturulmuş kombinasyon olasılığını güçlü biçimde destekler; tek başına kesin üretim kanıtı değildir.
+
+1. Yöntem ve dosya kontrolleri
+==============================
+Karşılaştırmalar yalnız bellekte yapıldı. Hastalık adlarının dış/çift boşlukları ve bilinen hemoroid yazımı normalize edildi.
+Belirtilerde küçük harf, boşluk/tire -> alt çizgi ve ardışık alt çizgi temizliği uygulandı; tıbbi eşanlamlılar birleştirilmedi.
+Benzersiz örnek = hastalık + sırasız, tekrarsız belirti kümesi. Hastalık açıklamaları eğitim girdisine katılmadı.
+model_train.py ve model_test.py data/cleaned_dataset.csv kullanır. train.py ve prepare_data.py dahil bu betikler yalnız okundu, çalıştırılmadı.
+{
+  "dosya": "data/dataset.csv",
+  "satır": 4920,
+  "sınıf": 41,
+  "benzersiz_etiket_küme": 304,
+  "normalize_tekrar": 4616,
+  "birebir_satır_tekrar": 4616,
+  "boş_etiket": 0,
+  "belirtisiz_satır": 0,
+  "belirti_sayısı_dağılımı": {
+    "3": 348,
+    "4": 858,
+    "5": 780,
+    "6": 666,
+    "7": 324,
+    "8": 252,
+    "9": 180,
+    "10": 318,
+    "11": 450,
+    "12": 240,
+    "13": 198,
+    "14": 66,
+    "15": 48,
+    "16": 120,
+    "17": 72
+  },
+  "aynı_küme_farklı_hastalık": []
+}
+{
+  "dosya": "data/cleaned_dataset.csv",
+  "satır": 304,
+  "sınıf": 41,
+  "benzersiz_etiket_küme": 304,
+  "normalize_tekrar": 0,
+  "birebir_satır_tekrar": 0,
+  "boş_etiket": 0,
+  "belirtisiz_satır": 0,
+  "belirti_sayısı_dağılımı": {
+    "3": 32,
+    "4": 38,
+    "5": 48,
+    "6": 28,
+    "7": 18,
+    "8": 20,
+    "9": 10,
+    "10": 42,
+    "11": 21,
+    "12": 17,
+    "13": 11,
+    "14": 1,
+    "15": 8,
+    "16": 9,
+    "17": 1
+  },
+  "aynı_küme_farklı_hastalık": []
+}
+{
+  "dosya": "data/processed/cleaned_dataset.csv",
+  "satır": 304,
+  "sınıf": 41,
+  "benzersiz_etiket_küme": 304,
+  "normalize_tekrar": 0,
+  "birebir_satır_tekrar": 0,
+  "boş_etiket": 0,
+  "belirtisiz_satır": 0,
+  "belirti_sayısı_dağılımı": {
+    "3": 32,
+    "4": 38,
+    "5": 48,
+    "6": 28,
+    "7": 18,
+    "8": 20,
+    "9": 10,
+    "10": 42,
+    "11": 21,
+    "12": 17,
+    "13": 11,
+    "14": 1,
+    "15": 8,
+    "16": 9,
+    "17": 1
+  },
+  "aynı_küme_farklı_hastalık": []
+}
+{
+  "hamla_küme_karşılaştırması": "data/cleaned_dataset.csv",
+  "farklar": {}
+}
+{
+  "hamla_küme_karşılaştırması": "data/processed/cleaned_dataset.csv",
+  "farklar": {}
+}
+
+2. 41 sınıf için örnek sayısı ve belirti çeşitliliği
+====================================================
+Ham sınıflar 120 satırla eşit görünür; tekilleştirilmiş sınıflar 5–10 örnek içerir (en büyük/en küçük oranı 2).
+Sıklıklar temiz kombinasyonlardaki sayımlardır; klinik belirti sıklığı veya prevalans değildir.
+Şablondan eksik = hastalığın bütün satırlarından elde edilen belirti birleşimi U ile satır arasındaki fark.
+{
+  "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+  "ham_satır": 120,
+  "temiz_satır": 7,
+  "benzersiz_kombinasyon": 7,
+  "ham_tekrar_oranı": 0.9417,
+  "belirti_çeşidi": 6,
+  "satır_belirti_sayısı": {
+    "min": 5,
+    "medyan": 5,
+    "ortalama": 5.143,
+    "max": 6
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 6
+  },
+  "belirti_sıklıkları": {
+    "headache": 6,
+    "loss_of_balance": 6,
+    "nausea": 6,
+    "spinning_movements": 6,
+    "unsteadiness": 6,
+    "vomiting": 6
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    12,
+    78
+  ]
+}
+{
+  "hastalık": "AIDS",
+  "ham_satır": 120,
+  "temiz_satır": 5,
+  "benzersiz_kombinasyon": 5,
+  "ham_tekrar_oranı": 0.9583,
+  "belirti_çeşidi": 4,
+  "satır_belirti_sayısı": {
+    "min": 3,
+    "medyan": 3,
+    "ortalama": 3.2,
+    "max": 4
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 4
+  },
+  "belirti_sıklıkları": {
+    "extra_marital_contacts": 4,
+    "high_fever": 4,
+    "muscle_wasting": 4,
+    "patches_in_throat": 4
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    12,
+    12,
+    12,
+    78
+  ]
+}
+{
+  "hastalık": "Acne",
+  "ham_satır": 120,
+  "temiz_satır": 5,
+  "benzersiz_kombinasyon": 5,
+  "ham_tekrar_oranı": 0.9583,
+  "belirti_çeşidi": 4,
+  "satır_belirti_sayısı": {
+    "min": 3,
+    "medyan": 3,
+    "ortalama": 3.2,
+    "max": 4
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 4
+  },
+  "belirti_sıklıkları": {
+    "blackheads": 4,
+    "pus_filled_pimples": 4,
+    "scurring": 4,
+    "skin_rash": 4
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    12,
+    12,
+    12,
+    78
+  ]
+}
+{
+  "hastalık": "Alcoholic hepatitis",
+  "ham_satır": 120,
+  "temiz_satır": 8,
+  "benzersiz_kombinasyon": 8,
+  "ham_tekrar_oranı": 0.9333,
+  "belirti_çeşidi": 7,
+  "satır_belirti_sayısı": {
+    "min": 6,
+    "medyan": 6.0,
+    "ortalama": 6.125,
+    "max": 7
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 7
+  },
+  "belirti_sıklıkları": {
+    "abdominal_pain": 7,
+    "distention_of_abdomen": 7,
+    "fluid_overload": 7,
+    "history_of_alcohol_consumption": 7,
+    "swelling_of_stomach": 7,
+    "vomiting": 7,
+    "yellowish_skin": 7
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    78
+  ]
+}
+{
+  "hastalık": "Allergy",
+  "ham_satır": 120,
+  "temiz_satır": 5,
+  "benzersiz_kombinasyon": 5,
+  "ham_tekrar_oranı": 0.9583,
+  "belirti_çeşidi": 4,
+  "satır_belirti_sayısı": {
+    "min": 3,
+    "medyan": 3,
+    "ortalama": 3.2,
+    "max": 4
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 4
+  },
+  "belirti_sıklıkları": {
+    "chills": 4,
+    "continuous_sneezing": 4,
+    "shivering": 4,
+    "watering_from_eyes": 4
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    12,
+    12,
+    12,
+    12,
+    72
+  ]
+}
+{
+  "hastalık": "Arthritis",
+  "ham_satır": 120,
+  "temiz_satır": 6,
+  "benzersiz_kombinasyon": 6,
+  "ham_tekrar_oranı": 0.95,
+  "belirti_çeşidi": 5,
+  "satır_belirti_sayısı": {
+    "min": 4,
+    "medyan": 4.0,
+    "ortalama": 4.167,
+    "max": 5
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 5
+  },
+  "belirti_sıklıkları": {
+    "movement_stiffness": 5,
+    "muscle_weakness": 5,
+    "painful_walking": 5,
+    "stiff_neck": 5,
+    "swelling_joints": 5
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    90
+  ]
+}
+{
+  "hastalık": "Bronchial Asthma",
+  "ham_satır": 120,
+  "temiz_satır": 7,
+  "benzersiz_kombinasyon": 7,
+  "ham_tekrar_oranı": 0.9417,
+  "belirti_çeşidi": 6,
+  "satır_belirti_sayısı": {
+    "min": 5,
+    "medyan": 5,
+    "ortalama": 5.143,
+    "max": 6
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 6
+  },
+  "belirti_sıklıkları": {
+    "breathlessness": 6,
+    "cough": 6,
+    "family_history": 6,
+    "fatigue": 6,
+    "high_fever": 6,
+    "mucoid_sputum": 6
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    12,
+    12,
+    72
+  ]
+}
+{
+  "hastalık": "Cervical spondylosis",
+  "ham_satır": 120,
+  "temiz_satır": 6,
+  "benzersiz_kombinasyon": 6,
+  "ham_tekrar_oranı": 0.95,
+  "belirti_çeşidi": 5,
+  "satır_belirti_sayısı": {
+    "min": 4,
+    "medyan": 4.0,
+    "ortalama": 4.167,
+    "max": 5
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 5
+  },
+  "belirti_sıklıkları": {
+    "back_pain": 5,
+    "dizziness": 5,
+    "loss_of_balance": 5,
+    "neck_pain": 5,
+    "weakness_in_limbs": 5
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    12,
+    12,
+    78
+  ]
+}
+{
+  "hastalık": "Chicken pox",
+  "ham_satır": 120,
+  "temiz_satır": 10,
+  "benzersiz_kombinasyon": 10,
+  "ham_tekrar_oranı": 0.9167,
+  "belirti_çeşidi": 11,
+  "satır_belirti_sayısı": {
+    "min": 10,
+    "medyan": 10.0,
+    "ortalama": 10.1,
+    "max": 11
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 9
+  },
+  "belirti_sıklıkları": {
+    "fatigue": 9,
+    "headache": 9,
+    "high_fever": 9,
+    "itching": 9,
+    "lethargy": 9,
+    "loss_of_appetite": 9,
+    "malaise": 10,
+    "mild_fever": 9,
+    "red_spots_over_body": 10,
+    "skin_rash": 9,
+    "swelled_lymph_nodes": 9
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    66
+  ]
+}
+{
+  "hastalık": "Chronic cholestasis",
+  "ham_satır": 120,
+  "temiz_satır": 8,
+  "benzersiz_kombinasyon": 8,
+  "ham_tekrar_oranı": 0.9333,
+  "belirti_çeşidi": 7,
+  "satır_belirti_sayısı": {
+    "min": 6,
+    "medyan": 6.0,
+    "ortalama": 6.125,
+    "max": 7
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 7
+  },
+  "belirti_sıklıkları": {
+    "abdominal_pain": 7,
+    "itching": 7,
+    "loss_of_appetite": 7,
+    "nausea": 7,
+    "vomiting": 7,
+    "yellowing_of_eyes": 7,
+    "yellowish_skin": 7
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    78
+  ]
+}
+{
+  "hastalık": "Common Cold",
+  "ham_satır": 120,
+  "temiz_satır": 9,
+  "benzersiz_kombinasyon": 9,
+  "ham_tekrar_oranı": 0.925,
+  "belirti_çeşidi": 17,
+  "satır_belirti_sayısı": {
+    "min": 16,
+    "medyan": 16,
+    "ortalama": 16.111,
+    "max": 17
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 8
+  },
+  "belirti_sıklıkları": {
+    "chest_pain": 9,
+    "chills": 8,
+    "congestion": 9,
+    "continuous_sneezing": 8,
+    "cough": 8,
+    "fatigue": 8,
+    "headache": 8,
+    "high_fever": 8,
+    "loss_of_smell": 9,
+    "malaise": 8,
+    "muscle_pain": 9,
+    "phlegm": 9,
+    "redness_of_eyes": 9,
+    "runny_nose": 9,
+    "sinus_pressure": 9,
+    "swelled_lymph_nodes": 8,
+    "throat_irritation": 9
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    72
+  ]
+}
+{
+  "hastalık": "Dengue",
+  "ham_satır": 120,
+  "temiz_satır": 10,
+  "benzersiz_kombinasyon": 10,
+  "ham_tekrar_oranı": 0.9167,
+  "belirti_çeşidi": 14,
+  "satır_belirti_sayısı": {
+    "min": 13,
+    "medyan": 13.0,
+    "ortalama": 13.1,
+    "max": 14
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 9
+  },
+  "belirti_sıklıkları": {
+    "back_pain": 10,
+    "chills": 9,
+    "fatigue": 9,
+    "headache": 10,
+    "high_fever": 9,
+    "joint_pain": 9,
+    "loss_of_appetite": 10,
+    "malaise": 9,
+    "muscle_pain": 9,
+    "nausea": 10,
+    "pain_behind_the_eyes": 10,
+    "red_spots_over_body": 9,
+    "skin_rash": 9,
+    "vomiting": 9
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    66
+  ]
+}
+{
+  "hastalık": "Diabetes",
+  "ham_satır": 120,
+  "temiz_satır": 9,
+  "benzersiz_kombinasyon": 9,
+  "ham_tekrar_oranı": 0.925,
+  "belirti_çeşidi": 10,
+  "satır_belirti_sayısı": {
+    "min": 9,
+    "medyan": 9,
+    "ortalama": 9.111,
+    "max": 10
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 8
+  },
+  "belirti_sıklıkları": {
+    "blurred_and_distorted_vision": 8,
+    "excessive_hunger": 8,
+    "fatigue": 8,
+    "increased_appetite": 9,
+    "irregular_sugar_level": 8,
+    "lethargy": 8,
+    "obesity": 8,
+    "polyuria": 9,
+    "restlessness": 8,
+    "weight_loss": 8
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    72
+  ]
+}
+{
+  "hastalık": "Dimorphic hemorrhoids(piles)",
+  "ham_satır": 120,
+  "temiz_satır": 6,
+  "benzersiz_kombinasyon": 6,
+  "ham_tekrar_oranı": 0.95,
+  "belirti_çeşidi": 5,
+  "satır_belirti_sayısı": {
+    "min": 4,
+    "medyan": 4.0,
+    "ortalama": 4.167,
+    "max": 5
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 5
+  },
+  "belirti_sıklıkları": {
+    "bloody_stool": 5,
+    "constipation": 5,
+    "irritation_in_anus": 5,
+    "pain_during_bowel_movements": 5,
+    "pain_in_anal_region": 5
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    90
+  ]
+}
+{
+  "hastalık": "Drug Reaction",
+  "ham_satır": 120,
+  "temiz_satır": 6,
+  "benzersiz_kombinasyon": 6,
+  "ham_tekrar_oranı": 0.95,
+  "belirti_çeşidi": 5,
+  "satır_belirti_sayısı": {
+    "min": 4,
+    "medyan": 4.0,
+    "ortalama": 4.167,
+    "max": 5
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 5
+  },
+  "belirti_sıklıkları": {
+    "burning_micturition": 5,
+    "itching": 5,
+    "skin_rash": 5,
+    "spotting_urination": 5,
+    "stomach_pain": 5
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    12,
+    12,
+    12,
+    12,
+    66
+  ]
+}
+{
+  "hastalık": "Fungal infection",
+  "ham_satır": 120,
+  "temiz_satır": 5,
+  "benzersiz_kombinasyon": 5,
+  "ham_tekrar_oranı": 0.9583,
+  "belirti_çeşidi": 4,
+  "satır_belirti_sayısı": {
+    "min": 3,
+    "medyan": 3,
+    "ortalama": 3.2,
+    "max": 4
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 4
+  },
+  "belirti_sıklıkları": {
+    "dischromic_patches": 4,
+    "itching": 4,
+    "nodal_skin_eruptions": 4,
+    "skin_rash": 4
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    12,
+    12,
+    12,
+    12,
+    72
+  ]
+}
+{
+  "hastalık": "GERD",
+  "ham_satır": 120,
+  "temiz_satır": 7,
+  "benzersiz_kombinasyon": 7,
+  "ham_tekrar_oranı": 0.9417,
+  "belirti_çeşidi": 6,
+  "satır_belirti_sayısı": {
+    "min": 5,
+    "medyan": 5,
+    "ortalama": 5.143,
+    "max": 6
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 6
+  },
+  "belirti_sıklıkları": {
+    "acidity": 6,
+    "chest_pain": 6,
+    "cough": 6,
+    "stomach_pain": 6,
+    "ulcers_on_tongue": 6,
+    "vomiting": 6
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    12,
+    12,
+    12,
+    66
+  ]
+}
+{
+  "hastalık": "Gastroenteritis",
+  "ham_satır": 120,
+  "temiz_satır": 5,
+  "benzersiz_kombinasyon": 5,
+  "ham_tekrar_oranı": 0.9583,
+  "belirti_çeşidi": 4,
+  "satır_belirti_sayısı": {
+    "min": 3,
+    "medyan": 3,
+    "ortalama": 3.2,
+    "max": 4
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 4
+  },
+  "belirti_sıklıkları": {
+    "dehydration": 4,
+    "diarrhoea": 4,
+    "sunken_eyes": 4,
+    "vomiting": 4
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    12,
+    12,
+    12,
+    78
+  ]
+}
+{
+  "hastalık": "Heart attack",
+  "ham_satır": 120,
+  "temiz_satır": 5,
+  "benzersiz_kombinasyon": 5,
+  "ham_tekrar_oranı": 0.9583,
+  "belirti_çeşidi": 4,
+  "satır_belirti_sayısı": {
+    "min": 3,
+    "medyan": 3,
+    "ortalama": 3.2,
+    "max": 4
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 4
+  },
+  "belirti_sıklıkları": {
+    "breathlessness": 4,
+    "chest_pain": 4,
+    "sweating": 4,
+    "vomiting": 4
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    12,
+    12,
+    12,
+    78
+  ]
+}
+{
+  "hastalık": "Hepatitis B",
+  "ham_satır": 120,
+  "temiz_satır": 9,
+  "benzersiz_kombinasyon": 9,
+  "ham_tekrar_oranı": 0.925,
+  "belirti_çeşidi": 12,
+  "satır_belirti_sayısı": {
+    "min": 11,
+    "medyan": 11,
+    "ortalama": 11.111,
+    "max": 12
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 8
+  },
+  "belirti_sıklıkları": {
+    "abdominal_pain": 8,
+    "dark_urine": 8,
+    "fatigue": 8,
+    "itching": 8,
+    "lethargy": 8,
+    "loss_of_appetite": 8,
+    "malaise": 9,
+    "receiving_blood_transfusion": 9,
+    "receiving_unsterile_injections": 9,
+    "yellow_urine": 8,
+    "yellowing_of_eyes": 9,
+    "yellowish_skin": 8
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    72
+  ]
+}
+{
+  "hastalık": "Hepatitis C",
+  "ham_satır": 120,
+  "temiz_satır": 7,
+  "benzersiz_kombinasyon": 7,
+  "ham_tekrar_oranı": 0.9417,
+  "belirti_çeşidi": 6,
+  "satır_belirti_sayısı": {
+    "min": 5,
+    "medyan": 5,
+    "ortalama": 5.143,
+    "max": 6
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 6
+  },
+  "belirti_sıklıkları": {
+    "family_history": 6,
+    "fatigue": 6,
+    "loss_of_appetite": 6,
+    "nausea": 6,
+    "yellowing_of_eyes": 6,
+    "yellowish_skin": 6
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    12,
+    78
+  ]
+}
+{
+  "hastalık": "Hepatitis D",
+  "ham_satır": 120,
+  "temiz_satır": 10,
+  "benzersiz_kombinasyon": 10,
+  "ham_tekrar_oranı": 0.9167,
+  "belirti_çeşidi": 9,
+  "satır_belirti_sayısı": {
+    "min": 8,
+    "medyan": 8.0,
+    "ortalama": 8.1,
+    "max": 9
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 9
+  },
+  "belirti_sıklıkları": {
+    "abdominal_pain": 9,
+    "dark_urine": 9,
+    "fatigue": 9,
+    "joint_pain": 9,
+    "loss_of_appetite": 9,
+    "nausea": 9,
+    "vomiting": 9,
+    "yellowing_of_eyes": 9,
+    "yellowish_skin": 9
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    66
+  ]
+}
+{
+  "hastalık": "Hepatitis E",
+  "ham_satır": 120,
+  "temiz_satır": 9,
+  "benzersiz_kombinasyon": 9,
+  "ham_tekrar_oranı": 0.925,
+  "belirti_çeşidi": 13,
+  "satır_belirti_sayısı": {
+    "min": 12,
+    "medyan": 12,
+    "ortalama": 12.111,
+    "max": 13
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 8
+  },
+  "belirti_sıklıkları": {
+    "abdominal_pain": 9,
+    "acute_liver_failure": 8,
+    "coma": 9,
+    "dark_urine": 8,
+    "fatigue": 8,
+    "high_fever": 8,
+    "joint_pain": 8,
+    "loss_of_appetite": 9,
+    "nausea": 8,
+    "stomach_bleeding": 9,
+    "vomiting": 8,
+    "yellowing_of_eyes": 9,
+    "yellowish_skin": 8
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    72
+  ]
+}
+{
+  "hastalık": "Hypertension",
+  "ham_satır": 120,
+  "temiz_satır": 6,
+  "benzersiz_kombinasyon": 6,
+  "ham_tekrar_oranı": 0.95,
+  "belirti_çeşidi": 5,
+  "satır_belirti_sayısı": {
+    "min": 4,
+    "medyan": 4.0,
+    "ortalama": 4.167,
+    "max": 5
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 5
+  },
+  "belirti_sıklıkları": {
+    "chest_pain": 5,
+    "dizziness": 5,
+    "headache": 5,
+    "lack_of_concentration": 5,
+    "loss_of_balance": 5
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    12,
+    12,
+    12,
+    72
+  ]
+}
+{
+  "hastalık": "Hyperthyroidism",
+  "ham_satır": 120,
+  "temiz_satır": 9,
+  "benzersiz_kombinasyon": 9,
+  "ham_tekrar_oranı": 0.925,
+  "belirti_çeşidi": 11,
+  "satır_belirti_sayısı": {
+    "min": 10,
+    "medyan": 10,
+    "ortalama": 10.111,
+    "max": 11
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 8
+  },
+  "belirti_sıklıkları": {
+    "abnormal_menstruation": 9,
+    "diarrhoea": 8,
+    "excessive_hunger": 8,
+    "fast_heart_rate": 8,
+    "fatigue": 8,
+    "irritability": 9,
+    "mood_swings": 8,
+    "muscle_weakness": 9,
+    "restlessness": 8,
+    "sweating": 8,
+    "weight_loss": 8
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    72
+  ]
+}
+{
+  "hastalık": "Hypoglycemia",
+  "ham_satır": 120,
+  "temiz_satır": 9,
+  "benzersiz_kombinasyon": 9,
+  "ham_tekrar_oranı": 0.925,
+  "belirti_çeşidi": 12,
+  "satır_belirti_sayısı": {
+    "min": 11,
+    "medyan": 11,
+    "ortalama": 11.111,
+    "max": 12
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 8
+  },
+  "belirti_sıklıkları": {
+    "anxiety": 8,
+    "blurred_and_distorted_vision": 8,
+    "drying_and_tingling_lips": 8,
+    "excessive_hunger": 9,
+    "fatigue": 8,
+    "headache": 8,
+    "irritability": 9,
+    "nausea": 8,
+    "palpitations": 9,
+    "slurred_speech": 9,
+    "sweating": 8,
+    "vomiting": 8
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    72
+  ]
+}
+{
+  "hastalık": "Hypothyroidism",
+  "ham_satır": 120,
+  "temiz_satır": 8,
+  "benzersiz_kombinasyon": 8,
+  "ham_tekrar_oranı": 0.9333,
+  "belirti_çeşidi": 13,
+  "satır_belirti_sayısı": {
+    "min": 12,
+    "medyan": 12.0,
+    "ortalama": 12.125,
+    "max": 13
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 7
+  },
+  "belirti_sıklıkları": {
+    "abnormal_menstruation": 8,
+    "brittle_nails": 8,
+    "cold_hands_and_feets": 7,
+    "depression": 8,
+    "dizziness": 7,
+    "enlarged_thyroid": 8,
+    "fatigue": 7,
+    "irritability": 8,
+    "lethargy": 7,
+    "mood_swings": 7,
+    "puffy_face_and_eyes": 7,
+    "swollen_extremeties": 8,
+    "weight_gain": 7
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    12,
+    72
+  ]
+}
+{
+  "hastalık": "Impetigo",
+  "ham_satır": 120,
+  "temiz_satır": 6,
+  "benzersiz_kombinasyon": 6,
+  "ham_tekrar_oranı": 0.95,
+  "belirti_çeşidi": 5,
+  "satır_belirti_sayısı": {
+    "min": 4,
+    "medyan": 4.0,
+    "ortalama": 4.167,
+    "max": 5
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 5
+  },
+  "belirti_sıklıkları": {
+    "blister": 5,
+    "high_fever": 5,
+    "red_sore_around_nose": 5,
+    "skin_rash": 5,
+    "yellow_crust_ooze": 5
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    18,
+    78
+  ]
+}
+{
+  "hastalık": "Jaundice",
+  "ham_satır": 120,
+  "temiz_satır": 9,
+  "benzersiz_kombinasyon": 9,
+  "ham_tekrar_oranı": 0.925,
+  "belirti_çeşidi": 8,
+  "satır_belirti_sayısı": {
+    "min": 7,
+    "medyan": 7,
+    "ortalama": 7.111,
+    "max": 8
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 8
+  },
+  "belirti_sıklıkları": {
+    "abdominal_pain": 8,
+    "dark_urine": 8,
+    "fatigue": 8,
+    "high_fever": 8,
+    "itching": 8,
+    "vomiting": 8,
+    "weight_loss": 8,
+    "yellowish_skin": 8
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    72
+  ]
+}
+{
+  "hastalık": "Malaria",
+  "ham_satır": 120,
+  "temiz_satır": 8,
+  "benzersiz_kombinasyon": 8,
+  "ham_tekrar_oranı": 0.9333,
+  "belirti_çeşidi": 8,
+  "satır_belirti_sayısı": {
+    "min": 7,
+    "medyan": 7.0,
+    "ortalama": 7.125,
+    "max": 8
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 7
+  },
+  "belirti_sıklıkları": {
+    "chills": 7,
+    "diarrhoea": 7,
+    "headache": 7,
+    "high_fever": 7,
+    "muscle_pain": 8,
+    "nausea": 7,
+    "sweating": 7,
+    "vomiting": 7
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    12,
+    72
+  ]
+}
+{
+  "hastalık": "Migraine",
+  "ham_satır": 120,
+  "temiz_satır": 10,
+  "benzersiz_kombinasyon": 10,
+  "ham_tekrar_oranı": 0.9167,
+  "belirti_çeşidi": 9,
+  "satır_belirti_sayısı": {
+    "min": 8,
+    "medyan": 8.0,
+    "ortalama": 8.1,
+    "max": 9
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 9
+  },
+  "belirti_sıklıkları": {
+    "acidity": 9,
+    "blurred_and_distorted_vision": 9,
+    "depression": 9,
+    "excessive_hunger": 9,
+    "headache": 9,
+    "indigestion": 9,
+    "irritability": 9,
+    "stiff_neck": 9,
+    "visual_disturbances": 9
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    66
+  ]
+}
+{
+  "hastalık": "Osteoarthristis",
+  "ham_satır": 120,
+  "temiz_satır": 7,
+  "benzersiz_kombinasyon": 7,
+  "ham_tekrar_oranı": 0.9417,
+  "belirti_çeşidi": 6,
+  "satır_belirti_sayısı": {
+    "min": 5,
+    "medyan": 5,
+    "ortalama": 5.143,
+    "max": 6
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 6
+  },
+  "belirti_sıklıkları": {
+    "hip_joint_pain": 6,
+    "joint_pain": 6,
+    "knee_pain": 6,
+    "neck_pain": 6,
+    "painful_walking": 6,
+    "swelling_joints": 6
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    84
+  ]
+}
+{
+  "hastalık": "Paralysis (brain hemorrhage)",
+  "ham_satır": 120,
+  "temiz_satır": 5,
+  "benzersiz_kombinasyon": 5,
+  "ham_tekrar_oranı": 0.9583,
+  "belirti_çeşidi": 4,
+  "satır_belirti_sayısı": {
+    "min": 3,
+    "medyan": 3,
+    "ortalama": 3.2,
+    "max": 4
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 4
+  },
+  "belirti_sıklıkları": {
+    "altered_sensorium": 4,
+    "headache": 4,
+    "vomiting": 4,
+    "weakness_of_one_body_side": 4
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    12,
+    12,
+    12,
+    78
+  ]
+}
+{
+  "hastalık": "Peptic ulcer diseae",
+  "ham_satır": 120,
+  "temiz_satır": 7,
+  "benzersiz_kombinasyon": 7,
+  "ham_tekrar_oranı": 0.9417,
+  "belirti_çeşidi": 6,
+  "satır_belirti_sayısı": {
+    "min": 5,
+    "medyan": 5,
+    "ortalama": 5.143,
+    "max": 6
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 6
+  },
+  "belirti_sıklıkları": {
+    "abdominal_pain": 6,
+    "indigestion": 6,
+    "internal_itching": 6,
+    "loss_of_appetite": 6,
+    "passage_of_gases": 6,
+    "vomiting": 6
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    12,
+    12,
+    72
+  ]
+}
+{
+  "hastalık": "Pneumonia",
+  "ham_satır": 120,
+  "temiz_satır": 9,
+  "benzersiz_kombinasyon": 9,
+  "ham_tekrar_oranı": 0.925,
+  "belirti_çeşidi": 11,
+  "satır_belirti_sayısı": {
+    "min": 10,
+    "medyan": 10,
+    "ortalama": 10.111,
+    "max": 11
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 8
+  },
+  "belirti_sıklıkları": {
+    "breathlessness": 8,
+    "chest_pain": 9,
+    "chills": 8,
+    "cough": 8,
+    "fast_heart_rate": 9,
+    "fatigue": 8,
+    "high_fever": 8,
+    "malaise": 8,
+    "phlegm": 8,
+    "rusty_sputum": 9,
+    "sweating": 8
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    72
+  ]
+}
+{
+  "hastalık": "Psoriasis",
+  "ham_satır": 120,
+  "temiz_satır": 7,
+  "benzersiz_kombinasyon": 7,
+  "ham_tekrar_oranı": 0.9417,
+  "belirti_çeşidi": 6,
+  "satır_belirti_sayısı": {
+    "min": 5,
+    "medyan": 5,
+    "ortalama": 5.143,
+    "max": 6
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 6
+  },
+  "belirti_sıklıkları": {
+    "inflammatory_nails": 6,
+    "joint_pain": 6,
+    "silver_like_dusting": 6,
+    "skin_peeling": 6,
+    "skin_rash": 6,
+    "small_dents_in_nails": 6
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    84
+  ]
+}
+{
+  "hastalık": "Tuberculosis",
+  "ham_satır": 120,
+  "temiz_satır": 9,
+  "benzersiz_kombinasyon": 9,
+  "ham_tekrar_oranı": 0.925,
+  "belirti_çeşidi": 16,
+  "satır_belirti_sayısı": {
+    "min": 15,
+    "medyan": 15,
+    "ortalama": 15.111,
+    "max": 16
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 8
+  },
+  "belirti_sıklıkları": {
+    "blood_in_sputum": 9,
+    "breathlessness": 8,
+    "chest_pain": 9,
+    "chills": 8,
+    "cough": 8,
+    "fatigue": 8,
+    "high_fever": 8,
+    "loss_of_appetite": 9,
+    "malaise": 9,
+    "mild_fever": 9,
+    "phlegm": 9,
+    "sweating": 8,
+    "swelled_lymph_nodes": 9,
+    "vomiting": 8,
+    "weight_loss": 8,
+    "yellowing_of_eyes": 9
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    72
+  ]
+}
+{
+  "hastalık": "Typhoid",
+  "ham_satır": 120,
+  "temiz_satır": 9,
+  "benzersiz_kombinasyon": 9,
+  "ham_tekrar_oranı": 0.925,
+  "belirti_çeşidi": 11,
+  "satır_belirti_sayısı": {
+    "min": 10,
+    "medyan": 10,
+    "ortalama": 10.111,
+    "max": 11
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 8
+  },
+  "belirti_sıklıkları": {
+    "abdominal_pain": 8,
+    "belly_pain": 8,
+    "chills": 9,
+    "constipation": 8,
+    "diarrhoea": 8,
+    "fatigue": 9,
+    "headache": 8,
+    "high_fever": 9,
+    "nausea": 8,
+    "toxic_look_(typhos)": 8,
+    "vomiting": 8
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    72
+  ]
+}
+{
+  "hastalık": "Urinary tract infection",
+  "ham_satır": 120,
+  "temiz_satır": 5,
+  "benzersiz_kombinasyon": 5,
+  "ham_tekrar_oranı": 0.9583,
+  "belirti_çeşidi": 4,
+  "satır_belirti_sayısı": {
+    "min": 3,
+    "medyan": 3,
+    "ortalama": 3.2,
+    "max": 4
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 4
+  },
+  "belirti_sıklıkları": {
+    "bladder_discomfort": 4,
+    "burning_micturition": 4,
+    "continuous_feel_of_urine": 4,
+    "foul_smell_of_urine": 4
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    12,
+    18,
+    78
+  ]
+}
+{
+  "hastalık": "Varicose veins",
+  "ham_satır": 120,
+  "temiz_satır": 8,
+  "benzersiz_kombinasyon": 8,
+  "ham_tekrar_oranı": 0.9333,
+  "belirti_çeşidi": 7,
+  "satır_belirti_sayısı": {
+    "min": 6,
+    "medyan": 6.0,
+    "ortalama": 6.125,
+    "max": 7
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 7
+  },
+  "belirti_sıklıkları": {
+    "bruising": 7,
+    "cramps": 7,
+    "fatigue": 7,
+    "obesity": 7,
+    "prominent_veins_on_calf": 7,
+    "swollen_blood_vessels": 7,
+    "swollen_legs": 7
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    12,
+    72
+  ]
+}
+{
+  "hastalık": "hepatitis A",
+  "ham_satır": 120,
+  "temiz_satır": 9,
+  "benzersiz_kombinasyon": 9,
+  "ham_tekrar_oranı": 0.925,
+  "belirti_çeşidi": 11,
+  "satır_belirti_sayısı": {
+    "min": 10,
+    "medyan": 10,
+    "ortalama": 10.111,
+    "max": 11
+  },
+  "şablondan_eksik_dağılımı": {
+    "0": 1,
+    "1": 8
+  },
+  "belirti_sıklıkları": {
+    "abdominal_pain": 8,
+    "dark_urine": 8,
+    "diarrhoea": 8,
+    "joint_pain": 8,
+    "loss_of_appetite": 8,
+    "mild_fever": 9,
+    "muscle_pain": 9,
+    "nausea": 8,
+    "vomiting": 8,
+    "yellowing_of_eyes": 9,
+    "yellowish_skin": 8
+  },
+  "benzersiz_kombinasyon_ham_tekrar_adetleri": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    72
+  ]
+}
+
+3. Köken araştırması: kanıt ve sınırlar
+=======================================
+41/41 sınıfta tam belirti şablonu mevcuttur ve diğer bütün örnekler ondan tek belirti eksiktir.
+Bu düzen, tam dengeli ham sınıflar ve yoğun tekrarlarla birlikte kombinasyon üretimi/çoğaltımı ihtimalini destekler. Üretim kodu veya özgün belge bulunmadan kesin sentetik denemez.
+Şema yalnız Disease ve Symptom_1..17 içerir. Hasta/başvuru kimliği, tarih, kurum, demografi, tanı doğrulama yöntemi ve köken alanları yoktur. Bunların yokluğu tek başına sentetiklik kanıtı değildir.
+Proje envanterinde kökeni belgeleyen README, veri lisansı, kaynak manifesti veya kombinasyon üretim betiği bulunmadı. Bağımsız hasta sayısı ve hasta bazlı sızıntı bilinmiyor.
+KÖKEN DURUMU: BELİRSİZ. Gerçek hasta örneği olarak doğrulanmadı.
+Olası köken araştırma adayı: https://www.kaggle.com/datasets/itachi9604/disease-symptom-description-dataset
+Kaggle sayfa başlığı erişilebildi, veri kartı metni/özgün dosyalar alınamadı. Yerel dosyayla hash, sürüm, lisans ve hasta kökeni eşleştirilmedi. Bu sayfa yerel verinin kaynağı olarak doğrulanmış değildir.
+Sonraki köken doğrulaması: orijinal indirme URL/sürümü/tarihi, lisans, veri kartı, üretici makalesi, hash ve hasta toplama/üretim açıklaması temin edilmeli.
+Bir platformda yayımlanmış olmak klinik doğrulama kanıtı değildir.
+
+4. Mevcut sınıflar arası belirti benzerliği
+===========================================
+Sınıf Jaccard = |belirti birleşimleri kesişimi| / |birleşimleri|. 0 ortak belirti yok, 1 tam sözlük örtüşmesi demektir.
+Satır Jaccard = iki sınıfın mevcut benzersiz örnekleri arasında en yüksek aynı ölçüt. Yeni örnek üretilmedi.
+Bunlar dosyadaki token/küme benzerliğidir; klinik eşdeğerlik veya ölçülmüş model hatası değildir.
+Ortak belirtisi olan bütün çiftler aşağıdadır. 0.50 yalnız inceleme için seçilmiş raporlama eşiğidir.
+{
+  "incelenen_çift": 820,
+  "ortak_belirtili": 380,
+  "ortak_belirtisiz": 440,
+  "J_en_az_0.50": 7
+}
+Hepatitis D <> Hepatitis E | sınıf J=0.6923 | en yakın satır J=0.7500 | ortak=abdominal_pain,dark_urine,fatigue,joint_pain,loss_of_appetite,nausea,vomiting,yellowing_of_eyes,yellowish_skin
+Hepatitis D <> hepatitis A | sınıf J=0.6667 | en yakın satır J=0.8000 | ortak=abdominal_pain,dark_urine,joint_pain,loss_of_appetite,nausea,vomiting,yellowing_of_eyes,yellowish_skin
+Chronic cholestasis <> Hepatitis D | sınıf J=0.6000 | en yakın satır J=0.7500 | ortak=abdominal_pain,loss_of_appetite,nausea,vomiting,yellowing_of_eyes,yellowish_skin
+Chronic cholestasis <> hepatitis A | sınıf J=0.5000 | en yakın satır J=0.6000 | ortak=abdominal_pain,loss_of_appetite,nausea,vomiting,yellowing_of_eyes,yellowish_skin
+Hepatitis C <> Hepatitis D | sınıf J=0.5000 | en yakın satır J=0.6250 | ortak=fatigue,loss_of_appetite,nausea,yellowing_of_eyes,yellowish_skin
+Hepatitis E <> hepatitis A | sınıf J=0.5000 | en yakın satır J=0.5714 | ortak=abdominal_pain,dark_urine,joint_pain,loss_of_appetite,nausea,vomiting,yellowing_of_eyes,yellowish_skin
+Pneumonia <> Tuberculosis | sınıf J=0.5000 | en yakın satır J=0.5294 | ortak=breathlessness,chest_pain,chills,cough,fatigue,high_fever,malaise,phlegm,sweating
+Malaria <> Typhoid | sınıf J=0.4615 | en yakın satır J=0.5455 | ortak=chills,diarrhoea,headache,high_fever,nausea,vomiting
+Chronic cholestasis <> Hepatitis C | sınıf J=0.4444 | en yakın satır J=0.5714 | ortak=loss_of_appetite,nausea,yellowing_of_eyes,yellowish_skin
+Chronic cholestasis <> Hepatitis E | sınıf J=0.4286 | en yakın satır J=0.5000 | ortak=abdominal_pain,loss_of_appetite,nausea,vomiting,yellowing_of_eyes,yellowish_skin
+Hepatitis D <> Jaundice | sınıf J=0.4167 | en yakın satır J=0.5000 | ortak=abdominal_pain,dark_urine,fatigue,vomiting,yellowish_skin
+Hepatitis B <> Hepatitis D | sınıf J=0.4000 | en yakın satır J=0.4615 | ortak=abdominal_pain,dark_urine,fatigue,loss_of_appetite,yellowing_of_eyes,yellowish_skin
+Hepatitis E <> Jaundice | sınıf J=0.4000 | en yakın satır J=0.4615 | ortak=abdominal_pain,dark_urine,fatigue,high_fever,vomiting,yellowish_skin
+Chicken pox <> Dengue | sınıf J=0.3889 | en yakın satır J=0.4375 | ortak=fatigue,headache,high_fever,loss_of_appetite,malaise,red_spots_over_body,skin_rash
+Dengue <> Malaria | sınıf J=0.3750 | en yakın satır J=0.4286 | ortak=chills,headache,high_fever,muscle_pain,nausea,vomiting
+Chronic cholestasis <> Jaundice | sınıf J=0.3636 | en yakın satır J=0.4444 | ortak=abdominal_pain,itching,vomiting,yellowish_skin
+Chronic cholestasis <> Hepatitis B | sınıf J=0.3571 | en yakın satır J=0.4167 | ortak=abdominal_pain,itching,loss_of_appetite,yellowing_of_eyes,yellowish_skin
+Hepatitis C <> Hepatitis E | sınıf J=0.3571 | en yakın satır J=0.4167 | ortak=fatigue,loss_of_appetite,nausea,yellowing_of_eyes,yellowish_skin
+Common Cold <> Pneumonia | sınıf J=0.3333 | en yakın satır J=0.3684 | ortak=chest_pain,chills,cough,fatigue,high_fever,malaise,phlegm
+Hepatitis B <> Jaundice | sınıf J=0.3333 | en yakın satır J=0.3846 | ortak=abdominal_pain,dark_urine,fatigue,itching,yellowish_skin
+Common Cold <> Tuberculosis | sınıf J=0.3200 | en yakın satır J=0.3478 | ortak=chest_pain,chills,cough,fatigue,high_fever,malaise,phlegm,swelled_lymph_nodes
+Dengue <> Typhoid | sınıf J=0.3158 | en yakın satır J=0.3529 | ortak=chills,fatigue,headache,high_fever,nausea,vomiting
+Hepatitis B <> Hepatitis E | sınıf J=0.3158 | en yakın satır J=0.3529 | ortak=abdominal_pain,dark_urine,fatigue,loss_of_appetite,yellowing_of_eyes,yellowish_skin
+Bronchial Asthma <> Pneumonia | sınıf J=0.3077 | en yakın satır J=0.3636 | ortak=breathlessness,cough,fatigue,high_fever
+Hepatitis C <> hepatitis A | sınıf J=0.3077 | en yakın satır J=0.3636 | ortak=loss_of_appetite,nausea,yellowing_of_eyes,yellowish_skin
+Chronic cholestasis <> Peptic ulcer diseae | sınıf J=0.3000 | en yakın satır J=0.3750 | ortak=abdominal_pain,loss_of_appetite,vomiting
+Chicken pox <> Tuberculosis | sınıf J=0.2857 | en yakın satır J=0.3158 | ortak=fatigue,high_fever,loss_of_appetite,malaise,mild_fever,swelled_lymph_nodes
+Dengue <> Hepatitis E | sınıf J=0.2857 | en yakın satır J=0.3158 | ortak=fatigue,high_fever,joint_pain,loss_of_appetite,nausea,vomiting
+Drug Reaction <> Fungal infection | sınıf J=0.2857 | en yakın satır J=0.4000 | ortak=itching,skin_rash
+Hepatitis B <> Hepatitis C | sınıf J=0.2857 | en yakın satır J=0.3333 | ortak=fatigue,loss_of_appetite,yellowing_of_eyes,yellowish_skin
+Chicken pox <> Hepatitis B | sınıf J=0.2778 | en yakın satır J=0.3125 | ortak=fatigue,itching,lethargy,loss_of_appetite,malaise
+Dengue <> Hepatitis D | sınıf J=0.2778 | en yakın satır J=0.3125 | ortak=fatigue,joint_pain,loss_of_appetite,nausea,vomiting
+Hepatitis B <> hepatitis A | sınıf J=0.2778 | en yakın satır J=0.3125 | ortak=abdominal_pain,dark_urine,loss_of_appetite,yellowing_of_eyes,yellowish_skin
+(vertigo) Paroymsal Positional Vertigo <> Malaria | sınıf J=0.2727 | en yakın satır J=0.3333 | ortak=headache,nausea,vomiting
+Alcoholic hepatitis <> Chronic cholestasis | sınıf J=0.2727 | en yakın satır J=0.3333 | ortak=abdominal_pain,vomiting,yellowish_skin
+Jaundice <> Typhoid | sınıf J=0.2667 | en yakın satır J=0.3077 | ortak=abdominal_pain,fatigue,high_fever,vomiting
+Jaundice <> hepatitis A | sınıf J=0.2667 | en yakın satır J=0.3077 | ortak=abdominal_pain,dark_urine,vomiting,yellowish_skin
+Malaria <> hepatitis A | sınıf J=0.2667 | en yakın satır J=0.3077 | ortak=diarrhoea,muscle_pain,nausea,vomiting
+Hepatitis E <> Typhoid | sınıf J=0.2632 | en yakın satır J=0.2941 | ortak=abdominal_pain,fatigue,high_fever,nausea,vomiting
+(vertigo) Paroymsal Positional Vertigo <> Paralysis (brain hemorrhage) | sınıf J=0.2500 | en yakın satır J=0.3333 | ortak=headache,vomiting
+Alcoholic hepatitis <> Jaundice | sınıf J=0.2500 | en yakın satır J=0.3000 | ortak=abdominal_pain,vomiting,yellowish_skin
+Cervical spondylosis <> Hypertension | sınıf J=0.2500 | en yakın satır J=0.3333 | ortak=dizziness,loss_of_balance
+Dengue <> Tuberculosis | sınıf J=0.2500 | en yakın satır J=0.2727 | ortak=chills,fatigue,high_fever,loss_of_appetite,malaise,vomiting
+Dengue <> hepatitis A | sınıf J=0.2500 | en yakın satır J=0.2778 | ortak=joint_pain,loss_of_appetite,muscle_pain,nausea,vomiting
+GERD <> Heart attack | sınıf J=0.2500 | en yakın satır J=0.3333 | ortak=chest_pain,vomiting
+Heart attack <> Pneumonia | sınıf J=0.2500 | en yakın satır J=0.3000 | ortak=breathlessness,chest_pain,sweating
+Heart attack <> Tuberculosis | sınıf J=0.2500 | en yakın satır J=0.2667 | ortak=breathlessness,chest_pain,sweating,vomiting
+Hepatitis D <> Peptic ulcer diseae | sınıf J=0.2500 | en yakın satır J=0.3000 | ortak=abdominal_pain,loss_of_appetite,vomiting
+Hepatitis D <> Typhoid | sınıf J=0.2500 | en yakın satır J=0.2857 | ortak=abdominal_pain,fatigue,nausea,vomiting
+Hypoglycemia <> Malaria | sınıf J=0.2500 | en yakın satır J=0.2857 | ortak=headache,nausea,sweating,vomiting
+Common Cold <> Dengue | sınıf J=0.2400 | en yakın satır J=0.2609 | ortak=chills,fatigue,headache,high_fever,malaise,muscle_pain
+Diabetes <> Hyperthyroidism | sınıf J=0.2353 | en yakın satır J=0.2667 | ortak=excessive_hunger,fatigue,restlessness,weight_loss
+Hypoglycemia <> Migraine | sınıf J=0.2353 | en yakın satır J=0.2667 | ortak=blurred_and_distorted_vision,excessive_hunger,headache,irritability
+Alcoholic hepatitis <> Hepatitis D | sınıf J=0.2308 | en yakın satır J=0.2727 | ortak=abdominal_pain,vomiting,yellowish_skin
+(vertigo) Paroymsal Positional Vertigo <> Hypertension | sınıf J=0.2222 | en yakın satır J=0.2857 | ortak=headache,loss_of_balance
+Arthritis <> Osteoarthristis | sınıf J=0.2222 | en yakın satır J=0.2857 | ortak=painful_walking,swelling_joints
+Bronchial Asthma <> Tuberculosis | sınıf J=0.2222 | en yakın satır J=0.2500 | ortak=breathlessness,cough,fatigue,high_fever
+Typhoid <> hepatitis A | sınıf J=0.2222 | en yakın satır J=0.2500 | ortak=abdominal_pain,diarrhoea,nausea,vomiting
+Chicken pox <> Common Cold | sınıf J=0.2174 | en yakın satır J=0.2381 | ortak=fatigue,headache,high_fever,malaise,swelled_lymph_nodes
+(vertigo) Paroymsal Positional Vertigo <> Typhoid | sınıf J=0.2143 | en yakın satır J=0.2500 | ortak=headache,nausea,vomiting
+Peptic ulcer diseae <> hepatitis A | sınıf J=0.2143 | en yakın satır J=0.2500 | ortak=abdominal_pain,loss_of_appetite,vomiting
+Hyperthyroidism <> Hypoglycemia | sınıf J=0.2105 | en yakın satır J=0.2353 | ortak=excessive_hunger,fatigue,irritability,sweating
+Hypoglycemia <> Typhoid | sınıf J=0.2105 | en yakın satır J=0.2353 | ortak=fatigue,headache,nausea,vomiting
+Hepatitis E <> Tuberculosis | sınıf J=0.2083 | en yakın satır J=0.2273 | ortak=fatigue,high_fever,loss_of_appetite,vomiting,yellowing_of_eyes
+(vertigo) Paroymsal Positional Vertigo <> Hypoglycemia | sınıf J=0.2000 | en yakın satır J=0.2308 | ortak=headache,nausea,vomiting
+Alcoholic hepatitis <> hepatitis A | sınıf J=0.2000 | en yakın satır J=0.2308 | ortak=abdominal_pain,vomiting,yellowish_skin
+Bronchial Asthma <> Hepatitis C | sınıf J=0.2000 | en yakın satır J=0.2500 | ortak=family_history,fatigue
+Chronic cholestasis <> Typhoid | sınıf J=0.2000 | en yakın satır J=0.2308 | ortak=abdominal_pain,nausea,vomiting
+Gastroenteritis <> Malaria | sınıf J=0.2000 | en yakın satır J=0.2500 | ortak=diarrhoea,vomiting
+Heart attack <> Malaria | sınıf J=0.2000 | en yakın satır J=0.2500 | ortak=sweating,vomiting
+Hyperthyroidism <> Hypothyroidism | sınıf J=0.2000 | en yakın satır J=0.2222 | ortak=abnormal_menstruation,fatigue,irritability,mood_swings
+Jaundice <> Tuberculosis | sınıf J=0.2000 | en yakın satır J=0.2222 | ortak=fatigue,high_fever,vomiting,weight_loss
+Malaria <> Paralysis (brain hemorrhage) | sınıf J=0.2000 | en yakın satır J=0.2500 | ortak=headache,vomiting
+Malaria <> Tuberculosis | sınıf J=0.2000 | en yakın satır J=0.2222 | ortak=chills,high_fever,sweating,vomiting
+Common Cold <> Malaria | sınıf J=0.1905 | en yakın satır J=0.2105 | ortak=chills,headache,high_fever,muscle_pain
+Dengue <> Pneumonia | sınıf J=0.1905 | en yakın satır J=0.2105 | ortak=chills,fatigue,high_fever,malaise
+Hepatitis D <> Tuberculosis | sınıf J=0.1905 | en yakın satır J=0.2105 | ortak=fatigue,loss_of_appetite,vomiting,yellowing_of_eyes
+Chicken pox <> Jaundice | sınıf J=0.1875 | en yakın satır J=0.2143 | ortak=fatigue,high_fever,itching
+Hepatitis E <> Peptic ulcer diseae | sınıf J=0.1875 | en yakın satır J=0.2143 | ortak=abdominal_pain,loss_of_appetite,vomiting
+Malaria <> Pneumonia | sınıf J=0.1875 | en yakın satır J=0.2143 | ortak=chills,high_fever,sweating
+(vertigo) Paroymsal Positional Vertigo <> Chronic cholestasis | sınıf J=0.1818 | en yakın satır J=0.2222 | ortak=nausea,vomiting
+Alcoholic hepatitis <> Peptic ulcer diseae | sınıf J=0.1818 | en yakın satır J=0.2222 | ortak=abdominal_pain,vomiting
+Dengue <> Hypoglycemia | sınıf J=0.1818 | en yakın satır J=0.2000 | ortak=fatigue,headache,nausea,vomiting
+(vertigo) Paroymsal Positional Vertigo <> Dengue | sınıf J=0.1765 | en yakın satır J=0.2000 | ortak=headache,nausea,vomiting
+Alcoholic hepatitis <> Hepatitis E | sınıf J=0.1765 | en yakın satır J=0.2000 | ortak=abdominal_pain,vomiting,yellowish_skin
+Dengue <> Hepatitis C | sınıf J=0.1765 | en yakın satır J=0.2000 | ortak=fatigue,loss_of_appetite,nausea
+Tuberculosis <> Typhoid | sınıf J=0.1739 | en yakın satır J=0.1905 | ortak=chills,fatigue,high_fever,vomiting
+Tuberculosis <> hepatitis A | sınıf J=0.1739 | en yakın satır J=0.1905 | ortak=loss_of_appetite,mild_fever,vomiting,yellowing_of_eyes
+Bronchial Asthma <> Jaundice | sınıf J=0.1667 | en yakın satır J=0.2000 | ortak=fatigue,high_fever
+Chronic cholestasis <> Dengue | sınıf J=0.1667 | en yakın satır J=0.1875 | ortak=loss_of_appetite,nausea,vomiting
+Common Cold <> Typhoid | sınıf J=0.1667 | en yakın satır J=0.1818 | ortak=chills,fatigue,headache,high_fever
+Hepatitis B <> Tuberculosis | sınıf J=0.1667 | en yakın satır J=0.1818 | ortak=fatigue,loss_of_appetite,malaise,yellowing_of_eyes
+Hepatitis C <> Jaundice | sınıf J=0.1667 | en yakın satır J=0.2000 | ortak=fatigue,yellowish_skin
+Hepatitis D <> Hypoglycemia | sınıf J=0.1667 | en yakın satır J=0.1875 | ortak=fatigue,nausea,vomiting
+Hepatitis E <> Malaria | sınıf J=0.1667 | en yakın satır J=0.1875 | ortak=high_fever,nausea,vomiting
+Jaundice <> Peptic ulcer diseae | sınıf J=0.1667 | en yakın satır J=0.2000 | ortak=abdominal_pain,vomiting
+Chicken pox <> Pneumonia | sınıf J=0.1579 | en yakın satır J=0.1765 | ortak=fatigue,high_fever,malaise
+Chicken pox <> Typhoid | sınıf J=0.1579 | en yakın satır J=0.1765 | ortak=fatigue,headache,high_fever
+Dengue <> Jaundice | sınıf J=0.1579 | en yakın satır J=0.1765 | ortak=fatigue,high_fever,vomiting
+Diabetes <> Hypoglycemia | sınıf J=0.1579 | en yakın satır J=0.1765 | ortak=blurred_and_distorted_vision,excessive_hunger,fatigue
+GERD <> Tuberculosis | sınıf J=0.1579 | en yakın satır J=0.1765 | ortak=chest_pain,cough,vomiting
+Hepatitis C <> Tuberculosis | sınıf J=0.1579 | en yakın satır J=0.1765 | ortak=fatigue,loss_of_appetite,yellowing_of_eyes
+Hyperthyroidism <> Pneumonia | sınıf J=0.1579 | en yakın satır J=0.1765 | ortak=fast_heart_rate,fatigue,sweating
+Pneumonia <> Typhoid | sınıf J=0.1579 | en yakın satır J=0.1765 | ortak=chills,fatigue,high_fever
+(vertigo) Paroymsal Positional Vertigo <> Hepatitis D | sınıf J=0.1538 | en yakın satır J=0.1818 | ortak=nausea,vomiting
+Chicken pox <> Fungal infection | sınıf J=0.1538 | en yakın satır J=0.1818 | ortak=itching,skin_rash
+Chronic cholestasis <> Malaria | sınıf J=0.1538 | en yakın satır J=0.1818 | ortak=nausea,vomiting
+Gastroenteritis <> Typhoid | sınıf J=0.1538 | en yakın satır J=0.1818 | ortak=diarrhoea,vomiting
+Gastroenteritis <> hepatitis A | sınıf J=0.1538 | en yakın satır J=0.1818 | ortak=diarrhoea,vomiting
+Paralysis (brain hemorrhage) <> Typhoid | sınıf J=0.1538 | en yakın satır J=0.1818 | ortak=headache,vomiting
+Bronchial Asthma <> Common Cold | sınıf J=0.1500 | en yakın satır J=0.1667 | ortak=cough,fatigue,high_fever
+Chronic cholestasis <> Tuberculosis | sınıf J=0.1500 | en yakın satır J=0.1667 | ortak=loss_of_appetite,vomiting,yellowing_of_eyes
+Acne <> Fungal infection | sınıf J=0.1429 | en yakın satır J=0.2000 | ortak=skin_rash
+Chicken pox <> Drug Reaction | sınıf J=0.1429 | en yakın satır J=0.1667 | ortak=itching,skin_rash
+Chicken pox <> Hepatitis E | sınıf J=0.1429 | en yakın satır J=0.1579 | ortak=fatigue,high_fever,loss_of_appetite
+Chicken pox <> Impetigo | sınıf J=0.1429 | en yakın satır J=0.1667 | ortak=high_fever,skin_rash
+Gastroenteritis <> Heart attack | sınıf J=0.1429 | en yakın satır J=0.2000 | ortak=vomiting
+Gastroenteritis <> Paralysis (brain hemorrhage) | sınıf J=0.1429 | en yakın satır J=0.2000 | ortak=vomiting
+Heart attack <> Hypoglycemia | sınıf J=0.1429 | en yakın satır J=0.1667 | ortak=sweating,vomiting
+Heart attack <> Paralysis (brain hemorrhage) | sınıf J=0.1429 | en yakın satır J=0.2000 | ortak=vomiting
+Hypoglycemia <> Paralysis (brain hemorrhage) | sınıf J=0.1429 | en yakın satır J=0.1667 | ortak=headache,vomiting
+Jaundice <> Malaria | sınıf J=0.1429 | en yakın satır J=0.1667 | ortak=high_fever,vomiting
+Hepatitis E <> Hypoglycemia | sınıf J=0.1364 | en yakın satır J=0.1500 | ortak=fatigue,nausea,vomiting
+(vertigo) Paroymsal Positional Vertigo <> hepatitis A | sınıf J=0.1333 | en yakın satır J=0.1538 | ortak=nausea,vomiting
+Bronchial Asthma <> Chicken pox | sınıf J=0.1333 | en yakın satır J=0.1538 | ortak=fatigue,high_fever
+Bronchial Asthma <> Typhoid | sınıf J=0.1333 | en yakın satır J=0.1538 | ortak=fatigue,high_fever
+Chicken pox <> Hepatitis C | sınıf J=0.1333 | en yakın satır J=0.1538 | ortak=fatigue,loss_of_appetite
+Diabetes <> Varicose veins | sınıf J=0.1333 | en yakın satır J=0.1538 | ortak=fatigue,obesity
+GERD <> Pneumonia | sınıf J=0.1333 | en yakın satır J=0.1538 | ortak=chest_pain,cough
+Hepatitis C <> Typhoid | sınıf J=0.1333 | en yakın satır J=0.1538 | ortak=fatigue,nausea
+Hepatitis D <> Malaria | sınıf J=0.1333 | en yakın satır J=0.1538 | ortak=nausea,vomiting
+Peptic ulcer diseae <> Typhoid | sınıf J=0.1333 | en yakın satır J=0.1538 | ortak=abdominal_pain,vomiting
+Dengue <> Hepatitis B | sınıf J=0.1304 | en yakın satır J=0.1429 | ortak=fatigue,loss_of_appetite,malaise
+AIDS <> Impetigo | sınıf J=0.1250 | en yakın satır J=0.1667 | ortak=high_fever
+Acne <> Drug Reaction | sınıf J=0.1250 | en yakın satır J=0.1667 | ortak=skin_rash
+Acne <> Impetigo | sınıf J=0.1250 | en yakın satır J=0.1667 | ortak=skin_rash
+Alcoholic hepatitis <> Typhoid | sınıf J=0.1250 | en yakın satır J=0.1429 | ortak=abdominal_pain,vomiting
+Chicken pox <> Chronic cholestasis | sınıf J=0.1250 | en yakın satır J=0.1429 | ortak=itching,loss_of_appetite
+Dengue <> Paralysis (brain hemorrhage) | sınıf J=0.1250 | en yakın satır J=0.1429 | ortak=headache,vomiting
+Diabetes <> Jaundice | sınıf J=0.1250 | en yakın satır J=0.1429 | ortak=fatigue,weight_loss
+Drug Reaction <> Urinary tract infection | sınıf J=0.1250 | en yakın satır J=0.1667 | ortak=burning_micturition
+Fungal infection <> Impetigo | sınıf J=0.1250 | en yakın satır J=0.1667 | ortak=skin_rash
+Heart attack <> Hypertension | sınıf J=0.1250 | en yakın satır J=0.1667 | ortak=chest_pain
+Hepatitis B <> Peptic ulcer diseae | sınıf J=0.1250 | en yakın satır J=0.1429 | ortak=abdominal_pain,loss_of_appetite
+Hepatitis C <> Hypoglycemia | sınıf J=0.1250 | en yakın satır J=0.1429 | ortak=fatigue,nausea
+Hypertension <> Paralysis (brain hemorrhage) | sınıf J=0.1250 | en yakın satır J=0.1667 | ortak=headache
+Hyperthyroidism <> Tuberculosis | sınıf J=0.1250 | en yakın satır J=0.1364 | ortak=fatigue,sweating,weight_loss
+Hypoglycemia <> Tuberculosis | sınıf J=0.1200 | en yakın satır J=0.1304 | ortak=fatigue,sweating,vomiting
+(vertigo) Paroymsal Positional Vertigo <> Hepatitis E | sınıf J=0.1176 | en yakın satır J=0.1333 | ortak=nausea,vomiting
+Alcoholic hepatitis <> Hepatitis B | sınıf J=0.1176 | en yakın satır J=0.1333 | ortak=abdominal_pain,yellowish_skin
+Bronchial Asthma <> Hepatitis E | sınıf J=0.1176 | en yakın satır J=0.1333 | ortak=fatigue,high_fever
+Chicken pox <> Malaria | sınıf J=0.1176 | en yakın satır J=0.1333 | ortak=headache,high_fever
+Chronic cholestasis <> Hypoglycemia | sınıf J=0.1176 | en yakın satır J=0.1333 | ortak=nausea,vomiting
+Dengue <> Impetigo | sınıf J=0.1176 | en yakın satır J=0.1333 | ortak=high_fever,skin_rash
+Diabetes <> Migraine | sınıf J=0.1176 | en yakın satır J=0.1333 | ortak=blurred_and_distorted_vision,excessive_hunger
+Hyperthyroidism <> Jaundice | sınıf J=0.1176 | en yakın satır J=0.1333 | ortak=fatigue,weight_loss
+Hyperthyroidism <> Malaria | sınıf J=0.1176 | en yakın satır J=0.1333 | ortak=diarrhoea,sweating
+Jaundice <> Pneumonia | sınıf J=0.1176 | en yakın satır J=0.1333 | ortak=fatigue,high_fever
+(vertigo) Paroymsal Positional Vertigo <> Gastroenteritis | sınıf J=0.1111 | en yakın satır J=0.1429 | ortak=vomiting
+(vertigo) Paroymsal Positional Vertigo <> Heart attack | sınıf J=0.1111 | en yakın satır J=0.1429 | ortak=vomiting
+AIDS <> Bronchial Asthma | sınıf J=0.1111 | en yakın satır J=0.1429 | ortak=high_fever
+Acne <> Psoriasis | sınıf J=0.1111 | en yakın satır J=0.1429 | ortak=skin_rash
+Bronchial Asthma <> Dengue | sınıf J=0.1111 | en yakın satır J=0.1250 | ortak=fatigue,high_fever
+Bronchial Asthma <> Heart attack | sınıf J=0.1111 | en yakın satır J=0.1429 | ortak=breathlessness
+Chicken pox <> Hepatitis D | sınıf J=0.1111 | en yakın satır J=0.1250 | ortak=fatigue,loss_of_appetite
+Dengue <> Peptic ulcer diseae | sınıf J=0.1111 | en yakın satır J=0.1250 | ortak=loss_of_appetite,vomiting
+Dengue <> Psoriasis | sınıf J=0.1111 | en yakın satır J=0.1250 | ortak=joint_pain,skin_rash
+Drug Reaction <> Impetigo | sınıf J=0.1111 | en yakın satır J=0.1429 | ortak=skin_rash
+Fungal infection <> Psoriasis | sınıf J=0.1111 | en yakın satır J=0.1429 | ortak=skin_rash
+GERD <> Gastroenteritis | sınıf J=0.1111 | en yakın satır J=0.1429 | ortak=vomiting
+GERD <> Paralysis (brain hemorrhage) | sınıf J=0.1111 | en yakın satır J=0.1429 | ortak=vomiting
+Gastroenteritis <> Peptic ulcer diseae | sınıf J=0.1111 | en yakın satır J=0.1429 | ortak=vomiting
+Heart attack <> Peptic ulcer diseae | sınıf J=0.1111 | en yakın satır J=0.1429 | ortak=vomiting
+Hyperthyroidism <> Migraine | sınıf J=0.1111 | en yakın satır J=0.1250 | ortak=excessive_hunger,irritability
+Hypoglycemia <> Jaundice | sınıf J=0.1111 | en yakın satır J=0.1250 | ortak=fatigue,vomiting
+Paralysis (brain hemorrhage) <> Peptic ulcer diseae | sınıf J=0.1111 | en yakın satır J=0.1429 | ortak=vomiting
+Allergy <> Common Cold | sınıf J=0.1053 | en yakın satır J=0.1176 | ortak=chills,continuous_sneezing
+Chicken pox <> Diabetes | sınıf J=0.1053 | en yakın satır J=0.1176 | ortak=fatigue,lethargy
+(vertigo) Paroymsal Positional Vertigo <> Cervical spondylosis | sınıf J=0.1000 | en yakın satır J=0.1250 | ortak=loss_of_balance
+Alcoholic hepatitis <> Gastroenteritis | sınıf J=0.1000 | en yakın satır J=0.1250 | ortak=vomiting
+Alcoholic hepatitis <> Heart attack | sınıf J=0.1000 | en yakın satır J=0.1250 | ortak=vomiting
+Alcoholic hepatitis <> Paralysis (brain hemorrhage) | sınıf J=0.1000 | en yakın satır J=0.1250 | ortak=vomiting
+Bronchial Asthma <> Impetigo | sınıf J=0.1000 | en yakın satır J=0.1250 | ortak=high_fever
+Cervical spondylosis <> Osteoarthristis | sınıf J=0.1000 | en yakın satır J=0.1250 | ortak=neck_pain
+Chicken pox <> hepatitis A | sınıf J=0.1000 | en yakın satır J=0.1111 | ortak=loss_of_appetite,mild_fever
+Chronic cholestasis <> Fungal infection | sınıf J=0.1000 | en yakın satır J=0.1250 | ortak=itching
+Chronic cholestasis <> Gastroenteritis | sınıf J=0.1000 | en yakın satır J=0.1250 | ortak=vomiting
+Chronic cholestasis <> Heart attack | sınıf J=0.1000 | en yakın satır J=0.1250 | ortak=vomiting
+Chronic cholestasis <> Paralysis (brain hemorrhage) | sınıf J=0.1000 | en yakın satır J=0.1250 | ortak=vomiting
+Common Cold <> Hypertension | sınıf J=0.1000 | en yakın satır J=0.1111 | ortak=chest_pain,headache
+Diabetes <> Hepatitis B | sınıf J=0.1000 | en yakın satır J=0.1111 | ortak=fatigue,lethargy
+Drug Reaction <> GERD | sınıf J=0.1000 | en yakın satır J=0.1250 | ortak=stomach_pain
+Drug Reaction <> Psoriasis | sınıf J=0.1000 | en yakın satır J=0.1250 | ortak=skin_rash
+GERD <> Hypertension | sınıf J=0.1000 | en yakın satır J=0.1250 | ortak=chest_pain
+Hyperthyroidism <> Typhoid | sınıf J=0.1000 | en yakın satır J=0.1111 | ortak=diarrhoea,fatigue
+Hypothyroidism <> Migraine | sınıf J=0.1000 | en yakın satır J=0.1111 | ortak=depression,irritability
+Impetigo <> Psoriasis | sınıf J=0.1000 | en yakın satır J=0.1250 | ortak=skin_rash
+Peptic ulcer diseae <> Tuberculosis | sınıf J=0.1000 | en yakın satır J=0.1111 | ortak=loss_of_appetite,vomiting
+Chicken pox <> Hypoglycemia | sınıf J=0.0952 | en yakın satır J=0.1053 | ortak=fatigue,headache
+Common Cold <> GERD | sınıf J=0.0952 | en yakın satır J=0.1053 | ortak=chest_pain,cough
+Diabetes <> Hypothyroidism | sınıf J=0.0952 | en yakın satır J=0.1053 | ortak=fatigue,lethargy
+Hepatitis B <> Pneumonia | sınıf J=0.0952 | en yakın satır J=0.1053 | ortak=fatigue,malaise
+Hepatitis B <> Typhoid | sınıf J=0.0952 | en yakın satır J=0.1053 | ortak=abdominal_pain,fatigue
+Hypoglycemia <> Pneumonia | sınıf J=0.0952 | en yakın satır J=0.1053 | ortak=fatigue,sweating
+Hypoglycemia <> hepatitis A | sınıf J=0.0952 | en yakın satır J=0.1053 | ortak=nausea,vomiting
+(vertigo) Paroymsal Positional Vertigo <> GERD | sınıf J=0.0909 | en yakın satır J=0.1111 | ortak=vomiting
+(vertigo) Paroymsal Positional Vertigo <> Hepatitis C | sınıf J=0.0909 | en yakın satır J=0.1111 | ortak=nausea
+(vertigo) Paroymsal Positional Vertigo <> Peptic ulcer diseae | sınıf J=0.0909 | en yakın satır J=0.1111 | ortak=vomiting
+AIDS <> Jaundice | sınıf J=0.0909 | en yakın satır J=0.1111 | ortak=high_fever
+AIDS <> Malaria | sınıf J=0.0909 | en yakın satır J=0.1111 | ortak=high_fever
+Allergy <> Malaria | sınıf J=0.0909 | en yakın satır J=0.1111 | ortak=chills
+Bronchial Asthma <> GERD | sınıf J=0.0909 | en yakın satır J=0.1111 | ortak=cough
+Chicken pox <> Hypothyroidism | sınıf J=0.0909 | en yakın satır J=0.1000 | ortak=fatigue,lethargy
+Chronic cholestasis <> Drug Reaction | sınıf J=0.0909 | en yakın satır J=0.1111 | ortak=itching
+Fungal infection <> Jaundice | sınıf J=0.0909 | en yakın satır J=0.1111 | ortak=itching
+GERD <> Peptic ulcer diseae | sınıf J=0.0909 | en yakın satır J=0.1111 | ortak=vomiting
+Gastroenteritis <> Jaundice | sınıf J=0.0909 | en yakın satır J=0.1111 | ortak=vomiting
+Heart attack <> Jaundice | sınıf J=0.0909 | en yakın satır J=0.1111 | ortak=vomiting
+Hepatitis C <> Peptic ulcer diseae | sınıf J=0.0909 | en yakın satır J=0.1111 | ortak=loss_of_appetite
+Hepatitis E <> Pneumonia | sınıf J=0.0909 | en yakın satır J=0.1000 | ortak=fatigue,high_fever
+Jaundice <> Paralysis (brain hemorrhage) | sınıf J=0.0909 | en yakın satır J=0.1111 | ortak=vomiting
+Osteoarthristis <> Psoriasis | sınıf J=0.0909 | en yakın satır J=0.1111 | ortak=joint_pain
+Common Cold <> Jaundice | sınıf J=0.0870 | en yakın satır J=0.0952 | ortak=fatigue,high_fever
+Hepatitis B <> Hypothyroidism | sınıf J=0.0870 | en yakın satır J=0.0952 | ortak=fatigue,lethargy
+Hypoglycemia <> Hypothyroidism | sınıf J=0.0870 | en yakın satır J=0.0952 | ortak=fatigue,irritability
+(vertigo) Paroymsal Positional Vertigo <> Alcoholic hepatitis | sınıf J=0.0833 | en yakın satır J=0.1000 | ortak=vomiting
+Alcoholic hepatitis <> GERD | sınıf J=0.0833 | en yakın satır J=0.1000 | ortak=vomiting
+Alcoholic hepatitis <> Hepatitis C | sınıf J=0.0833 | en yakın satır J=0.1000 | ortak=yellowish_skin
+Bronchial Asthma <> Varicose veins | sınıf J=0.0833 | en yakın satır J=0.1000 | ortak=fatigue
+Chronic cholestasis <> GERD | sınıf J=0.0833 | en yakın satır J=0.1000 | ortak=vomiting
+Diabetes <> Tuberculosis | sınıf J=0.0833 | en yakın satır J=0.0909 | ortak=fatigue,weight_loss
+Drug Reaction <> Jaundice | sınıf J=0.0833 | en yakın satır J=0.1000 | ortak=itching
+Gastroenteritis <> Hepatitis D | sınıf J=0.0833 | en yakın satır J=0.1000 | ortak=vomiting
+Heart attack <> Hepatitis D | sınıf J=0.0833 | en yakın satır J=0.1000 | ortak=vomiting
+Hepatitis C <> Varicose veins | sınıf J=0.0833 | en yakın satır J=0.1000 | ortak=fatigue
+Hepatitis D <> Paralysis (brain hemorrhage) | sınıf J=0.0833 | en yakın satır J=0.1000 | ortak=vomiting
+Hypertension <> Malaria | sınıf J=0.0833 | en yakın satır J=0.1000 | ortak=headache
+Impetigo <> Jaundice | sınıf J=0.0833 | en yakın satır J=0.1000 | ortak=high_fever
+Impetigo <> Malaria | sınıf J=0.0833 | en yakın satır J=0.1000 | ortak=high_fever
+Migraine <> Paralysis (brain hemorrhage) | sınıf J=0.0833 | en yakın satır J=0.1000 | ortak=headache
+(vertigo) Paroymsal Positional Vertigo <> Jaundice | sınıf J=0.0769 | en yakın satır J=0.0909 | ortak=vomiting
+Arthritis <> Migraine | sınıf J=0.0769 | en yakın satır J=0.0909 | ortak=stiff_neck
+Bronchial Asthma <> Malaria | sınıf J=0.0769 | en yakın satır J=0.0909 | ortak=high_fever
+GERD <> Jaundice | sınıf J=0.0769 | en yakın satır J=0.0909 | ortak=vomiting
+GERD <> Malaria | sınıf J=0.0769 | en yakın satır J=0.0909 | ortak=vomiting
+Hepatitis C <> Malaria | sınıf J=0.0769 | en yakın satır J=0.0909 | ortak=nausea
+Hypertension <> Migraine | sınıf J=0.0769 | en yakın satır J=0.0909 | ortak=headache
+Malaria <> Peptic ulcer diseae | sınıf J=0.0769 | en yakın satır J=0.0909 | ortak=vomiting
+Common Cold <> Hepatitis B | sınıf J=0.0741 | en yakın satır J=0.0800 | ortak=fatigue,malaise
+Common Cold <> Hypoglycemia | sınıf J=0.0741 | en yakın satır J=0.0800 | ortak=fatigue,headache
+(vertigo) Paroymsal Positional Vertigo <> Migraine | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=headache
+AIDS <> Chicken pox | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=high_fever
+AIDS <> Pneumonia | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=high_fever
+AIDS <> Typhoid | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=high_fever
+Acne <> Chicken pox | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=skin_rash
+Alcoholic hepatitis <> Malaria | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=vomiting
+Allergy <> Pneumonia | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=chills
+Allergy <> Typhoid | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=chills
+Bronchial Asthma <> Hepatitis D | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=fatigue
+Chicken pox <> Paralysis (brain hemorrhage) | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=headache
+Common Cold <> Hepatitis E | sınıf J=0.0714 | en yakın satır J=0.0769 | ortak=fatigue,high_fever
+GERD <> Hepatitis D | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=vomiting
+GERD <> Migraine | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=acidity
+Gastroenteritis <> Hyperthyroidism | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=diarrhoea
+Heart attack <> Hyperthyroidism | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=sweating
+Heart attack <> Typhoid | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=vomiting
+Heart attack <> hepatitis A | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=vomiting
+Hepatitis D <> Osteoarthristis | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=joint_pain
+Hepatitis D <> Psoriasis | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=joint_pain
+Jaundice <> Varicose veins | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=fatigue
+Migraine <> Peptic ulcer diseae | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=indigestion
+Paralysis (brain hemorrhage) <> hepatitis A | sınıf J=0.0714 | en yakın satır J=0.0833 | ortak=vomiting
+Arthritis <> Hyperthyroidism | sınıf J=0.0667 | en yakın satır J=0.0769 | ortak=muscle_weakness
+Bronchial Asthma <> Diabetes | sınıf J=0.0667 | en yakın satır J=0.0769 | ortak=fatigue
+Chicken pox <> Hypertension | sınıf J=0.0667 | en yakın satır J=0.0769 | ortak=headache
+Diabetes <> Hepatitis C | sınıf J=0.0667 | en yakın satır J=0.0769 | ortak=fatigue
+Dimorphic hemorrhoids(piles) <> Typhoid | sınıf J=0.0667 | en yakın satır J=0.0769 | ortak=constipation
+Fungal infection <> Hepatitis B | sınıf J=0.0667 | en yakın satır J=0.0769 | ortak=itching
+Gastroenteritis <> Hypoglycemia | sınıf J=0.0667 | en yakın satır J=0.0769 | ortak=vomiting
+Hepatitis D <> Varicose veins | sınıf J=0.0667 | en yakın satır J=0.0769 | ortak=fatigue
+Hypertension <> Pneumonia | sınıf J=0.0667 | en yakın satır J=0.0769 | ortak=chest_pain
+Hypertension <> Typhoid | sınıf J=0.0667 | en yakın satır J=0.0769 | ortak=headache
+Impetigo <> Pneumonia | sınıf J=0.0667 | en yakın satır J=0.0769 | ortak=high_fever
+Impetigo <> Typhoid | sınıf J=0.0667 | en yakın satır J=0.0769 | ortak=high_fever
+(vertigo) Paroymsal Positional Vertigo <> Chicken pox | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=headache
+AIDS <> Hepatitis E | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=high_fever
+Bronchial Asthma <> Hyperthyroidism | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=fatigue
+Chicken pox <> Peptic ulcer diseae | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=loss_of_appetite
+Chicken pox <> Psoriasis | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=skin_rash
+Drug Reaction <> Hepatitis B | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=itching
+GERD <> Typhoid | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=vomiting
+GERD <> hepatitis A | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=vomiting
+Gastroenteritis <> Hepatitis E | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=vomiting
+Heart attack <> Hepatitis E | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=vomiting
+Hepatitis C <> Hyperthyroidism | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=fatigue
+Hepatitis C <> Pneumonia | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=fatigue
+Hepatitis E <> Paralysis (brain hemorrhage) | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=vomiting
+Hypertension <> Hypoglycemia | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=headache
+Malaria <> Migraine | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=headache
+Osteoarthristis <> hepatitis A | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=joint_pain
+Psoriasis <> hepatitis A | sınıf J=0.0625 | en yakın satır J=0.0714 | ortak=joint_pain
+AIDS <> Dengue | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=high_fever
+Acne <> Dengue | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=skin_rash
+Allergy <> Dengue | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=chills
+Bronchial Asthma <> Hepatitis B | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=fatigue
+Bronchial Asthma <> Hypoglycemia | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=fatigue
+Cervical spondylosis <> Hypothyroidism | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=dizziness
+Chicken pox <> Varicose veins | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=fatigue
+Dengue <> Fungal infection | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=skin_rash
+Dengue <> Gastroenteritis | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=vomiting
+Dengue <> Heart attack | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=vomiting
+GERD <> Hypoglycemia | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=vomiting
+Hepatitis E <> Impetigo | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=high_fever
+Hypertension <> Hypothyroidism | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=dizziness
+Hyperthyroidism <> Varicose veins | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=fatigue
+Hypoglycemia <> Peptic ulcer diseae | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=vomiting
+Pneumonia <> Varicose veins | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=fatigue
+Typhoid <> Varicose veins | sınıf J=0.0588 | en yakın satır J=0.0667 | ortak=fatigue
+Alcoholic hepatitis <> Hypoglycemia | sınıf J=0.0556 | en yakın satır J=0.0625 | ortak=vomiting
+Bronchial Asthma <> Hypothyroidism | sınıf J=0.0556 | en yakın satır J=0.0625 | ortak=fatigue
+Cervical spondylosis <> Dengue | sınıf J=0.0556 | en yakın satır J=0.0625 | ortak=back_pain
+Dengue <> Drug Reaction | sınıf J=0.0556 | en yakın satır J=0.0625 | ortak=skin_rash
+Dengue <> Hypertension | sınıf J=0.0556 | en yakın satır J=0.0625 | ortak=headache
+Diabetes <> Hepatitis D | sınıf J=0.0556 | en yakın satır J=0.0625 | ortak=fatigue
+GERD <> Hepatitis E | sınıf J=0.0556 | en yakın satır J=0.0625 | ortak=vomiting
+Hepatitis B <> Varicose veins | sınıf J=0.0556 | en yakın satır J=0.0625 | ortak=fatigue
+Hepatitis C <> Hypothyroidism | sınıf J=0.0556 | en yakın satır J=0.0625 | ortak=fatigue
+Hepatitis E <> Osteoarthristis | sınıf J=0.0556 | en yakın satır J=0.0625 | ortak=joint_pain
+Hepatitis E <> Psoriasis | sınıf J=0.0556 | en yakın satır J=0.0625 | ortak=joint_pain
+Hypoglycemia <> Varicose veins | sınıf J=0.0556 | en yakın satır J=0.0625 | ortak=fatigue
+AIDS <> Tuberculosis | sınıf J=0.0526 | en yakın satır J=0.0588 | ortak=high_fever
+Allergy <> Tuberculosis | sınıf J=0.0526 | en yakın satır J=0.0588 | ortak=chills
+Chicken pox <> Migraine | sınıf J=0.0526 | en yakın satır J=0.0588 | ortak=headache
+Dengue <> GERD | sınıf J=0.0526 | en yakın satır J=0.0588 | ortak=vomiting
+Dengue <> Osteoarthristis | sınıf J=0.0526 | en yakın satır J=0.0588 | ortak=joint_pain
+Gastroenteritis <> Tuberculosis | sınıf J=0.0526 | en yakın satır J=0.0588 | ortak=vomiting
+Hepatitis D <> Hyperthyroidism | sınıf J=0.0526 | en yakın satır J=0.0588 | ortak=fatigue
+Hepatitis D <> Pneumonia | sınıf J=0.0526 | en yakın satır J=0.0588 | ortak=fatigue
+Hepatitis E <> Varicose veins | sınıf J=0.0526 | en yakın satır J=0.0588 | ortak=fatigue
+Hypothyroidism <> Varicose veins | sınıf J=0.0526 | en yakın satır J=0.0588 | ortak=fatigue
+Migraine <> Typhoid | sınıf J=0.0526 | en yakın satır J=0.0588 | ortak=headache
+Paralysis (brain hemorrhage) <> Tuberculosis | sınıf J=0.0526 | en yakın satır J=0.0588 | ortak=vomiting
+AIDS <> Common Cold | sınıf J=0.0500 | en yakın satır J=0.0556 | ortak=high_fever
+Alcoholic hepatitis <> Dengue | sınıf J=0.0500 | en yakın satır J=0.0556 | ortak=vomiting
+Common Cold <> Heart attack | sınıf J=0.0500 | en yakın satır J=0.0556 | ortak=chest_pain
+Common Cold <> Paralysis (brain hemorrhage) | sınıf J=0.0500 | en yakın satır J=0.0556 | ortak=headache
+Dengue <> Varicose veins | sınıf J=0.0500 | en yakın satır J=0.0556 | ortak=fatigue
+Diabetes <> Pneumonia | sınıf J=0.0500 | en yakın satır J=0.0556 | ortak=fatigue
+Diabetes <> Typhoid | sınıf J=0.0500 | en yakın satır J=0.0556 | ortak=fatigue
+Hypertension <> Tuberculosis | sınıf J=0.0500 | en yakın satır J=0.0556 | ortak=chest_pain
+Hypothyroidism <> Jaundice | sınıf J=0.0500 | en yakın satır J=0.0556 | ortak=fatigue
+Impetigo <> Tuberculosis | sınıf J=0.0500 | en yakın satır J=0.0556 | ortak=high_fever
+(vertigo) Paroymsal Positional Vertigo <> Tuberculosis | sınıf J=0.0476 | en yakın satır J=0.0526 | ortak=vomiting
+Chicken pox <> Hyperthyroidism | sınıf J=0.0476 | en yakın satır J=0.0526 | ortak=fatigue
+Common Cold <> Impetigo | sınıf J=0.0476 | en yakın satır J=0.0526 | ortak=high_fever
+Hepatitis D <> Hypothyroidism | sınıf J=0.0476 | en yakın satır J=0.0526 | ortak=fatigue
+Hyperthyroidism <> hepatitis A | sınıf J=0.0476 | en yakın satır J=0.0526 | ortak=diarrhoea
+(vertigo) Paroymsal Positional Vertigo <> Common Cold | sınıf J=0.0455 | en yakın satır J=0.0500 | ortak=headache
+Alcoholic hepatitis <> Tuberculosis | sınıf J=0.0455 | en yakın satır J=0.0500 | ortak=vomiting
+Common Cold <> Hepatitis C | sınıf J=0.0455 | en yakın satır J=0.0500 | ortak=fatigue
+Dengue <> Migraine | sınıf J=0.0455 | en yakın satır J=0.0500 | ortak=headache
+Diabetes <> Hepatitis E | sınıf J=0.0455 | en yakın satır J=0.0500 | ortak=fatigue
+Hepatitis B <> Hyperthyroidism | sınıf J=0.0455 | en yakın satır J=0.0500 | ortak=fatigue
+Tuberculosis <> Varicose veins | sınıf J=0.0455 | en yakın satır J=0.0500 | ortak=fatigue
+Common Cold <> Varicose veins | sınıf J=0.0435 | en yakın satır J=0.0476 | ortak=fatigue
+Dengue <> Diabetes | sınıf J=0.0435 | en yakın satır J=0.0476 | ortak=fatigue
+Hepatitis B <> Hypoglycemia | sınıf J=0.0435 | en yakın satır J=0.0476 | ortak=fatigue
+Hepatitis E <> Hyperthyroidism | sınıf J=0.0435 | en yakın satır J=0.0476 | ortak=fatigue
+Hypothyroidism <> Pneumonia | sınıf J=0.0435 | en yakın satır J=0.0476 | ortak=fatigue
+Hypothyroidism <> Typhoid | sınıf J=0.0435 | en yakın satır J=0.0476 | ortak=fatigue
+Dengue <> Hyperthyroidism | sınıf J=0.0417 | en yakın satır J=0.0455 | ortak=fatigue
+Common Cold <> Hepatitis D | sınıf J=0.0400 | en yakın satır J=0.0435 | ortak=fatigue
+Common Cold <> Migraine | sınıf J=0.0400 | en yakın satır J=0.0435 | ortak=headache
+Hepatitis E <> Hypothyroidism | sınıf J=0.0400 | en yakın satır J=0.0435 | ortak=fatigue
+Common Cold <> Diabetes | sınıf J=0.0385 | en yakın satır J=0.0417 | ortak=fatigue
+Dengue <> Hypothyroidism | sınıf J=0.0385 | en yakın satır J=0.0417 | ortak=fatigue
+Common Cold <> Hyperthyroidism | sınıf J=0.0370 | en yakın satır J=0.0400 | ortak=fatigue
+Common Cold <> hepatitis A | sınıf J=0.0370 | en yakın satır J=0.0400 | ortak=muscle_pain
+Hypothyroidism <> Tuberculosis | sınıf J=0.0357 | en yakın satır J=0.0385 | ortak=fatigue
+Common Cold <> Hypothyroidism | sınıf J=0.0345 | en yakın satır J=0.0370 | ortak=fatigue
+
+5. Tek/eksik belirti sorunu ve mevcut model kodunun analizi
+===========================================================
+Temiz eğitimde 0, 1 veya 2 belirtili örnek yoktur; minimum 3, maksimum 17 belirtidir.
+Tek belirti girdisi, eğitimde görülmeyen eksiklik düzeyidir. Hastalık şablonundan iki veya daha fazla belirti eksik örnekler temsil edilmiyor.
+Tek belirtinin kaç farklı sınıfta geçtiği aşağıdadır; klinik tanısal değer veya prevalans olarak yorumlanmamalıdır.
+fatigue: 17 sınıf -> Bronchial Asthma, Chicken pox, Common Cold, Dengue, Diabetes, Hepatitis B, Hepatitis C, Hepatitis D, Hepatitis E, Hyperthyroidism, Hypoglycemia, Hypothyroidism, Jaundice, Pneumonia, Tuberculosis, Typhoid, Varicose veins
+vomiting: 17 sınıf -> (vertigo) Paroymsal Positional Vertigo, Alcoholic hepatitis, Chronic cholestasis, Dengue, GERD, Gastroenteritis, Heart attack, Hepatitis D, Hepatitis E, Hypoglycemia, Jaundice, Malaria, Paralysis (brain hemorrhage), Peptic ulcer diseae, Tuberculosis, Typhoid, hepatitis A
+high_fever: 12 sınıf -> AIDS, Bronchial Asthma, Chicken pox, Common Cold, Dengue, Hepatitis E, Impetigo, Jaundice, Malaria, Pneumonia, Tuberculosis, Typhoid
+headache: 10 sınıf -> (vertigo) Paroymsal Positional Vertigo, Chicken pox, Common Cold, Dengue, Hypertension, Hypoglycemia, Malaria, Migraine, Paralysis (brain hemorrhage), Typhoid
+loss_of_appetite: 10 sınıf -> Chicken pox, Chronic cholestasis, Dengue, Hepatitis B, Hepatitis C, Hepatitis D, Hepatitis E, Peptic ulcer diseae, Tuberculosis, hepatitis A
+nausea: 10 sınıf -> (vertigo) Paroymsal Positional Vertigo, Chronic cholestasis, Dengue, Hepatitis C, Hepatitis D, Hepatitis E, Hypoglycemia, Malaria, Typhoid, hepatitis A
+abdominal_pain: 9 sınıf -> Alcoholic hepatitis, Chronic cholestasis, Hepatitis B, Hepatitis D, Hepatitis E, Jaundice, Peptic ulcer diseae, Typhoid, hepatitis A
+yellowish_skin: 8 sınıf -> Alcoholic hepatitis, Chronic cholestasis, Hepatitis B, Hepatitis C, Hepatitis D, Hepatitis E, Jaundice, hepatitis A
+chills: 7 sınıf -> Allergy, Common Cold, Dengue, Malaria, Pneumonia, Tuberculosis, Typhoid
+skin_rash: 7 sınıf -> Acne, Chicken pox, Dengue, Drug Reaction, Fungal infection, Impetigo, Psoriasis
+yellowing_of_eyes: 7 sınıf -> Chronic cholestasis, Hepatitis B, Hepatitis C, Hepatitis D, Hepatitis E, Tuberculosis, hepatitis A
+chest_pain: 6 sınıf -> Common Cold, GERD, Heart attack, Hypertension, Pneumonia, Tuberculosis
+itching: 6 sınıf -> Chicken pox, Chronic cholestasis, Drug Reaction, Fungal infection, Hepatitis B, Jaundice
+joint_pain: 6 sınıf -> Dengue, Hepatitis D, Hepatitis E, Osteoarthristis, Psoriasis, hepatitis A
+malaise: 6 sınıf -> Chicken pox, Common Cold, Dengue, Hepatitis B, Pneumonia, Tuberculosis
+sweating: 6 sınıf -> Heart attack, Hyperthyroidism, Hypoglycemia, Malaria, Pneumonia, Tuberculosis
+cough: 5 sınıf -> Bronchial Asthma, Common Cold, GERD, Pneumonia, Tuberculosis
+dark_urine: 5 sınıf -> Hepatitis B, Hepatitis D, Hepatitis E, Jaundice, hepatitis A
+diarrhoea: 5 sınıf -> Gastroenteritis, Hyperthyroidism, Malaria, Typhoid, hepatitis A
+breathlessness: 4 sınıf -> Bronchial Asthma, Heart attack, Pneumonia, Tuberculosis
+excessive_hunger: 4 sınıf -> Diabetes, Hyperthyroidism, Hypoglycemia, Migraine
+irritability: 4 sınıf -> Hyperthyroidism, Hypoglycemia, Hypothyroidism, Migraine
+lethargy: 4 sınıf -> Chicken pox, Diabetes, Hepatitis B, Hypothyroidism
+muscle_pain: 4 sınıf -> Common Cold, Dengue, Malaria, hepatitis A
+weight_loss: 4 sınıf -> Diabetes, Hyperthyroidism, Jaundice, Tuberculosis
+blurred_and_distorted_vision: 3 sınıf -> Diabetes, Hypoglycemia, Migraine
+dizziness: 3 sınıf -> Cervical spondylosis, Hypertension, Hypothyroidism
+loss_of_balance: 3 sınıf -> (vertigo) Paroymsal Positional Vertigo, Cervical spondylosis, Hypertension
+mild_fever: 3 sınıf -> Chicken pox, Tuberculosis, hepatitis A
+phlegm: 3 sınıf -> Common Cold, Pneumonia, Tuberculosis
+swelled_lymph_nodes: 3 sınıf -> Chicken pox, Common Cold, Tuberculosis
+abnormal_menstruation: 2 sınıf -> Hyperthyroidism, Hypothyroidism
+acidity: 2 sınıf -> GERD, Migraine
+back_pain: 2 sınıf -> Cervical spondylosis, Dengue
+burning_micturition: 2 sınıf -> Drug Reaction, Urinary tract infection
+constipation: 2 sınıf -> Dimorphic hemorrhoids(piles), Typhoid
+continuous_sneezing: 2 sınıf -> Allergy, Common Cold
+depression: 2 sınıf -> Hypothyroidism, Migraine
+family_history: 2 sınıf -> Bronchial Asthma, Hepatitis C
+fast_heart_rate: 2 sınıf -> Hyperthyroidism, Pneumonia
+indigestion: 2 sınıf -> Migraine, Peptic ulcer diseae
+mood_swings: 2 sınıf -> Hyperthyroidism, Hypothyroidism
+muscle_weakness: 2 sınıf -> Arthritis, Hyperthyroidism
+neck_pain: 2 sınıf -> Cervical spondylosis, Osteoarthristis
+obesity: 2 sınıf -> Diabetes, Varicose veins
+painful_walking: 2 sınıf -> Arthritis, Osteoarthristis
+red_spots_over_body: 2 sınıf -> Chicken pox, Dengue
+restlessness: 2 sınıf -> Diabetes, Hyperthyroidism
+stiff_neck: 2 sınıf -> Arthritis, Migraine
+stomach_pain: 2 sınıf -> Drug Reaction, GERD
+swelling_joints: 2 sınıf -> Arthritis, Osteoarthristis
+acute_liver_failure: 1 sınıf -> Hepatitis E
+altered_sensorium: 1 sınıf -> Paralysis (brain hemorrhage)
+anxiety: 1 sınıf -> Hypoglycemia
+belly_pain: 1 sınıf -> Typhoid
+blackheads: 1 sınıf -> Acne
+bladder_discomfort: 1 sınıf -> Urinary tract infection
+blister: 1 sınıf -> Impetigo
+blood_in_sputum: 1 sınıf -> Tuberculosis
+bloody_stool: 1 sınıf -> Dimorphic hemorrhoids(piles)
+brittle_nails: 1 sınıf -> Hypothyroidism
+bruising: 1 sınıf -> Varicose veins
+cold_hands_and_feets: 1 sınıf -> Hypothyroidism
+coma: 1 sınıf -> Hepatitis E
+congestion: 1 sınıf -> Common Cold
+continuous_feel_of_urine: 1 sınıf -> Urinary tract infection
+cramps: 1 sınıf -> Varicose veins
+dehydration: 1 sınıf -> Gastroenteritis
+dischromic_patches: 1 sınıf -> Fungal infection
+distention_of_abdomen: 1 sınıf -> Alcoholic hepatitis
+drying_and_tingling_lips: 1 sınıf -> Hypoglycemia
+enlarged_thyroid: 1 sınıf -> Hypothyroidism
+extra_marital_contacts: 1 sınıf -> AIDS
+fluid_overload: 1 sınıf -> Alcoholic hepatitis
+foul_smell_of_urine: 1 sınıf -> Urinary tract infection
+hip_joint_pain: 1 sınıf -> Osteoarthristis
+history_of_alcohol_consumption: 1 sınıf -> Alcoholic hepatitis
+increased_appetite: 1 sınıf -> Diabetes
+inflammatory_nails: 1 sınıf -> Psoriasis
+internal_itching: 1 sınıf -> Peptic ulcer diseae
+irregular_sugar_level: 1 sınıf -> Diabetes
+irritation_in_anus: 1 sınıf -> Dimorphic hemorrhoids(piles)
+knee_pain: 1 sınıf -> Osteoarthristis
+lack_of_concentration: 1 sınıf -> Hypertension
+loss_of_smell: 1 sınıf -> Common Cold
+movement_stiffness: 1 sınıf -> Arthritis
+mucoid_sputum: 1 sınıf -> Bronchial Asthma
+muscle_wasting: 1 sınıf -> AIDS
+nodal_skin_eruptions: 1 sınıf -> Fungal infection
+pain_behind_the_eyes: 1 sınıf -> Dengue
+pain_during_bowel_movements: 1 sınıf -> Dimorphic hemorrhoids(piles)
+pain_in_anal_region: 1 sınıf -> Dimorphic hemorrhoids(piles)
+palpitations: 1 sınıf -> Hypoglycemia
+passage_of_gases: 1 sınıf -> Peptic ulcer diseae
+patches_in_throat: 1 sınıf -> AIDS
+polyuria: 1 sınıf -> Diabetes
+prominent_veins_on_calf: 1 sınıf -> Varicose veins
+puffy_face_and_eyes: 1 sınıf -> Hypothyroidism
+pus_filled_pimples: 1 sınıf -> Acne
+receiving_blood_transfusion: 1 sınıf -> Hepatitis B
+receiving_unsterile_injections: 1 sınıf -> Hepatitis B
+red_sore_around_nose: 1 sınıf -> Impetigo
+redness_of_eyes: 1 sınıf -> Common Cold
+runny_nose: 1 sınıf -> Common Cold
+rusty_sputum: 1 sınıf -> Pneumonia
+scurring: 1 sınıf -> Acne
+shivering: 1 sınıf -> Allergy
+silver_like_dusting: 1 sınıf -> Psoriasis
+sinus_pressure: 1 sınıf -> Common Cold
+skin_peeling: 1 sınıf -> Psoriasis
+slurred_speech: 1 sınıf -> Hypoglycemia
+small_dents_in_nails: 1 sınıf -> Psoriasis
+spinning_movements: 1 sınıf -> (vertigo) Paroymsal Positional Vertigo
+spotting_urination: 1 sınıf -> Drug Reaction
+stomach_bleeding: 1 sınıf -> Hepatitis E
+sunken_eyes: 1 sınıf -> Gastroenteritis
+swelling_of_stomach: 1 sınıf -> Alcoholic hepatitis
+swollen_blood_vessels: 1 sınıf -> Varicose veins
+swollen_extremeties: 1 sınıf -> Hypothyroidism
+swollen_legs: 1 sınıf -> Varicose veins
+throat_irritation: 1 sınıf -> Common Cold
+toxic_look_(typhos): 1 sınıf -> Typhoid
+ulcers_on_tongue: 1 sınıf -> GERD
+unsteadiness: 1 sınıf -> (vertigo) Paroymsal Positional Vertigo
+visual_disturbances: 1 sınıf -> Migraine
+watering_from_eyes: 1 sınıf -> Allergy
+weakness_in_limbs: 1 sınıf -> Cervical spondylosis
+weakness_of_one_body_side: 1 sınıf -> Paralysis (brain hemorrhage)
+weight_gain: 1 sınıf -> Hypothyroidism
+yellow_crust_ooze: 1 sınıf -> Impetigo
+yellow_urine: 1 sınıf -> Hepatitis B
+
+Statik kod bulguları ve çıkarımlar:
+1) MultiLabelBinarizer girilmeyen belirtileri 0 yapar; gerçekten yok ile sorulmadı/bilinmiyor ayrımı yapılamaz.
+2) Model 41 sınıflı kapalı sınıflandırıcıdır. Kapsam dışı tanı veya yetersiz veri için çekimser karar yoktur. Yeni hastalık girdileri eski sınıflara zorlanabilir.
+3) predict_proba yüzdeleri kalibrasyon ve dış doğrulama olmadan hastanın hastalık olasılığı olarak yorumlanamaz. Dağılım dışı girdide de skor oluşabilir.
+4) model_test.py bütün temiz veriyi fit eder; bağımsız test seti kullanmaz. Beş elle yazılmış senaryo doğruluk ölçümü değildir.
+5) model_train.py tekilleştirme sonrası %30 stratified rastgele satır ayrımı yapar. Birebir tekrarlar giderilse de aynı hastalık şablonunun çok yakın türevleri her iki bölüme gidebilir; test başarısı gerçek hasta genellemesini kanıtlamaz.
+6) Hasta, merkez ve tarih anahtarı yok; hasta/merkez/zaman bazlı bağımsızlık denetlenemez. Hasta sızıntısı olduğu veya olmadığı kesinleştirilemez.
+7) Özellik sözlüğü tüm veride train/test ayrımından önce fit ediliyor. Gelecekte sözlük ve ön işleme yalnız eğitim bölümünde öğrenilmeli.
+8) model_train.py etiket gözetmeden aynı özellik satırlarını tekilleştiriyor. Bugün etiket çatışması yok; gelecekte aynı küme farklı etikete atanırsa sessiz etiket düşürme riski var.
+9) model_test.py tüm belirtiler bilinmiyorsa senaryoyu atlıyor; kısmen bilinmiyorsa kalanlarla devam ediyor. Bilinmeyen tokenlar model girdisinde temsil edilmez.
+10) fever/high_fever veya shortness_of_breath/breathlessness otomatik aynı özellik değildir. Sözlük uyuşmazlıkları eksik girdi etkisini artırabilir.
+11) Symptom-severity.csv mevcut model kodlarında kullanılmıyor; varlığı klinik şiddetin öğrenildiğini göstermez.
+12) Demografi, süre, başlangıç, şiddet, komorbidite ve gerçek klinik negatifler temsil edilmiyor. Sınıf başına 5–10 kombinasyon hasta çeşitliliğini kanıtlamaz.
+Bu açıklamalar veri ve koddan çıkarımdır. Bu görevde model çalıştırılmadı, tahmin veya performans skoru üretilmedi.
+
+6. Yeni 39 hastalık için eğitim açığı — tam liste
+=================================================
+Her aday etiketi üç eğitim dosyasının normalize hastalık adlarıyla karşılaştırıldı: bütün yeni tanılarda etiketli örnek sayısı 0.
+Bilgi tabanı belirti listeleri yalnız sözlük kapsamını karşılaştırmak için kullanıldı; eğitim örneği sayılmadı.
+Yakın eski sınıflar yalnız token benzerliği gösterir; aynı hastalık veya yeni hastalığa ait eğitim verisi anlamına gelmez.
+{
+  "hastalık": "Influenza",
+  "eğitim_örneği": 0,
+  "kategori": "Solunum yolu",
+  "eğitim_sözlüğünde_olmayan": [
+    "fever",
+    "muscle_ache",
+    "sore_throat"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Bronchial Asthma",
+      "Jaccard": 0.2,
+      "ortak": [
+        "cough",
+        "fatigue"
+      ]
+    },
+    {
+      "hastalık": "Common Cold",
+      "Jaccard": 0.15,
+      "ortak": [
+        "cough",
+        "fatigue",
+        "headache"
+      ]
+    },
+    {
+      "hastalık": "Chicken pox",
+      "Jaccard": 0.1333,
+      "ortak": [
+        "fatigue",
+        "headache"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "COVID-19",
+  "eğitim_örneği": 0,
+  "kategori": "Solunum yolu",
+  "eğitim_sözlüğünde_olmayan": [
+    "fever",
+    "sore_throat"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Bronchial Asthma",
+      "Jaccard": 0.2222,
+      "ortak": [
+        "cough",
+        "fatigue"
+      ]
+    },
+    {
+      "hastalık": "Common Cold",
+      "Jaccard": 0.1579,
+      "ortak": [
+        "cough",
+        "fatigue",
+        "loss_of_smell"
+      ]
+    },
+    {
+      "hastalık": "Pneumonia",
+      "Jaccard": 0.1429,
+      "ortak": [
+        "cough",
+        "fatigue"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Acute bronchitis",
+  "eğitim_örneği": 0,
+  "kategori": "Solunum yolu",
+  "eğitim_sözlüğünde_olmayan": [
+    "fever",
+    "sore_throat",
+    "sputum"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Bronchial Asthma",
+      "Jaccard": 0.2,
+      "ortak": [
+        "breathlessness",
+        "cough"
+      ]
+    },
+    {
+      "hastalık": "Pneumonia",
+      "Jaccard": 0.1333,
+      "ortak": [
+        "breathlessness",
+        "cough"
+      ]
+    },
+    {
+      "hastalık": "Heart attack",
+      "Jaccard": 0.1111,
+      "ortak": [
+        "breathlessness"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Acute sinusitis",
+  "eğitim_örneği": 0,
+  "kategori": "Solunum yolu",
+  "eğitim_sözlüğünde_olmayan": [
+    "blocked_nose",
+    "facial_pain",
+    "fever",
+    "reduced_smell"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Paralysis (brain hemorrhage)",
+      "Jaccard": 0.1111,
+      "ortak": [
+        "headache"
+      ]
+    },
+    {
+      "hastalık": "Hypertension",
+      "Jaccard": 0.1,
+      "ortak": [
+        "headache"
+      ]
+    },
+    {
+      "hastalık": "Common Cold",
+      "Jaccard": 0.0952,
+      "ortak": [
+        "headache",
+        "runny_nose"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Pharyngitis",
+  "eğitim_örneği": 0,
+  "kategori": "Solunum yolu",
+  "eğitim_sözlüğünde_olmayan": [
+    "painful_swallowing",
+    "sore_throat",
+    "swollen_neck_glands"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Bronchial Asthma",
+      "Jaccard": 0.1111,
+      "ortak": [
+        "cough"
+      ]
+    },
+    {
+      "hastalık": "GERD",
+      "Jaccard": 0.1111,
+      "ortak": [
+        "cough"
+      ]
+    },
+    {
+      "hastalık": "Pneumonia",
+      "Jaccard": 0.0714,
+      "ortak": [
+        "cough"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Tonsillitis",
+  "eğitim_örneği": 0,
+  "kategori": "Solunum yolu",
+  "eğitim_sözlüğünde_olmayan": [
+    "difficulty_swallowing",
+    "ear_pain",
+    "fever",
+    "sore_throat",
+    "swollen_lymph_nodes"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Paralysis (brain hemorrhage)",
+      "Jaccard": 0.1111,
+      "ortak": [
+        "headache"
+      ]
+    },
+    {
+      "hastalık": "Hypertension",
+      "Jaccard": 0.1,
+      "ortak": [
+        "headache"
+      ]
+    },
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.0909,
+      "ortak": [
+        "headache"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Allergic rhinitis",
+  "eğitim_örneği": 0,
+  "kategori": "Alerji ve KBB",
+  "eğitim_sözlüğünde_olmayan": [
+    "blocked_nose",
+    "itchy_eyes",
+    "itchy_nose",
+    "sneezing",
+    "watery_eyes"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Common Cold",
+      "Jaccard": 0.0455,
+      "ortak": [
+        "runny_nose"
+      ]
+    },
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "AIDS",
+      "Jaccard": 0.0,
+      "ortak": []
+    }
+  ]
+}
+{
+  "hastalık": "Otitis media",
+  "eğitim_örneği": 0,
+  "kategori": "Alerji ve KBB",
+  "eğitim_sözlüğünde_olmayan": [
+    "ear_discharge",
+    "ear_pain",
+    "fever",
+    "hearing_difficulty"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "AIDS",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "Acne",
+      "Jaccard": 0.0,
+      "ortak": []
+    }
+  ]
+}
+{
+  "hastalık": "Otitis externa",
+  "eğitim_örneği": 0,
+  "kategori": "Alerji ve KBB",
+  "eğitim_sözlüğünde_olmayan": [
+    "ear_discharge",
+    "ear_itching",
+    "ear_pain",
+    "hearing_difficulty"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "AIDS",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "Acne",
+      "Jaccard": 0.0,
+      "ortak": []
+    }
+  ]
+}
+{
+  "hastalık": "Foodborne illness",
+  "eğitim_örneği": 0,
+  "kategori": "Sindirim sistemi",
+  "eğitim_sözlüğünde_olmayan": [
+    "fever"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Gastroenteritis",
+      "Jaccard": 0.4286,
+      "ortak": [
+        "dehydration",
+        "diarrhoea",
+        "vomiting"
+      ]
+    },
+    {
+      "hastalık": "Typhoid",
+      "Jaccard": 0.3077,
+      "ortak": [
+        "abdominal_pain",
+        "diarrhoea",
+        "nausea",
+        "vomiting"
+      ]
+    },
+    {
+      "hastalık": "hepatitis A",
+      "Jaccard": 0.3077,
+      "ortak": [
+        "abdominal_pain",
+        "diarrhoea",
+        "nausea",
+        "vomiting"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Irritable bowel syndrome",
+  "eğitim_örneği": 0,
+  "kategori": "Sindirim sistemi",
+  "eğitim_sözlüğünde_olmayan": [
+    "bloating"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Typhoid",
+      "Jaccard": 0.3333,
+      "ortak": [
+        "abdominal_pain",
+        "constipation",
+        "diarrhoea",
+        "nausea"
+      ]
+    },
+    {
+      "hastalık": "hepatitis A",
+      "Jaccard": 0.2308,
+      "ortak": [
+        "abdominal_pain",
+        "diarrhoea",
+        "nausea"
+      ]
+    },
+    {
+      "hastalık": "Chronic cholestasis",
+      "Jaccard": 0.2,
+      "ortak": [
+        "abdominal_pain",
+        "nausea"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Constipation",
+  "eğitim_örneği": 0,
+  "kategori": "Sindirim sistemi",
+  "eğitim_sözlüğünde_olmayan": [
+    "bloating",
+    "hard_stools",
+    "straining"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Peptic ulcer diseae",
+      "Jaccard": 0.1111,
+      "ortak": [
+        "abdominal_pain"
+      ]
+    },
+    {
+      "hastalık": "Alcoholic hepatitis",
+      "Jaccard": 0.1,
+      "ortak": [
+        "abdominal_pain"
+      ]
+    },
+    {
+      "hastalık": "Chronic cholestasis",
+      "Jaccard": 0.1,
+      "ortak": [
+        "abdominal_pain"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Gastritis",
+  "eğitim_örneği": 0,
+  "kategori": "Sindirim sistemi",
+  "eğitim_sözlüğünde_olmayan": [
+    "upper_abdominal_pain"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.25,
+      "ortak": [
+        "nausea",
+        "vomiting"
+      ]
+    },
+    {
+      "hastalık": "Peptic ulcer diseae",
+      "Jaccard": 0.25,
+      "ortak": [
+        "indigestion",
+        "vomiting"
+      ]
+    },
+    {
+      "hastalık": "Chronic cholestasis",
+      "Jaccard": 0.2222,
+      "ortak": [
+        "nausea",
+        "vomiting"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Lactose intolerance",
+  "eğitim_örneği": 0,
+  "kategori": "Sindirim sistemi",
+  "eğitim_sözlüğünde_olmayan": [
+    "bloating",
+    "flatulence"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Typhoid",
+      "Jaccard": 0.2308,
+      "ortak": [
+        "abdominal_pain",
+        "diarrhoea",
+        "nausea"
+      ]
+    },
+    {
+      "hastalık": "hepatitis A",
+      "Jaccard": 0.2308,
+      "ortak": [
+        "abdominal_pain",
+        "diarrhoea",
+        "nausea"
+      ]
+    },
+    {
+      "hastalık": "Chronic cholestasis",
+      "Jaccard": 0.2,
+      "ortak": [
+        "abdominal_pain",
+        "nausea"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Tension-type headache",
+  "eğitim_örneği": 0,
+  "kategori": "Nöroloji",
+  "eğitim_sözlüğünde_olmayan": [
+    "neck_tension",
+    "scalp_tenderness"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Paralysis (brain hemorrhage)",
+      "Jaccard": 0.1667,
+      "ortak": [
+        "headache"
+      ]
+    },
+    {
+      "hastalık": "Hypertension",
+      "Jaccard": 0.1429,
+      "ortak": [
+        "headache"
+      ]
+    },
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.125,
+      "ortak": [
+        "headache"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Cluster headache",
+  "eğitim_örneği": 0,
+  "kategori": "Nöroloji",
+  "eğitim_sözlüğünde_olmayan": [
+    "eye_tearing",
+    "red_eye",
+    "severe_one_sided_headache"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Diabetes",
+      "Jaccard": 0.0769,
+      "ortak": [
+        "restlessness"
+      ]
+    },
+    {
+      "hastalık": "Hyperthyroidism",
+      "Jaccard": 0.0714,
+      "ortak": [
+        "restlessness"
+      ]
+    },
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.0,
+      "ortak": []
+    }
+  ]
+}
+{
+  "hastalık": "Peripheral neuropathy",
+  "eğitim_örneği": 0,
+  "kategori": "Nöroloji",
+  "eğitim_sözlüğünde_olmayan": [
+    "burning_pain",
+    "numbness",
+    "tingling",
+    "weakness"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "AIDS",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "Acne",
+      "Jaccard": 0.0,
+      "ortak": []
+    }
+  ]
+}
+{
+  "hastalık": "Panic attack",
+  "eğitim_örneği": 0,
+  "kategori": "Ruh sağlığı",
+  "eğitim_sözlüğünde_olmayan": [
+    "shortness_of_breath",
+    "trembling"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Heart attack",
+      "Jaccard": 0.2222,
+      "ortak": [
+        "chest_pain",
+        "sweating"
+      ]
+    },
+    {
+      "hastalık": "Hypertension",
+      "Jaccard": 0.2,
+      "ortak": [
+        "chest_pain",
+        "dizziness"
+      ]
+    },
+    {
+      "hastalık": "Hypoglycemia",
+      "Jaccard": 0.1875,
+      "ortak": [
+        "nausea",
+        "palpitations",
+        "sweating"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Panic disorder",
+  "eğitim_örneği": 0,
+  "kategori": "Ruh sağlığı",
+  "eğitim_sözlüğünde_olmayan": [
+    "trembling"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Heart attack",
+      "Jaccard": 0.375,
+      "ortak": [
+        "breathlessness",
+        "chest_pain",
+        "sweating"
+      ]
+    },
+    {
+      "hastalık": "Hypertension",
+      "Jaccard": 0.2,
+      "ortak": [
+        "chest_pain",
+        "dizziness"
+      ]
+    },
+    {
+      "hastalık": "Pneumonia",
+      "Jaccard": 0.2,
+      "ortak": [
+        "breathlessness",
+        "chest_pain",
+        "sweating"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Generalized anxiety disorder",
+  "eğitim_örneği": 0,
+  "kategori": "Ruh sağlığı",
+  "eğitim_sözlüğünde_olmayan": [
+    "insomnia",
+    "persistent_worry"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Diabetes",
+      "Jaccard": 0.1538,
+      "ortak": [
+        "fatigue",
+        "restlessness"
+      ]
+    },
+    {
+      "hastalık": "Hyperthyroidism",
+      "Jaccard": 0.1429,
+      "ortak": [
+        "fatigue",
+        "restlessness"
+      ]
+    },
+    {
+      "hastalık": "Hypoglycemia",
+      "Jaccard": 0.1333,
+      "ortak": [
+        "fatigue",
+        "palpitations"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Iron deficiency anemia",
+  "eğitim_örneği": 0,
+  "kategori": "Kan ve beslenme",
+  "eğitim_sözlüğünde_olmayan": [
+    "pallor"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Bronchial Asthma",
+      "Jaccard": 0.2222,
+      "ortak": [
+        "breathlessness",
+        "fatigue"
+      ]
+    },
+    {
+      "hastalık": "Hypoglycemia",
+      "Jaccard": 0.2143,
+      "ortak": [
+        "fatigue",
+        "headache",
+        "palpitations"
+      ]
+    },
+    {
+      "hastalık": "Chicken pox",
+      "Jaccard": 0.1429,
+      "ortak": [
+        "fatigue",
+        "headache"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Vitamin B12 deficiency",
+  "eğitim_örneği": 0,
+  "kategori": "Kan ve beslenme",
+  "eğitim_sözlüğünde_olmayan": [
+    "balance_problems",
+    "numbness",
+    "pale_skin",
+    "tingling"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Bronchial Asthma",
+      "Jaccard": 0.1,
+      "ortak": [
+        "fatigue"
+      ]
+    },
+    {
+      "hastalık": "Hepatitis C",
+      "Jaccard": 0.1,
+      "ortak": [
+        "fatigue"
+      ]
+    },
+    {
+      "hastalık": "Varicose veins",
+      "Jaccard": 0.0909,
+      "ortak": [
+        "fatigue"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Folate deficiency",
+  "eğitim_örneği": 0,
+  "kategori": "Kan ve beslenme",
+  "eğitim_sözlüğünde_olmayan": [
+    "mouth_sores",
+    "pale_skin",
+    "weakness"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Bronchial Asthma",
+      "Jaccard": 0.1111,
+      "ortak": [
+        "fatigue"
+      ]
+    },
+    {
+      "hastalık": "Hepatitis C",
+      "Jaccard": 0.1111,
+      "ortak": [
+        "fatigue"
+      ]
+    },
+    {
+      "hastalık": "Varicose veins",
+      "Jaccard": 0.1,
+      "ortak": [
+        "fatigue"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Vitamin D deficiency",
+  "eğitim_örneği": 0,
+  "kategori": "Kan ve beslenme",
+  "eğitim_sözlüğünde_olmayan": [
+    "bone_pain"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Hyperthyroidism",
+      "Jaccard": 0.1667,
+      "ortak": [
+        "fatigue",
+        "muscle_weakness"
+      ]
+    },
+    {
+      "hastalık": "Arthritis",
+      "Jaccard": 0.1429,
+      "ortak": [
+        "muscle_weakness"
+      ]
+    },
+    {
+      "hastalık": "Bronchial Asthma",
+      "Jaccard": 0.125,
+      "ortak": [
+        "fatigue"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Lumbar muscle strain",
+  "eğitim_örneği": 0,
+  "kategori": "Kas ve iskelet",
+  "eğitim_sözlüğünde_olmayan": [
+    "lower_back_pain",
+    "muscle_spasm",
+    "tenderness"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "AIDS",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "Acne",
+      "Jaccard": 0.0,
+      "ortak": []
+    }
+  ]
+}
+{
+  "hastalık": "Sciatica",
+  "eğitim_örneği": 0,
+  "kategori": "Kas ve iskelet",
+  "eğitim_sözlüğünde_olmayan": [
+    "leg_weakness",
+    "numbness",
+    "radiating_leg_pain",
+    "tingling"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "AIDS",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "Acne",
+      "Jaccard": 0.0,
+      "ortak": []
+    }
+  ]
+}
+{
+  "hastalık": "Fibromyalgia",
+  "eğitim_örneği": 0,
+  "kategori": "Kas ve iskelet",
+  "eğitim_sözlüğünde_olmayan": [
+    "cognitive_difficulty",
+    "sleep_problems",
+    "widespread_pain"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Bronchial Asthma",
+      "Jaccard": 0.1111,
+      "ortak": [
+        "fatigue"
+      ]
+    },
+    {
+      "hastalık": "Hepatitis C",
+      "Jaccard": 0.1111,
+      "ortak": [
+        "fatigue"
+      ]
+    },
+    {
+      "hastalık": "Varicose veins",
+      "Jaccard": 0.1,
+      "ortak": [
+        "fatigue"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Carpal tunnel syndrome",
+  "eğitim_örneği": 0,
+  "kategori": "Kas ve iskelet",
+  "eğitim_sözlüğünde_olmayan": [
+    "grip_weakness",
+    "hand_numbness",
+    "hand_tingling",
+    "wrist_pain"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "AIDS",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "Acne",
+      "Jaccard": 0.0,
+      "ortak": []
+    }
+  ]
+}
+{
+  "hastalık": "Atopic dermatitis",
+  "eğitim_örneği": 0,
+  "kategori": "Cilt",
+  "eğitim_sözlüğünde_olmayan": [
+    "cracked_skin",
+    "dry_skin"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Fungal infection",
+      "Jaccard": 0.3333,
+      "ortak": [
+        "itching",
+        "skin_rash"
+      ]
+    },
+    {
+      "hastalık": "Drug Reaction",
+      "Jaccard": 0.2857,
+      "ortak": [
+        "itching",
+        "skin_rash"
+      ]
+    },
+    {
+      "hastalık": "Chicken pox",
+      "Jaccard": 0.1538,
+      "ortak": [
+        "itching",
+        "skin_rash"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Contact dermatitis",
+  "eğitim_örneği": 0,
+  "kategori": "Cilt",
+  "eğitim_sözlüğünde_olmayan": [
+    "blisters",
+    "dry_skin"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Fungal infection",
+      "Jaccard": 0.3333,
+      "ortak": [
+        "itching",
+        "skin_rash"
+      ]
+    },
+    {
+      "hastalık": "Drug Reaction",
+      "Jaccard": 0.2857,
+      "ortak": [
+        "itching",
+        "skin_rash"
+      ]
+    },
+    {
+      "hastalık": "Chicken pox",
+      "Jaccard": 0.1538,
+      "ortak": [
+        "itching",
+        "skin_rash"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Urticaria",
+  "eğitim_örneği": 0,
+  "kategori": "Cilt",
+  "eğitim_sözlüğünde_olmayan": [
+    "raised_wheals"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Fungal infection",
+      "Jaccard": 0.4,
+      "ortak": [
+        "itching",
+        "skin_rash"
+      ]
+    },
+    {
+      "hastalık": "Drug Reaction",
+      "Jaccard": 0.3333,
+      "ortak": [
+        "itching",
+        "skin_rash"
+      ]
+    },
+    {
+      "hastalık": "Acne",
+      "Jaccard": 0.1667,
+      "ortak": [
+        "skin_rash"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Conjunctivitis",
+  "eğitim_örneği": 0,
+  "kategori": "Göz",
+  "eğitim_sözlüğünde_olmayan": [
+    "eye_discharge",
+    "itchy_eyes",
+    "red_eye",
+    "watery_eyes"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "AIDS",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "Acne",
+      "Jaccard": 0.0,
+      "ortak": []
+    }
+  ]
+}
+{
+  "hastalık": "Dry eye disease",
+  "eğitim_örneği": 0,
+  "kategori": "Göz",
+  "eğitim_sözlüğünde_olmayan": [
+    "blurred_vision",
+    "dry_eyes",
+    "gritty_eyes",
+    "red_eye"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "AIDS",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "Acne",
+      "Jaccard": 0.0,
+      "ortak": []
+    }
+  ]
+}
+{
+  "hastalık": "Kidney stones",
+  "eğitim_örneği": 0,
+  "kategori": "Diğer",
+  "eğitim_sözlüğünde_olmayan": [
+    "blood_in_urine",
+    "flank_pain",
+    "groin_pain",
+    "lower_back_pain"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.2,
+      "ortak": [
+        "nausea",
+        "vomiting"
+      ]
+    },
+    {
+      "hastalık": "Chronic cholestasis",
+      "Jaccard": 0.1818,
+      "ortak": [
+        "nausea",
+        "vomiting"
+      ]
+    },
+    {
+      "hastalık": "Malaria",
+      "Jaccard": 0.1667,
+      "ortak": [
+        "nausea",
+        "vomiting"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Vestibular neuritis",
+  "eğitim_örneği": 0,
+  "kategori": "Diğer",
+  "eğitim_sözlüğünde_olmayan": [
+    "imbalance",
+    "vertigo"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.25,
+      "ortak": [
+        "nausea",
+        "vomiting"
+      ]
+    },
+    {
+      "hastalık": "Chronic cholestasis",
+      "Jaccard": 0.2222,
+      "ortak": [
+        "nausea",
+        "vomiting"
+      ]
+    },
+    {
+      "hastalık": "Malaria",
+      "Jaccard": 0.2,
+      "ortak": [
+        "nausea",
+        "vomiting"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Obstructive sleep apnea",
+  "eğitim_örneği": 0,
+  "kategori": "Diğer",
+  "eğitim_sözlüğünde_olmayan": [
+    "breathing_pauses_sleep",
+    "daytime_sleepiness",
+    "loud_snoring",
+    "morning_headache"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "AIDS",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "Acne",
+      "Jaccard": 0.0,
+      "ortak": []
+    }
+  ]
+}
+{
+  "hastalık": "Dehydration",
+  "eğitim_örneği": 0,
+  "kategori": "Diğer",
+  "eğitim_sözlüğünde_olmayan": [
+    "dry_mouth",
+    "thirst"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Jaundice",
+      "Jaccard": 0.1818,
+      "ortak": [
+        "dark_urine",
+        "fatigue"
+      ]
+    },
+    {
+      "hastalık": "Hepatitis D",
+      "Jaccard": 0.1667,
+      "ortak": [
+        "dark_urine",
+        "fatigue"
+      ]
+    },
+    {
+      "hastalık": "Hepatitis B",
+      "Jaccard": 0.1333,
+      "ortak": [
+        "dark_urine",
+        "fatigue"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Primary dysmenorrhea",
+  "eğitim_örneği": 0,
+  "kategori": "Diğer",
+  "eğitim_sözlüğünde_olmayan": [
+    "lower_abdominal_pain",
+    "menstrual_cramps"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "Cervical spondylosis",
+      "Jaccard": 0.125,
+      "ortak": [
+        "back_pain"
+      ]
+    },
+    {
+      "hastalık": "Dengue",
+      "Jaccard": 0.125,
+      "ortak": [
+        "back_pain",
+        "nausea"
+      ]
+    },
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.1111,
+      "ortak": [
+        "nausea"
+      ]
+    }
+  ]
+}
+{
+  "hastalık": "Oral candidiasis",
+  "eğitim_örneği": 0,
+  "kategori": "Diğer",
+  "eğitim_sözlüğünde_olmayan": [
+    "difficulty_eating",
+    "mouth_pain",
+    "taste_changes",
+    "white_mouth_patches"
+  ],
+  "yakın_eski_sınıflar": [
+    {
+      "hastalık": "(vertigo) Paroymsal Positional Vertigo",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "AIDS",
+      "Jaccard": 0.0,
+      "ortak": []
+    },
+    {
+      "hastalık": "Acne",
+      "Jaccard": 0.0,
+      "ortak": []
+    }
+  ]
+}
+{
+  "yeni_belirti_sözlüğü": 102,
+  "eğitimle_ortak": 23,
+  "eğitimde_olmayan": 79,
+  "tanınmayan_liste": [
+    "balance_problems",
+    "blisters",
+    "bloating",
+    "blocked_nose",
+    "blood_in_urine",
+    "blurred_vision",
+    "bone_pain",
+    "breathing_pauses_sleep",
+    "burning_pain",
+    "cognitive_difficulty",
+    "cracked_skin",
+    "daytime_sleepiness",
+    "difficulty_eating",
+    "difficulty_swallowing",
+    "dry_eyes",
+    "dry_mouth",
+    "dry_skin",
+    "ear_discharge",
+    "ear_itching",
+    "ear_pain",
+    "eye_discharge",
+    "eye_tearing",
+    "facial_pain",
+    "fever",
+    "flank_pain",
+    "flatulence",
+    "grip_weakness",
+    "gritty_eyes",
+    "groin_pain",
+    "hand_numbness",
+    "hand_tingling",
+    "hard_stools",
+    "hearing_difficulty",
+    "imbalance",
+    "insomnia",
+    "itchy_eyes",
+    "itchy_nose",
+    "leg_weakness",
+    "loud_snoring",
+    "lower_abdominal_pain",
+    "lower_back_pain",
+    "menstrual_cramps",
+    "morning_headache",
+    "mouth_pain",
+    "mouth_sores",
+    "muscle_ache",
+    "muscle_spasm",
+    "neck_tension",
+    "numbness",
+    "painful_swallowing",
+    "pale_skin",
+    "pallor",
+    "persistent_worry",
+    "radiating_leg_pain",
+    "raised_wheals",
+    "red_eye",
+    "reduced_smell",
+    "scalp_tenderness",
+    "severe_one_sided_headache",
+    "shortness_of_breath",
+    "sleep_problems",
+    "sneezing",
+    "sore_throat",
+    "sputum",
+    "straining",
+    "swollen_lymph_nodes",
+    "swollen_neck_glands",
+    "taste_changes",
+    "tenderness",
+    "thirst",
+    "tingling",
+    "trembling",
+    "upper_abdominal_pain",
+    "vertigo",
+    "watery_eyes",
+    "weakness",
+    "white_mouth_patches",
+    "widespread_pain",
+    "wrist_pain"
+  ]
+}
+
+7. Veri kaynakları — çevrimiçi doğrulama kapsamı
+================================================
+17 Ekim 2026 tarihinde birincil kaynakların herkese açık veri açıklamaları incelendi. Hasta verisi indirilmedi ve erişim başvurusu yapılmadı. 39 hastalık için gerçek uygun örnek sayıları doğrulanmadı.
+A) MIMIC-IV-ED v2.2: https://physionet.org/content/mimic-iv-ed/2.2/
+Resmî kart gerçek acil servis verileri, triage başvuru yakınması ve taburculuk ICD tanı kodlarını belgeler. Dosya erişimi yetkilendirme, gerekli eğitim ve veri kullanım sözleşmesine bağlıdır.
+Akut tanılar için adaydır; acil servis seçilimi, eksik kayıtlar ve faturalama tanıları nedeniyle hedef toplum uygunluğu ve etiket doğruluğu ayrıca kontrol edilmeli. Her 39 tanıyı kapsadığı söylenemez. Başvuru anı özellikleriyle taburculuk etiketleri ayrılmalı.
+B) CPRD Aurum: https://www.cprd.com/cprd-aurum-november-2022-dataset
+Resmî veri kartı rutin birinci basamak EHR kayıtlarında demografi, tanı ve belirtilerin bulunduğunu belirtir. Veri erişimi lisans ve protokol onayına bağlıdır.
+Erişim: https://www.cprd.com/access-data
+Hafif/kronik birinci basamak başvuruları için adaydır; hedef tanı başına sayı, başvuru anı belirtileri ve Türkiye’ye aktarılabilirlik ayrıca incelenmeli. Bu çalışmada CPRD hasta dosyaları alınmadı.
+C) Yetkili hastane/aile hekimliği iş birliği: hazır doğrulanmış kaynak değil, önerilen veri temin yoludur. Kurum/etik/veri kullanım izinleriyle anonim başvuru belirtileri ve uzman doğrulamalı tanılar toplanabilir.
+Hedeflere göre KBB, göz, dermatoloji, nöroloji, kadın hastalıkları, ruh sağlığı ve birinci basamak kliniklerinde kohort uygunluğu araştırılmalı; tek kaynağın bütün tanıları kapsadığı varsayılmamalı.
+D) DDXPlus: https://arxiv.org/abs/2205.09148
+Üreticilerin makalesi veri setini açıkça sentetik olarak tanımlar. Gerçek hasta eğitimi veya gerçek hasta dış testi olarak kullanılamaz; simülasyon araştırması ayrı tutulmalı.
+NHS benzeri açıklama sayfaları, hastalık bilgi tabanı satırları ve yapay üretilmiş kombinasyonlar gerçek hasta örneği değildir.
+
+8. Arama stratejisi ve kabul ölçütleri
+======================================
+Her tanı için ayrı önerilen sorgular (bunların tüm sonuçları taranmış/onaylanmış değildir):
+  "<disease>" "patient-level" symptoms diagnosis cohort dataset
+  "<disease>" "chief complaint" "ICD" electronic health records
+  site:physionet.org "<disease>"
+  "<disease>" "primary care" dataset data access
+  "<disease>" "prospective" "external validation" symptoms
+  Türkçe tanı adı + "anonim hasta verisi" + "tanı" + "kohort"
+Önce klinik tanım ve ICD/SNOMED kavram eşleştirmeleri uzmanla onaylanmalı; bu raporda tanı kodları tahmin edilmedi.
+Birincil veri kartı, üretici makalesi ve resmî depo aranmalı; kopya Kaggle/GitHub dosyası köken kanıtı sayılmamalı.
+Kabul için gerçek/sentetik ayrımı, toplama protokolü, hasta/başvuru sayısı, kurum/tarih, etiket doğrulama yöntemi, eksiklik yapısı, lisans ve erişim koşulları belgelenmeli.
+İzinli erişim sonrasında sınıf başına gerçek vaka ve ayırıcı tanı sayıları hesaplanmalı. Tanı kelimesini içeren her not pozitif kabul edilmemeli; olumsuzlama, geçmiş öykü, belirsizlik ve başkasına ait bilgi ayrılmalı.
+Asgari şema: anonim hasta/başvuru anahtarı, kaynak ve sürüm, tahmin/başvuru zamanı, demografi, o anda bilinen belirti var/yok/bilinmiyor, süre/şiddet ve kanıtı belgelenmiş tanı.
+Tanı sonrası ilaç/test/özet veya tanı adını içeren metinlerin girdiye sızması önlenmeli. Eksiklik yok olarak doldurulmamalı.
+Benzer yakınmalı negatifler, komorbiditeler, atipik sunumlar, tek/az belirtili başvurular ve hedef dil/toplum çeşitliliği gerekir.
+Sabit yeterli örnek sayısı önerilemez; hedef performans, güven aralıkları, prevalans ve alt gruplara göre örneklem planı ve öğrenme eğrileri gerekir.
+
+9. Koruma kontrolü ve analiz izi
+================================
+{
+  "kontrol_edilen_mevcut_dosya": 28,
+  "değişen_silinen": [],
+  "girdi_SHA256": {
+    "data/dataset.csv": "ebbd391c4ba4d64f57a00eb3d0a55f0ca9b920b0c5de6b9af4234e72519c9618",
+    "data/cleaned_dataset.csv": "2469dbeb657bc25c178fd0a00dac99d8ee91f9372ebae0b7151c47b2a9ccb14c",
+    "data/processed/cleaned_dataset.csv": "7285240babf535bfca14ad675328324f15d701387da37a4ca6eb60311a5c7d32",
+    "data/processed/disease_knowledge_final.csv": "d931b57ac2cb39a1ca77d058b47724d4f75432d3e639294eaadf1e9371da9a10",
+    "data/disease_knowledge_candidates_v5.csv": "3a397755889ec65ea80f5c045e4e2b6ea31f086af7bf427b93e3d41a5518d67b",
+    "model_train.py": "1968dc5ba3436995dbc20c353da89a38bf7b3858202c219c0fba26efc9b9e140",
+    "model_test.py": "c57a98341f1899bca47bcbfdc246db534af778c331da67483c235735c131245a",
+    "train.py": "f59942e9a09b24a2bacc88a197512a697713c7a84dccd1a4aea324fce619b48c",
+    "prepare_data.py": "f5cf40fff9760489fb1c15ed155ed6b8b853fa3441e2940b47d7e70992a73ee4"
+  }
+}
+Hesaplamalar Python standart kütüphanesiyle bellekte yapıldı. Yalnız bu rapor dosyası oluşturuldu. Mevcut model/eğitim betikleri çalıştırılmadı.
+
+10. 80 hastalıklı sisteme geçiş için eksikler ve işlem sırası
+=============================================================
+EKSİKLER: yeni 39 tanının tamamı için doğrulanmış gerçek hasta/başvuru örnekleri; eski 41 sınıf için köken ve bağımsız hasta kanıtı; zaman/kurum/hasta anahtarları; klinik doğrulanmış etiketler; yok-bilinmiyor ayrımı; az belirtili/atipik/komorbid başvurular; negatif ve ayırıcı tanı örnekleri; hedef toplumu temsil eden bağımsız dış test kohortu.
+1. Amaç, hedef toplum ve tahmin anını belirleyin. Hastalık, semptom, sendrom ve atak etiketlerini uzmanla gözden geçirin; Panic attack / Panic disorder gibi ilişkili etiketlerin sınırlarını netleştirin.
+2. Eski 41 sınıfın köken/lisans belgelerini tamamlayın. Hasta kökeni doğrulanana kadar klinik başarı kanıtı olarak kullanmayın; gerekirse prototip verisiyle sınırlayın.
+3. Tüm 80 sınıf için tanı doğrulama, dahil etme/dışlama, kavram sözlüğü ve veri gereksinimlerini tanımlayın. Bilgi tabanından eğitim satırı türetmeyin.
+4. Resmî veri kaynaklarının erişim ve kapsamını araştırın; izinli klinik ortaklık planlayın. Her tanı için gerçek bağımsız vaka ve karşılaştırma sayısını ölçün.
+5. Köken izlenebilirliğini koruyarak anonimleştirme ve uzman etiket kontrolü yapın. Belirti olumsuzlaması, belirsizliği ve var/yok/bilinmiyor ayrımını doğrulayın; eşanlamlıları klinik onaysız birleştirmeyin.
+6. Özellik çıkarımı ve eğitim öncesinde hasta bazlı, mümkünse merkez/zaman bazlı eğitim-doğrulama-test ayrımını dondurun. Tekrar ve yakın örnek kökenlerini denetleyin. Sözlüğü yalnız eğitim bölümünde öğrenin.
+7. Sınıf/alt grup çeşitliliği ve eksiklik kapsamını inceleyin. Hedef güven aralıklarına göre örneklem planlayın. Eksik sınıfları tamamlamadan 80 sınıf desteği iddiası kurmayın.
+8. Veri kabul koşulları sağlanınca ayrı bir görevde model eğitimi ve değerlendirmesi yapın. Macro-F1, sınıf başına duyarlılık/özgüllük, karışıklık matrisi, kalibrasyon ve alt grup belirsizliğini ölçün. Bu görevde eğitim yapılmadı.
+9. Tek/eksik belirti ve kapsam dışı tanılarda çekimser kalma/ek bilgi isteme davranışını bağımsız örneklerde değerlendirin. Kalibre edilmemiş skorları hastalık olasılığı olarak sunmayın.
+10. Dış kohort ve klinik değerlendirme kabul koşulları sağlandıktan sonra arayüz entegrasyonuna geçin. Bilgi tabanı kapsamıyla modelin ölçülmüş sınıf desteğini açıkça ayırın.
+SONUÇ: 80 kayıtlı bilgi tabanı ile 41 etiketli, hasta kökeni belirsiz 304 benzersiz kombinasyonluk eğitim girdisi vardır. 80 hastalığı güvenilir biçimde tahmin eden sistem bulunduğu sonucuna varılamaz.

@@ -1,0 +1,357 @@
+
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3568FF">
+  <meta name="description" content="MediSense AI - Türkçe yapay zekâ destekli sağlık asistanı.">
+  <title>MediSense AI | Sağlık Asistanınız</title>
+
+  <link rel="icon"
+        href="{{ url_for('static', filename='favicon.svg') }}"
+        type="image/svg+xml">
+
+  <link rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}">
+
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</head>
+
+<body>
+
+  <!-- SVG Simgeleri -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg"
+       aria-hidden="true">
+
+    <symbol id="plus" viewBox="0 0 24 24">
+      <path d="M12 5v14M5 12h14"/>
+    </symbol>
+
+    <symbol id="bubble" viewBox="0 0 24 24">
+      <path d="M21 11a9 9 0 0 1-9 9
+               10 10 0 0 1-4-.8L3 21l1.5-5
+               A9 9 0 1 1 21 11Z"/>
+      <path d="M8 11h8m-8 4h5"/>
+    </symbol>
+
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M12 20V4m-6 6 6-6 6 6"/>
+    </symbol>
+
+    <symbol id="shield" viewBox="0 0 24 24">
+      <path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6l8-3Z"/>
+      <path d="m8 12 3 3 5-6"/>
+    </symbol>
+
+    <symbol id="heart" viewBox="0 0 24 24">
+      <path d="M20 5c-3-3-7-1-8 1
+               -1-2-5-4-8-1
+               -5 5 3 11 8 15
+               5-4 13-10 8-15Z"/>
+      <path d="M3 12h5l2-4 3 8 2-4h6"/>
+    </symbol>
+
+    <symbol id="info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 11v6m0-10v1"/>
+    </symbol>
+
+    <symbol id="alert" viewBox="0 0 24 24">
+      <path d="m12 3 10 18H2L12 3Zm0 6v5m0 3v1"/>
+    </symbol>
+
+    <symbol id="menu" viewBox="0 0 24 24">
+      <path d="M4 6h16M4 12h16M4 18h16"/>
+    </symbol>
+
+  </svg>
+
+  <a href="#message-input" class="skip">
+    Mesaj yazmaya geç
+  </a>
+
+  <div class="app-layout">
+
+    <!-- SOL MENÜ -->
+    <aside class="sidebar" id="sidebar">
+
+      <a class="brand" href="/">
+        <span class="brand-symbol">
+          <svg class="icon"><use href="#heart"/></svg>
+        </span>
+
+        <span class="brand-name">
+          MediSense <b>AI</b>
+          <small>Akıllı sağlık asistanı</small>
+        </span>
+      </a>
+
+      <button id="new-chat" class="new-chat" type="button">
+        <svg class="icon"><use href="#plus"/></svg>
+        <span>Yeni sohbet</span>
+        <span class="new-chat-arrow">↗</span>
+      </button>
+
+      <div class="sidebar-section">SOHBETLER</div>
+
+      <div class="active-conversation">
+        <svg class="icon"><use href="#bubble"/></svg>
+        <span>Sağlık sohbetim</span>
+        <span class="dot"></span>
+      </div>
+
+      <div class="sidebar-info">
+        <div class="sidebar-info-icon">
+          <svg class="icon"><use href="#heart"/></svg>
+        </div>
+
+        <h2>Sağlığınızı<br>birlikte anlayalım.</h2>
+
+        <p>
+          Nasıl hissettiğinizi kendi cümlelerinizle anlatın.
+          Belirtilerinizi birlikte değerlendirelim.
+        </p>
+
+        <div class="info-line"></div>
+
+        <span>102 hastalık profili</span>
+        <small>Kesin tanı yerine geçmez.</small>
+      </div>
+
+      <details class="observation-box">
+        <summary>
+          Konuşmadan öğrendiklerimiz
+          <span id="fact-count">0</span>
+        </summary>
+
+        <p>
+          Bir bilgiyi düzeltmek için sohbete yazabilirsiniz.
+          Bilmiyorum yanıtı yok sayılmaz.
+        </p>
+
+        <div id="facts"></div>
+      </details>
+
+      <div class="sidebar-bottom">
+        <span class="project-dot"></span>
+
+        <div>
+          Üniversite bitirme projesi
+          <small>Klinik olarak doğrulanmamıştır.</small>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- ANA UYGULAMA -->
+    <div class="main-shell">
+
+      <!-- ÜST MENÜ -->
+      <header class="chat-header">
+
+        <div class="header-left">
+
+          <button
+            class="icon-button mobile-menu"
+            id="menu-toggle"
+            aria-label="Yan menüyü aç"
+            aria-expanded="false"
+            type="button">
+
+            <svg class="icon"><use href="#menu"/></svg>
+          </button>
+
+          <div class="header-brand">
+            <span class="header-logo">
+              <svg class="icon"><use href="#heart"/></svg>
+            </span>
+
+            <div>
+              <h1>MediSense AI</h1>
+
+              <span class="header-status">
+                <i class="dot"></i>
+                Sizi dinlemek için burada
+              </span>
+            </div>
+          </div>
+
+        </div>
+
+        <a class="urgent-link" href="tel:112">
+          <svg class="icon"><use href="#alert"/></svg>
+          <span>Acil durumda 112</span>
+        </a>
+
+      </header>
+
+      <!-- SOHBET ALANI -->
+      <main id="chat-main">
+
+        <!-- KARŞILAMA EKRANI -->
+        <section id="welcome" class="welcome">
+
+          <div class="welcome-mark">
+            <svg class="icon"><use href="#heart"/></svg>
+            <span>+</span>
+          </div>
+
+          <div class="eyebrow">
+            MEDISENSE AI İLE TANIŞIN
+          </div>
+
+          <h2>
+            Bugün nasıl<br>
+            <em>hissediyorsunuz?</em>
+          </h2>
+
+          <p>
+            Belirtilerinizi kendi cümlelerinizle anlatın.
+            Size sorular sorarak olası durumları
+            değerlendirmeye yardımcı olalım.
+          </p>
+
+          <div class="starter-grid">
+
+            <button
+              class="starter"
+              type="button"
+              data-message="Üç gündür başım ağrıyor, öksürüyorum ve halsizim.">
+
+              <span>Belirtilerimi anlatmak istiyorum</span>
+              <small>“Üç gündür başım ağrıyor...”</small>
+              <b>↗</b>
+            </button>
+
+            <button
+              class="starter"
+              type="button"
+              data-message="Çarpıntım var ve titriyorum. Ateşim yok.">
+
+              <span>Nasıl hissettiğimi paylaşayım</span>
+              <small>“Çarpıntım var ve titriyorum...”</small>
+              <b>↗</b>
+            </button>
+
+          </div>
+
+          <div class="welcome-note">
+            <svg class="icon"><use href="#shield"/></svg>
+            Bu uygulama eğitim amaçlı bir prototiptir.
+          </div>
+
+        </section>
+
+        <!-- MESAJLAR -->
+        <div
+          id="messages"
+          class="messages"
+          role="log"
+          aria-label="Sohbet geçmişi"
+          aria-live="polite"
+          aria-relevant="additions">
+        </div>
+
+        <!-- YAZIYOR GÖSTERGESİ -->
+        <div id="typing" class="typing" role="status" hidden>
+          <span class="assistant-avatar">
+            m<span>+</span>
+          </span>
+
+          <span class="typing-dots">
+            <i></i><i></i><i></i>
+          </span>
+
+          <span>Mesajınızı değerlendiriyorum…</span>
+        </div>
+
+      </main>
+
+      <!-- MESAJ GİRİŞ ALANI -->
+      <section class="composer-area" aria-label="Mesaj oluştur">
+
+        <div
+          id="connection-error"
+          class="connection-error"
+          role="alert"
+          hidden>
+        </div>
+
+        <form id="chat-form" class="composer">
+
+          <label class="sr-only" for="message-input">
+            Mesajınızı yazın
+          </label>
+
+          <textarea
+            id="message-input"
+            rows="1"
+            maxlength="2000"
+            placeholder="Nasıl hissettiğinizi anlatın…"
+            required></textarea>
+
+          <div class="composer-bottom">
+
+            <span>
+              Enter ile gönder
+              <span class="desktop-only">
+                · Shift + Enter ile yeni satır
+              </span>
+            </span>
+
+            <button
+              type="submit"
+              id="send"
+              aria-label="Mesajı gönder"
+              disabled>
+
+              <svg class="icon"><use href="#arrow"/></svg>
+            </button>
+
+          </div>
+
+        </form>
+
+        <p class="composer-disclaimer">
+          <svg class="icon"><use href="#info"/></svg>
+          MediSense AI kesin tanı koymaz.
+          Acil belirtilerde
+          <a href="tel:112">112'yi arayın.</a>
+        </p>
+
+      </section>
+
+    </div>
+  </div>
+
+  <!-- YENİ SOHBET ONAYI -->
+  <dialog id="reset-dialog">
+
+    <h2>Yeni bir sohbet başlatılsın mı?</h2>
+
+    <p>
+      Bu oturumdaki mesajlar ve belirti yanıtları temizlenecek.
+    </p>
+
+    <div class="dialog-actions">
+
+      <button id="cancel-reset" type="button">
+        Vazgeç
+      </button>
+
+      <button id="confirm-reset" type="button">
+        Yeni sohbet başlat
+      </button>
+
+    </div>
+
+  </dialog>
+
+  <noscript>
+    Bu sohbet için JavaScript'i etkinleştirin.
+    Acil durumlarda 112'yi arayın.
+  </noscript>
+
+</body>
+</html>

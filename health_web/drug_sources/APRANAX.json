@@ -1,0 +1,43 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 4,
+  "data": [
+    {
+      "name": "APRANAX 275 MG FILM KAPLI TABLET",
+      "element": "NAPROKSEN SODYUM",
+      "firmName": "ABDİ İBRAHİM İLAÇ SANAYİ VE TİCARET A.Ş.",
+      "confirmationDateKub": "13/07/2026",
+      "confirmationDateKt": "13/07/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkOnaylananKBmetni_14_07_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkOnaylananKTmetni_14_07_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "APRANAX FORT 550 MG FILM KAPLI TABLET",
+      "element": "NAPROKSEN SODYUM",
+      "firmName": "ABDİ İBRAHİM İLAÇ SANAYİ VE TİCARET A.Ş",
+      "confirmationDateKub": "22/12/2025",
+      "confirmationDateKt": "22/12/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/aprannaxkb_23_12_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/aprannaxkt_23_12_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "APRANAX PLUS 550 MG / 30 MG FİLM KAPLI TABLET",
+      "element": "NAPROKSEN SODYUM, KODEİN FOSFAT",
+      "firmName": "ABDI IBRAHIM ILAÇ SANAYI",
+      "confirmationDateKub": "09/11/2018",
+      "confirmationDateKt": "09/11/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/e9O6vfmBAdNbf.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/CmdFIzHTwcYRTT.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "APRANAX SEMIPLUS FILM TABLET",
+      "element": "NAPROKSEN SODYUM/KODEIN FOSFAT",
+      "firmName": "ABDİ İBRAHİM İLAÇ SANAYİ VE TİCARET A.Ş",
+      "confirmationDateKub": "17/09/2013",
+      "confirmationDateKt": "17/09/2013",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/d7a0f86c11332.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/5a1855ac87528.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

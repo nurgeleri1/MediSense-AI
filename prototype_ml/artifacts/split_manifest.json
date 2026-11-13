@@ -1,0 +1,20 @@
+{
+  "seed": 20261017,
+  "train_count": 2883,
+  "pair_probe_count": 1132,
+  "cross_split_exact_query_overlap": 0,
+  "patient_records": 0,
+  "train_generation": "Min 3 pozitif; profilin tam hali çoğunlukla dışarıda; en fazla 96 benzersiz altküme/sınıf.",
+  "pair_probe_generation": "Tamamı iki pozitifli sorgular; eğitimden farklı girdi boyutu, tüm uyumlu kaynak profilleri etiket kümesi.",
+  "independent_test": false,
+  "shared_knowledge": "İki bölüm aynı 80 kaynak profilini kullanır; bağımsız tanı doğruluğu ölçülemez.",
+  "three_symptom_profiles_use_full_profile_for_training": [
+    "AIDS",
+    "Lumbar muscle strain",
+    "Tension-type headache",
+    "Urticaria",
+    "Vitamin D deficiency"
+  ],
+  "no_negative_inference": "Örnekler pozitif gözlem altkümeleridir; çıkarılan belirtiler yok değil bilinmiyor.",
+  "ambiguous_training_query_count": 90
+}

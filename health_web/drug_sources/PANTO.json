@@ -1,0 +1,574 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 63,
+  "data": [
+    {
+      "name": "PROTİNUM 20 MG ENTERIK KAPLI TABLET",
+      "element": "PANTOPRAZOL SODYUM SESKIHIDRAT",
+      "firmName": "ALİ RAİF İLAÇ SANAYİ. A.Ş.",
+      "confirmationDateKub": "12/09/2026",
+      "confirmationDateKt": "12/09/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/Ekek41311kubtemiz_09ad74cc-8b78-4227-ae0e-442560c1adbc.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/Ekek61312kttemiz_a4c629e8-b901-489d-83fc-53b9dccd1161.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PROTİNUM 40 MG ENTERIK KAPLI TABLET",
+      "element": "PANTOPRAZOL SODIUM SESKIHIDRAT",
+      "firmName": "ALİ RAİF İLAÇ SANAYİ. A.Ş.",
+      "confirmationDateKub": "12/09/2026",
+      "confirmationDateKt": "12/09/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/Ekek41311kubtemiz_73ec5f6d-2cf1-4b72-8c99-544fa747e41c.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/Ekek61312kttemiz_eb7ad7e8-d363-4890-a8a2-41552ec2f999.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANDEV 40 MG ENTERIK KAPLI TABLET",
+      "element": "PANTOPRAZOL SODYUM SESKIHIDRAT",
+      "firmName": "DEVA HOLDİNG A.Ş.",
+      "confirmationDateKub": "11/08/2026",
+      "confirmationDateKt": "11/08/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/1311kub_12_08_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/1312kt_12_08_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PULCET 40 MG IV ENJEKSIYONLUK çöZELTI HAZıRLAMAK IçIN LIYOFILIZE  TOZ",
+      "element": "PANTOPRAZOL  SODYUM  SESKIHIDRAT",
+      "firmName": "NOBEL İLAÇ SANAYİİ VE TİCARET A.Ş.",
+      "confirmationDateKub": "10/08/2026",
+      "confirmationDateKt": "10/08/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/uygunkbpulcet_17_08_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/uygunktpulcet_17_08_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTHEC 40 MG ENTERİK KAPLI TABLET",
+      "element": "PANTOPRAZOL",
+      "firmName": "SANOVEL İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "11/03/2026",
+      "confirmationDateKt": "11/03/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/Panthec4011032026temizkub_12_03_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/Panthec4011032026temizkt_12_03_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTHEC 20 MG ENTERİK KAPLI TABLET",
+      "element": "PANTOPRAZOL",
+      "firmName": "SANOVEL ILAÇ SAN. VE TIC. A.Ş.",
+      "confirmationDateKub": "11/03/2026",
+      "confirmationDateKt": "11/03/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/temizkub_12_03_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/temizkt_12_03_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "BEMIKS C FILM KAPLı TABLET",
+      "element": "TİAMİN MONOHİDRAT (VİTAMİN B1) RİBOFLAVİN (VİTAMİN B2) PİRİDOKSİN HCL (VİTAMİN B6) VİTAMİN B12 %0,1 SS SODYUM ASKORBAT (VİTAMİN C) KALSİYUM PANTOTENAT NİKOTİNAMİD BİOTİN FOLİK ASİT",
+      "firmName": "AVİXA İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "23/10/2024",
+      "confirmationDateKt": "06/03/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/yaynlanacakbemiksckb_27_01_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/uygunktbemikscfilmkapltb_09_03_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "HELICRAZOL 40 MG I.V. ENJEKSIYONLUK ÇÖZELTİ HAZIRLAMAK İÇİN  TOZ",
+      "element": "PANTOPRAZOL SODYUM SESKIHIDRAT",
+      "firmName": "AROMA İLAÇ SAN. LTD. ŞTİ.",
+      "confirmationDateKub": "11/07/2025",
+      "confirmationDateKt": "11/07/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/HelicrazolKB_11_07_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/HelicrazolKT_11_07_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PASMOL 40 MG ENJEKSIYONLUK ÇöZELTI",
+      "element": "PANTOPRAZOL",
+      "firmName": "MS PHARMA İLAÇ SANAYİ VE TİCARET A.Ş.",
+      "confirmationDateKub": "04/07/2025",
+      "confirmationDateKt": "04/07/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/PASMOLKBONAY_08_07_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/PASMOLKTONAY_08_07_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANDEV 40 MG İ.V ENJEKSİYONLUK LİYOFİLİZE TOZ İÇEREN FLAKON",
+      "element": "PANTOPRAZOL SODYUM SESKİHİDRAT",
+      "firmName": "DEVA HOLDİNG A.Ş.",
+      "confirmationDateKub": "19/03/2025",
+      "confirmationDateKt": "19/03/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/PandevKB_24_03_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/PandevKT_24_03_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "BEMİKS FİLM KAPLI TABLET",
+      "element": "TİAMİN(B1), RİBOFLAVİN(B2), PİRİDOKSİN(B6), NİASİNAMİD, VİTAMİN B12, FOLİK ASİT, CA-PANTOTENAT",
+      "firmName": "AVİXA İLAÇ SAN. VE TİC. LTD. ŞTİ.",
+      "confirmationDateKub": "21/10/2024",
+      "confirmationDateKt": "21/10/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/bemikstabEk31311kubtemizkopya_27_01_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/bemikstabEk51312kttemizkopya_27_01_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "JECTOPAN 40 MG IV ENJEKSIYONLUK ÇöZELTI  HAZıRLAMAK İçIN LIYOFILIZE TOZ",
+      "element": "PANTOPRAZOL SODYUM SEKSIHIDRA",
+      "firmName": "TÜM EKİP İLAÇ A.Ş.",
+      "confirmationDateKub": "24/07/2024",
+      "confirmationDateKt": "24/07/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/Jectopanruhsatgndermeuygunkb_17_01_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/Jectopanruhsatgndermeuygunkt_17_01_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ULCEZOL 40 MG İ.V. ENJEKSIYONLUK ÇÖZELTİ HAZIRLAMAK İÇİN TOZ",
+      "element": "PANTOPRAZOL SODYUM SESKIHIDRAT",
+      "firmName": "KOÇAK FARMA İLAÇ VE KİMYA SAN. A.Ş.",
+      "confirmationDateKub": "27/05/2024",
+      "confirmationDateKt": "27/05/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/ULCEZOL40mgIVenjeksiyonlukzeltihazrlamakiintozkub_6baf1c00-d4cf-4663-b201-90e72cb33ccc.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/ULCEZOL40mgIVenjeksiyonlukzeltihazrlamakiintozkt_b5ac0302-b893-4057-a3a6-63251c7bede0.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTGES 40 MG ENTERIK KAPLı TABLET",
+      "element": "PANTOPRAZOL SODYUM SESKIHIDRAT",
+      "firmName": "PHARMATRUE SAĞLIK MALZEMELERİ A.Ş.",
+      "confirmationDateKub": "15/03/2024",
+      "confirmationDateKt": "15/03/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/uygunKB_3d7f9cbe-17c2-49d5-a69d-b3e9709a0570.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/uygunKT_781edc69-0c78-4211-93a9-7bf554ca2779.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ZOLCER 40 MG I.V. ENJEKSİYONLUK ÇÖZELTİ HAZIRLAMAK İÇİN LİYOFİLİZE TOZ",
+      "element": "PANTOPRAZOL SODYUM SESKİHİDRAT",
+      "firmName": "CENTURİON İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "11/12/2023",
+      "confirmationDateKt": "11/12/2023",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ZOLCERKB_848ef9b8-9c82-4c73-b93e-6b141e6253f2.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ZOLCERKT_9a5ae86c-635d-4150-b00f-0fdfae2938d8.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ARİNNA 40 MG ENTERİK KAPLI TABLET",
+      "element": "PANTOPRAZOL SODYUM SESKIHIDRAT",
+      "firmName": "TRIPHARMA İLAÇ SANAYİ VE TİCARET A.Ş",
+      "confirmationDateKub": "25/04/2023",
+      "confirmationDateKt": "25/04/2023",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ek5kubtemizarinnason_c9f4f327-85e6-4dd6-b46e-4aae48d12ba1.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ek3kttemizarinnason_8d6abfe0-52a1-47f8-a3e5-9f130172e2f1.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTOZOL 40 MG IV ENJEKSIYONLUK LIYOFILIZE TOZ İçEREN FLAKON",
+      "element": "PANTOPRAZOL (PANTOPRAZOL SODYUM SESKIHIDRAT)",
+      "firmName": "INCPHARMA İlaç San ve Tic Ltd. Şti",
+      "confirmationDateKub": "18/03/2023",
+      "confirmationDateKt": "18/03/2023",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/kb_38f4a14a-bfb8-4be2-9fda-e1dd19ebd118.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/KT_fcba9c63-a708-48aa-8c75-c32941389387.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PENZOL 40 MG ENTERİK KAPLI TABLET",
+      "element": "PANTOPRAZOL SODYUM SESKİHİDRAT",
+      "firmName": "PENSA İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "15/11/2022",
+      "confirmationDateKt": "15/11/2022",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/uygunkbpenzol40mgenterikkapltablet_de8be71c-c33f-4daf-8ace-21f3b6549b60.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/uygunktpenzol40mgenterikkapltablet_f44adf13-8efc-45f8-be3e-c8392391f152.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "GASPAZOL 40 MG IV ENJEKSIYONLUK çöZELTI HAZıRLAMAK IçIN  LIYOFILIZE TOZ",
+      "element": "PANTOPRAZOL",
+      "firmName": "DEM İLAÇ SAN. ve TİC. A.Ş.",
+      "confirmationDateKub": "10/11/2022",
+      "confirmationDateKt": "10/11/2022",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/gaspazolkb10.11.2022_6c91ded9-a351-431e-9cdf-c2672e4cbf0f.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/gaspazolkt10.11.2022_fa1052e4-a42a-4441-8818-11030b41a0bf.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PROTECH  40  MG  ENTERIK  KAPLı  TABLET",
+      "element": "PANTOPRAZOL",
+      "firmName": "DROGSAN İLAÇLARI SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "09/11/2022",
+      "confirmationDateKt": "09/11/2022",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/ek2kubtemiz_f775e604-5be5-4f0f-8169-8ce5ed773a28.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/ek4kttemiz_9372fedd-5ebc-4abf-acf9-58c78f21fb49.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ZYGOSİS 40 MG I.V. ENJEKSİYONLUK ÇÖZELTİ HAZIRLAMAK İÇİN LİYOFİLİZE TOZ",
+      "element": "PANTOPRAZOL SODYUM SESKİHİDRAT",
+      "firmName": "POLİFARMA İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "02/06/2022",
+      "confirmationDateKt": "02/06/2022",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/ZYGOSS40mgEnjeksiyonlukzeltiHazrlamakinLiyofilizeTozKB_251051a5-335a-4ed9-841a-f075994c3ecd.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/ZYGOSS40mgEnjeksiyonlukzeltiHazrlamakinLiyofilizeTozKT_8685caaa-8b5a-4ac6-ab50-0fee8594429e.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANREF 20 MG ENTERIK KAPLI TABLET",
+      "element": "PANTOPRAZOL",
+      "firmName": "BİOFARMA İLAÇ SANAYİ VE TİCARET A.Ş.",
+      "confirmationDateKub": "28/04/2022",
+      "confirmationDateKt": "28/04/2022",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/TTCKOnaylKBPANREF20MG_87451fe6-a905-41d0-b812-bbe7682689c8.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/TTCKOnaylKTPANREF20MG_89da25dc-8645-48f7-935b-173216c192a9.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANREF 40 MG ENTERİK KAPLI TABLET",
+      "element": "PANTOPRAZOL",
+      "firmName": "BİOFARMA İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "28/04/2022",
+      "confirmationDateKt": "28/04/2022",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/TTCKOnaylKBPANREF40MG_a182a88b-bc9c-40e7-bd76-dfd5cc346c1a.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/TTCKOnaylKTPANREF40_6388d680-2f52-411b-ab16-2dec39c28fe2.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PLAPANT 40 MG IV ENJEKSİYONLUK ÇÖZELTİ HAZIRLAMAK İÇİN LİYOFİLİZE TOZ",
+      "element": "PANTOPRAZOL SODYUM SESKİHİDRAT",
+      "firmName": "WORLD MEDİCİNE İLAÇ SAN. VE TİC. A. Ş.",
+      "confirmationDateKub": "25/04/2022",
+      "confirmationDateKt": "25/04/2022",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/PLAPANT40mg.IVEnjeksiyonlukzeltiHazrlamakinLiyofilizeTozKB_989c87d4-ce5b-4885-86ee-1d2bcd6b3997.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/PLAPANT40mg.IVEnjeksiyonlukzeltiHazrlamakinLiyofilizeTozKT_655e5bfd-b863-4512-b684-0c8a8e0dcfc8.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VENAVİT İ.M./İ.V. ENJEKSİYONLUK/İNFÜZYONLUK ÇÖZELTİ HAZIRLAMAK İÇİN LİYOFİLİZE TOZ",
+      "element": "VİTAMİN A, VİTAMİN D3, VİTAMİN E, VİTAMİN C, VİTAMİN B1, VİTAMİN B2, VİTAMİN B6, VİTAMİN B12, FOLİK ASİT, PANTOTENİK ASİT, VİTAMİN B7, NİKOTİNAMİD",
+      "firmName": "VEM İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "17/12/2021",
+      "confirmationDateKt": "17/12/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/VenavitKB_d6a9d9e0-a97a-449c-ba10-c139fb52f188.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/VenavitKT_b08e0849-afed-43f8-8b5b-b606ddc6aacc.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PROGAS 40MG I.V. ENJEKSIYONLUK LIYOFILIZE TOZ IçEREN FLAKON",
+      "element": "PANTOPRAZOL",
+      "firmName": "VEM İlaç San. ve Tic. A.Ş.",
+      "confirmationDateKub": "15/12/2021",
+      "confirmationDateKt": "15/12/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/kb_c2a0e8d5-6ae2-4799-bc41-62e28c682928.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/kt_a4e4c1a8-c164-4b24-a865-c98c10a6997f.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "SORMİTOR 40 MG IV ENJEKSİYONLUK ÇÖZELTİ HAZIRLAMAK İÇİN LİYOFİLİZE TOZ",
+      "element": "PANTOPRAZOL SODYUM SESKİHİDRAT",
+      "firmName": "WORLD MEDICINE İLAÇLARI LTD. ŞTİ.",
+      "confirmationDateKub": "22/10/2021",
+      "confirmationDateKt": "22/10/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/ONAYLIKB_43bdf5c3-1e4b-4dc0-9ee8-fe86f5920176.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/ONAYLIKT_086617b5-2c4c-411e-b2b5-2bfc0052bdef.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTPAS 40 MG IV ENJEKSIYONLUK TOZ İçEREN FLAKON",
+      "element": "PANTOPRAZOL",
+      "firmName": "Acino Turkey İlaç A.Ş.",
+      "confirmationDateKub": "16/07/2021",
+      "confirmationDateKt": "16/07/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/kb_c5da94e2-a131-4187-beb9-dc1262acf4eb.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/kt_af8a640e-2b50-43db-b84f-0532ceb413f9.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "CERNEVİT IV/IM ENJEKSİYONLUK İNFÜZYONLUK ÇÖZELTİ HAZIRLAMAK İÇİN LİYOFİLİZE TOZ",
+      "element": "D-BİOTİN, FOLİK ASİT, NİKOTİNAMİD, PANTOTENİK ASİT, VİTAMİN A, VİTAMİN B1, VİTAMİN B2, VİTAMİN B6, VİTAMİN B12, VİTAMİN C, VİTAMİN D3, VİTAMİN E",
+      "firmName": "BAXTER TURKEY RENAL HİZMETLER A.Ş.",
+      "confirmationDateKub": "13/04/2021",
+      "confirmationDateKt": "13/04/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/cernevitkb_caedbff1-867b-4697-bfed-7a0c7cc607d5.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/cernevitkt_e449b8a9-b5f8-4874-b417-5ca45d6a8315.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ULSEPAN 40 MG ENTERİK KAPLI TABLET(WORLD MEDİCİNE)",
+      "element": "PANTOPRAZOL SODYUM SESKİHİDRAT",
+      "firmName": "WORLD MEDİCİNE İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "26/02/2021",
+      "confirmationDateKt": "26/02/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/ULSEPAN40mgKB_4fedab39-ccd9-4535-97e4-277728cab254.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/ULSEPAN40mgKT_5147192b-0056-40d6-934f-0ba7941b6333.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ULCOREKS 40 MG ENTERİK KAPLI FİLM TABLET",
+      "element": "PANTOPRAZOL",
+      "firmName": "BİLİM İLAÇ SANAYİİ VE TİCARET A.Ş.",
+      "confirmationDateKub": "12/02/2021",
+      "confirmationDateKt": "12/02/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/UlcoreksKB_4afbf7c9-34fb-4a22-acb1-791101525649.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/UlcoreksKT_0c2d9dff-0d19-4af4-b758-7dc26dd62bd4.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "STAMİC 40 MG ENTERİK KAPLI TABLET",
+      "element": "PANTOPRAZOL SODYUM SEKSİHİDRAT",
+      "firmName": "HELBA İLAÇ İÇ VE DIŞ SAN. TİC. A. Ş.",
+      "confirmationDateKub": "25/01/2021",
+      "confirmationDateKt": "25/01/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/1_92ad828e-ef4d-4426-bfed-5236afb3c482.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/2_8f72c590-bf23-4a96-b054-56e2cdf61419.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PROTONEX 40MG ENTERIK KAPLI TB.",
+      "element": "PANTOPRAZOL SODYUM SESKIHIDRAT",
+      "firmName": "ABDİ İBRAHİM İLAÇ SANAYİ VE TİCARET A.Ş",
+      "confirmationDateKub": "16/12/2020",
+      "confirmationDateKt": "16/12/2020",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/TTCKOnaylKBPROTONEX_528affa6-bd58-4bae-85a0-8b591e27a28c.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/TTCKOnaylKTPROTONEX_74163e35-a27f-4738-930d-88130a94d2f5.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTPAS 40 MG ENTERİK KAPLI TABLET",
+      "element": "PANTOPRAZOL SODYUM",
+      "firmName": "ACİNO TURKEY İLAÇ A.Ş.",
+      "confirmationDateKub": "30/10/2020",
+      "confirmationDateKt": "30/10/2020",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KUBPantpastablet_2ffae829-8bd3-4bd8-bfc5-4aaedf2de5ea.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KTPantpastablet_d224a33e-62ba-4090-86b8-226e104818a7.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTO 40 MG ENTERIK KAPLI TABLET",
+      "element": "PANTOPRAZOL",
+      "firmName": "SANDOZ İLAÇ SAN.VE TİC .A.Ş.",
+      "confirmationDateKub": "01/06/2020",
+      "confirmationDateKt": "01/06/2020",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KBPANTO_232d1308-7253-476e-9bec-dc17f8ccfb15.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KTPANTO_b33e23e1-d5ea-4c31-b6fe-3acdeede3556.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "SOLUVİT-N İNFÜZYONLUK ÇÖZELTİ TOZU",
+      "element": "VİTAMİN B12, VİTAMİN B6, VİTAMİN B2, VİTAMİN B1, BİOTİN, FOLİK ASİT, VİTAMİN C,  PANTOTENİK ASİT, GLİSİN",
+      "firmName": "FRESENIUS KABI İLAÇ SAN. VE TİC. LTD. ŞTİ.",
+      "confirmationDateKub": "22/05/2020",
+      "confirmationDateKt": "22/05/2020",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/TTCKOnaylKBSOUVT_b0677dc8-4cdd-4ea4-80e2-d13713e8747b.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/TTCKOnaylKTSOLUVT_996593a1-7b7f-4814-a059-fc3ed6ebb85c.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTONIX 40MG IV ENJEKSIYON İÇIN TOZ İÇEREN FLAKON",
+      "element": "PANTOPRAZOL SODYUM SESKIHIDRAT",
+      "firmName": "KOÇ İLAÇ KİŞİSEL BAKIM VE BİTKİSEL ÜRÜNLER SAĞ. PAZ.İTH.İHR.SANAYİ.TİC.LTD.ŞTİ",
+      "confirmationDateKub": "18/02/2020",
+      "confirmationDateKt": "18/02/2020",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/TİTCK PANTONIX İDARİ UYGUN KÜB.pdf_f869ee22-aa80-4554-b1b3-8298be38c373.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/TİTCK PANTONIX İDARİ UYGUN KT.pdf_7cdf4b0e-5bfb-470c-91f8-1ec0415c6e08.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTO 20MG ENTERIK KAPLı TABLET",
+      "element": "PANTORAZOL SODYUM SESKIHIDRAT",
+      "firmName": "SANDOZ İLAÇ SAN. VE TİC. A. Ş.",
+      "confirmationDateKub": "31/07/2019",
+      "confirmationDateKt": "31/07/2019",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/TITCK-PANTO-UYGUN KÜB.pdf_5b6778b4-b88d-4c1e-a12f-6ed8333bf1d3.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/TITCK-PANTO-UYGUN KT.pdf_de25e507-02d8-41bc-89ca-db0bbce0723a.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VITABIOL C FORT KAPLı TABLET",
+      "element": "VİTAMİN B1,B2,B6,B12,C, NİASİNAMİD,KALSİYUM PANTOTENAT, BİOTİN, FOLİK ASİT",
+      "firmName": "I.E.ULAGAY İLAÇ",
+      "confirmationDateKub": "26/07/2019",
+      "confirmationDateKt": "26/07/2019",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/kub.pdf_90cb3a75-4ba7-4e88-b416-98c17fc5e154.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/kt.pdf_23abe981-b546-4aeb-981b-374de9b7ac77.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "GASTRAZOL-L  40  MG  IV  ENJEKSIYONLUK  çöZELTI  HAZıRLAMAK IçIN LIYOFILIZE TOZ",
+      "element": "PANTOPRAZOL",
+      "firmName": "MUSTAFA NEVZAT İLAÇ SAN. A.Ş.",
+      "confirmationDateKub": "07/03/2019",
+      "confirmationDateKt": "07/03/2019",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/küb.pdf_40dd1dfd-ce61-4b6f-b22b-fdf118af696f.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/kt.pdf_537bf26e-46d4-4341-8847-0b98a5f49e59.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTACTİVE 20 MG ENTERİK KAPLI TABLET",
+      "element": "PANTOPRAZOL",
+      "firmName": "PHARMACTİVE İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "08/02/2019",
+      "confirmationDateKt": "08/02/2019",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/5750bcb9-7b2c-448b-b100-c321f15adbda.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/2f30fcc2-1418-46fb-9306-e0d9322aee5d.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTACTİVE 40 MG ENTERİK KAPLI TABLET",
+      "element": "PANTOPRAZOL",
+      "firmName": "PHARMACTİVE İLAÇ SAN. VE TİC. A.Ş.  ",
+      "confirmationDateKub": "16/11/2018",
+      "confirmationDateKt": "16/11/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/fyQ5Xec3Mf639.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/fyQ5Xec3Mf639A.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "FARMAVIT FILM TB",
+      "element": "VITAMIN-NIASINAMID-D BIOTIN-FOLIK ASIT-PANTOTENIK ASIT-ASKORBIK ASIT",
+      "firmName": "Koçak Farma İlaç ve Kimya Sanayi A.Ş. ",
+      "confirmationDateKub": "09/11/2018",
+      "confirmationDateKt": "09/11/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/F8Wk64oAP34zQ.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/F8Wk64oAP34zQc.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ULSEPAN 40MG İ.V. ENJEKSİYONLUK ÇÖZELTİ İÇİN LİYOFİLİZE TOZ İÇEREN FLAKON",
+      "element": "PANTOPRAZOL SODYUM SESKİHİDRAT",
+      "firmName": "WORLD MEDİCİNE İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "01/08/2018",
+      "confirmationDateKt": "01/08/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/1vxkcUnTn5uVl.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/TDK6K9JRA1WgsU.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANOCER 40 MG ENTERİK KAPLI TABLET",
+      "element": "PANTOPROZOL",
+      "firmName": "İLKO İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "16/06/2018",
+      "confirmationDateKt": "16/06/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/L0RSvlJCtPeGm.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/9VgJbQMfDRGGn1.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ULSEPAN 40 MG ENTERİK KAPLI TABLET(BİOFARMA)",
+      "element": "PANTOPRAZOL SODYUM SESKİHİDRAT",
+      "firmName": "WORLD MEDİCİNE İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "07/05/2018",
+      "confirmationDateKt": "07/05/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/H9Vd5r5stWF8f.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/Ww84vAoK4r4JAC.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ABPAX 40MG ENTERİK KAPLI TABLET ",
+      "element": "PANTOPRAZOL SODYUM SESKIHIDRAT",
+      "firmName": "NOBEL SAĞLIK ÜRÜNLERİ LTD.ŞTİ.",
+      "confirmationDateKub": "24/04/2018",
+      "confirmationDateKt": "24/04/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/3nIddgrTXJWSj.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/MQOwsTymhEwkmS.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTOMED 500 MG/2 ML IM/IV/SC ENJEKSİYONLUK ÇÖZELTİ",
+      "element": "DEKSPANTENOL",
+      "firmName": "KOÇAK FARMA",
+      "confirmationDateKub": "19/04/2018",
+      "confirmationDateKt": "19/04/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/anYlcZPQWQG8t.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/LFjD0jji3L5hbf.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PULCET 40 MG ENTERIK KAPLI TABLET",
+      "element": "PANTOPRAZOL",
+      "firmName": "NOBEL İLAÇ SAN. VE TİC.A.Ş.",
+      "confirmationDateKub": "15/04/2018",
+      "confirmationDateKt": "15/04/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/DvaPcsJ0bTC7I.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/tD9mCxyHlA87lc.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTO 40 MG IV ENJEKSİYONLUK LİYOFİLİZE TOZ İÇEREN FLAKON",
+      "element": "PANTOPRAZOL",
+      "firmName": "SANDOZ İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "27/02/2018",
+      "confirmationDateKt": "27/02/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/OHjQk1s92Jh7x.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/6VrJVoZWy11S2h.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTOMED % 5 POMAD",
+      "element": "DEKSPANTENOL",
+      "firmName": "KOÇAK FARMA",
+      "confirmationDateKub": "11/07/2017",
+      "confirmationDateKt": "11/07/2017",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/lDVRklEsfHdrC.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/lDVRklEsfHdrCd.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PULCET 20 MG ENTERİK KAPLI TABLET",
+      "element": "PANTOPRAZOL SODYUM SESKİHİDRAT",
+      "firmName": "NOBEL İLAÇ SANAYİİ VE TİC. A.Ş.",
+      "confirmationDateKub": "11/07/2017",
+      "confirmationDateKt": "11/07/2017",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/IsRDrlzPQUBnX.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/IsRDrlzPQUBnXX.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PROTECH 20 MG ENTERIK KAPLI TABLET",
+      "element": "PANTOPRAZOL SODYUM SESKIHIDRAT",
+      "firmName": "DROGSAN İLAÇLARI SAN. VE TİC. A.Ş.\t",
+      "confirmationDateKub": "26/04/2017",
+      "confirmationDateKt": "26/04/2017",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/CzFDMOxZ97pil.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/R2yL9Cmv5Bt7tm.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PROTAZ 40 MG IV ENJ. TOZ İÇEREN FLAKON",
+      "element": "PANTOPRAZOL",
+      "firmName": "AVİCENNA FARMA DIŞ TİC.VE PAZ. A.Ş.",
+      "confirmationDateKub": "04/04/2016",
+      "confirmationDateKt": "04/04/2016",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/RZKCup3z4fMrm.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/RZKCup3z4fMrmX.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PROTONEX 20 MG ENTERIK KAPLI TABLET",
+      "element": "PANTOPRAZOL SODYUM SESKIHIDRAT",
+      "firmName": "ABDİ İBRAHİM İLAÇ SANAYİ VE TİCARET A.Ş\t",
+      "confirmationDateKub": "25/04/2015",
+      "confirmationDateKt": "25/04/2015",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/f87f03b661353.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/db08655145780.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "POLİVİT C FİLM TABLET",
+      "element": "VİTAMİN B1,B2,B6,B12,C, KALSİYUM-D PANTOTENAT, NİKOTİNAMİD, D-BİOTİN, FOLİK ASİT",
+      "firmName": "ABDİ İBRAHİM İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "09/04/2015",
+      "confirmationDateKt": "09/04/2015",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/eda93c0a90804.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/a5f69ea970134.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANDEV 20 MG ENTERİK KAPLI TABLET",
+      "element": "PANTOPRAZOL",
+      "firmName": "DEVA HOLDİNG A.Ş.",
+      "confirmationDateKub": "05/09/2014",
+      "confirmationDateKt": "05/09/2014",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/53fde6a844222.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/d2de09c626150.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "POLİVİT C FİLM TABLET",
+      "element": "VİTAMİN B1,B2,B6,B12,C,KALSİYUM PANTOTENAT,NİKOTİNAMİD,D-BİOTİN,FOLİK ASİT",
+      "firmName": "ABDİ İBRAHİM İLAÇ SANAYİ VE TİCARET A.Ş\t",
+      "confirmationDateKub": "08/05/2014",
+      "confirmationDateKt": "08/05/2014",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/d0d4132649395.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/dfdfcf6697340.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "MULTIMIX PEDIATRIK ŞURUP",
+      "element": "A,B1,B2,B6,C,D3,E,D-PANTOTENOL,D-BİOTİN,NİKOTİNAMİD",
+      "firmName": "KEYMEN İLAÇ SANAYİ VE TİCARET A.Ş.\t",
+      "confirmationDateKub": "24/03/2014",
+      "confirmationDateKt": "24/03/2014",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/c39e337a46255.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/a8c53e7278569.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ACILIBRE 40MG IV ENJEKSIYONLUK LIYOFILIZE TOZ İÇEREN FLAKON",
+      "element": "PANTOPRAZOL SODYUM SESKIHIDRAT",
+      "firmName": "",
+      "confirmationDateKub": "14/09/2012",
+      "confirmationDateKt": "14/09/2012",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/48612c3324995.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/9205003f87312.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTOVESTA 20MG ENTERIK KAPLI TABLET ",
+      "element": "Pantoprazol sodyum seskihidrat",
+      "firmName": "",
+      "confirmationDateKub": "18/11/2011",
+      "confirmationDateKt": "18/11/2011",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/42332f5d69329.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/289ba4b520823.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTOVESTA 40MG ENTERIK KAPLI TABLET",
+      "element": "Pantoprazol sodyum seskihidrat",
+      "firmName": "",
+      "confirmationDateKub": "08/11/2011",
+      "confirmationDateKt": "08/11/2011",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/49bd57b420126.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/a79e055a97094.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ARİNNA 20 MG ENTERİK KAPLI TABLET",
+      "element": "PANTOPRAZOL SODYUM SESKIHIDRAT",
+      "firmName": "TRIPHARMA İLAÇ SANAYİ VE TİCARET A.Ş",
+      "confirmationDateKub": "26/08/2011",
+      "confirmationDateKt": "26/08/2011",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/03b28e4327296.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/e3d114a447943.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

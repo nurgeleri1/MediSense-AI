@@ -1,0 +1,16 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 1,
+  "data": [
+    {
+      "name": "CLARITINE 10 MG TABLET",
+      "element": "LORATADIN",
+      "firmName": "MERCK SHARP DOHME ILAÇLARI LTD. ŞTI.",
+      "confirmationDateKub": "02/06/2021",
+      "confirmationDateKt": "02/06/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/ClaritinetabletKB_db5210bf-3c68-4edb-8b64-8ea09c1f1537.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/ClaritinetabletKT_169032a3-a7a9-49f0-a4a5-ae34aa3740e6.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

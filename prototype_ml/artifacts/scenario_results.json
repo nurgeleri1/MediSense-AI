@@ -1,0 +1,2292 @@
+{
+  "random_forest": [
+    {
+      "id": "single_headache",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "high_fever",
+            "text": "yüksek ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "malaise",
+            "text": "malaise (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "single_cough",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fever",
+            "text": "ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "sore_throat",
+            "text": "boğaz ağrısı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "breathlessness",
+            "text": "nefes darlığı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "single_fever",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "cough",
+            "text": "öksürük var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "sore_throat",
+            "text": "boğaz ağrısı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "single_high_fever",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "headache",
+            "text": "baş ağrısı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "loss_of_appetite",
+            "text": "loss of appetite (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "malaise",
+            "text": "malaise (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "single_runny_nose",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "blocked_nose",
+            "text": "burun tıkanıklığı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "cough",
+            "text": "öksürük var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "fever",
+            "text": "ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "single_abdominal_pain",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "loss_of_appetite",
+            "text": "loss of appetite (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "nausea",
+            "text": "bulantı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "yellowing_of_eyes",
+            "text": "yellowing of eyes (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "single_palpitations",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "breathlessness",
+            "text": "nefes darlığı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "chest_pain",
+            "text": "göğüs ağrısı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "dizziness",
+            "text": "baş dönmesi var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "empty",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": null,
+            "text": "Başka hangi yakınmalarınız var? Ne zaman başladı ve ne kadar şiddetli?",
+            "answers": [
+              "serbest metin"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "unknown_only",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [
+          "unrecognized_test_token"
+        ],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": null,
+            "text": "Başka hangi yakınmalarınız var? Ne zaman başladı ve ne kadar şiddetli?",
+            "answers": [
+              "serbest metin"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "low_match",
+      "passed": true,
+      "expected_status": [
+        "low_compatibility"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "high_fever",
+            "text": "yüksek ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "malaise",
+            "text": "malaise (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "low_compatibility",
+        "candidates": [],
+        "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+      }
+    },
+    {
+      "id": "tension_scenario",
+      "passed": true,
+      "expected_status": [
+        "possible_conditions"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "high_fever",
+            "text": "yüksek ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "malaise",
+            "text": "malaise (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "possible_conditions",
+        "candidates": [
+          {
+            "disease": "Tension-type headache",
+            "display_name": "Gerilim tipi baş ağrısı",
+            "matched_symptoms": [
+              "headache",
+              "neck_tension"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 1.0,
+            "explanation": "Gerilim tipi baş ağrısı: bildirilen baş ağrısı, boyunda gerginlik belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          }
+        ],
+        "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+      }
+    },
+    {
+      "id": "cough_runny_fever",
+      "passed": true,
+      "expected_status": [
+        "possible_conditions",
+        "ambiguous"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "headache",
+            "text": "baş ağrısı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "sore_throat",
+            "text": "boğaz ağrısı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "possible_conditions",
+        "candidates": [
+          {
+            "disease": "Acute bronchitis",
+            "display_name": "Akut bronşit",
+            "matched_symptoms": [
+              "cough",
+              "fever",
+              "runny_nose"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 1.0,
+            "explanation": "Akut bronşit: bildirilen öksürük, ateş, burun akıntısı belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          },
+          {
+            "disease": "Acute sinusitis",
+            "display_name": "Akut sinüzit",
+            "matched_symptoms": [
+              "fever",
+              "runny_nose"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 0.6966,
+            "explanation": "Akut sinüzit: bildirilen ateş, burun akıntısı belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          },
+          {
+            "disease": "Common Cold",
+            "display_name": "Soğuk algınlığı",
+            "matched_symptoms": [
+              "cough",
+              "runny_nose"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 0.6747,
+            "explanation": "Soğuk algınlığı: bildirilen öksürük, burun akıntısı belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "legacy_unverified"
+          }
+        ],
+        "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+      }
+    },
+    {
+      "id": "abdominal_diarrhoea",
+      "passed": true,
+      "expected_status": [
+        "possible_conditions",
+        "ambiguous"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "bloating",
+            "text": "bloating (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "constipation",
+            "text": "constipation (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "dehydration",
+            "text": "dehydration (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "possible_conditions",
+        "candidates": [
+          {
+            "disease": "Irritable bowel syndrome",
+            "display_name": "İrritabl bağırsak sendromu",
+            "matched_symptoms": [
+              "abdominal_pain",
+              "diarrhoea"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 1.0,
+            "explanation": "İrritabl bağırsak sendromu: bildirilen karın ağrısı, ishal belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          },
+          {
+            "disease": "Lactose intolerance",
+            "display_name": "Laktoz intoleransı",
+            "matched_symptoms": [
+              "abdominal_pain",
+              "diarrhoea"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 1.0,
+            "explanation": "Laktoz intoleransı: bildirilen karın ağrısı, ishal belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          },
+          {
+            "disease": "Foodborne illness",
+            "display_name": "Gıda kaynaklı hastalık",
+            "matched_symptoms": [
+              "abdominal_pain",
+              "diarrhoea"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 1.0,
+            "explanation": "Gıda kaynaklı hastalık: bildirilen karın ağrısı, ishal belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          }
+        ],
+        "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+      }
+    },
+    {
+      "id": "panic_like_no_red_flags",
+      "passed": true,
+      "expected_status": [
+        "possible_conditions",
+        "ambiguous",
+        "low_compatibility"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "sweating",
+            "text": "terleme var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "chest_pain",
+            "text": "göğüs ağrısı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "possible_conditions",
+        "candidates": [
+          {
+            "disease": "Panic attack",
+            "display_name": "Panik atağı",
+            "matched_symptoms": [
+              "palpitations",
+              "trembling"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 0.676,
+            "explanation": "Panik atağı: bildirilen çarpıntı, titreme belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          },
+          {
+            "disease": "Panic disorder",
+            "display_name": "Panik bozukluğu",
+            "matched_symptoms": [
+              "palpitations",
+              "trembling"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 0.676,
+            "explanation": "Panik bozukluğu: bildirilen çarpıntı, titreme belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          }
+        ],
+        "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+      }
+    },
+    {
+      "id": "panic_with_chest_pain",
+      "passed": true,
+      "expected_status": [
+        "emergency"
+      ],
+      "result": {
+        "status": "emergency",
+        "candidates": [],
+        "questions": [],
+        "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+        "triggered_rules": [
+          "chest_pain_with_associated_symptoms"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "chest_alone",
+      "passed": true,
+      "expected_status": [
+        "safety_clarification"
+      ],
+      "result": {
+        "status": "safety_clarification",
+        "candidates": [],
+        "questions": [
+          {
+            "symptom": "persistent_sudden_chest_pain",
+            "text": "Göğüs ağrısı aniden başladı ve geçmiyor mu?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "chest_pressure_radiating",
+            "text": "Göğüste baskı ya da kola, sırta veya çeneye yayılan ağrı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "severe_difficulty_breathing",
+            "text": "Solunum güçlüğü ciddi mi; konuşmayı engelliyor mu?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "message": "Önce acil bulguları netleştirin. Yeni veya açıklanamayan göğüs ağrısı/nefes darlığı için sağlık değerlendirmesi alın. Ani felç bulguları ya da ciddi solunum güçlüğü varsa 112’yi arayın.",
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "severe_breathing",
+      "passed": true,
+      "expected_status": [
+        "emergency"
+      ],
+      "result": {
+        "status": "emergency",
+        "candidates": [],
+        "questions": [],
+        "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+        "triggered_rules": [
+          "severe_difficulty_breathing"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "sudden_face",
+      "passed": true,
+      "expected_status": [
+        "emergency"
+      ],
+      "result": {
+        "status": "emergency",
+        "candidates": [],
+        "questions": [],
+        "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+        "triggered_rules": [
+          "sudden_face_droop"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "sudden_weakness",
+      "passed": true,
+      "expected_status": [
+        "emergency"
+      ],
+      "result": {
+        "status": "emergency",
+        "candidates": [],
+        "questions": [],
+        "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+        "triggered_rules": [
+          "sudden_one_sided_weakness"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "sudden_speech",
+      "passed": true,
+      "expected_status": [
+        "emergency"
+      ],
+      "result": {
+        "status": "emergency",
+        "candidates": [],
+        "questions": [],
+        "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+        "triggered_rules": [
+          "sudden_speech_difficulty"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "breathlessness_unknown_severity",
+      "passed": true,
+      "expected_status": [
+        "safety_clarification"
+      ],
+      "result": {
+        "status": "safety_clarification",
+        "candidates": [],
+        "questions": [
+          {
+            "symptom": "severe_difficulty_breathing",
+            "text": "Solunum güçlüğü ciddi mi; konuşmayı engelliyor mu?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "message": "Önce acil bulguları netleştirin. Yeni veya açıklanamayan göğüs ağrısı/nefes darlığı için sağlık değerlendirmesi alın. Ani felç bulguları ya da ciddi solunum güçlüğü varsa 112’yi arayın.",
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "unknown_is_not_negative",
+      "passed": true,
+      "expected_status": [
+        "possible_conditions"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "high_fever",
+            "text": "yüksek ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "malaise",
+            "text": "malaise (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "possible_conditions",
+        "candidates": [
+          {
+            "disease": "Tension-type headache",
+            "display_name": "Gerilim tipi baş ağrısı",
+            "matched_symptoms": [
+              "headache",
+              "neck_tension"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 1.0,
+            "explanation": "Gerilim tipi baş ağrısı: bildirilen baş ağrısı, boyunda gerginlik belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          }
+        ],
+        "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+      }
+    },
+    {
+      "id": "conflicting_input",
+      "passed": true,
+      "expected_status": [
+        "invalid_input"
+      ],
+      "result": {
+        "status": "invalid_input",
+        "candidates": [],
+        "questions": [],
+        "message": "Aynı belirti için çelişen yanıtlar var; lütfen netleştirin."
+      }
+    },
+    {
+      "id": "explicit_negative",
+      "passed": true,
+      "expected_status": [
+        "possible_conditions",
+        "low_compatibility"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "high_fever",
+            "text": "yüksek ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "malaise",
+            "text": "malaise (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "possible_conditions",
+        "candidates": [
+          {
+            "disease": "Tension-type headache",
+            "display_name": "Gerilim tipi baş ağrısı",
+            "matched_symptoms": [
+              "headache",
+              "neck_tension"
+            ],
+            "explicit_conflicts": [
+              "scalp_tenderness"
+            ],
+            "compatibility": 0.82,
+            "explanation": "Gerilim tipi baş ağrısı: bildirilen baş ağrısı, boyunda gerginlik belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          }
+        ],
+        "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+      }
+    },
+    {
+      "id": "turkish_alias",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "high_fever",
+            "text": "yüksek ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "malaise",
+            "text": "malaise (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "turkish_emergency",
+      "passed": true,
+      "expected_status": [
+        "emergency"
+      ],
+      "result": {
+        "status": "emergency",
+        "candidates": [],
+        "questions": [],
+        "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+        "triggered_rules": [
+          "severe_difficulty_breathing"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "emergency_contradiction",
+      "passed": true,
+      "expected_status": [
+        "emergency"
+      ],
+      "result": {
+        "status": "emergency",
+        "candidates": [],
+        "questions": [],
+        "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+        "triggered_rules": [
+          "sudden_face_droop"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "chest_clarified_negative",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "dizziness",
+            "text": "baş dönmesi var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "sweating",
+            "text": "terleme var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "breathlessness",
+            "text": "nefes darlığı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    }
+  ],
+  "logistic_regression": [
+    {
+      "id": "single_headache",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "high_fever",
+            "text": "yüksek ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "malaise",
+            "text": "malaise (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "single_cough",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fever",
+            "text": "ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "sore_throat",
+            "text": "boğaz ağrısı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "breathlessness",
+            "text": "nefes darlığı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "single_fever",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "cough",
+            "text": "öksürük var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "sore_throat",
+            "text": "boğaz ağrısı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "single_high_fever",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "headache",
+            "text": "baş ağrısı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "loss_of_appetite",
+            "text": "loss of appetite (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "malaise",
+            "text": "malaise (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "single_runny_nose",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "blocked_nose",
+            "text": "burun tıkanıklığı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "cough",
+            "text": "öksürük var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "fever",
+            "text": "ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "single_abdominal_pain",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "loss_of_appetite",
+            "text": "loss of appetite (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "nausea",
+            "text": "bulantı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "yellowing_of_eyes",
+            "text": "yellowing of eyes (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "single_palpitations",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "breathlessness",
+            "text": "nefes darlığı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "chest_pain",
+            "text": "göğüs ağrısı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "dizziness",
+            "text": "baş dönmesi var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "empty",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": null,
+            "text": "Başka hangi yakınmalarınız var? Ne zaman başladı ve ne kadar şiddetli?",
+            "answers": [
+              "serbest metin"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "unknown_only",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [
+          "unrecognized_test_token"
+        ],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": null,
+            "text": "Başka hangi yakınmalarınız var? Ne zaman başladı ve ne kadar şiddetli?",
+            "answers": [
+              "serbest metin"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "low_match",
+      "passed": true,
+      "expected_status": [
+        "low_compatibility"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "high_fever",
+            "text": "yüksek ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "malaise",
+            "text": "malaise (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "low_compatibility",
+        "candidates": [],
+        "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+      }
+    },
+    {
+      "id": "tension_scenario",
+      "passed": true,
+      "expected_status": [
+        "possible_conditions"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "high_fever",
+            "text": "yüksek ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "malaise",
+            "text": "malaise (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "possible_conditions",
+        "candidates": [
+          {
+            "disease": "Tension-type headache",
+            "display_name": "Gerilim tipi baş ağrısı",
+            "matched_symptoms": [
+              "headache",
+              "neck_tension"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 1.0,
+            "explanation": "Gerilim tipi baş ağrısı: bildirilen baş ağrısı, boyunda gerginlik belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          }
+        ],
+        "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+      }
+    },
+    {
+      "id": "cough_runny_fever",
+      "passed": true,
+      "expected_status": [
+        "possible_conditions",
+        "ambiguous"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "headache",
+            "text": "baş ağrısı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "sore_throat",
+            "text": "boğaz ağrısı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "possible_conditions",
+        "candidates": [
+          {
+            "disease": "Acute bronchitis",
+            "display_name": "Akut bronşit",
+            "matched_symptoms": [
+              "cough",
+              "fever",
+              "runny_nose"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 1.0,
+            "explanation": "Akut bronşit: bildirilen öksürük, ateş, burun akıntısı belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          },
+          {
+            "disease": "Acute sinusitis",
+            "display_name": "Akut sinüzit",
+            "matched_symptoms": [
+              "fever",
+              "runny_nose"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 0.6966,
+            "explanation": "Akut sinüzit: bildirilen ateş, burun akıntısı belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          },
+          {
+            "disease": "Common Cold",
+            "display_name": "Soğuk algınlığı",
+            "matched_symptoms": [
+              "cough",
+              "runny_nose"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 0.6747,
+            "explanation": "Soğuk algınlığı: bildirilen öksürük, burun akıntısı belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "legacy_unverified"
+          }
+        ],
+        "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+      }
+    },
+    {
+      "id": "abdominal_diarrhoea",
+      "passed": true,
+      "expected_status": [
+        "possible_conditions",
+        "ambiguous"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "bloating",
+            "text": "bloating (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "constipation",
+            "text": "constipation (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "dehydration",
+            "text": "dehydration (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "possible_conditions",
+        "candidates": [
+          {
+            "disease": "Irritable bowel syndrome",
+            "display_name": "İrritabl bağırsak sendromu",
+            "matched_symptoms": [
+              "abdominal_pain",
+              "diarrhoea"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 1.0,
+            "explanation": "İrritabl bağırsak sendromu: bildirilen karın ağrısı, ishal belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          },
+          {
+            "disease": "Lactose intolerance",
+            "display_name": "Laktoz intoleransı",
+            "matched_symptoms": [
+              "abdominal_pain",
+              "diarrhoea"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 1.0,
+            "explanation": "Laktoz intoleransı: bildirilen karın ağrısı, ishal belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          },
+          {
+            "disease": "Foodborne illness",
+            "display_name": "Gıda kaynaklı hastalık",
+            "matched_symptoms": [
+              "abdominal_pain",
+              "diarrhoea"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 1.0,
+            "explanation": "Gıda kaynaklı hastalık: bildirilen karın ağrısı, ishal belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          }
+        ],
+        "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+      }
+    },
+    {
+      "id": "panic_like_no_red_flags",
+      "passed": true,
+      "expected_status": [
+        "possible_conditions",
+        "ambiguous",
+        "low_compatibility"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "sweating",
+            "text": "terleme var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "chest_pain",
+            "text": "göğüs ağrısı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "possible_conditions",
+        "candidates": [
+          {
+            "disease": "Panic attack",
+            "display_name": "Panik atağı",
+            "matched_symptoms": [
+              "palpitations",
+              "trembling"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 0.676,
+            "explanation": "Panik atağı: bildirilen çarpıntı, titreme belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          },
+          {
+            "disease": "Panic disorder",
+            "display_name": "Panik bozukluğu",
+            "matched_symptoms": [
+              "palpitations",
+              "trembling"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 0.676,
+            "explanation": "Panik bozukluğu: bildirilen çarpıntı, titreme belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          }
+        ],
+        "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+      }
+    },
+    {
+      "id": "panic_with_chest_pain",
+      "passed": true,
+      "expected_status": [
+        "emergency"
+      ],
+      "result": {
+        "status": "emergency",
+        "candidates": [],
+        "questions": [],
+        "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+        "triggered_rules": [
+          "chest_pain_with_associated_symptoms"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "chest_alone",
+      "passed": true,
+      "expected_status": [
+        "safety_clarification"
+      ],
+      "result": {
+        "status": "safety_clarification",
+        "candidates": [],
+        "questions": [
+          {
+            "symptom": "persistent_sudden_chest_pain",
+            "text": "Göğüs ağrısı aniden başladı ve geçmiyor mu?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "chest_pressure_radiating",
+            "text": "Göğüste baskı ya da kola, sırta veya çeneye yayılan ağrı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "severe_difficulty_breathing",
+            "text": "Solunum güçlüğü ciddi mi; konuşmayı engelliyor mu?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "message": "Önce acil bulguları netleştirin. Yeni veya açıklanamayan göğüs ağrısı/nefes darlığı için sağlık değerlendirmesi alın. Ani felç bulguları ya da ciddi solunum güçlüğü varsa 112’yi arayın.",
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "severe_breathing",
+      "passed": true,
+      "expected_status": [
+        "emergency"
+      ],
+      "result": {
+        "status": "emergency",
+        "candidates": [],
+        "questions": [],
+        "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+        "triggered_rules": [
+          "severe_difficulty_breathing"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "sudden_face",
+      "passed": true,
+      "expected_status": [
+        "emergency"
+      ],
+      "result": {
+        "status": "emergency",
+        "candidates": [],
+        "questions": [],
+        "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+        "triggered_rules": [
+          "sudden_face_droop"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "sudden_weakness",
+      "passed": true,
+      "expected_status": [
+        "emergency"
+      ],
+      "result": {
+        "status": "emergency",
+        "candidates": [],
+        "questions": [],
+        "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+        "triggered_rules": [
+          "sudden_one_sided_weakness"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "sudden_speech",
+      "passed": true,
+      "expected_status": [
+        "emergency"
+      ],
+      "result": {
+        "status": "emergency",
+        "candidates": [],
+        "questions": [],
+        "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+        "triggered_rules": [
+          "sudden_speech_difficulty"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "breathlessness_unknown_severity",
+      "passed": true,
+      "expected_status": [
+        "safety_clarification"
+      ],
+      "result": {
+        "status": "safety_clarification",
+        "candidates": [],
+        "questions": [
+          {
+            "symptom": "severe_difficulty_breathing",
+            "text": "Solunum güçlüğü ciddi mi; konuşmayı engelliyor mu?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "message": "Önce acil bulguları netleştirin. Yeni veya açıklanamayan göğüs ağrısı/nefes darlığı için sağlık değerlendirmesi alın. Ani felç bulguları ya da ciddi solunum güçlüğü varsa 112’yi arayın.",
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "unknown_is_not_negative",
+      "passed": true,
+      "expected_status": [
+        "possible_conditions"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "high_fever",
+            "text": "yüksek ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "malaise",
+            "text": "malaise (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "possible_conditions",
+        "candidates": [
+          {
+            "disease": "Tension-type headache",
+            "display_name": "Gerilim tipi baş ağrısı",
+            "matched_symptoms": [
+              "headache",
+              "neck_tension"
+            ],
+            "explicit_conflicts": [],
+            "compatibility": 1.0,
+            "explanation": "Gerilim tipi baş ağrısı: bildirilen baş ağrısı, boyunda gerginlik belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          }
+        ],
+        "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+      }
+    },
+    {
+      "id": "conflicting_input",
+      "passed": true,
+      "expected_status": [
+        "invalid_input"
+      ],
+      "result": {
+        "status": "invalid_input",
+        "candidates": [],
+        "questions": [],
+        "message": "Aynı belirti için çelişen yanıtlar var; lütfen netleştirin."
+      }
+    },
+    {
+      "id": "explicit_negative",
+      "passed": true,
+      "expected_status": [
+        "possible_conditions",
+        "low_compatibility"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "high_fever",
+            "text": "yüksek ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "malaise",
+            "text": "malaise (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "possible_conditions",
+        "candidates": [
+          {
+            "disease": "Tension-type headache",
+            "display_name": "Gerilim tipi baş ağrısı",
+            "matched_symptoms": [
+              "headache",
+              "neck_tension"
+            ],
+            "explicit_conflicts": [
+              "scalp_tenderness"
+            ],
+            "compatibility": 0.82,
+            "explanation": "Gerilim tipi baş ağrısı: bildirilen baş ağrısı, boyunda gerginlik belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+            "source_review_status": "source_checked_needs_clinical_review"
+          }
+        ],
+        "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+      }
+    },
+    {
+      "id": "turkish_alias",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "fatigue",
+            "text": "yorgunluk var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "high_fever",
+            "text": "yüksek ateş var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "malaise",
+            "text": "malaise (kaynak terimi) var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    },
+    {
+      "id": "turkish_emergency",
+      "passed": true,
+      "expected_status": [
+        "emergency"
+      ],
+      "result": {
+        "status": "emergency",
+        "candidates": [],
+        "questions": [],
+        "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+        "triggered_rules": [
+          "severe_difficulty_breathing"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "emergency_contradiction",
+      "passed": true,
+      "expected_status": [
+        "emergency"
+      ],
+      "result": {
+        "status": "emergency",
+        "candidates": [],
+        "questions": [],
+        "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+        "triggered_rules": [
+          "sudden_face_droop"
+        ],
+        "sources": [
+          "https://www.nhs.uk/symptoms/chest-pain/",
+          "https://www.nhs.uk/symptoms/shortness-of-breath/",
+          "https://www.nhs.uk/conditions/stroke/symptoms/",
+          "https://www.112.gov.tr/112-acm-projesi"
+        ]
+      }
+    },
+    {
+      "id": "chest_clarified_negative",
+      "passed": true,
+      "expected_status": [
+        "need_more_information"
+      ],
+      "result": {
+        "unknown_input": [],
+        "unanswered_are_absent": false,
+        "clinical_probability": false,
+        "questions": [
+          {
+            "symptom": "dizziness",
+            "text": "baş dönmesi var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "sweating",
+            "text": "terleme var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          },
+          {
+            "symptom": "breathlessness",
+            "text": "nefes darlığı var mı?",
+            "answers": [
+              "var",
+              "yok",
+              "bilmiyorum"
+            ]
+          }
+        ],
+        "status": "need_more_information",
+        "candidates": [],
+        "message": "Tek belirti veya yetersiz bilgiyle durum sıralanmıyor. Ek belirtileri belirtin; bilmiyorsanız bilmiyorum seçin."
+      }
+    }
+  ]
+}

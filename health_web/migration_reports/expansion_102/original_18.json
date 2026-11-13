@@ -1,0 +1,411 @@
+{
+  "version": 1,
+  "checked_on": "2026-10-18",
+  "purpose": "Manually reviewed source-backed symptom associations, not diagnostic criteria or a calibrated clinical score. Missing/unlisted symptoms do not exclude disease. No synthetic frequencies are used.",
+  "sources": {
+    "conjunctivitis": {
+      "title": "NHS · Konjonktivit belirtileri",
+      "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+      "sections": [
+        "Symptoms of conjunctivitis"
+      ]
+    },
+    "thrush": {
+      "title": "NHS · Ağızda pamukçuk belirtileri",
+      "url": "https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/",
+      "sections": [
+        "Symptoms of oral thrush"
+      ]
+    },
+    "laryngitis": {
+      "title": "NHS · Larenjit belirtileri",
+      "url": "https://www.nhs.uk/conditions/laryngitis/",
+      "sections": [
+        "Symptoms of laryngitis"
+      ],
+      "scope": "Fever is not mapped as a general adult symptom; the page lists it specifically for children."
+    },
+    "strep": {
+      "title": "CDC · Streptokokal boğaz enfeksiyonu",
+      "url": "https://www.cdc.gov/group-a-strep/about/strep-throat.html",
+      "sections": [
+        "Symptoms",
+        "Similar conditions: Viral sore throat"
+      ]
+    },
+    "hypoglycemia": {
+      "title": "NHS · Kan şekeri düşüklüğü belirtileri",
+      "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+      "sections": [
+        "Symptoms of low blood sugar"
+      ]
+    },
+    "labyrinthitis": {
+      "title": "NHS · Labirentit belirtileri",
+      "url": "https://www.nhs.uk/conditions/labyrinthitis/",
+      "sections": [
+        "Symptoms of labyrinthitis and vestibular neuritis"
+      ]
+    },
+    "hay_fever": {
+      "title": "NHS · Saman nezlesi belirtileri",
+      "url": "https://www.nhs.uk/conditions/hay-fever/",
+      "sections": [
+        "Symptoms of hay fever"
+      ]
+    },
+    "anaemia": {
+      "title": "NHS · Demir eksikliği anemisi belirtileri",
+      "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/",
+      "sections": [
+        "Symptoms of iron deficiency anaemia"
+      ]
+    },
+    "palpitations": {
+      "title": "NHS · Çarpıntıda acil belirtiler",
+      "url": "https://www.nhs.uk/symptoms/heart-palpitations/",
+      "sections": [
+        "Immediate action required"
+      ]
+    }
+  },
+  "context_labels": {
+    "recurrent_panic_concern": "Tekrarlayan ani korku atakları ve yeni ataklarla ilgili sürekli endişe",
+    "diabetes_medication_context": "Diyabet veya kan şekerini düşüren ilaç kullanımı",
+    "sensitivity_to_light": "Işığa hassasiyet",
+    "sensitivity_to_sound": "Sese hassasiyet",
+    "palpitation_red_flags": "Çarpıntıyla birlikte göğüs ağrısı, nefes darlığı veya bayılacak gibi olma"
+  },
+  "rules": [
+    {
+      "disease": "flu",
+      "existing_source": "flu",
+      "support": [
+        "fever",
+        "fatigue",
+        "cough",
+        "sore_throat",
+        "headache",
+        "muscle_pain"
+      ],
+      "questions": [
+        "muscle_pain",
+        "cough",
+        "fever",
+        "sore_throat"
+      ]
+    },
+    {
+      "disease": "common cold",
+      "existing_source": "cold",
+      "support": [
+        "blocked_nose",
+        "runny_nose",
+        "sneezing",
+        "sore_throat",
+        "cough",
+        "fatigue",
+        "fever",
+        "hoarse_voice"
+      ],
+      "questions": [
+        "blocked_nose",
+        "sneezing",
+        "hoarse_voice",
+        "cough"
+      ]
+    },
+    {
+      "disease": "strep throat",
+      "source": "strep",
+      "support": [
+        "sore_throat",
+        "fever",
+        "painful_swallowing",
+        "swollen_tonsils",
+        "swelled_lymph_nodes"
+      ],
+      "anchor_any": [
+        "sore_throat",
+        "painful_swallowing",
+        "swollen_tonsils"
+      ],
+      "less_support_if_present": [
+        "cough",
+        "runny_nose",
+        "hoarse_voice",
+        "redness_of_eyes"
+      ],
+      "questions": [
+        "swollen_tonsils",
+        "painful_swallowing"
+      ],
+      "note": "Öksürük gibi bildirilen viral belirtiler bu ilişki için desteği azaltır; streptokok enfeksiyonunu kesin dışlamaz."
+    },
+    {
+      "disease": "laryngitis",
+      "source": "laryngitis",
+      "support": [
+        "hoarse_voice",
+        "sore_throat",
+        "cough"
+      ],
+      "anchor_any": [
+        "hoarse_voice"
+      ],
+      "questions": [
+        "hoarse_voice"
+      ],
+      "note": "Ses değişikliği bilinmiyorsa larenjit dışlanmaz; önce ayırt edici bilgi istenir."
+    },
+    {
+      "disease": "conjunctivitis",
+      "source": "conjunctivitis",
+      "support": [
+        "redness_of_eyes",
+        "itchy_eyes",
+        "watering_from_eyes",
+        "eye_burning"
+      ],
+      "anchor_any": [
+        "redness_of_eyes",
+        "itchy_eyes",
+        "watering_from_eyes",
+        "eye_burning"
+      ],
+      "questions": [
+        "watering_from_eyes",
+        "redness_of_eyes",
+        "itchy_eyes"
+      ]
+    },
+    {
+      "disease": "conjunctivitis due to allergy",
+      "source": "conjunctivitis",
+      "support": [
+        "redness_of_eyes",
+        "itchy_eyes",
+        "watering_from_eyes"
+      ],
+      "anchor_any": [
+        "itchy_eyes",
+        "watering_from_eyes"
+      ],
+      "questions": [
+        "watering_from_eyes",
+        "itchy_eyes"
+      ],
+      "note": "Göz belirtileri alerjik nedeni tek başına doğrulamaz."
+    },
+    {
+      "disease": "seasonal allergies (hay fever)",
+      "source": "hay_fever",
+      "support": [
+        "itchy_eyes",
+        "redness_of_eyes",
+        "watering_from_eyes",
+        "sneezing",
+        "runny_nose",
+        "blocked_nose",
+        "cough"
+      ],
+      "anchor_any": [
+        "sneezing",
+        "runny_nose",
+        "blocked_nose"
+      ],
+      "questions": [
+        "sneezing",
+        "blocked_nose"
+      ]
+    },
+    {
+      "disease": "oral thrush (yeast infection)",
+      "source": "thrush",
+      "support": [
+        "white_mouth_patches",
+        "mouth_pain"
+      ],
+      "anchor_any": [
+        "white_mouth_patches",
+        "mouth_pain"
+      ],
+      "questions": [
+        "white_mouth_patches"
+      ],
+      "note": "Bademcikteki beyazlık, ağız içi pamukçuk plağına eşlenmez."
+    },
+    {
+      "disease": "hypoglycemia",
+      "source": "hypoglycemia",
+      "support": [
+        "dizziness",
+        "sweating",
+        "palpitations",
+        "trembling",
+        "fatigue",
+        "anxiety",
+        "blurred_vision"
+      ],
+      "questions": [
+        "diabetes_medication_context",
+        "trembling"
+      ],
+      "note": "Belirtiler kan şekeri düşüklüğünü doğrulamaz. Diyabet ve kan şekerini düşüren ilaç kullanımı önemli bağlamdır."
+    },
+    {
+      "disease": "labyrinthitis",
+      "source": "labyrinthitis",
+      "support": [
+        "dizziness",
+        "vertigo",
+        "nausea",
+        "vomiting",
+        "hearing_difficulty",
+        "ringing_in_ear"
+      ],
+      "anchor_any": [
+        "vertigo",
+        "hearing_difficulty",
+        "ringing_in_ear"
+      ],
+      "questions": [
+        "vertigo",
+        "hearing_difficulty",
+        "ringing_in_ear"
+      ]
+    },
+    {
+      "disease": "iron deficiency anemia",
+      "source": "anaemia",
+      "support": [
+        "fatigue",
+        "shortness_of_breath",
+        "palpitations",
+        "pale_skin",
+        "headache"
+      ],
+      "questions": [
+        "fatigue",
+        "pale_skin"
+      ]
+    },
+    {
+      "disease": "panic disorder",
+      "existing_source": "panic",
+      "support": [
+        "palpitations",
+        "dizziness",
+        "sweating",
+        "nausea",
+        "trembling",
+        "anxiety",
+        "recurrent_panic_concern"
+      ],
+      "anchor_all": [
+        "recurrent_panic_concern"
+      ],
+      "questions": [
+        "recurrent_panic_concern"
+      ],
+      "note": "Fiziksel belirtiler tek başına panik bozukluğu tanısı değildir; tekrarlayan ataklar ve sürekli endişe bağlamı gerekir."
+    },
+    {
+      "disease": "migraine",
+      "existing_source": "migraine",
+      "support": [
+        "headache",
+        "nausea",
+        "sensitivity_to_light",
+        "sensitivity_to_sound"
+      ],
+      "anchor_any": [
+        "headache"
+      ],
+      "questions": [
+        "sensitivity_to_light",
+        "sensitivity_to_sound"
+      ]
+    },
+    {
+      "disease": "tension headache",
+      "existing_source": "tension",
+      "support": [
+        "headache",
+        "neck_tension"
+      ],
+      "anchor_any": [
+        "headache"
+      ],
+      "questions": [
+        "neck_tension"
+      ]
+    },
+    {
+      "disease": "acute bronchitis",
+      "existing_source": "bronchitis",
+      "support": [
+        "cough",
+        "phlegm"
+      ],
+      "anchor_any": [
+        "cough"
+      ],
+      "questions": [
+        "phlegm"
+      ]
+    },
+    {
+      "disease": "pneumonia",
+      "existing_source": "pneumonia",
+      "support": [
+        "cough",
+        "fever",
+        "shortness_of_breath"
+      ],
+      "anchor_any": [
+        "cough",
+        "shortness_of_breath"
+      ],
+      "questions": [
+        "shortness_of_breath"
+      ],
+      "note": "Zatürre olasılığı muayene gerektirir; belirtiler tanı koydurmaz."
+    },
+    {
+      "disease": "asthma",
+      "existing_source": "asthma",
+      "support": [
+        "cough",
+        "wheezing",
+        "shortness_of_breath",
+        "chest_tightness"
+      ],
+      "anchor_any": [
+        "wheezing",
+        "shortness_of_breath",
+        "chest_tightness"
+      ],
+      "questions": [
+        "wheezing"
+      ]
+    },
+    {
+      "disease": "acute sinusitis",
+      "existing_source": "sinus",
+      "support": [
+        "facial_pain",
+        "blocked_nose",
+        "loss_of_smell"
+      ],
+      "anchor_any": [
+        "facial_pain",
+        "blocked_nose"
+      ],
+      "questions": [
+        "blocked_nose",
+        "facial_pain"
+      ]
+    }
+  ]
+}

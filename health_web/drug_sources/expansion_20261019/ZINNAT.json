@@ -1,0 +1,25 @@
+{
+  "draw": 1,
+  "recordsTotal": 15824,
+  "recordsFiltered": 2,
+  "data": [
+    {
+      "name": "ZINNAT 250 MG IM/IV ENJEKTABL FLAKON",
+      "element": "SEFUROKSIM",
+      "firmName": "GLAXOSMITHKLINE ILAÇLARI SAN. VE TIC.A.Ş.",
+      "confirmationDateKub": "27/04/2015",
+      "confirmationDateKt": "08/01/2016",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/1a0fc5be77126.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/yx2ksfXXMIXNuJ.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ZINNAT 1.5 G IV ENJEKTABL FLAKON",
+      "element": "SEFUROKSİM",
+      "firmName": "GLAXOSMITHKLINE İLAÇLARI SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "27/04/2015",
+      "confirmationDateKt": "08/01/2016",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/rLyQaeNOh2V8H.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/rLyQaeNOh2V8Hb.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

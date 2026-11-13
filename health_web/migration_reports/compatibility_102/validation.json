@@ -1,0 +1,25 @@
+{
+  "unit_tests": 166,
+  "failures": 0,
+  "errors": 0,
+  "http": {
+    "scenarios": 6,
+    "user_turns": 21
+  },
+  "integrity": {
+    "protected_files": 75,
+    "archived_files": 16,
+    "total_verified_files": 79,
+    "all_hashes_match": true
+  },
+  "model": "LogisticRegression",
+  "classes": 102,
+  "features": 263,
+  "cache": {
+    "hits": 41,
+    "misses": 1,
+    "maxsize": 1,
+    "currsize": 1
+  },
+  "training_performed": false
+}

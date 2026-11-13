@@ -1,0 +1,25 @@
+{
+  "draw": 1,
+  "recordsTotal": 15832,
+  "recordsFiltered": 2,
+  "data": [
+    {
+      "name": "FLAGYL 125 MG / 5 ML ORAL SüSPANSIYON",
+      "element": "METRONIDAZOL",
+      "firmName": "FİDİA PHARMA TURKEY İLAÇ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "confirmationDateKub": "28/03/2026",
+      "confirmationDateKt": "28/03/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/Flagyl125mg5mLOralSspansiyEkek3kub_13_05_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/Flagyl125mg5mLOralSspansiyEkek4kt_13_05_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "FLAGYL 500 MG FILM KAPLı TABLET",
+      "element": "METRONIDAZOL",
+      "firmName": "FİDİA PHARMA TURKEY İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "10/03/2026",
+      "confirmationDateKt": "10/03/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/flagy500ek2kub_15_04_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/flagy500ek3kt_15_04_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

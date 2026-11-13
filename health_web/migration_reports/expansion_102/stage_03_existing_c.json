@@ -1,0 +1,29 @@
+{
+  "stage": "stage_03_existing_c",
+  "at": "2026-10-18T15:24:49.693115+00:00",
+  "tests": 207,
+  "failures": 0,
+  "errors": 0,
+  "verified": 18,
+  "incomplete": 84,
+  "verified_conditions": [
+    "acute bronchitis",
+    "acute sinusitis",
+    "asthma",
+    "common cold",
+    "conjunctivitis",
+    "conjunctivitis due to allergy",
+    "flu",
+    "hypoglycemia",
+    "iron deficiency anemia",
+    "labyrinthitis",
+    "laryngitis",
+    "migraine",
+    "oral thrush (yeast infection)",
+    "panic disorder",
+    "pneumonia",
+    "seasonal allergies (hay fever)",
+    "strep throat",
+    "tension headache"
+  ]
+}

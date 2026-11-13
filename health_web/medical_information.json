@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "checked_on": "2026-10-17",
+  "verification": "Public primary-source pages checked; Turkish paraphrases. Not clinician approval, personalized treatment or model validation.",
+  "sources": {
+    "flu": {
+      "title": "NHS · Grip",
+      "url": "https://www.nhs.uk/conditions/flu/",
+      "sections": [
+        "Symptoms",
+        "How to treat flu yourself",
+        "When to get help"
+      ],
+      "checked_on": "2026-10-18"
+    },
+    "cold": {
+      "title": "NHS · Soğuk algınlığı",
+      "url": "https://www.nhs.uk/conditions/common-cold/",
+      "sections": [
+        "Symptoms",
+        "How you can treat a cold yourself",
+        "See a GP if"
+      ]
+    },
+    "covid": {
+      "title": "NHS · COVID-19",
+      "url": "https://www.nhs.uk/conditions/covid-19/covid-19-symptoms-and-what-to-do/",
+      "sections": [
+        "Symptoms",
+        "How to look after symptoms",
+        "Urgent advice"
+      ]
+    },
+    "bronchitis": {
+      "title": "NHS · Bronşit",
+      "url": "https://www.nhs.uk/conditions/bronchitis/",
+      "sections": [
+        "Symptoms",
+        "Things you can do",
+        "When to get medical help"
+      ]
+    },
+    "throat": {
+      "title": "NHS · Boğaz ağrısı",
+      "url": "https://www.nhs.uk/symptoms/sore-throat/",
+      "sections": [
+        "Self care",
+        "See a GP if",
+        "Immediate action required"
+      ]
+    },
+    "pharyngitis": {
+      "title": "MedlinePlus · Farenjit",
+      "url": "https://medlineplus.gov/ency/article/000655.htm",
+      "sections": [
+        "Definition",
+        "Causes"
+      ]
+    },
+    "tonsillitis": {
+      "title": "NHS · Tonsillit",
+      "url": "https://www.nhs.uk/conditions/tonsillitis/",
+      "sections": [
+        "Definition",
+        "How to treat yourself",
+        "Urgent advice"
+      ]
+    },
+    "headache": {
+      "title": "NHS · Baş ağrısı",
+      "url": "https://www.nhs.uk/symptoms/headaches/",
+      "sections": [
+        "Self care",
+        "When to get medical help"
+      ]
+    },
+    "tension": {
+      "title": "NHS · Gerilim tipi baş ağrısı",
+      "url": "https://www.nhs.uk/conditions/tension-headaches/",
+      "sections": [
+        "Symptoms",
+        "How to ease",
+        "See a GP if"
+      ]
+    },
+    "migraine": {
+      "title": "NHS · Migren",
+      "url": "https://www.nhs.uk/conditions/migraine/",
+      "sections": [
+        "Definition",
+        "Things you can do",
+        "When to get help"
+      ],
+      "checked_on": "2026-10-18"
+    },
+    "pneumonia": {
+      "title": "NHS · Zatürre",
+      "url": "https://www.nhs.uk/conditions/pneumonia/",
+      "sections": [
+        "Definition",
+        "Urgent advice",
+        "Things you can do"
+      ]
+    },
+    "asthma": {
+      "title": "NHS · Astım",
+      "url": "https://www.nhs.uk/conditions/asthma/",
+      "sections": [
+        "Definition",
+        "Diagnosis",
+        "See a GP if"
+      ]
+    },
+    "panic": {
+      "title": "NHS · Panik bozukluğu",
+      "url": "https://www.nhs.uk/mental-health/conditions/panic-disorder/",
+      "sections": [
+        "Definition",
+        "Panic attacks",
+        "When to get help"
+      ]
+    },
+    "cough": {
+      "title": "NHS · Öksürük",
+      "url": "https://www.nhs.uk/symptoms/cough/",
+      "sections": [
+        "Self care",
+        "When to get help"
+      ]
+    },
+    "gut": {
+      "title": "NHS · İshal ve kusma",
+      "url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/",
+      "sections": [
+        "Self care",
+        "Urgent advice"
+      ]
+    },
+    "food": {
+      "title": "NHS · Gıda zehirlenmesi",
+      "url": "https://www.nhs.uk/conditions/food-poisoning/",
+      "sections": [
+        "Symptoms",
+        "How you get food poisoning"
+      ]
+    },
+    "sinus": {
+      "title": "NHS · Sinüzit",
+      "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/",
+      "sections": [
+        "Definition",
+        "Self care",
+        "When to get help"
+      ],
+      "checked_on": "2026-10-18"
+    },
+    "rhinitis": {
+      "title": "NHS · Alerjik rinit",
+      "url": "https://www.nhs.uk/conditions/allergic-rhinitis/",
+      "sections": [
+        "Definition",
+        "Self care",
+        "See a GP if"
+      ]
+    },
+    "swallow": {
+      "title": "NHS · Yutma güçlüğü",
+      "url": "https://www.nhs.uk/symptoms/swallowing-problems-dysphagia/",
+      "sections": [
+        "Symptoms",
+        "Urgent advice"
+      ]
+    }
+  },
+  "conditions": {
+    "Influenza": {
+      "source": "flu",
+      "description": "Grip, aniden başlayabilen ateş, kas ağrısı, öksürük ve belirgin yorgunlukla seyreden viral bir enfeksiyondur.",
+      "doctor": "Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın.",
+      "care": "Dinlenin ve uykuya zaman ayırın. Rahatça yutabiliyorsanız ve sıvı kısıtlamanız yoksa su içmeyi ihmal etmeyin."
+    },
+    "Common Cold": {
+      "source": "cold",
+      "description": "Soğuk algınlığı çoğunlukla burun ve boğazı etkiler; burun akıntısı, hapşırma, boğaz ağrısı ve öksürük görülebilir.",
+      "doctor": "Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun."
+    },
+    "COVID-19": {
+      "source": "covid",
+      "description": "COVID-19; öksürük, ateş, yorgunluk ve boğaz ağrısı gibi belirtilerle görülebilir. Belirtileri grip ve soğuk algınlığıyla örtüştüğünden bu sohbet bunları kesin ayıramaz.",
+      "doctor": "Belirtiler kötüleşiyor veya düzelmiyorsa sağlık değerlendirmesi alın; gebelik, ileri yaş veya bağışıklık baskılanmasında yardım almak özellikle önemlidir."
+    },
+    "Acute bronchitis": {
+      "source": "bronchitis",
+      "description": "Akut bronşit, akciğerlerdeki hava yollarının genellikle enfeksiyonla ilişkili iltihaplanmasıdır; öksürük ve bazen balgam ön plandadır.",
+      "doctor": "Öksürük üç haftayı aşıyorsa, kanlı balgam, göğüs ağrısı veya nefes darlığı varsa gecikmeden sağlık değerlendirmesi alın."
+    },
+    "Pharyngitis": {
+      "source": "pharyngitis",
+      "description": "Farenjit, boğazın arka bölümündeki iltihaplanmayla ilişkili ağrı ve tahriştir; yutarken ağrıya neden olabilir."
+    },
+    "Tonsillitis": {
+      "source": "tonsillitis",
+      "description": "Tonsillit, boğazın iki yanındaki bademciklerin enfeksiyonudur. Boğaz ağrısı, ateş ve yutma sorunları görülebilir.",
+      "doctor": "Boğaz ağrısı yemek veya içmeyi zorlaştırıyorsa gecikmeden değerlendirme alın. Bir haftada geçmeyen ya da tekrarlayan yakınmalarda doktora başvurun."
+    },
+    "Tension-type headache": {
+      "source": "tension",
+      "description": "Gerilim tipi baş ağrısında başın iki yanında, yüzde veya boyunda baskı ya da sıkışma hissi olabilir.",
+      "doctor": "Baş ağrısı haftada birkaç kez oluyorsa veya şiddetliyse doktor değerlendirmesi gerekir."
+    },
+    "Migraine": {
+      "source": "migraine",
+      "description": "Migren, sıklıkla zonklayıcı baş ağrısı, bulantı ve ışık veya sese hassasiyetle seyreden ataklara yol açabilir.",
+      "doctor": "Ataklar şiddetleniyor, alışılmıştan uzun sürüyor veya haftada birden sık oluyorsa doktora başvurun. Yetmiş iki saati aşan atakta gecikmeden değerlendirme alın.",
+      "care": "Migren atağı sırasında karanlık bir odada dinlenmek yardımcı olabilir. Bilinen tetikleyicilerden kaçının ve düzenli öğünlere özen gösterin."
+    },
+    "Pneumonia": {
+      "source": "pneumonia",
+      "description": "Zatürre, genellikle enfeksiyon nedeniyle akciğerlerde oluşan iltihaplanmadır. Öksürük, ateş ve solunum yakınmaları yapabilir; yalnız belirtilerle doğrulanamaz.",
+      "doctor": "Zatürre olasılığı muayene gerektirir. Özellikle nefes darlığı, nefes alırken göğüs ağrısı veya belirgin kötüleşme varsa gecikmeden sağlık değerlendirmesi alın; evde bakım bunun yerine geçmez."
+    },
+    "Bronchial Asthma": {
+      "source": "asthma",
+      "description": "Astım; değişken öksürük, hırıltı, nefes darlığı ve göğüste sıkışma yapabilen bir solunum yolu durumudur. Tanı için hekim değerlendirmesi ve bazen solunum testleri gerekir.",
+      "doctor": "Yeni solunum yakınmalarını, gece uyandıran veya günlük yaşamı etkileyen belirtileri doktora değerlendirtin. Bu sohbetle astım tedavisi başlatmayın veya değiştirmeyin."
+    },
+    "Panic attack": {
+      "source": "panic",
+      "description": "Panik atağı yoğun korkuyla birlikte çarpıntı, titreme ve terleme gibi yakınmaların aniden ortaya çıktığı bir durum olabilir. Aynı yakınmalar başka nedenlerle de görülebilir.",
+      "doctor": "Bu yakınmalar tekrarlıyorsa doktor değerlendirmesi alın; fiziksel nedenlerin dışlanması gerekebilir. Göğüs ağrısı veya ciddi solunum güçlüğünü yalnız paniğe bağlamayın."
+    },
+    "Panic disorder": {
+      "source": "panic",
+      "description": "Panik bozukluğunda beklenmedik panik atakları tekrarlayabilir ve yeni ataklarla ilgili sürekli endişe gelişebilir. Tek bir belirti veya atak, bu tanıyı doğrulamaz.",
+      "doctor": "Bu yakınmalar tekrarlıyorsa doktor değerlendirmesi alın; fiziksel nedenlerin dışlanması gerekebilir. Göğüs ağrısı veya ciddi solunum güçlüğünü yalnız paniğe bağlamayın."
+    },
+    "Foodborne illness": {
+      "source": "food",
+      "description": "Gıda kaynaklı hastalıklarda mikroplarla kirlenmiş yiyecekler sonrasında bulantı, kusma, ishal ve karın ağrısı görülebilir. Bu belirtiler tek başına kaynağın yiyecek olduğunu kanıtlamaz."
+    },
+    "Acute sinusitis": {
+      "source": "sinus",
+      "description": "Sinüzit, burun çevresindeki sinüslerin şişmesidir; yüz ağrısı veya basınç, burun tıkanıklığı ve koku almada azalma görülebilir.",
+      "doctor": "Çok kötü hissediyorsanız ya da yakınmalar kötüleşiyorsa sağlık değerlendirmesi alın. Evde bakıma rağmen üç haftada düzelmeyen veya tekrarlayan yakınmaları doktora değerlendirtin.",
+      "care": "Dinlenin, sigara içmeyin ve alerjinizi tetikleyen maddelerden uzak durun."
+    },
+    "Allergic rhinitis": {
+      "source": "rhinitis",
+      "description": "Alerjik rinit, polen gibi bir alerjenin burnu tahriş etmesiyle ortaya çıkabilir; hapşırma, burun akıntısı ve gözlerde kaşıntı görülebilir.",
+      "doctor": "Yakınmalar uykunuzu veya günlük yaşamınızı etkiliyorsa, kötüleşiyorsa ya da nedeni belirsizse doktora başvurun."
+    }
+  },
+  "care_rules": [
+    {
+      "id": "resp_rest",
+      "any_symptoms": [
+        "cough",
+        "sore_throat",
+        "runny_nose"
+      ],
+      "text": "Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın.",
+      "source": "cough",
+      "also_sources": [
+        "throat",
+        "cold"
+      ]
+    },
+    {
+      "id": "resp_fluids",
+      "any_symptoms": [
+        "cough",
+        "sore_throat",
+        "runny_nose"
+      ],
+      "oral": true,
+      "text": "Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin.",
+      "source": "cough",
+      "also_sources": [
+        "throat",
+        "cold"
+      ]
+    },
+    {
+      "id": "throat_smoke",
+      "any_symptoms": [
+        "sore_throat",
+        "painful_swallowing"
+      ],
+      "text": "Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun.",
+      "source": "throat"
+    },
+    {
+      "id": "headache_relax",
+      "any_symptoms": [
+        "headache"
+      ],
+      "text": "Baş ağrısı için gevşemeye çalışın ve uzun süre ekrana bakarak gözlerinizi zorlamayın.",
+      "source": "headache"
+    },
+    {
+      "id": "headache_meals",
+      "any_symptoms": [
+        "headache"
+      ],
+      "oral": true,
+      "text": "Öğün atlamamaya çalışın; sıvı kısıtlamanız yoksa ve rahatça yutabiliyorsanız su için.",
+      "source": "headache"
+    },
+    {
+      "id": "migraine_dark",
+      "any_conditions": [
+        "Migraine"
+      ],
+      "any_symptoms": [
+        "headache"
+      ],
+      "text": "Migren benzeri bir atakta karanlık bir odada dinlenmek yardımcı olabilir.",
+      "source": "migraine"
+    },
+    {
+      "id": "gut_rest",
+      "any_symptoms": [
+        "diarrhoea",
+        "vomiting"
+      ],
+      "text": "İshal veya kusma sırasında dinlenin; bulaşmayı azaltmak için ellerinizi sabun ve suyla yıkayın.",
+      "source": "gut"
+    },
+    {
+      "id": "gut_fluids",
+      "any_symptoms": [
+        "diarrhoea",
+        "vomiting"
+      ],
+      "oral": true,
+      "text": "Rahatça yutabiliyorsanız ve sıvı kısıtlamanız yoksa sıvı kaybını önlemek için suyu küçük yudumlarla alabilirsiniz.",
+      "source": "gut"
+    },
+    {
+      "id": "allergy_avoid",
+      "any_conditions": [
+        "Allergic rhinitis"
+      ],
+      "any_symptoms": [
+        "sneezing",
+        "itchy_nose",
+        "itchy_eyes"
+      ],
+      "text": "Daha önce alerjinizi tetiklediğini bildiğiniz maddelerle teması mümkün olduğunca azaltın.",
+      "source": "rhinitis"
+    }
+  ],
+  "doctor_rules": [
+    {
+      "any_symptoms": [
+        "cough"
+      ],
+      "text": "Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın.",
+      "source": "cough"
+    },
+    {
+      "any_symptoms": [
+        "sore_throat",
+        "painful_swallowing"
+      ],
+      "text": "Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.",
+      "source": "throat"
+    },
+    {
+      "any_symptoms": [
+        "difficulty_swallowing"
+      ],
+      "text": "Yutma güçlüğü için gecikmeden sağlık değerlendirmesi alın; özellikle yemek veya içerken öksürme, boğulma hissi ya da takılma varsa evde önerilerle yetinmeyin.",
+      "source": "swallow"
+    },
+    {
+      "any_symptoms": [
+        "headache"
+      ],
+      "text": "Baş ağrısı düzelmiyor, kötüleşiyor veya sık tekrarlıyorsa doktora başvurun. Ani, çok şiddetli baş ağrısı veya ani konuşma ya da tek taraflı güç kaybında 112’yi arayın.",
+      "source": "headache"
+    },
+    {
+      "any_symptoms": [
+        "diarrhoea",
+        "vomiting"
+      ],
+      "text": "Sıvıları tutamıyorsanız, kanlı ishal veya sıvı kaybı bulguları varsa gecikmeden değerlendirme alın. İshal yedi günü veya kusma iki günü aşarsa doktora başvurun.",
+      "source": "gut"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "stage": "stage_01_existing_a",
+  "at": "2026-10-18T15:23:13.331457+00:00",
+  "tests": 171,
+  "failures": 0,
+  "errors": 0,
+  "verified": 6,
+  "incomplete": 96,
+  "verified_conditions": [
+    "common cold",
+    "conjunctivitis",
+    "conjunctivitis due to allergy",
+    "flu",
+    "laryngitis",
+    "strep throat"
+  ]
+}

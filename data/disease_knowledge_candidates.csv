@@ -1,0 +1,40 @@
+﻿disease,description,symptoms,distinguishing_features,emergency_warning,precautions,source_url,category,review_status
+Influenza,,,,,,,Solunum yolu,pending_medical_review
+COVID-19,,,,,,,Solunum yolu,pending_medical_review
+Acute bronchitis,,,,,,,Solunum yolu,pending_medical_review
+Acute sinusitis,,,,,,,Solunum yolu,pending_medical_review
+Pharyngitis,,,,,,,Solunum yolu,pending_medical_review
+Tonsillitis,,,,,,,Solunum yolu,pending_medical_review
+Allergic rhinitis,,,,,,,Alerji ve KBB,pending_medical_review
+Otitis media,,,,,,,Alerji ve KBB,pending_medical_review
+Otitis externa,,,,,,,Alerji ve KBB,pending_medical_review
+Foodborne illness,,,,,,,Sindirim sistemi,pending_medical_review
+Irritable bowel syndrome,,,,,,,Sindirim sistemi,pending_medical_review
+Constipation,,,,,,,Sindirim sistemi,pending_medical_review
+Gastritis,,,,,,,Sindirim sistemi,pending_medical_review
+Lactose intolerance,,,,,,,Sindirim sistemi,pending_medical_review
+Tension-type headache,,,,,,,Nöroloji,pending_medical_review
+Cluster headache,,,,,,,Nöroloji,pending_medical_review
+Peripheral neuropathy,,,,,,,Nöroloji,pending_medical_review
+Panic attack,,,,,,,Ruh sağlığı,pending_medical_review
+Panic disorder,,,,,,,Ruh sağlığı,pending_medical_review
+Generalized anxiety disorder,,,,,,,Ruh sağlığı,pending_medical_review
+Iron deficiency anemia,,,,,,,Kan ve beslenme,pending_medical_review
+Vitamin B12 deficiency,,,,,,,Kan ve beslenme,pending_medical_review
+Folate deficiency,,,,,,,Kan ve beslenme,pending_medical_review
+Vitamin D deficiency,,,,,,,Kan ve beslenme,pending_medical_review
+Lumbar muscle strain,,,,,,,Kas ve iskelet,pending_medical_review
+Sciatica,,,,,,,Kas ve iskelet,pending_medical_review
+Fibromyalgia,,,,,,,Kas ve iskelet,pending_medical_review
+Carpal tunnel syndrome,,,,,,,Kas ve iskelet,pending_medical_review
+Atopic dermatitis,,,,,,,Cilt,pending_medical_review
+Contact dermatitis,,,,,,,Cilt,pending_medical_review
+Urticaria,,,,,,,Cilt,pending_medical_review
+Conjunctivitis,,,,,,,Göz,pending_medical_review
+Dry eye disease,,,,,,,Göz,pending_medical_review
+Kidney stones,,,,,,,Diğer,pending_medical_review
+Vestibular neuritis,,,,,,,Diğer,pending_medical_review
+Obstructive sleep apnea,,,,,,,Diğer,pending_medical_review
+Dehydration,,,,,,,Diğer,pending_medical_review
+Primary dysmenorrhea,,,,,,,Diğer,pending_medical_review
+Oral candidiasis,,,,,,,Diğer,pending_medical_review

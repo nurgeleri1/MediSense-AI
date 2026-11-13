@@ -1,0 +1,10 @@
+{
+  "stage": "stage_00_language_safety",
+  "at": "2026-10-18T15:20:48.728995+00:00",
+  "tests": 171,
+  "failures": 0,
+  "errors": 0,
+  "verified": 0,
+  "incomplete": 102,
+  "verified_conditions": []
+}

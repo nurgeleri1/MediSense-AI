@@ -1,0 +1,32 @@
+{
+  "id": "vermidon_20261026_genveon",
+  "registry": {
+    "name": "VERMIDON 500/30 MG TABLET (ÜRETIM YERI: GENVEON İLAç SAN. VE TIC. A.Ş.)",
+    "element": "PARASETAMOL + KAFEIN",
+    "firmName": "SANDOZ İLAÇ SANAYİ VE TİCARET A.Ş.",
+    "confirmationDateKub": "21/10/2026",
+    "confirmationDateKt": "21/10/2026",
+    "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVermidonKUBtemiz_fdd7bc4f-55f8-4aa5-851d-8a8c245dbb95.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+    "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVermidonKTgebze1temiz_ceeb7bbe-9137-4c4b-ae95-d605ea81119f.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+  },
+  "checked_on": "2026-10-26",
+  "index_file": "expansion_20261019/refresh_20261026/VERMIDON.json",
+  "documents": [
+    {
+      "kind": "KT",
+      "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVermidonKTgebze1temiz_ceeb7bbe-9137-4c4b-ae95-d605ea81119f.pdf",
+      "file": "expansion_20261019/vermidon_20261026_genveon_kt.pdf",
+      "sha256": "32562dcbe9bec525e607483d14d64a4021e867fb99eaadb9b80c745cace8491f",
+      "pages": 9,
+      "approval_date": "21/10/2026"
+    },
+    {
+      "kind": "KUB",
+      "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVermidonKUBtemiz_fdd7bc4f-55f8-4aa5-851d-8a8c245dbb95.pdf",
+      "file": "expansion_20261019/vermidon_20261026_genveon_kub.pdf",
+      "sha256": "9e8dd9e2414d6508b6aecc270101efb34599036961f9a60008a7deaec37534f6",
+      "pages": 13,
+      "approval_date": "21/10/2026"
+    }
+  ]
+}

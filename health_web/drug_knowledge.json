@@ -1,0 +1,2946 @@
+{
+  "version": 1,
+  "checked_on": "2026-10-26",
+  "registry_url": "https://www.titck.gov.tr/kubkt",
+  "review_note": "Türkçe editoryal özet; klinisyen onayı veya kişisel tedavi önerisi değildir. Kapsamlı etkileşim denetleyicisi değildir.",
+  "products": [
+    {
+      "name": "Parol 500 mg tablet",
+      "brand": "Parol",
+      "form": "tablet",
+      "ingredients": [
+        [
+          "parasetamol",
+          "Parasetamol",
+          "500 mg/tablet"
+        ]
+      ],
+      "purpose": "Ağrı kesici ve ateş düşürücüdür; hafif ve orta şiddette ağrı ile ateş belirtilerinin giderilmesinde kullanılır.",
+      "effects": "Yaygın olarak bulantı, kusma, karın ağrısı, hazımsızlık, baş dönmesi ve uyku hali bildirilmiştir.",
+      "warnings": "Başka parasetamol içeren ürünlerle birlikte kullanım doz aşımına ve karaciğer hasarına yol açabilir. Şiddetli karaciğer veya böbrek yetmezliğinde kullanılmaz. Alkol karaciğer hasarı riskini artırabilir.",
+      "id": "parol_7",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "parol_7_kt",
+          "title": "TİTCK · Parol 500 mg tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/TİTCK Onaylı KT PAROL 500 MG TB.pdf_7ba04d1d-47e3-4e69-9fbc-440eff063819.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "11/02/2020",
+          "sha256": "10cc700be3d980b513b5be570c1266b4dc0513e9e30a8ff3f20d4a460e0183d4",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "parol_7_kub",
+          "title": "TİTCK · Parol 500 mg tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/TİTCK Onaylı KÜB PAROL 500 MG TB.pdf_db56edeb-d5f3-43be-8604-4770b34cc62f.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "11/02/2020",
+          "sha256": "11bd44b901095994bec73f28f103a4bbe8318d9002dc406ed4a663826b8d0576",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Parol Plus 250 mg/150 mg/50 mg tablet",
+      "brand": "Parol",
+      "form": "tablet",
+      "ingredients": [
+        [
+          "parasetamol",
+          "Parasetamol",
+          "250 mg/tablet"
+        ],
+        [
+          "propifenazon",
+          "Propifenazon",
+          "150 mg/tablet"
+        ],
+        [
+          "kafein",
+          "Kafein",
+          "50 mg/tablet"
+        ]
+      ],
+      "purpose": "Yetişkinlerde hafif ve orta şiddette ağrı ve ateşin belirtilerini gidermek için kullanılan, kafein de içeren birleşik bir üründür.",
+      "effects": "Yaygın olarak bulantı ve kusma gibi sindirim sistemi sorunları bildirilmiştir.",
+      "warnings": "Standart Parol ile aynı içerikte değildir. Başka parasetamol içeren ürünlerle birlikte kullanılmaz. Kan hastalıkları ve ciddi karaciğer veya böbrek sorunları önemli engellerdir; gebelik ve emzirme için sağlık uzmanına danışılmalıdır.",
+      "id": "parol_2",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "parol_2_kt",
+          "title": "TİTCK · Parol Plus 250 mg/150 mg/50 mg tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKTPAROLPLUSTB_18fbf98b-f02f-457d-814f-71f25acc5f4a.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "04/09/2026",
+          "sha256": "25c0c451a437dd4e91f5e922e4e6e4a30407ece6768a64b16da94eda72554664",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "parol_2_kub",
+          "title": "TİTCK · Parol Plus 250 mg/150 mg/50 mg tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKBPAROLPLUSTB_000c47f6-e368-4446-95d6-340cf8fbdfe4.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "04/09/2026",
+          "sha256": "05f984d4d2b4c0047737e13e5f49adc38cb5269a32d32780b31f3bddf3b7553b",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Majezik 100 mg film kaplı tablet",
+      "brand": "Majezik",
+      "form": "film kaplı tablet",
+      "ingredients": [
+        [
+          "flurbiprofen",
+          "Flurbiprofen",
+          "100 mg/tablet"
+        ]
+      ],
+      "purpose": "Steroid olmayan iltihap giderici bir ağrı kesicidir (NSAİİ). Eklem hastalıkları, akut kas ve iskelet ağrıları, akut gut artriti ve adet ağrısında kullanılır.",
+      "effects": "Yaygın olarak bulantı, karın ağrısı, hazımsızlık, ishal veya kabızlık, baş ağrısı ve baş dönmesi bildirilmiştir.",
+      "warnings": "Mide-bağırsak ülseri ve kanaması ile kalp-damar riskleri vardır. NSAİİ alerjisinde, aktif kanamada ve gebeliğin geç döneminde kullanılmaz. Benzer ağrı kesicilerle birlikte kullanılmaz.",
+      "id": "majez_0",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "majez_0_kt",
+          "title": "TİTCK · Majezik 100 mg film kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKTMAJEZK_10_02_2025.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "07/02/2025",
+          "sha256": "a55ca21822861487bf5a9656a0aa2bab19601462aa1805809a973a297d7352c4",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "majez_0_kub",
+          "title": "TİTCK · Majezik 100 mg film kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKBMAJEZK100MG_12_05_2025.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "09/05/2025",
+          "sha256": "2684f10fafc112387cb86679b1df23c81a3c0b90d66a941aa52745e2e2acf7da",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Majezik Duo 100 mg/8 mg film kaplı tablet",
+      "brand": "Majezik",
+      "form": "film kaplı tablet",
+      "ingredients": [
+        [
+          "flurbiprofen",
+          "Flurbiprofen",
+          "100 mg/tablet"
+        ],
+        [
+          "tiyokolsikosid",
+          "Tiyokolşikosid",
+          "8 mg/tablet"
+        ]
+      ],
+      "purpose": "İltihap giderici ağrı kesici ve kas gevşetici içeren birleşik üründür; ağrılı kas spazmları ve bazı kas-iskelet sistemi rahatsızlıklarında kullanılır.",
+      "effects": "KT'de karın ağrısı, bulantı, kusma ve ishal hafif yan etkiler arasında listelenir; bu listede sıklık belirtilmediğinden bunlara 'yaygın' denemez.",
+      "warnings": "Standart Majezik ile aynı içerikte değildir. Gebelikte ve emzirirken kullanılmaz. Mide-bağırsak kanaması ve ciddi alerji riski vardır; sersemlik veya uyku hali olursa araç kullanılmamalıdır.",
+      "id": "majez_1",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "majez_1_kt",
+          "title": "TİTCK · Majezik Duo 100 mg/8 mg film kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/1312kttemiz_56285fef-786c-447c-84db-69ac59409fc4.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "06/06/2024",
+          "sha256": "86ad90f89c1d8c7464b9ae1ba333668a7e35557c6fd9a2144fda14156bbce25d",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "majez_1_kub",
+          "title": "TİTCK · Majezik Duo 100 mg/8 mg film kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/1311kubtemiz_15520fee-a3f0-4900-82f5-1a5b5269d75f.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "06/06/2024",
+          "sha256": "aafdc769f55512e83d6720fc2430a98762081625829334640ead123dc5a64875",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Augmentin 500 mg/125 mg film kaplı tablet",
+      "brand": "Augmentin",
+      "form": "film kaplı tablet",
+      "ingredients": [
+        [
+          "amoksisilin",
+          "Amoksisilin",
+          "500 mg/tablet"
+        ],
+        [
+          "klavulanik_asit",
+          "Klavulanik asit",
+          "125 mg/tablet"
+        ]
+      ],
+      "purpose": "Duyarlı bakterilerin neden olduğu belirli solunum yolu, idrar yolu, deri-yumuşak doku ve diş enfeksiyonlarında kullanılan bir antibiyotiktir.",
+      "effects": "Yetişkinlerde ishal çok yaygındır. Bulantı, kusma ve mukozalarda mantar enfeksiyonu yaygın yan etkilerdir.",
+      "warnings": "Penisilin alerjisinde veya daha önce amoksisilin/klavulanat ile ilişkili sarılık ya da karaciğer bozukluğu yaşandıysa kullanılmaz. Şiddetli veya kanlı ishalde tıbbi değerlendirme gerekir. Antibiyotik seçimini hekim yapar.",
+      "id": "augment_1",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "augment_1_kt",
+          "title": "TİTCK · Augmentin 500 mg/125 mg film kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/TTCKOnaylKTAUGMENTN500_25_12_2024.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "24/12/2024",
+          "sha256": "ee07e66c2635693208dac1e0e26d929e712163c55544faeb45be75605d923ae2",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "augment_1_kub",
+          "title": "TİTCK · Augmentin 500 mg/125 mg film kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/TTCKOnaylKBAUGMENTN500_25_12_2024.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "24/12/2024",
+          "sha256": "e709f59cc80ee307d0a41f76e9055d8875aee6dc1a81c6e0225ffb885a72385a",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Augmentin 875 mg/125 mg film kaplı tablet",
+      "brand": "Augmentin",
+      "form": "film kaplı tablet",
+      "ingredients": [
+        [
+          "amoksisilin",
+          "Amoksisilin",
+          "875 mg/tablet"
+        ],
+        [
+          "klavulanik_asit",
+          "Klavulanik asit",
+          "125 mg/tablet"
+        ]
+      ],
+      "purpose": "Duyarlı bakterilerin neden olduğu belirli solunum yolu, idrar yolu, deri-yumuşak doku ve diş enfeksiyonlarında kullanılan bir antibiyotiktir.",
+      "effects": "Yetişkinlerde ishal çok yaygındır. Bulantı, kusma ve mukozalarda mantar enfeksiyonu yaygın yan etkilerdir.",
+      "warnings": "Penisilin alerjisinde veya daha önce amoksisilin/klavulanat ile ilişkili sarılık ya da karaciğer bozukluğu yaşandıysa kullanılmaz. Diğer Augmentin güç ve formlarıyla aynı ürün sayılmaz. Antibiyotik seçimini hekim yapar.",
+      "id": "augment_2",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "augment_2_kt",
+          "title": "TİTCK · Augmentin 875 mg/125 mg film kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/TTCKOnaylKTAUGMENTN825_25_12_2024.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "24/12/2024",
+          "sha256": "574cbef3dc6508ea8e13e14d699edc715fdeb25e6ac4f5cd75e259d796cd5108",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "augment_2_kub",
+          "title": "TİTCK · Augmentin 875 mg/125 mg film kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/TTCKOnaylKBAUGMENTN875MG_25_12_2024.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "24/12/2024",
+          "sha256": "90e98f6cbb47c677e1801cfb568e5bde5f786f684f0b95cdf3ba0a367f18e541",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Arveles 25 mg film kaplı tablet",
+      "brand": "Arveles",
+      "form": "film kaplı tablet",
+      "ingredients": [
+        [
+          "deksketoprofen",
+          "Deksketoprofen (trometamol olarak)",
+          "25 mg/tablet"
+        ]
+      ],
+      "purpose": "İltihap giderici bir ağrı kesicidir (NSAİİ); bazı eklem hastalıklarında, akut kas-iskelet ağrıları, ameliyat sonrası ağrı ve adet ağrısında kullanılır.",
+      "effects": "Yaygın olarak bulantı veya kusma, üst karın ağrısı, ishal ve hazımsızlık bildirilmiştir.",
+      "warnings": "NSAİİ alerjisi, aktif veya tekrarlayan mide-bağırsak ülseri ve kanaması önemli engellerdir. Böbrek, karaciğer, kalp hastalığı veya gebelik varsa uygunluğu hekim değerlendirmelidir.",
+      "id": "arveles_2",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "arveles_2_kt",
+          "title": "TİTCK · Arveles 25 mg film kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/UYGUNKTARVELESTABLETMENARINI_24_02_2026.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "24/02/2026",
+          "sha256": "e2ec215fec213a5cd30a464dd215a2613e06d591cdfd54648fb5ae2e53e04911",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "arveles_2_kub",
+          "title": "TİTCK · Arveles 25 mg film kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/UYGUNKBARVELESTABLET_24_02_2026.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "24/02/2026",
+          "sha256": "983f8cab230e3bb050e95a09fe86bdbe142fa4b64831d9da712da861c984cda0",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Apranax Fort 550 mg film kaplı tablet",
+      "brand": "Apranax",
+      "form": "film kaplı tablet",
+      "ingredients": [
+        [
+          "naproksen",
+          "Naproksen sodyum",
+          "550 mg/tablet"
+        ]
+      ],
+      "purpose": "İltihap giderici ağrı kesicidir (NSAİİ); romatizmal eklem hastalıkları, akut kas-iskelet ağrıları ve adet sancılarında kullanılır.",
+      "effects": "Yaygın olarak mide ağrısı veya yanması, bulantı, kusma, ishal, kabızlık, hazımsızlık, baş ağrısı ve baş dönmesi bildirilmiştir.",
+      "warnings": "Mide-bağırsak ülseri ve kanaması ile kalp-damar riskleri vardır. NSAİİ alerjisinde kullanılmaz; böbrek, karaciğer, kalp hastalığı ve gebelikte hekim değerlendirmesi gerekir.",
+      "id": "apranax_1",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "apranax_1_kt",
+          "title": "TİTCK · Apranax Fort 550 mg film kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/aprannaxkt_23_12_2025.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "22/12/2025",
+          "sha256": "b8f6793c4c375a8df702f2554406280e3a7b9185f9e3ba2947b4c483a5e2338b",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "apranax_1_kub",
+          "title": "TİTCK · Apranax Fort 550 mg film kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/aprannaxkb_23_12_2025.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "22/12/2025",
+          "sha256": "121a5e63ec283d78ee3e9ab24b233361ed60c5bc5ded75698b423af73c86a5d6",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dolven 600 mg film kaplı tablet",
+      "brand": "Dolven",
+      "form": "film kaplı tablet",
+      "ingredients": [
+        [
+          "ibuprofen",
+          "İbuprofen",
+          "600 mg/tablet"
+        ]
+      ],
+      "purpose": "İltihap giderici ağrı kesicidir (NSAİİ); romatizmal hastalıklar, akut kas-iskelet ağrısı, ameliyat sonrası ağrı ve adet ağrısında kullanılır.",
+      "effects": "Yaygın olarak mide ağrısı, bulantı, hazımsızlık, ishal veya kabızlık, baş ağrısı ve yorgunluk bildirilmiştir.",
+      "warnings": "Mide-bağırsak kanaması ve ülser ile kalp-damar riskleri vardır. NSAİİ alerjisi, ciddi böbrek veya kalp hastalığı ve gebelik için hekim değerlendirmesi gerekir. Siyah dışkı veya kan kusma acil değerlendirilmelidir.",
+      "id": "dolven_2",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "dolven_2_kt",
+          "title": "TİTCK · Dolven 600 mg film kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/yaynlanacakktdolven600_aea4019d-56d4-4ae6-a5d7-f48f0b327057.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "24/11/2021",
+          "sha256": "bcd7186a1329c23aea11843ce9e0a82693ba06baa54093d6a20b8cbafda70bd7",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "dolven_2_kub",
+          "title": "TİTCK · Dolven 600 mg film kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/yaynlanacakkbdolven600_8b5b2e21-a66c-4d44-a7c3-c2e6b4cb049f.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "24/11/2021",
+          "sha256": "381f601aec5f2c802043fd669dc74054b433b35487ed14f4a9652098b57c6e4e",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dolven 100 mg/5 ml pediatrik şurup",
+      "brand": "Dolven",
+      "form": "pediatrik şurup",
+      "ingredients": [
+        [
+          "ibuprofen",
+          "İbuprofen",
+          "100 mg/5 ml"
+        ]
+      ],
+      "purpose": "Çocuklarda ateşin ve hafif-orta şiddette ağrının belirtilerini gidermek ve bazı çocukluk çağı eklem hastalıklarında kullanılmak üzere ruhsatlandırılmış ibuprofen içeren üründür.",
+      "effects": "Yaygın olarak mide ağrısı, hazımsızlık, bulantı, kusma, ishal veya kabızlık ve baş ağrısı bildirilmiştir.",
+      "warnings": "Çocuğun yaşı, kilosu ve sıvı kaybı durumu önemlidir; bu sohbet çocuk dozu hesaplamaz. NSAİİ alerjisi ve önceki mide-bağırsak kanaması önemli engellerdir. Tablet formuyla aynı ürün değildir.",
+      "id": "dolven_0",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "dolven_0_kt",
+          "title": "TİTCK · Dolven 100 mg/5 ml pediatrik şurup · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/DolvenKTONAY_18_05_2026.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "15/05/2026",
+          "sha256": "a241d8e34b6bf361a6a61b93f6fb878a10daf35b58fbeceb3183ab52c6411298",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "dolven_0_kub",
+          "title": "TİTCK · Dolven 100 mg/5 ml pediatrik şurup · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/DolvenKBONAY_18_05_2026.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "15/05/2026",
+          "sha256": "a1521d81e8762e2301bf2a9a61eedd1db366d6ab32dc9d9cf8af045056d0f49a",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nurofen 200 mg kaplı tablet",
+      "brand": "Nurofen",
+      "form": "kaplı tablet",
+      "ingredients": [
+        [
+          "ibuprofen",
+          "İbuprofen",
+          "200 mg/tablet"
+        ]
+      ],
+      "purpose": "İltihap giderici ağrı kesicidir (NSAİİ); bazı romatizmal hastalıklarda, akut kas-iskelet ve ameliyat sonrası ağrıda ve adet ağrısında kullanılır.",
+      "effects": "KT'de bulantı, kusma, karın rahatsızlığı, ishal, kabızlık ve gaz hafif yan etkiler arasında listelenir; bu listeye 'yaygın' sıklığı atanmamıştır.",
+      "warnings": "Mide-bağırsak kanaması ve ülser ile kalp-damar riskleri vardır. NSAİİ alerjisi, ciddi organ hastalığı veya gebelik varsa hekim değerlendirmesi gerekir. Cold & Flu ve Plus aynı içerikte değildir.",
+      "id": "nurofen_0",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "nurofen_0_kt",
+          "title": "TİTCK · Nurofen 200 mg kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/uygun-kt.pdf_329e8a41-773e-4168-8b2a-38901d6802bc.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "31/12/2019",
+          "sha256": "de2df181e3c3d501dfe328e7c1e7a58c5728e0a9c47e64f2f87d9dca34ede3ec",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "nurofen_0_kub",
+          "title": "TİTCK · Nurofen 200 mg kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/24fa0229-91f0-4558-9c82-6e861ad1e9ee.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "29/01/2019",
+          "sha256": "7da03d726c04cc6b0e53c222d4e9147a7405376359c28ab5a5aeebd1dda28c68",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Minoset 500 mg tablet",
+      "brand": "Minoset",
+      "form": "tablet",
+      "ingredients": [
+        [
+          "parasetamol",
+          "Parasetamol",
+          "500 mg/tablet"
+        ]
+      ],
+      "purpose": "Hafif ve orta şiddette ağrı ve ateşin belirtilerini gidermek için kullanılan ağrı kesici ve ateş düşürücüdür.",
+      "effects": "Yaygın olarak bulantı, kusma, karın ağrısı, hazımsızlık, baş dönmesi ve uyku hali bildirilmiştir.",
+      "warnings": "Başka parasetamol içeren ilaçlarla birlikte kullanılmaz; doz aşımı karaciğere zarar verebilir. Şiddetli karaciğer veya böbrek yetmezliğinde kullanılmaz. Alkol ve diğer ilaçlar için eczacıya danışılmalıdır.",
+      "id": "minoset_0",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "minoset_0_kt",
+          "title": "TİTCK · Minoset 500 mg tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKTMNOOSET500MGTB_22_06_2026.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "20/06/2026",
+          "sha256": "2ed3138a0e1c42117b8471dc48e4a7bb06ca35f519b6bf6a3dbabf399d6d2dcd",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "minoset_0_kub",
+          "title": "TİTCK · Minoset 500 mg tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKBMNOSET500MGTB_22_06_2026.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "20/06/2026",
+          "sha256": "8536026e044082eee0e77e6e060798cfbf9adef7f41a4a52d20bb4970e7d79bb",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Aspirin 500 mg tablet",
+      "brand": "Aspirin",
+      "form": "tablet",
+      "ingredients": [
+        [
+          "asetilsalisilik_asit",
+          "Asetilsalisilik asit",
+          "500 mg/tablet"
+        ]
+      ],
+      "purpose": "Hafif ve orta şiddette ağrı ve ateşte kullanılan ağrı kesici, ateş düşürücü ve iltihap giderici bir üründür.",
+      "effects": "Yaygın olarak mide yanması, bulantı, kusma, mide ve karın ağrısı bildirilmiştir.",
+      "warnings": "Kanama ve mide-bağırsak ülseri riski vardır. Salisilat alerjisinde ve bazı kanama bozukluklarında kullanılmaz. Çocuk veya ergenlerde, özellikle ateşli hastalık sırasında, hekim değerlendirmesi gerekir; farklı güçteki kalp ilaçlarının yerine geçmez.",
+      "id": "aspirin_1",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "aspirin_1_kt",
+          "title": "TİTCK · Aspirin 500 mg tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/onaylkt_01_12_2025.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "27/11/2025",
+          "sha256": "02ac48c2e9efb1926a7b7e886aada35db3b286906ec982861599f037109f2267",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "aspirin_1_kub",
+          "title": "TİTCK · Aspirin 500 mg tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/onaylkb_01_12_2025.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "27/11/2025",
+          "sha256": "8e80afe1e5e0a477105f4fa232ac2b8a30ec212b0c224edafb85884fafbcbe7c",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Coraspin 100 mg enterik kaplı tablet",
+      "brand": "Coraspin",
+      "form": "enterik kaplı tablet",
+      "ingredients": [
+        [
+          "asetilsalisilik_asit",
+          "Asetilsalisilik asit",
+          "100 mg/tablet"
+        ]
+      ],
+      "purpose": "Trombositlerin kümelenmesini azaltır; belirli kalp ve damar hastalıklarında pıhtı oluşumuna karşı hekim tarafından planlanan tedavinin parçasıdır.",
+      "effects": "Yaygın olarak mide yanması, bulantı, kusma, karın ağrısı, ishal ve sindirim kanalından küçük kan kayıpları bildirilmiştir.",
+      "warnings": "Kanama riskini artırabilir. Aktif mide ülseri, kanama eğilimi veya salisilat alerjisinde kullanılmaz. Kalp-damar korunması amacıyla kendi kendinize başlamayın veya tedavinizi değiştirmeyin.",
+      "id": "coraspin_1",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "coraspin_1_kt",
+          "title": "TİTCK · Coraspin 100 mg enterik kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/Coraspin100KT_b106829a-e8be-473a-b4b3-92bef696ed36.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "29/08/2024",
+          "sha256": "f0c3d2ecd6c8bc2cd769e305cb43a0a362fd3fc937a4e6919dde0a572b7073eb",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "coraspin_1_kub",
+          "title": "TİTCK · Coraspin 100 mg enterik kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/Coraspin100KB_8b4502da-ab23-4128-80df-7de6fe3985b1.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "29/08/2024",
+          "sha256": "7470e5242e18c0cad0c24950016c5fe2a00f28f5acb0999cad64f784a6091f5b",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Voltaren 50 mg enterik kaplı tablet",
+      "brand": "Voltaren",
+      "form": "enterik kaplı tablet",
+      "ingredients": [
+        [
+          "diklofenak",
+          "Diklofenak sodyum",
+          "50 mg/tablet"
+        ]
+      ],
+      "purpose": "İltihap giderici ağrı kesicidir (NSAİİ); belirli eklem hastalıkları, akut kas-iskelet ağrısı, ameliyat sonrası ağrı ve adet ağrısında kullanılır.",
+      "effects": "Yaygın olarak baş ağrısı, sersemlik veya baş dönmesi, bulantı, kusma, ishal, hazımsızlık ve karın ağrısı bildirilmiştir.",
+      "warnings": "Mide-bağırsak kanaması, ülser ve kalp-damar riskleri vardır. NSAİİ alerjisi ve belirli kalp-damar hastalıkları önemli engellerdir. Jel ve tablet aynı ürün sayılmaz.",
+      "id": "voltaren_0",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "voltaren_0_kt",
+          "title": "TİTCK · Voltaren 50 mg enterik kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVoltaren50mgkttemiz_b3da81c8-9ff9-43fc-8e47-9d640929fcb1.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "25/09/2026",
+          "sha256": "6ba3611739bf4d7708ad37bf3de0fda56af41e6cbd7ed0809d1c7018aa3a5b37",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "voltaren_0_kub",
+          "title": "TİTCK · Voltaren 50 mg enterik kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVoltaren50mgkubtemiz_5f1c9cd8-df6c-497d-92d8-494b7ffd4039.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "25/09/2026",
+          "sha256": "170582e8051a4cdcde1b57231d0ba4c409de1e63d23ed3f240461a5004610ecd",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Buscopan 10 mg kaplı tablet",
+      "brand": "Buscopan",
+      "form": "kaplı tablet",
+      "ingredients": [
+        [
+          "hiyosin_butilbromur",
+          "Hiyosin-N-butilbromür",
+          "10 mg/tablet"
+        ]
+      ],
+      "purpose": "Mide, bağırsak, safra yolları ve idrar yolları gibi organların düz kas spazmlarını gidermek için kullanılan spazm çözücüdür.",
+      "effects": "KT'de ağız kuruluğu, kalp atışında hızlanma ve deri reaksiyonları 'yaygın olmayan' olarak listelenir; yaygın yan etki gibi sunulmaz.",
+      "warnings": "Dar açılı glokom, bağırsak tıkanıklığı ve miyastenia gravis gibi durumlarda kullanılmaz. Şiddetli veya nedeni açıklanamayan ve süren karın ağrısını bu ürünle bastırmaya çalışmadan doktora başvurun.",
+      "id": "buscopan_0",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "buscopan_0_kt",
+          "title": "TİTCK · Buscopan 10 mg kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/ONAYLIKT_30_04_2025.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "22/04/2025",
+          "sha256": "e5015ab25c9a0230498752dcba2fcc0fcf8aeb54ef7950da7b176e34f470a8ac",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "buscopan_0_kub",
+          "title": "TİTCK · Buscopan 10 mg kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/ONAYLIKB_30_04_2025.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "22/04/2025",
+          "sha256": "7398d46f44585b21935125195fc5c8d2c4f830d2a04094f936fbd4c2e7a13016",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rennie 680 mg/80 mg çiğneme tableti",
+      "brand": "Rennie",
+      "form": "çiğneme tableti",
+      "ingredients": [
+        [
+          "kalsiyum_karbonat",
+          "Kalsiyum karbonat",
+          "680 mg/tablet"
+        ],
+        [
+          "magnezyum_karbonat",
+          "Magnezyum karbonat",
+          "80 mg/tablet"
+        ]
+      ],
+      "purpose": "Mide asidini nötralize eden antasittir; mide yanması, ağza acı-ekşi su gelmesi ve asitle ilişkili hazımsızlık belirtilerinde kullanılır.",
+      "effects": "KT'de bulantı, kusma, ishal ve kabızlık gibi etkilerin sıklığı 'bilinmiyor' olarak belirtilir; bunlara yaygın denemez.",
+      "warnings": "Ağır böbrek yetmezliği, yüksek kan kalsiyumu ve bazı böbrek taşı durumlarında kullanılmaz. Uzun süreli kontrolsüz kullanım mineral dengesini bozabilir; diğer ilaçların emilimini etkileyebilir.",
+      "id": "rennie_0",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "rennie_0_kt",
+          "title": "TİTCK · Rennie 680 mg/80 mg çiğneme tableti · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/renniekt_08_05_2026.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "06/05/2026",
+          "sha256": "f094865efd001ce7fa584cd7da77515451ffeea31a478a9ecdeb947a5c8c3f3c",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "rennie_0_kub",
+          "title": "TİTCK · Rennie 680 mg/80 mg çiğneme tableti · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/renniekb_08_05_2026.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "06/05/2026",
+          "sha256": "1761afd459905edaca272e7435acd71ab48fab3ac59982c0d0152760efb23b54",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gaviscon 500 mg/267 mg/160 mg/10 ml oral süspansiyon",
+      "brand": "Gaviscon",
+      "form": "oral süspansiyon",
+      "ingredients": [
+        [
+          "sodyum_aljinat",
+          "Sodyum aljinat",
+          "500 mg/10 ml"
+        ],
+        [
+          "sodyum_bikarbonat",
+          "Sodyum bikarbonat",
+          "267 mg/10 ml"
+        ],
+        [
+          "kalsiyum_karbonat",
+          "Kalsiyum karbonat",
+          "160 mg/10 ml"
+        ]
+      ],
+      "purpose": "Reflüye bağlı mide yanması, hazımsızlık ve mideden ağza asit gelmesi gibi belirtileri gidermek için kullanılır.",
+      "effects": "Bu KT'de doğrulanmış bir yaygın yan etki listesi yoktur. Alerjik reaksiyonlar bildirilir; bunlar yaygın olarak sınıflandırılmaz.",
+      "warnings": "Sodyum veya kalsiyum kısıtlaması, böbrek veya kalp hastalığı varsa danışılmalıdır. Diğer ilaçların emilimini etkileyebilir. Yedi gün içinde düzelmeyen şikayetlerde doktor değerlendirmesi gerekir.",
+      "id": "gaviscon_1",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "gaviscon_1_kt",
+          "title": "TİTCK · Gaviscon 500 mg/267 mg/160 mg/10 ml oral süspansiyon · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/yaynlanacakktgaviscon500_03e4f465-b280-40e8-b7fd-cdf8ba3bdd70.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "24/11/2021",
+          "sha256": "fcf4896ee55132a0f2527b4c246104b0dac54a4d61e2d377d98b871df942bf8b",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "gaviscon_1_kub",
+          "title": "TİTCK · Gaviscon 500 mg/267 mg/160 mg/10 ml oral süspansiyon · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/yaynlanacakkbgaviscon500_e10e1d1c-355e-47f0-b392-943aac51f355.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "24/11/2021",
+          "sha256": "fe7047a23b332b2cf2b529d515f460c5153a22740fbac7ac30e431c62a368b32",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nexium 20 mg enterik kaplı pellet tablet",
+      "brand": "Nexium",
+      "form": "enterik kaplı pellet tablet",
+      "ingredients": [
+        [
+          "esomeprazol",
+          "Esomeprazol (magnezyum trihidrat olarak)",
+          "20 mg/tablet"
+        ]
+      ],
+      "purpose": "Mide asidi üretimini azaltan proton pompası inhibitörüdür; reflü ve bazı ülser hastalıklarının tedavisinde kullanılır.",
+      "effects": "Yaygın olarak baş ağrısı, karın ağrısı, ishal, kabızlık, gaz, bulantı veya kusma ve midede iyi huylu polipler bildirilmiştir.",
+      "warnings": "Açıklanamayan kilo kaybı, yutma güçlüğü, kanlı kusma veya siyah dışkı varsa değerlendirme gerekir. Uzun süreli kullanım ve diğer ilaçlarla birlikte kullanım hekim tarafından gözden geçirilmelidir.",
+      "id": "nexium_1",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "nexium_1_kt",
+          "title": "TİTCK · Nexium 20 mg enterik kaplı pellet tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/nexium20kttemizkopya_7c59766f-b4b8-412c-b35e-86d4a16e6d51.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "19/08/2022",
+          "sha256": "91126b053e92b402f08da7ea78c0cd411bcfcc8d1a7d8cbae00b58cb819bb400",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "nexium_1_kub",
+          "title": "TİTCK · Nexium 20 mg enterik kaplı pellet tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/nexium20kubtemizkopya_d9a4c488-5b04-4c67-8450-8256d08bf403.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "19/08/2022",
+          "sha256": "3ef26c4da48e2d466978b5e310dbca6e48610bac92584f1219a1c64fbb9c2b10",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Panto 40 mg enterik kaplı tablet",
+      "brand": "Panto",
+      "form": "enterik kaplı tablet",
+      "ingredients": [
+        [
+          "pantoprazol",
+          "Pantoprazol (sodyum seskihidrat olarak)",
+          "40 mg/tablet"
+        ]
+      ],
+      "purpose": "Mide asidi üretimini azaltan proton pompası inhibitörüdür; reflü özofajit ve bazı mide-onikiparmak bağırsağı ülserlerinin tedavisinde kullanılır.",
+      "effects": "Midede iyi huylu polipler yaygın olarak listelenir. Baş ağrısı, ishal, bulantı ve karın ağrısı bu KT'de 'yaygın olmayan' grubundadır.",
+      "warnings": "Açıklanamayan kilo kaybı, tekrarlayan kusma, kanlı kusma, yutma güçlüğü veya siyah dışkı varsa doktora başvurulmalıdır. Uzun süreli kullanım ve karaciğer hastalığı takip gerektirir.",
+      "id": "panto_34",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "panto_34_kt",
+          "title": "TİTCK · Panto 40 mg enterik kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KTPANTO_b33e23e1-d5ea-4c31-b6fe-3acdeede3556.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "01/06/2020",
+          "sha256": "3bfca01452a29394785cccdca039ac6af2a28c8660e80ca1ffe62797764f6309",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "panto_34_kub",
+          "title": "TİTCK · Panto 40 mg enterik kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KBPANTO_232d1308-7253-476e-9bec-dc17f8ccfb15.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "01/06/2020",
+          "sha256": "840e7d4bd7007a152d02f1e070c36c6115c124cd859813c972eefa6818868953",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lansor 30 mg mikropellet kapsül",
+      "brand": "Lansor",
+      "form": "mikropellet kapsül",
+      "ingredients": [
+        [
+          "lansoprazol",
+          "Lansoprazol",
+          "30 mg/kapsül"
+        ]
+      ],
+      "purpose": "Mide asidi üretimini azaltan proton pompası inhibitörüdür; reflü özofajit ve mide-onikiparmak bağırsağı ülserlerinin tedavisi ve önlenmesinde kullanılır.",
+      "effects": "Yaygın olarak baş ağrısı, baş dönmesi, bulantı, ishal, karın ağrısı, kabızlık, gaz ve midede iyi huylu polipler bildirilmiştir.",
+      "warnings": "Ciddi karaciğer hastalığı, sürekli ishal veya yeni ve açıklanamayan mide yakınmaları varsa danışılmalıdır. Uzun süreli kullanım hekim tarafından gözden geçirilmelidir.",
+      "id": "lansor_1",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "lansor_1_kt",
+          "title": "TİTCK · Lansor 30 mg mikropellet kapsül · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/TTCKOnaylKTLANSOR30MG_47faa2fd-0ca4-412a-a561-654be268a213.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "24/01/2022",
+          "sha256": "2bde2f3c9f8d9223d011ebb0dbab1a70120b23fd575507c093db3bf997d9d552",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "lansor_1_kub",
+          "title": "TİTCK · Lansor 30 mg mikropellet kapsül · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/TTCKOnaylKBLANSOR30MG_4f756b96-3fd9-4639-90ac-b26107ba89c8.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "24/01/2022",
+          "sha256": "8704ba0fd864dbec010b77faef5a732a14f663398cff7fc5797bab492e0fa386",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zyrtec 10 mg film kaplı tablet",
+      "brand": "Zyrtec",
+      "form": "film kaplı tablet",
+      "ingredients": [
+        [
+          "setirizin",
+          "Setirizin dihidroklorür",
+          "10 mg/tablet"
+        ]
+      ],
+      "purpose": "Alerjik nezlenin burun ve göz belirtileri ile kurdeşen tedavisinde kullanılan antihistaminiktir.",
+      "effects": "Yaygın olarak uyuklama, sersemlik, baş ağrısı, bulantı, ağız kuruluğu ve halsizlik bildirilmiştir.",
+      "warnings": "Diyaliz gerektiren ağır böbrek yetmezliğinde kullanılmaz; diğer böbrek sorunlarında hekim değerlendirmesi gerekir. Uyku hali varsa araç kullanılmamalıdır; alkol ve diğer ilaçlar konusunda danışılmalıdır.",
+      "id": "zyrtec_1",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "zyrtec_1_kt",
+          "title": "TİTCK · Zyrtec 10 mg film kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ZYRTECTABLETKT_aabb6ce8-e022-4899-8da0-f888034594a1.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "04/05/2023",
+          "sha256": "18e0feebc9f3157ebfa5675d1677ce7a3b794194d1186a18a636a8f65832280a",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "zyrtec_1_kub",
+          "title": "TİTCK · Zyrtec 10 mg film kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ZYRTECTABLETKB_272ea4d6-570c-4066-be19-079cec472586.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "04/05/2023",
+          "sha256": "463abefb6cfe2baeb236badd8eb0e6aaca555afb182e509a53147f17ccc002c6",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Aerius 5 mg film kaplı tablet",
+      "brand": "Aerius",
+      "form": "film kaplı tablet",
+      "ingredients": [
+        [
+          "desloratadin",
+          "Desloratadin",
+          "5 mg/tablet"
+        ]
+      ],
+      "purpose": "Alerjik nezlede hapşırık, burun ve göz yakınmaları ile kurdeşene bağlı kaşıntı ve kabarıklıkları azaltan antihistaminiktir.",
+      "effects": "Yaygın olarak yorgunluk, ağız kuruluğu ve baş ağrısı bildirilmiştir.",
+      "warnings": "Desloratadin veya loratadin alerjisinde kullanılmaz. Böbrek sorunu veya nöbet öyküsü varsa danışılmalıdır. Gebelik ve emzirme için sağlık uzmanı değerlendirmesi gerekir.",
+      "id": "aerius_1",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "aerius_1_kt",
+          "title": "TİTCK · Aerius 5 mg film kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/uygunktaeriustb_ae9c13f0-bb2f-4001-aa9c-789c35826cc9.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "07/02/2023",
+          "sha256": "259af4e1f080c2fca7849e3c26dd7f382fc6c031158e198508f856754f1fb24e",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "aerius_1_kub",
+          "title": "TİTCK · Aerius 5 mg film kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/uygunkbaeriustb_e98c73c8-77ad-4f1a-984a-6e145b0291ec.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "07/02/2023",
+          "sha256": "9aea0ed2bca56ccdc4415af2feb6144591942be1ba27baedb3e504165041a3b0",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Claritine 10 mg tablet",
+      "brand": "Claritine",
+      "form": "tablet",
+      "ingredients": [
+        [
+          "loratadin",
+          "Loratadin",
+          "10 mg/tablet"
+        ]
+      ],
+      "purpose": "Alerjik nezle ve kronik nedeni bilinmeyen kurdeşene bağlı belirtileri azaltan antihistaminiktir.",
+      "effects": "KT, çalışmalarda en sık bildirilen etkileri uyku hali, baş ağrısı, iştah artışı, gastrit ve uykusuzluk olarak verir; bu ifade tümüne sayısal 'yaygın' sıklığı atamaz.",
+      "warnings": "Loratadin veya ürün içeriğine alerjide kullanılmaz. Ciddi karaciğer hastalığı varsa danışılmalıdır. Uyku hali gelişirse araç kullanmayın; gebelik ve emzirme için sağlık uzmanına danışın.",
+      "id": "claritine_0",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "claritine_0_kt",
+          "title": "TİTCK · Claritine 10 mg tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/ClaritinetabletKT_169032a3-a7a9-49f0-a4a5-ae34aa3740e6.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "02/06/2021",
+          "sha256": "f317c41b0f4e54eaf32f3e179f81987a325cd3385d3434a00c090d00ebc7207a",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "claritine_0_kub",
+          "title": "TİTCK · Claritine 10 mg tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/ClaritinetabletKB_db5210bf-3c68-4edb-8b64-8ea09c1f1537.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "02/06/2021",
+          "sha256": "094ff4df655946941f769c1ce6269c7833a456af9453eb596ebbbea3a400a2bb",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ventolin 100 mcg basınçlı inhalasyon süspansiyonu",
+      "brand": "Ventolin",
+      "form": "basınçlı inhalasyon süspansiyonu",
+      "ingredients": [
+        [
+          "salbutamol",
+          "Salbutamol (sülfat olarak)",
+          "100 mcg/püskürtme"
+        ]
+      ],
+      "purpose": "Hava yollarını hızla genişleten rahatlatıcıdır; astımda bronş daralmasını ve KOAH belirtilerini gidermede kullanılır. Kontrol edici astım tedavisinin yerine geçmez.",
+      "effects": "Yaygın olarak titreme, baş ağrısı ve kalp atımında hızlanma bildirilmiştir.",
+      "warnings": "Rahatlatıcı ihtiyacının artması veya etkinin azalması hastalığın kötüleşmesini gösterebilir; tıbbi değerlendirme gerekir. İnhaler, şurup ve nebül aynı ürün sayılmaz. Ciddi solunum güçlüğünde sohbeti beklemeyin.",
+      "id": "ventolin_1",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "ventolin_1_kt",
+          "title": "TİTCK · Ventolin 100 mcg basınçlı inhalasyon süspansiyonu · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKTVENTOLN100NH_03_07_2025.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "03/07/2025",
+          "sha256": "65f4017d9fbf4f5d1f0f1f473b704a406e90eb669c19783d0096829b7b71f85a",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "ventolin_1_kub",
+          "title": "TİTCK · Ventolin 100 mcg basınçlı inhalasyon süspansiyonu · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKBVENTOLN100NH_03_07_2025.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "03/07/2025",
+          "sha256": "f1603b2992d5ffc7a8815f58dc3fb25c7106f278384ea084c8f3e773187a8584",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Euthyrox 50 mcg tablet",
+      "brand": "Euthyrox",
+      "form": "tablet",
+      "ingredients": [
+        [
+          "levotiroksin",
+          "Levotiroksin sodyum",
+          "50 mcg/tablet"
+        ]
+      ],
+      "purpose": "Sentetik tiroid hormonudur; tiroid hormon eksikliğinin yerine konması ve bazı başka tiroid hastalıklarında hekim tarafından planlanan tedavide kullanılır.",
+      "effects": "KT'de çarpıntı, titreme, terleme, uykusuzluk ve ishal gibi etkiler sıklığı bilinmeyen olarak listelenir; özellikle fazla hormon etkisiyle görülebilir. Yaygın sıklıkta oldukları söylenemez.",
+      "warnings": "Tedavi edilmeyen tiroid hormonu fazlalığı, böbreküstü bezi yetersizliği ve bazı akut kalp hastalıklarında kullanılmaz. Kan testleriyle takip gerekir; zayıflama amacıyla kullanılmaz. Diğer ilaçlar emilimini etkileyebilir.",
+      "id": "euthyrox_2",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "euthyrox_2_kt",
+          "title": "TİTCK · Euthyrox 50 mcg tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/EUTHYROX50mcgtabletkt_3ef4ab4b-1aad-4614-bf84-0e6477eb4a77.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "11/07/2023",
+          "sha256": "0ae3ab6ff254c87a74be24e13520d4a2b543d2d3057112a64eca1562308cf9fc",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "euthyrox_2_kub",
+          "title": "TİTCK · Euthyrox 50 mcg tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/EUTHYROX50mcgtabletkub_dced05cc-de3c-40d2-b38a-1ac717bef4e0.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "11/07/2023",
+          "sha256": "924b6036cd6d2cd07b83c1419b6d86b4b33e750e1cb1a52db4d1a4dbeb67a460",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Beloc ZOK 50 mg kontrollü salımlı film kaplı tablet",
+      "brand": "Beloc",
+      "form": "kontrollü salımlı film kaplı tablet",
+      "ingredients": [
+        [
+          "metoprolol",
+          "Metoprolol süksinat (50 mg metoprolol tartarata eşdeğer)",
+          "47,5 mg/tablet"
+        ]
+      ],
+      "purpose": "Kalpte stres hormonlarının etkisini azaltan beta blokördür; yüksek tansiyon, belirli ritim sorunları, kalp yetmezliği ve bazı başka kalp hastalıkları ile migrenin koruyucu tedavisinde kullanılır.",
+      "effects": "Yorgunluk çok yaygındır. Baş dönmesi, baş ağrısı, nabızda yavaşlama, el-ayaklarda soğukluk ve sindirim yakınmaları yaygın olarak bildirilmiştir.",
+      "warnings": "Çok yavaş nabız, belirli kalp iletim bozuklukları ve bazı kalp yetmezliği durumlarında kullanılmaz. Doktora danışmadan aniden kesilmesi tehlikeli olabilir. ZOK ve diğer Beloc formları aynı ürün sayılmaz.",
+      "id": "beloc_0",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "beloc_0_kt",
+          "title": "TİTCK · Beloc ZOK 50 mg kontrollü salımlı film kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/yaynlanacakbeloc501312kt_02_05_2025.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "26/11/2024",
+          "sha256": "ec9977dea6ec0be0276d34b784e81d2f052af7825aff4948098aaf4f8db7d973",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "beloc_0_kub",
+          "title": "TİTCK · Beloc ZOK 50 mg kontrollü salımlı film kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/yaynlanacakbelok501311kub_02_05_2025.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "26/11/2024",
+          "sha256": "0a1b7c8a8724e053a8de72ae8fb2f43a2cce7e9db713b9cb2cba8ba52fee3e1f",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cipralex 10 mg film kaplı tablet",
+      "brand": "Cipralex",
+      "form": "film kaplı tablet",
+      "ingredients": [
+        [
+          "essitalopram",
+          "Essitalopram (oksalat olarak)",
+          "10 mg/tablet"
+        ]
+      ],
+      "purpose": "Serotonin geri alımını etkileyen antidepresandır (SSRI); depresyon ve belirli kaygı bozuklukları ile obsesif kompulsif bozuklukta kullanılır.",
+      "effects": "Bulantı ve baş ağrısı çok yaygındır. Uyku değişiklikleri, ağız kuruluğu, terleme, ishal veya kabızlık ve cinsel işlev sorunları yaygın olarak bildirilmiştir.",
+      "warnings": "Bazı MAO inhibitörleri ve kalp ritmini etkileyen ilaçlarla birlikte kullanılmaz. Kendine zarar verme düşüncesi veya belirgin ruhsal kötüleşme acil değerlendirme gerektirir. Doktor önerisi olmadan başlanmamalı, doz değiştirilmemeli veya aniden kesilmemelidir.",
+      "id": "cipralex_0",
+      "checked_on": "2026-10-18",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "cipralex_0_kt",
+          "title": "TİTCK · Cipralex 10 mg film kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/10kt_0d9e728e-dbec-4968-a95d-485299dcc974.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "19/07/2024",
+          "sha256": "8139d659a56239fa9831b3fb4881ced18467e7ec6bd493a3eea173caf0efdd8e",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "cipralex_0_kub",
+          "title": "TİTCK · Cipralex 10 mg film kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/10kub_8bdb22b3-3328-4af6-95a5-c79f26746f2c.pdf",
+          "checked_on": "2026-10-18",
+          "approval_date": "19/07/2024",
+          "sha256": "0cda92af2e95e1f702e883c383c02998246058291d19fd4007ec0c22b621ca76",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Calpol 120 mg/5 ml süspansiyon",
+      "brand": "Calpol",
+      "form": "süspansiyon",
+      "ingredients": [
+        [
+          "parasetamol",
+          "Parasetamol",
+          "120 mg/5 ml"
+        ]
+      ],
+      "purpose": "Çocuklarda hafif ve orta şiddette ağrı ve ateş belirtilerini gidermek için kullanılan parasetamol içerir.",
+      "effects": "Yaygın bildirilen etkiler arasında baş ağrısı, baş dönmesi, uyku hali, bulantı, kusma, ishal ve karın ağrısı bulunur.",
+      "warnings": "Başka parasetamol içeren ürünlerle birleştirilmesi karaciğer hasarına yol açabilir. Şiddetli karaciğer veya böbrek yetmezliğinde kullanılmaz. Çocuğun yaşına ve kilosuna uygun ürün seçimini ve kullanımını doktor veya eczacı değerlendirmelidir.",
+      "id": "calpol_1",
+      "checked_on": "2026-10-26",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "calpol_1_kt",
+          "title": "TİTCK · Calpol 120 mg/5 ml süspansiyon · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/kttemiz_94c2e549-fcd0-43b3-a044-7b236c233893.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "25/09/2024",
+          "sha256": "b455439a9ee231807883926a25f76e10ff2a52f160c5c42002396016bd5c9d73",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "calpol_1_kub",
+          "title": "TİTCK · Calpol 120 mg/5 ml süspansiyon · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/kubtemiz_65075bb4-040b-48e0-86f1-932205ce52d2.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "25/09/2024",
+          "sha256": "da424fb9c4699ccca18fbf12fd97658a250adb5cb1840460702d10a1566f1009",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dolorex 50 mg kaplı tablet",
+      "brand": "Dolorex",
+      "form": "kaplı tablet",
+      "ingredients": [
+        [
+          "diklofenak",
+          "Diklofenak potasyum",
+          "50 mg/tablet"
+        ]
+      ],
+      "purpose": "Steroid olmayan iltihap giderici bir ağrı kesicidir. Kas-iskelet ağrıları, ameliyat veya travma sonrası ağrı, diş ağrısı, adet ağrısı ve belirli iltihaplı eklem hastalıklarında kullanılır.",
+      "effects": "Yaygın olarak baş ağrısı, baş dönmesi, bulantı, kusma, ishal, hazımsızlık, karın ağrısı, gaz ve döküntü bildirilmiştir.",
+      "warnings": "Ülser ve mide-bağırsak kanaması ile kalp-damar olayları riski vardır. Aktif veya tekrarlayan ülser, belirli kalp-damar hastalıkları ve gebeliğin son döneminde kullanılmaz. Başka NSAİİ ağrı kesicilerle birleştirilmeden önce sağlık uzmanına danışılmalıdır.",
+      "id": "dolorex_0",
+      "checked_on": "2026-10-26",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "dolorex_0_kt",
+          "title": "TİTCK · Dolorex 50 mg kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/ONAYLIKT_20_01_2026.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "26/12/2025",
+          "sha256": "eaf5cdb4ec7a9dd274280b232356e49f6d970b651bd58392c725f685c3573438",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "dolorex_0_kub",
+          "title": "TİTCK · Dolorex 50 mg kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/ONAYLIKB_20_01_2026.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "26/12/2025",
+          "sha256": "49c91494d4ba229b1aa83169309201a921090f8826f549cf8f400d78b4604c97",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Brufen 400 mg film tablet",
+      "brand": "Brufen",
+      "form": "film tablet",
+      "ingredients": [
+        [
+          "ibuprofen",
+          "İbuprofen",
+          "400 mg/tablet"
+        ]
+      ],
+      "purpose": "Steroid olmayan iltihap giderici bir ağrı kesicidir. Hafif-orta şiddette ağrı, adet ağrısı, akut kas-iskelet ağrıları ve belirli iltihaplı eklem hastalıklarında kullanılır.",
+      "effects": "Yaygın olarak baş ağrısı, baş dönmesi, mide ağrısı, hazımsızlık, ishal, bulantı, kusma, gaz, kabızlık, döküntü ve yorgunluk bildirilmiştir.",
+      "warnings": "Mide-bağırsak kanaması, ülser ve kalp-damar olayları gibi ciddi riskleri vardır. Ülser veya kanama öyküsü, ciddi böbrek, karaciğer veya kalp yetmezliği ve NSAİİ alerjisinde uygun olmayabilir. Kanlı kusma veya siyah dışkıda acil tıbbi değerlendirme gerekir.",
+      "id": "brufen_1",
+      "checked_on": "2026-10-26",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "brufen_1_kt",
+          "title": "TİTCK · Brufen 400 mg film tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/400kt_05_05_2025.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "22/04/2025",
+          "sha256": "2856f80661fc6e09833b210534f43b1539db2e2b25b1384cd9ef54f877998102",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "brufen_1_kub",
+          "title": "TİTCK · Brufen 400 mg film tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/400kub_05_05_2025.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "22/04/2025",
+          "sha256": "ba748babfbea97838d1c324aa66b56fcb71a2e97b66f27f852226aaf02b5f6e4",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Klamoks 500 mg/125 mg film tablet",
+      "brand": "Klamoks",
+      "form": "film tablet",
+      "ingredients": [
+        [
+          "amoksisilin",
+          "Amoksisilin",
+          "500 mg/tablet"
+        ],
+        [
+          "klavulanik_asit",
+          "Klavulanik asit",
+          "125 mg/tablet"
+        ]
+      ],
+      "purpose": "Duyarlı bakterilerin neden olduğu belirli sinüs, orta kulak, solunum yolu, idrar yolu, deri ve diş enfeksiyonlarında kullanılan bir antibiyotiktir. Soğuk algınlığı gibi viral enfeksiyonları tedavi etmez.",
+      "effects": "Erişkinlerde ishal çok yaygın; bulantı, kusma ve ağız veya genital bölgede mantar enfeksiyonu yaygın bildirilmiştir.",
+      "warnings": "Penisilin alerjisinde ve daha önce amoksisilin/klavulanik aside bağlı sarılık veya karaciğer bozukluğu geliştiyse kullanılmaz. Nefes darlığı ve yüz-boğaz şişmesinde acil yardım, şiddetli veya kanlı ishalde hızlı tıbbi değerlendirme gerekir. Antibiyotik seçimi hekim tarafından yapılır.",
+      "id": "klamoks_2",
+      "checked_on": "2026-10-26",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "klamoks_2_kt",
+          "title": "TİTCK · Klamoks 500 mg/125 mg film tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/KLAMOKSUYGUNKT_6b4207fe-f13f-4c9d-87a8-0e11dbcc3b6a.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "22/09/2026",
+          "sha256": "877fe15050732f1915b40be6ed13e0b845b2bba59c18b882ef9c55dec74b1608",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "klamoks_2_kub",
+          "title": "TİTCK · Klamoks 500 mg/125 mg film tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/KLAMOKSUYGUNKB_697571d8-7214-467f-87f5-55b380e507db.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "22/09/2026",
+          "sha256": "76a7bc21c336e1bf112c0bd36a4a2c0c1909d90eab7dfa67d9b7a7d28a4ae237",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Amoklavin 875 mg/125 mg film tablet",
+      "brand": "Amoklavin",
+      "form": "film tablet",
+      "ingredients": [
+        [
+          "amoksisilin",
+          "Amoksisilin",
+          "875 mg/tablet"
+        ],
+        [
+          "klavulanik_asit",
+          "Klavulanik asit",
+          "125 mg/tablet"
+        ]
+      ],
+      "purpose": "Duyarlı bakterilerin neden olduğu belirli solunum yolu, idrar yolu, deri, diş ve diğer bakteriyel enfeksiyonlarda kullanılan bir antibiyotiktir. Viral soğuk algınlığını tedavi etmez.",
+      "effects": "Erişkinlerde ishal çok yaygın; bulantı, kusma ve ağız veya genital bölgede mantar enfeksiyonu yaygın bildirilmiştir.",
+      "warnings": "Penisilin alerjisinde ve daha önce amoksisilin/klavulanik aside bağlı sarılık veya karaciğer bozukluğu geliştiyse kullanılmaz. Ciddi alerjik belirtilerde acil yardım, şiddetli veya kanlı ishalde tıbbi değerlendirme gerekir. Farklı güçteki antibiyotik ürünleri birbirinin yerine varsayılmamalıdır.",
+      "id": "amoklavin_2",
+      "checked_on": "2026-10-26",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "amoklavin_2_kt",
+          "title": "TİTCK · Amoklavin 875 mg/125 mg film tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/UYGUNKTAMOKLAVNBID1000_28_04_2025.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "22/04/2025",
+          "sha256": "0851900b72b0d7c8eeb6536d8023c73fb0f34969bb24f4832ef3efe28cc309b0",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "amoklavin_2_kub",
+          "title": "TİTCK · Amoklavin 875 mg/125 mg film tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/UYGUNKBAMOKLAVNBID1000_28_04_2025.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "22/04/2025",
+          "sha256": "a46c5f6cded87dac7e1b97a9b7203808b1e42269270d728bea8c9332e271f32b",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cipro 500 mg film kaplı tablet",
+      "brand": "Cipro",
+      "form": "film kaplı tablet",
+      "ingredients": [
+        [
+          "siprofloksasin",
+          "Siprofloksasin",
+          "500 mg/tablet"
+        ]
+      ],
+      "purpose": "Florokinolon grubu bir antibiyotiktir; duyarlı bakterilerin neden olduğu belirli enfeksiyonlarda kullanılır. Ciddi yan etki riskleri nedeniyle bazı enfeksiyonlarda ancak alternatifler uygun değilse hekim tarafından değerlendirilir. Viral enfeksiyonlara etkili değildir.",
+      "effects": "Yaygın olarak bulantı ve ishal bildirilmiştir. Çocuklarda eklem ağrısı ve eklemlerde iltihaplanma da yaygın bildirilen etkiler arasındadır.",
+      "warnings": "Tendon iltihabı veya yırtılması, sinir hasarı ve merkezi sinir sistemi etkileri dahil uzun süren, engelleyici ve geri dönüşsüz olabilen ciddi yan etkiler oluşabilir. Tizanidin ile birlikte kullanılmaz. Kinolon alerjisinde kullanılmaz; tendon ağrısı, uyuşma veya yeni sinir sistemi belirtilerinde derhal sağlık uzmanına başvurulmalıdır.",
+      "id": "cipro_6",
+      "checked_on": "2026-10-26",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "cipro_6_kt",
+          "title": "TİTCK · Cipro 500 mg film kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/kttemizcipro500_0291af2b-d834-451f-b726-596b2ca549ef.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "25/08/2023",
+          "sha256": "8d398c740c41d946201e5470e9732081267957bdc62db5e74d55227a4f62024b",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "cipro_6_kub",
+          "title": "TİTCK · Cipro 500 mg film kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/kubtemizcipro500_fd8c2b56-6c17-4c20-9bcb-ccb089dbb42b.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "25/08/2023",
+          "sha256": "0724a04a12455a66ddb30af4194b8caecb89c341709b57afbb5f22b7c4ebcfcf",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Flagyl 500 mg film kaplı tablet",
+      "brand": "Flagyl",
+      "form": "film kaplı tablet",
+      "ingredients": [
+        [
+          "metronidazol",
+          "Metronidazol",
+          "500 mg/tablet"
+        ]
+      ],
+      "purpose": "Belirli parazitlerin ve oksijensiz ortamda çoğalan duyarlı bakterilerin neden olduğu enfeksiyonlarda kullanılır. Amip, giardia, trikomonas ve belirli anaerobik bakteriyel enfeksiyonlar kullanım alanları arasındadır.",
+      "effects": "Mide ağrısı, bulantı, kusma ve ishal bildirilmiştir; bu etkilerin sıklığı bilinmiyor. Doğrulanmış yaygın yan etki sınıflaması bu özette sunulmuyor.",
+      "warnings": "İmidazol alerjisinde ve gebeliğin ilk üç ayında kullanılmaz. Alkol ve bazı ilaçlarla önemli etkileşimleri vardır; birlikte kullanım sağlık uzmanıyla kontrol edilmelidir. Yeni uyuşma, nöbet, ciddi döküntü veya sarılıkta hızlı tıbbi değerlendirme gerekir.",
+      "id": "flagyl_1",
+      "checked_on": "2026-10-26",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "flagyl_1_kt",
+          "title": "TİTCK · Flagyl 500 mg film kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/flagy500ek3kt_15_04_2026.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "10/03/2026",
+          "sha256": "64e3283fdb514259b87fe41e5626f5ef8c0c645a73722b592fdc12fbaa3b3ff6",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "flagyl_1_kub",
+          "title": "TİTCK · Flagyl 500 mg film kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/flagy500ek2kub_15_04_2026.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "10/03/2026",
+          "sha256": "ad82804fb2ba364d65f7de098d499362caf1e7e92458dc194c183191e4daa117",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Monodoks 100 mg kapsül",
+      "brand": "Monodoks",
+      "form": "kapsül",
+      "ingredients": [
+        [
+          "doksisiklin",
+          "Doksisiklin",
+          "100 mg/kapsül"
+        ]
+      ],
+      "purpose": "Tetrasiklin grubu bir antibiyotiktir; duyarlı bakterilerin neden olduğu belirli solunum yolu, ürogenital sistem ve diğer enfeksiyonlarda kullanılır. Antibiyotik seçimini hekim yapar.",
+      "effects": "Bulantı, kusma, ishal ve karın ağrısı bildirilmiştir; bu etkilerin sıklığı bilinmiyor. Yemek borusu iltihabı ve ülseri seyrek bildirilmiştir.",
+      "warnings": "Gebelikte, emzirirken ve ciddi karaciğer yetmezliğinde kullanılmaz. Çocuklarda yaşa ve endikasyona özgü önemli kısıtlamaları vardır. Güneşe hassasiyet ve yemek borusunda tahriş yapabilir. Diğer ilaçlar ve mineral içeren ürünlerle birlikte kullanım eczacı veya doktor tarafından kontrol edilmelidir.",
+      "id": "monodoks_0",
+      "checked_on": "2026-10-26",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "monodoks_0_kt",
+          "title": "TİTCK · Monodoks 100 mg kapsül · KT",
+          "url": "https://titck.gov.tr/storage/kubKtAttachments/yGhHPLLfCREuo5.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "07/11/2018",
+          "sha256": "9689302c809e8a298ee99d3d2334f2c8db295ac0344730ec104d2a2b3453c6d7",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "monodoks_0_kub",
+          "title": "TİTCK · Monodoks 100 mg kapsül · KUB",
+          "url": "https://titck.gov.tr/storage/kubKtAttachments/fJ6by4WWDn99v.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "07/11/2018",
+          "sha256": "1d5b20cc743d92e973eb712cb1e34f91523ce68e1734b60a5db0bf112c1778f0",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pantpas 40 mg enterik kaplı tablet",
+      "brand": "Pantpas",
+      "form": "enterik kaplı tablet",
+      "ingredients": [
+        [
+          "pantoprazol",
+          "Pantoprazol",
+          "40 mg/tablet"
+        ]
+      ],
+      "purpose": "Mide asidini azaltan proton pompası inhibitörüdür. Reflü hastalığı, mide ve onikiparmak bağırsağı ülseri ve bazı aşırı asit salgılanması durumlarında kullanılır. Helicobacter pylori tedavisinde uygun antibiyotiklerle birlikte hekim tarafından değerlendirilir.",
+      "effects": "Baş ağrısı, baş dönmesi, ishal, bulantı, kusma ve karın rahatsızlığı bildirilmiştir. Bu özette sıklık sınıflaması verilmemiştir.",
+      "warnings": "Pantoprazol veya benzimidazol alerjisinde kullanılmaz. Ağır karaciğer hastalığında ve uzun süreli kullanımda izlem gerekir. Açıklanamayan kilo kaybı, yutma güçlüğü, kanlı kusma veya siyah dışkı gibi belirtiler ilaçla geçiştirilmemeli, tıbben değerlendirilmelidir.",
+      "id": "pantpas_1",
+      "checked_on": "2026-10-26",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "pantpas_1_kt",
+          "title": "TİTCK · Pantpas 40 mg enterik kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KTPantpastablet_d224a33e-62ba-4090-86b8-226e104818a7.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "30/10/2020",
+          "sha256": "3e8cf22aa98bda8dcaf04f90f316ebc28cfb8d127b40c642cbbcde287e325c0a",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "pantpas_1_kub",
+          "title": "TİTCK · Pantpas 40 mg enterik kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KUBPantpastablet_2ffae829-8bd3-4bd8-bfc5-4aaedf2de5ea.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "30/10/2020",
+          "sha256": "569a87548785684ca45e4df9e2523b062dd7ae3327cf5ecab89e4aa2f4d5dbba",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Telfast 120 mg film tablet",
+      "brand": "Telfast",
+      "form": "film tablet",
+      "ingredients": [
+        [
+          "feksofenadin",
+          "Feksofenadin hidroklorür",
+          "120 mg/tablet"
+        ]
+      ],
+      "purpose": "Mevsimsel alerjik nezlede hapşırma, burun akıntısı, burun-damak-boğaz kaşıntısı, göz sulanması ve kızarıklığı gibi belirtilerin giderilmesinde kullanılan antihistaminiktir.",
+      "effects": "Baş ağrısı, uyuşukluk, baş dönmesi ve bulantı bildirilmiştir. Kaynak belgedeki sıklık etiketleri ve yüzdeleri tutarsız olduğundan bu özette yaygınlık sınıfı verilmemiştir.",
+      "warnings": "Bileşenlerine alerjide kullanılmaz. Yüz veya boğazda şişme ve nefes darlığı gibi ciddi alerjik belirtilerde acil tıbbi yardım gerekir. Alüminyum veya magnezyum içeren antasitler ve diğer ilaçlarla birlikte kullanım eczacı veya doktorla kontrol edilmelidir.",
+      "id": "telfast_0",
+      "checked_on": "2026-10-26",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "telfast_0_kt",
+          "title": "TİTCK · Telfast 120 mg film tablet · KT",
+          "url": "https://titck.gov.tr/storage/kubKtAttachments/5f22ca6537457.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "16/11/2011",
+          "sha256": "3f5cbcd42070e9ae3bc42950b72445856869c213f91f954d7c2b1f51e491bcac",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "telfast_0_kub",
+          "title": "TİTCK · Telfast 120 mg film tablet · KUB",
+          "url": "https://titck.gov.tr/storage/kubKtAttachments/4c93e25b36952.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "16/11/2011",
+          "sha256": "a9a81bf42498ac7307f5f0e633081b838b11c9202ae85796f70fa3560561ffc0",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pulmicort Turbuhaler 200 mikrogram/doz inhalasyon tozu",
+      "brand": "Pulmicort",
+      "form": "inhalasyon için toz",
+      "ingredients": [
+        [
+          "budesonid",
+          "Budesonid",
+          "200 mikrogram/doz"
+        ]
+      ],
+      "purpose": "Astımın düzenli kontrolünde solunum yollarındaki iltihabı azaltmak için kullanılan inhale kortikosteroiddir. Akut astım atağını hızla gidermek için kullanılan kurtarıcı ilaç değildir.",
+      "effects": "Ağız-boğazda mantar enfeksiyonu, öksürük, ses boğuklaşması ve boğaz tahrişi yaygın bildirilmiştir. KOAH hastalarında zatürre de yaygın bildirilmiştir.",
+      "warnings": "Kullanımdan sonra ağzın suyla çalkalanması ağızda mantar riskini azaltabilir. Tüberküloz ve solunum yolu enfeksiyonlarında özel değerlendirme gerekir. Nefes almanın kötüleşmesi veya rahatlatıcı inhalere daha sık ihtiyaç olması hızlı tıbbi değerlendirme gerektirir. Doz değişimini doktor değerlendirmelidir.",
+      "id": "pulmicort_1",
+      "checked_on": "2026-10-26",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "pulmicort_1_kt",
+          "title": "TİTCK · Pulmicort Turbuhaler 200 mikrogram/doz inhalasyon tozu · KT",
+          "url": "https://titck.gov.tr/storage/kubKtAttachments/Zi0pmNMhFXpGW9.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "05/06/2018",
+          "sha256": "e9fb2a37dc087fba599ca6821869933285bdbd9ee36e7d8e149c02ba7ff6a6e5",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "pulmicort_1_kub",
+          "title": "TİTCK · Pulmicort Turbuhaler 200 mikrogram/doz inhalasyon tozu · KUB",
+          "url": "https://titck.gov.tr/storage/kubKtAttachments/Rz3dw4TxNGS1D.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "05/06/2018",
+          "sha256": "f22ab8c9c610e24228c1cac376eb5f14c6a9f3c199cb4ef8cc9e451162c1a4c3",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Singulair 10 mg film kaplı tablet",
+      "brand": "Singulair",
+      "form": "film kaplı tablet",
+      "ingredients": [
+        [
+          "montelukast",
+          "Montelukast",
+          "10 mg/tablet"
+        ]
+      ],
+      "purpose": "Bu ürün 15 yaş ve üzerindekilerde persistan astımın kontrolünde ve mevsimsel veya yıl boyu süren alerjik nezle belirtilerinin giderilmesinde kullanılır. Akut astım atağını tedavi etmek için kullanılmaz.",
+      "effects": "Klinik çalışmalarda baş ağrısı ve karın ağrısı yaygın bildirilmiştir.",
+      "warnings": "Diğer astım ilaçlarının yerine kendiliğinden geçirilmemelidir. Davranış ve ruh hali değişiklikleri, depresyon ve intihar eğilimi dahil nöropsikiyatrik etkiler bildirilmiştir; bu tür değişikliklerde doktorla derhal iletişime geçilmelidir. Astımın kötüleşmesi tıbbi değerlendirme gerektirir.",
+      "id": "singulair_2",
+      "checked_on": "2026-10-26",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "singulair_2_kt",
+          "title": "TİTCK · Singulair 10 mg film kaplı tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/10mgkt_29_05_2025.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "27/05/2025",
+          "sha256": "6ff381aa9145eca15372228f23437773a00294116f43ae58dd5a2a6865049ffa",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "singulair_2_kub",
+          "title": "TİTCK · Singulair 10 mg film kaplı tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/10mgkb_29_05_2025.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "27/05/2025",
+          "sha256": "4a0050767ea5c29c47710e886c02a049e4fa104b00b3ae0bbb2fc3c2af5f439a",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Glifor 1000 mg film tablet",
+      "brand": "Glifor",
+      "form": "film tablet",
+      "ingredients": [
+        [
+          "metformin",
+          "Metformin hidroklorür",
+          "1000 mg/tablet"
+        ]
+      ],
+      "purpose": "Diyet ve egzersizin tek başına yeterli olmadığı tip 2 diyabette kan şekeri kontrolü için kullanılır. Bu kayıt yalnız metformin içeren standart film tablete aittir; Plus veya SR ürünleri kapsamaz.",
+      "effects": "Bulantı, kusma, ishal, karın ağrısı ve iştah kaybı çok yaygın bildirilmiştir. Tat bozukluğu, baş dönmesi ve baş ağrısı yaygın bildirilen etkiler arasındadır.",
+      "warnings": "Şiddetli böbrek yetmezliği, metabolik asidoz ve belirli ciddi akut hastalıklarda kullanılmaz. Çok seyrek fakat ciddi laktik asidoz riski vardır. Susuz kalma, ciddi enfeksiyon, kontrastlı inceleme ve ameliyat öncesinde sağlık uzmanı değerlendirmesi gerekir. Alkol riski artırabilir.",
+      "id": "glifor_4",
+      "checked_on": "2026-10-26",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "glifor_4_kt",
+          "title": "TİTCK · Glifor 1000 mg film tablet · KT",
+          "url": "https://titck.gov.tr/storage/kubKtAttachments/LflbSKQYEZOIcS.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "15/10/2018",
+          "sha256": "e3361f1ff7c01826b927b01b3888fca86336b8a553124bb5f5359bb4d34a49de",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "glifor_4_kub",
+          "title": "TİTCK · Glifor 1000 mg film tablet · KUB",
+          "url": "https://titck.gov.tr/storage/kubKtAttachments/dJZO1IGfwwHJz.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "15/10/2018",
+          "sha256": "d542f7698eb267cc21672352fe8df14b94963b79c7a7d71d9e330e0c850018b8",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Norvasc 5 mg tablet",
+      "brand": "Norvasc",
+      "form": "tablet",
+      "ingredients": [
+        [
+          "amlodipin",
+          "Amlodipin",
+          "5 mg/tablet"
+        ]
+      ],
+      "purpose": "Yüksek tansiyon ve belirli anjina türlerinin tedavisinde kullanılan kalsiyum kanal blokeridir. Bu kayıt yalnız amlodipin içeren ürüne aittir; Norvasc Duo farklı içeriklidir.",
+      "effects": "Yaygın olarak uyku hali, baş dönmesi, baş ağrısı, çarpıntı, yüzde kızarma, bulantı, karın ağrısı ve ayak bileği şişmesi bildirilmiştir.",
+      "warnings": "Şiddetli tansiyon düşüklüğü, şok ve belirli ciddi kalp hastalıklarında kullanılmaz. Hipertansif kriz veya yeni başlayan göğüs ağrısı için kendi kendine kullanılacak bir acil tedavi değildir. Diğer tansiyon ilaçları ve kalp hastalıkları doktor tarafından değerlendirilmelidir.",
+      "id": "norvasc_4",
+      "checked_on": "2026-10-26",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "norvasc_4_kt",
+          "title": "TİTCK · Norvasc 5 mg tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/NORVASC5KT_55487c81-16a5-45e1-9cdc-c2964ede47ed.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "06/08/2024",
+          "sha256": "b52bbbbc0f10ec1f79c07961a824d0f5fea05b87e65e09aac494f3401156e017",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "norvasc_4_kub",
+          "title": "TİTCK · Norvasc 5 mg tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/NORVASC5KB_b26a49b7-e543-4308-a5db-761fa5a03af0.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "06/08/2024",
+          "sha256": "5dfbf578aea1355df037047238618c743e63fc7923819ae8fb5065b517731bb9",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vermidon 500 mg/30 mg tablet",
+      "brand": "Vermidon",
+      "form": "tablet",
+      "ingredients": [
+        [
+          "parasetamol",
+          "Parasetamol",
+          "500 mg/tablet"
+        ],
+        [
+          "kafein",
+          "Kafein",
+          "30 mg/tablet"
+        ]
+      ],
+      "purpose": "Hafif ve orta şiddette baş ağrısı, migren ağrısı, adet ağrısı ve kas-iskelet ağrısı gibi ağrılar ile ateşi gidermek için kullanılır. Bu kayıt Genveon üretim yerinin KT/KÜB belgelerine dayanır.",
+      "effects": "Yaygın olarak baş ağrısı, baş dönmesi, uyku hali, bulantı, kusma, hazımsızlık, karın ağrısı ve kabızlık bildirilmiştir. Çarpıntı ve uykusuzluğun sıklığı bilinmiyor.",
+      "warnings": "Başka parasetamol içeren ürünlerle birlikte kullanım karaciğer hasarı riski taşır. Şiddetli karaciğer veya böbrek yetmezliği, hipertansiyon ve kalp ritim bozukluğunda kullanılmaz. Antidepresanlar, sakinleştiriciler ve diğer ilaçlarla ilgili kısıtlamalar için doktor veya eczacı değerlendirmesi gerekir.",
+      "id": "vermidon_20261026_genveon",
+      "checked_on": "2026-10-26",
+      "verification": "official_documents_reviewed",
+      "sources": [
+        {
+          "id": "vermidon_20261026_genveon_kt",
+          "title": "TİTCK · Vermidon 500 mg/30 mg tablet · KT",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVermidonKTgebze1temiz_ceeb7bbe-9137-4c4b-ae95-d605ea81119f.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "21/10/2026",
+          "sha256": "32562dcbe9bec525e607483d14d64a4021e867fb99eaadb9b80c745cace8491f",
+          "sections": [
+            "Etkin madde ve form",
+            "1. Kullanım alanları",
+            "2. Uyarılar ve etkileşimler",
+            "4. Yan etkiler"
+          ]
+        },
+        {
+          "id": "vermidon_20261026_genveon_kub",
+          "title": "TİTCK · Vermidon 500 mg/30 mg tablet · KUB",
+          "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVermidonKUBtemiz_fdd7bc4f-55f8-4aa5-851d-8a8c245dbb95.pdf",
+          "checked_on": "2026-10-26",
+          "approval_date": "21/10/2026",
+          "sha256": "9e8dd9e2414d6508b6aecc270101efb34599036961f9a60008a7deaec37534f6",
+          "sections": [
+            "2. Bileşim",
+            "3. Form",
+            "4.1 Endikasyonlar",
+            "4.3–4.5 Uyarılar ve etkileşimler",
+            "4.8 İstenmeyen etkiler"
+          ]
+        }
+      ]
+    }
+  ],
+  "families": {
+    "Aerius": [
+      {
+        "name": "AERIUS 0,5 MG/ML ŞURUP",
+        "element": "DESLORATADİN"
+      },
+      {
+        "name": "AERİUS 5 MG FİLM KAPLI TABLET",
+        "element": "DESLORATADİN"
+      },
+      {
+        "name": "AERIUS REDITABS 5 MG AĞIZDA DAĞILAN TABLET",
+        "element": "DESLORATADIN"
+      },
+      {
+        "name": "AERIUS REDITABS 2.5 MG AĞIZDA DAĞILAN TABLET",
+        "element": "DESLORATADIN"
+      }
+    ],
+    "Amoklavin": [
+      {
+        "name": "AMOKLAVİN    1000    MG/200    MG    I.V.  ENJEKSIYONLUK/İNFüZYONLUK    ÇöZELTI    HAZıRLAMAK    İçIN  TOZ  VE  ÇöZüCü",
+        "element": "AMOKSİSİLİN ,KLAVULANİK ASİT"
+      },
+      {
+        "name": "AMOKLAVIN-BİD 625 MG FILM KAPLI TABLET",
+        "element": "AMOKSISILIN+KLAVULANIK ASIT"
+      },
+      {
+        "name": "Amoklavin 875 mg/125 mg film tablet",
+        "element": "AMOKSISILIN-KLAVULANIK ASIT"
+      },
+      {
+        "name": "AMOKLAVIN-BID 400 MG + 57 MG FORTE ORAL  SüSPANSIYON HAZıRLAMAK İçIN KURU TOZ",
+        "element": "AMOKSISILIN TRIHIDRAT+POTASYUM KLAVULANAT"
+      },
+      {
+        "name": "AMOKLAVIN ES 600 MG+42,9 MG/5 ML ORAL SÜSPANSİYON HAZIRLAMAK İÇİN KURU TOZ",
+        "element": "AMOKSISILIN TRIHIDRAT/POTASYUM KLAVULANAT"
+      },
+      {
+        "name": "AMOKLAVİN-BID 200+28,5 MG/5 ML ORAL SÜSPANSİYON HAZIRLAMAK İÇİN KURU TOZ",
+        "element": "AMOKSİSİLİN - KLAVULANİK ASİT"
+      },
+      {
+        "name": "AMOKLAVIN 625 MG FILM TABLET",
+        "element": "AMOKSISILIN, KLAVULANIK ASIT"
+      },
+      {
+        "name": "AMOKLAVIN -BID 400/57 MG FORTE ORAL SÜSPANSIYON HAZIRLAMAK İÇIN KURU TOZ ",
+        "element": "AMOKSISILIN - KLAVULANIK ASIT"
+      }
+    ],
+    "Apranax": [
+      {
+        "name": "APRANAX 275 MG FILM KAPLI TABLET",
+        "element": "NAPROKSEN SODYUM"
+      },
+      {
+        "name": "APRANAX FORT 550 MG FILM KAPLI TABLET",
+        "element": "NAPROKSEN SODYUM"
+      },
+      {
+        "name": "APRANAX PLUS 550 MG / 30 MG FİLM KAPLI TABLET",
+        "element": "NAPROKSEN SODYUM, KODEİN FOSFAT"
+      },
+      {
+        "name": "APRANAX SEMIPLUS FILM TABLET",
+        "element": "NAPROKSEN SODYUM/KODEIN FOSFAT"
+      }
+    ],
+    "Arveles": [
+      {
+        "name": "ARVELES 50 MG/2 ML IM/IV ENJEKSİYONLUK ÇÖZELTİ",
+        "element": "DEKSKETOPROFEN TROMETAMOL"
+      },
+      {
+        "name": "ARVELES 25 MG FİLM KAPLI TABLET (ÜRETİM YERİ: HUMANİS)",
+        "element": "DEKSKETOPROFEN TROMETAMOL"
+      },
+      {
+        "name": "ARVELES 25 MG FİLM KAPLI TABLET (ÜRETİM YERİ: MENARİNİ)",
+        "element": "DEKSKETOPROFEN TROMETAMOL"
+      }
+    ],
+    "Aspirin": [
+      {
+        "name": "ASPİRİN PLUS C 400 MG/240 MG EFERVESAN TABLET",
+        "element": "ASETİLSALİSİLİK ASİT, ASKORBİK ASİT"
+      },
+      {
+        "name": "ASPİRİN 500 MG TABLET",
+        "element": "ASETİLSALİSİLİK ASİT"
+      },
+      {
+        "name": "ASPİRİN 100 MG TABLET",
+        "element": "ASETILSALISILIK ASIT"
+      },
+      {
+        "name": "ASPİRİN  COMPLEX  500  MG/30  MG  ORAL  SüSPANSIYON  İÇİN  GRANÜL  İÇEREN  SAŞE",
+        "element": "ASETILSALISILIK ASIT, PSÖDOEFEDRIN HIDROKLORÜR"
+      }
+    ],
+    "Augmentin": [
+      {
+        "name": "AUGMENTIN ES 600 MG+42.9MG/5 ML ORAL SüSPANSIYON HAZıRLAMAK IçIN KURU TOZ",
+        "element": "AMOKSISILIN, KLAVULANIK ASIT"
+      },
+      {
+        "name": "AUGMENTIN 500 MG/125 MG FILM KAPLI TABLET",
+        "element": "AMOKSISILIN, KLAVULANIK ASIT"
+      },
+      {
+        "name": "AUGMENTIN 875 MG/125 MG FILM KAPLI TABLET",
+        "element": "AMOKSISILIN, KLAVULANIK ASIT"
+      },
+      {
+        "name": "AUGMENTİN-BID 400 MG+57 MG/5 ML FORT ORAL SÜSPANSİYON HAZIRLAMAK İÇİN KURU TOZ",
+        "element": "AMOKSİSİLİN, KLAVULANİK ASİT"
+      },
+      {
+        "name": "AUGMENTİN-BİD 200 MG + 28 MG ORAL SÜSPANSİYON HAZIRLAMAK İÇİN KURU TOZ",
+        "element": "AMOKSİSİLİN/ KLAVULANİK ASIT"
+      },
+      {
+        "name": "AUGMENTİN 400 MG/57 MG ORAL SÜSPANSİYON HAZIRLAMAK İÇİN KURU TOZ İÇEREN SAŞE",
+        "element": "AMOKSİSİLİN/KLAVULANİK ASİT"
+      }
+    ],
+    "Beloc": [
+      {
+        "name": "BELOC ZOK 50 MG KONTROLLÜ SALIMLI FİLM KAPLI TABLET",
+        "element": "METOPROLOL SÜKSİNAT"
+      },
+      {
+        "name": "BELOC ZOK 100 MG KONTROLLÜ SALIMLI FİLM KAPLI TABLET",
+        "element": "METOPROLOL SÜKSİNAT"
+      },
+      {
+        "name": "BELOC ZOK 25 MG KONTROLLÜ SALIMLI FİLM KAPLI TABLET",
+        "element": "METOPROLOL SÜKSİNAT"
+      },
+      {
+        "name": "BELOC 5 MG/5 ML I.V. ENJEKSIYONLUK ÇÖZELTİ",
+        "element": "METOPROLOL TARTARAT"
+      },
+      {
+        "name": "BELOC DURULES 200 MG KONTROLLÜ SALIMLI TABLET",
+        "element": "METOPROLOL"
+      }
+    ],
+    "Brufen": [
+      {
+        "name": "BRUFEN RETARD 800 MG YAVAŞ SALIMLI FİLM TABLET",
+        "element": "İBUPROFEN"
+      },
+      {
+        "name": "Brufen 400 mg film tablet",
+        "element": "İBUPROFEN"
+      },
+      {
+        "name": "BRUFEN 600 MG FİLM KAPLI TABLET",
+        "element": "İBUPROFEN"
+      },
+      {
+        "name": "BRUFEN COLD & FLU 200 MG/30 MG FİLM KAPLI TABLET",
+        "element": "İBUPROFEN, PSÖDOEFEDRİN HCL"
+      }
+    ],
+    "Buscopan": [
+      {
+        "name": "BUSCOPAN 10 MG KAPLI TABLET",
+        "element": "HIYOSIN-N-BUTILBROMÜR"
+      },
+      {
+        "name": "BUSCOPAN PLUS 10 MG/500 MG FILM KAPLI TABLET",
+        "element": "HIYOSIN-N-BUTILBROMÜR, PARASETAMOL"
+      },
+      {
+        "name": "BUSCOPAN 20 MG/ML ENJEKSIYONLUK ÇÖZELTİ",
+        "element": "HIYOSIN-N-BUTILBROMÜR"
+      }
+    ],
+    "Calpol": [
+      {
+        "name": "CALPOL 6 PLUS 250 MG/5 ML SüSPANSIYON",
+        "element": "PARASETAMOL"
+      },
+      {
+        "name": "Calpol 120 mg/5 ml süspansiyon",
+        "element": "PARASETAMOL"
+      }
+    ],
+    "Cipralex": [
+      {
+        "name": "CIPRALEX 10 MG FILM KAPLI TABLET",
+        "element": "ESSITALOPRAM"
+      },
+      {
+        "name": "CIPRALEX 20 MG FILM KAPLI TABLET",
+        "element": "ESSITALOPRAM"
+      },
+      {
+        "name": "CIPRALEX 5 MG FILM TABLET",
+        "element": "ESSITALOPRAM"
+      },
+      {
+        "name": "CİPRALEX 20 MG/ML ORAL DAMLA",
+        "element": "ESSİTALOPRAM OKSALAT"
+      },
+      {
+        "name": "CIPRALEX 10 MG/ML ORAL DAMLA, SOLÜSYON",
+        "element": "ESSITALOPRAM"
+      }
+    ],
+    "Cipro": [
+      {
+        "name": "CİPRO 250 MG FİLM TABLET",
+        "element": "SİPROFLOKSASİN HİDROKLORÜR"
+      },
+      {
+        "name": "Cipro 500 mg film kaplı tablet",
+        "element": "SIPROFLOKSASIN HIDROKLORüR"
+      },
+      {
+        "name": "CİPRO 750 MG FİLM TABLET",
+        "element": "SİPROFLOKSASİN HİDROKLORÜR"
+      },
+      {
+        "name": "CİPRO % 0.3 GÖZ DAMLASI",
+        "element": "SİPROFLOKSASİN HİDROKLORÜR"
+      },
+      {
+        "name": "CIPRO İ.V. 200MG İNFÜZYON İÇIN ÇÖZELTI İÇEREN FLAKON",
+        "element": "SIPROFLOKSASIN LAKTAT"
+      },
+      {
+        "name": "CIPRO İ.V. 400MG/200ML İNFÜZYON İÇIN ÇÖZELTI İÇEREN FLAKON",
+        "element": "SIPROFLOKSASIN LAKTAT"
+      }
+    ],
+    "Claritine": [
+      {
+        "name": "CLARITINE 10 MG TABLET",
+        "element": "LORATADIN"
+      }
+    ],
+    "Coraspin": [
+      {
+        "name": "CORASPIN 300 MG ENTERIK KAPLI TABLET",
+        "element": "ASETILSALISILIK ASIT"
+      },
+      {
+        "name": "CORASPIN 100 MG ENTERIK KAPLI TABLET",
+        "element": "ASETILSALISILIK ASIT"
+      }
+    ],
+    "Dolorex": [
+      {
+        "name": "Dolorex 50 mg kaplı tablet",
+        "element": "DİKLOFENAK POTASYUM"
+      },
+      {
+        "name": "DOLOREX %1 JEL",
+        "element": "DIKLOFENAK POTASYUM"
+      }
+    ],
+    "Dolven": [
+      {
+        "name": "DOLVEN 100 MG/5ML PEDİATRIK ŞURUP",
+        "element": "İBUPROFEN"
+      },
+      {
+        "name": "DOLVEN COLD&FLU 200 MG/30 MG FILM KAPLI TABLET",
+        "element": "İBUPROFEN+PSEUDOEFEDRİN HCL"
+      },
+      {
+        "name": "DOLVEN 600 MG FİLM KAPLI TABLET",
+        "element": "İBUPROFEN"
+      }
+    ],
+    "Euthyrox": [
+      {
+        "name": "EUTHYROX 200 MCG TABLET",
+        "element": "LEVOTIROKSIN SODYUM"
+      },
+      {
+        "name": "EUTHYROX 25 MCG TABLET",
+        "element": "LEVOTIROKSIN SODYUM"
+      },
+      {
+        "name": "EUTHYROX 50 MCG TABLET",
+        "element": "LEVOTIROKSIN SODYUM"
+      },
+      {
+        "name": "EUTHYROX 75 MCG TABLET",
+        "element": "LEVOTIROKSIN SODYUM"
+      },
+      {
+        "name": "EUTHYROX 100 MCG TABLET",
+        "element": "LEVOTIROKSIN SODYUM"
+      },
+      {
+        "name": "EUTHYROX 125 MCG TABLET",
+        "element": "LEVOTIROKSIN SODYUM"
+      },
+      {
+        "name": "EUTHYROX 150 MCG TABLET",
+        "element": "LEVOTIROKSIN SODYUM"
+      },
+      {
+        "name": "EUTHYROX 175 MCG TABLET",
+        "element": "LEVOTIROKSIN SODYUM"
+      }
+    ],
+    "Flagyl": [
+      {
+        "name": "FLAGYL 125 MG / 5 ML ORAL SüSPANSIYON",
+        "element": "METRONIDAZOL"
+      },
+      {
+        "name": "Flagyl 500 mg film kaplı tablet",
+        "element": "METRONIDAZOL"
+      }
+    ],
+    "Gaviscon": [
+      {
+        "name": "GAVİSCON DOUBLE ACTİON 500 MG + 213 MG + 325 MG/ 10 ML ORAL SÜSPANSİYON",
+        "element": "SODYUM ALJINAT/SODYUM BIKARBONAT/KALSIYUM KARBONAT"
+      },
+      {
+        "name": "GAVISCON 500 MG + 267 MG + 160 MG / 10 ML ORAL SÜSPANSİYON",
+        "element": "SODYUM ALJINAT, SODYUM BIKARBONAT, KALSIYUM KARBONAT"
+      },
+      {
+        "name": "GAVISCON INFANT 225 MG/87,5 MG ORAL çöZELTI IçIN TOZ IçEREN SAşE",
+        "element": "SODYUM ALJINAT, MAGNEZYUM ALJINAT"
+      },
+      {
+        "name": "GAVİSCON DOUBLE ACTİON 250 MG+106,5 MG+187,5 MG ÇİĞNEME TABLETİ",
+        "element": "SODYUM ALJINAT/SODYUM BIKARBONAT/KALSIYUM KARBONAT"
+      },
+      {
+        "name": "GAVISCON ADVANCE 1000 MG + 200 MG / 10 ML ORAL SÜSPANSIYON",
+        "element": "SODYUM ALJINAT, POTASYUM HIDROJEN KARBONAT"
+      },
+      {
+        "name": "GAVISCON  500 MG/ 267 MG/ 160 MG ÇIĞNEME TABLETI",
+        "element": "SODYUM ALJINAT, SODYUM BIKARBONAT, KALSIYUM KARBONAT"
+      }
+    ],
+    "Glifor": [
+      {
+        "name": "GLİFOR PLUS 30MG/1000MG DEĞİŞTİRİLMİŞ SALIMLI TABLET",
+        "element": "METFORMİN HİDROKLORÜR, GLİKLAZİD"
+      },
+      {
+        "name": "GLİFOR PLUS 30MG/500MG DEĞİŞTİRİLMİŞ SALIMLI TABLET",
+        "element": "METFORMİN HİDROKLORÜR, GLİKLAZİD"
+      },
+      {
+        "name": "GLİFOR PLUS 30MG/850MG DEĞİŞTİRİLMİŞ SALIMLI TABLET",
+        "element": "METFORMİN HİDROKLORÜR, GLİKLAZİD"
+      },
+      {
+        "name": "GLIFOR 850 MG FILM TABLET",
+        "element": "METFORMIN HCL"
+      },
+      {
+        "name": "Glifor 1000 mg film tablet",
+        "element": "METFORMİN HİDROKLORÜR"
+      },
+      {
+        "name": "GLIFOR 850 MG FILM TABLET- ISTANBUL",
+        "element": "METFORMIN HCL"
+      },
+      {
+        "name": "GLIFOR SR 1000MG UZATILMIŞ SALIMLI TABLET ",
+        "element": "METFORMIN HIDROKLORÜR DC GRANÜL\t"
+      },
+      {
+        "name": "GLIFOR SR 500MG UZATILMIŞ SALIMLI TABLET",
+        "element": "METFORMIN HIDROKLORÜR DC GRANÜL \t"
+      },
+      {
+        "name": "GLİFOR 850 MG FİLM TABLET",
+        "element": "METFORMİN HİDROKLORÜR"
+      }
+    ],
+    "Klamoks": [
+      {
+        "name": "KLAMOKS BID 875 MG/125 MG FILM KAPLI TABLET",
+        "element": "AMOKSİSİLİN, KLAVULANİK ASİT"
+      },
+      {
+        "name": "KLAMOKS ES 600 MG/42,9 MG ORAL  SüSPANSIYON HAZIRLAMAK İÇİN KURU TOZ",
+        "element": "AMOKSISILIN / KLAVULANIK ASIT"
+      },
+      {
+        "name": "Klamoks 500 mg/125 mg film tablet",
+        "element": "AMOKSISILIN VE KLAVULANIK ASIT"
+      },
+      {
+        "name": "KLAMOKS BID 625 MG FILM KAPLI TABLET",
+        "element": "AMOKSİSİLİN, KLAVULANİK ASİT"
+      },
+      {
+        "name": "KLAMOKS BID FORT 400/57 MG SÜSPANSIYON HAZIRLAMAK İÇIN KURU TOZ",
+        "element": "AMOKSISILIN, KLAVULANIK ASIT"
+      },
+      {
+        "name": "KLAMOKS BID 200/28 MG SÜSPANSİYON  HAZIRLAMAK İÇİN KURU TOZ",
+        "element": "AMOKSISILIN, KLAVULANIK ASIT"
+      },
+      {
+        "name": "KLAMOKS 156.25 MG PEDİATRİK ORAL SÜSPANSİYON HAZIRLAMAK İÇİN KURU TOZ",
+        "element": "AMOKSİSİLİN - KLAVULANİK ASİT"
+      },
+      {
+        "name": "KLAMOKS 312.5 MG FORT ORAL SÜSPANSİYON HAZIRLAMAK İÇİN KURU TOZ",
+        "element": "AMOKSİSİLİN - KLAVULANİK ASİT"
+      }
+    ],
+    "Lansor": [
+      {
+        "name": "LANSOR 15 MG MİKROPELLET KAPSÜL",
+        "element": "LANSOPRAZOL"
+      },
+      {
+        "name": "LANSOR 30 MG MİKROPELLET KAPSÜL",
+        "element": "LANSOPRAZOL"
+      }
+    ],
+    "Majezik": [
+      {
+        "name": "MAJEZİK 100 MG FİLM KAPLI TABLET",
+        "element": "FLURBİPROFEN"
+      },
+      {
+        "name": "MAJEZIK DUO 100 MG/8 MG FILM KAPLI TABLET",
+        "element": "FLURBIPROFEN/TIYOKOLŞIKOSID"
+      },
+      {
+        "name": "MAJEZİK PLUS %0.25+0.12 ORAL SPREY, ÇÖZELTİ",
+        "element": "FLURBİPROFEN, KLORHEKSİDİN DİGLUKONAT"
+      },
+      {
+        "name": "MAJEZİK PLUS % 0,25 + % 0,12 GARGARA",
+        "element": "FLURBİPROFEN/KLORHEKSİDİN GLUKONAT"
+      },
+      {
+        "name": "MAJEZIK % 0.25 ORAL SPREY",
+        "element": "FLURBIPROFEN"
+      },
+      {
+        "name": "MAJEZİK 200 MG SR MİKROPELLET KAPSÜL",
+        "element": "FLURBİPROFEN"
+      },
+      {
+        "name": "MAJEZİK ODT 100 MG AĞIZDA DAĞILAN TABLET",
+        "element": "FLURBİPROFEN"
+      },
+      {
+        "name": "MAJEZİK TOPİKAL JEL",
+        "element": "FLURBİPROFEN"
+      },
+      {
+        "name": "MAJEZİK 50 MG FILM TABLET",
+        "element": "FLURBIPROFEN"
+      },
+      {
+        "name": "MAJEZIK DUO TOPIKAL SPREY ",
+        "element": "FLURBIPROFEN, TIYOKOLŞIKOSIT\t"
+      },
+      {
+        "name": "MAJEZIK %0.25 ORAL SPREY",
+        "element": "FLURBIPROFEN"
+      },
+      {
+        "name": "MAJEZIK 100MG FILM TABLET",
+        "element": "Flurbiprofen"
+      },
+      {
+        "name": "MAJEZIK %5 TOPIKAL SPREY, ÇÖZELTİ",
+        "element": "FLURBIPROFEN\t"
+      }
+    ],
+    "Minoset": [
+      {
+        "name": "MINOSET 500 MG TABLET",
+        "element": "PARASETAMOL"
+      },
+      {
+        "name": "MINOSET PLUS 250 MG/150 MG/50 MGTABLET (ÜRETİM YERİ: SANOFI İLAç SAN. VE TIC. A.Ş.  )",
+        "element": "PARASETAMOL, PROPIFENAZON, KAFEIN"
+      },
+      {
+        "name": "MINOSET PLUS 250 MG/150 MG/50 MGTABLET (ÜRETİM YERİ: SANDOZ GRUP SAğLıK ÜRüNLERI İLAçLARı SAN. VE TIC. A.Ş.)",
+        "element": "PARASETAMOL, PROPIFENAZON, KAFEIN"
+      },
+      {
+        "name": "MINOSET PEDIATRIK ŞURUP",
+        "element": "PARASETAMOL"
+      }
+    ],
+    "Monodoks": [
+      {
+        "name": "Monodoks 100 mg kapsül",
+        "element": "DOKSİSİLİN"
+      }
+    ],
+    "Nexium": [
+      {
+        "name": "NEXİUM 40 MG ENTERİK KAPLI PELLET TABLET",
+        "element": "ESOMEPRAZOL"
+      },
+      {
+        "name": "NEXİUM 20 MG ENTERIK KAPLI PELLET TABLET",
+        "element": "ESOMEPRAZOL MAGNEZYUM TRIHIDRAT"
+      }
+    ],
+    "Norvasc": [
+      {
+        "name": "NORVASC DUO 300 MG / 10 MG FILM KAPLı TABLET",
+        "element": "IRBESARTAN, AMLODİPİN BESİLAT"
+      },
+      {
+        "name": "NORVASC DUO 300 MG / 5 MG FILM KAPLı TABLET",
+        "element": "IRBESARTAN, AMLODİPİN BESİLAT"
+      },
+      {
+        "name": "NORVASC DUO 150 MG / 10 MG FILM KAPLı TABLET",
+        "element": "IRBESARTAN, AMLODİPİN BESİLAT"
+      },
+      {
+        "name": "NORVASC DUO 150 MG / 5 MG FILM KAPLı TABLET",
+        "element": "IRBESARTAN, AMLODİPİN BESİLAT"
+      },
+      {
+        "name": "Norvasc 5 mg tablet",
+        "element": "AMLODIPIN BESILAT"
+      },
+      {
+        "name": "NORVASC 10 MG TABLET",
+        "element": "AMLODIPIN BESILAT"
+      },
+      {
+        "name": "NORVASC 5 MG AĞIZDA DAĞILAN TABLET",
+        "element": "AMLODIPIN BESILAT"
+      },
+      {
+        "name": "NORVASC 10 MG AğıZDA DAğıLAN TABLET",
+        "element": "AMLODIPIN BESILAT"
+      }
+    ],
+    "Nurofen": [
+      {
+        "name": "NUROFEN 200 MG KAPLI TABLET",
+        "element": "IBUPROFEN"
+      },
+      {
+        "name": "NUROFEN  PLUS  200MG/12,8MG  FİLM  KAPLI  TABLET",
+        "element": "İBUPROFEN - KODEİN FOSFAT"
+      },
+      {
+        "name": "NUROFEN COLD & FLU TABLET",
+        "element": "İBUPROFEN, PSÖDOEFEDRİN HİDROKLORÜR"
+      },
+      {
+        "name": "NUROFEN 400 DRAJE",
+        "element": "İBUPROFEN"
+      }
+    ],
+    "Panto": [
+      {
+        "name": "PANTO 40 MG ENTERIK KAPLI TABLET",
+        "element": "PANTOPRAZOL"
+      },
+      {
+        "name": "PANTO 20MG ENTERIK KAPLı TABLET",
+        "element": "PANTORAZOL SODYUM SESKIHIDRAT"
+      },
+      {
+        "name": "PANTO 40 MG IV ENJEKSİYONLUK LİYOFİLİZE TOZ İÇEREN FLAKON",
+        "element": "PANTOPRAZOL"
+      }
+    ],
+    "Pantpas": [
+      {
+        "name": "PANTPAS 40 MG IV ENJEKSIYONLUK TOZ İçEREN FLAKON",
+        "element": "PANTOPRAZOL"
+      },
+      {
+        "name": "Pantpas 40 mg enterik kaplı tablet",
+        "element": "PANTOPRAZOL SODYUM"
+      }
+    ],
+    "Parol": [
+      {
+        "name": "PAROL HOT PEDIATRIK 250 MG/30 MG/2 MG TEK KULLANıMLıK TOZ İÇEREN POŞET",
+        "element": "PARASETAMOL, PSöDOEFEDRIN HIDROKLORüR, KLORFENIRAMIN MALEAT"
+      },
+      {
+        "name": "PAROL HOT 500 MG/60 MG/4 MG TEK KULLANIMLIK TOZ İÇEREN POŞET",
+        "element": "PARASETAMOL - PSöDOEFEDRIN HCL - KLORFENIRAMIN MALEAT"
+      },
+      {
+        "name": "PAROL PLUS 250 MG/ 150  MG/ 50 MG TABLET",
+        "element": "PARASETAMOL, PROPIFENAZON, KAFEIN"
+      },
+      {
+        "name": "PAROL PLUS 250MG/5ML ORAL SÜSPANSIYON",
+        "element": "PARASETAMOL"
+      },
+      {
+        "name": "PAROL 120 MG/5 ML ORAL SÜSPANSİYON",
+        "element": "PARASETAMOL"
+      },
+      {
+        "name": "PAROL 200 MG SUPPOZİTUVAR",
+        "element": "PARASETAMOL"
+      },
+      {
+        "name": "PAROL-K 500 MG/10MG TABLET",
+        "element": "PARASETAMOL / KODEİN FOSFAT HEMİHİDRAT"
+      },
+      {
+        "name": "PAROL 500 MG TABLET",
+        "element": "PARASETAMOL"
+      },
+      {
+        "name": "PAROL 10 MG/ML İNFÜZYON İÇIN ÇÖZELTI İÇEREN FLAKON",
+        "element": "PARASETAMOL"
+      }
+    ],
+    "Pulmicort": [
+      {
+        "name": "PULMICORT TURBUHALER 100 MCG",
+        "element": "BUDESONID"
+      },
+      {
+        "name": "Pulmicort Turbuhaler 200 mikrogram/doz inhalasyon tozu",
+        "element": "BUDESONID"
+      },
+      {
+        "name": "PULMICORT TURBUHALER 400 MCG",
+        "element": "BUDESONID"
+      },
+      {
+        "name": "PULMICORT 0.5 MG/ML NEBÜLIZER SÜSPANSIYON",
+        "element": "BUDESONID"
+      },
+      {
+        "name": "PULMİCORT 0.25 MG/ML NEBÜLİZER SÜSPANSİYON",
+        "element": "BUDESONİD"
+      }
+    ],
+    "Rennie": [
+      {
+        "name": "RENNİE 680 MG/80 MG ÇİĞNEME TABLETİ",
+        "element": "KALSIYUM KARBONAT+MAGNEZYUM KARBONAT"
+      },
+      {
+        "name": "RENNIE 680 MG+80 MG/5 ML SÜSPANSIYON",
+        "element": "KALSIYUM KARBONAT+MAGNEZYUM KARBONAT"
+      },
+      {
+        "name": "RENNIE DUO 600 MG+70 MG+ 150 MG SÜSPANSIYON",
+        "element": "KALSIYUM KARBONAT+MAGNEZYUM KARBONAT+SODYUM ALJINAT"
+      }
+    ],
+    "Singulair": [
+      {
+        "name": "SINGULAIR 5 MG ÇİĞNEME TABLETİ",
+        "element": "MONTELUKAST SODYUM"
+      },
+      {
+        "name": "SINGULAIR 4 MG ÇİĞNEME TABLETİ",
+        "element": "MONTELUKAST SODYUM"
+      },
+      {
+        "name": "Singulair 10 mg film kaplı tablet",
+        "element": "MONTELUKAST SODYUM"
+      }
+    ],
+    "Telfast": [
+      {
+        "name": "Telfast 120 mg film tablet",
+        "element": "Feksofenadin HCl"
+      },
+      {
+        "name": "TELFAST 180 MG FILM TABLET",
+        "element": "Feksofenadin HCl"
+      }
+    ],
+    "Ventolin": [
+      {
+        "name": "VENTOLIN 2,5 MG/2,5 ML NEBÜLİZASYON ÇÖZELTİSİ",
+        "element": "SALBUTAMOL SÜLFAT"
+      },
+      {
+        "name": "VENTOLIN 100 MCG BASINÇLI INHALASYON SUSPANSIYONU",
+        "element": "SALBUTAMOL"
+      },
+      {
+        "name": "VENTOLIN 2 MG/5 ML şURUP",
+        "element": "SALBUTAMOL"
+      }
+    ],
+    "Vermidon": [
+      {
+        "name": "Vermidon 500 mg/30 mg tablet",
+        "element": "PARASETAMOL + KAFEIN"
+      },
+      {
+        "name": "VERMİDON 500 MG/ 30 MG TABLET (ÜRETİM YERİ: SANDOZ GRUP SAĞLIK ÜRÜNLERİ İLAÇLARI SAN. VE TİC. A.Ş.)",
+        "element": "PARASETAMOL + KAFEİN"
+      },
+      {
+        "name": "VERMIDON  PLUS  250/150/50  MG  TABLET",
+        "element": "PARASETAMOL + PROPIFENAZON + KAFEIN"
+      }
+    ],
+    "Voltaren": [
+      {
+        "name": "VOLTAREN 50 MG ENTERIK KAPLI TABLET",
+        "element": "DIKLOFENAK SODYUM"
+      },
+      {
+        "name": "VOLTAREN 100 MG UZATILMIŞ SALIMLI TABLET",
+        "element": "DİKLOFENAK SODYUM"
+      },
+      {
+        "name": "VOLTAREN SR 75 MG FİLM KAPLI TABLET",
+        "element": "DİKLOFENAK SODYUM"
+      },
+      {
+        "name": "VOLTAREN 100 MG SUPPOZITUVAR",
+        "element": "DIKLOFENAK SODYUM"
+      },
+      {
+        "name": "VOLTAREN EMULGEL FORTE %2,32 JEL",
+        "element": "DIKLOFENAK DIETILAMIN"
+      },
+      {
+        "name": "VOLTAREN  EMULGEL    %1,16  JEL",
+        "element": "DIKLOFENAK DIETILAMONYUM"
+      },
+      {
+        "name": "VOLTAREN EMULGEL",
+        "element": "DİKLOFENAK DİETİLAMONYUM"
+      },
+      {
+        "name": "VOLTAREN 25 MG ENTERIK KAPLI TABLET",
+        "element": "DIKLOFENAK SODYUM"
+      },
+      {
+        "name": "VOLTAREN RETARD 100 MG",
+        "element": "DIKLOFENAK SODYUM"
+      }
+    ],
+    "Zyrtec": [
+      {
+        "name": "ZYRTEC 10 MG/ML ORAL DAMLA",
+        "element": "SETİRİZİN DİHİDROKLORÜR"
+      },
+      {
+        "name": "ZYRTEC 10 MG FİLM KAPLI TABLET",
+        "element": "SETİRİZİN HCL"
+      },
+      {
+        "name": "ZYRTEC 1 MG/ML ŞURUP",
+        "element": "SETİRİZİN DİHİDROKLORÜR"
+      }
+    ]
+  }
+}

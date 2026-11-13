@@ -1,0 +1,397 @@
+{
+  "prototype_ml/assistant.py": {
+    "current_path": "prototype_ml/assistant.py",
+    "sha256": "79f750e26a1e35d7c083a8940c601613b869857e6a87195184cf48b51d226cb3",
+    "bytes": 11955
+  },
+  "prototype_ml/benim_testim.py": {
+    "current_path": "prototype_ml/benim_testim.py",
+    "sha256": "5fe0c5351ffa86eff4bfad5b10ba67bacf6eb4d8390380f92901cf7d9306cba4",
+    "bytes": 2838
+  },
+  "prototype_ml/build_and_evaluate.py": {
+    "current_path": "prototype_ml/build_and_evaluate.py",
+    "sha256": "21f7f1c239efe6cb621fda3f206d9a646571a6cafedc98431a0547d5f5092e0f",
+    "bytes": 30316
+  },
+  "prototype_ml/README.md": {
+    "current_path": "prototype_ml/README.md",
+    "sha256": "dd5023c6fa4236bbef5ae688795bf663edfb93906486ceb4ef4434e8cf068447",
+    "bytes": 3376
+  },
+  "prototype_ml/test_assistant.py": {
+    "current_path": "prototype_ml/test_assistant.py",
+    "sha256": "b46084222d364b17742ad7e4f0bcbbba97c0958fa1d486657ee7e0ed81fcafc7",
+    "bytes": 5377
+  },
+  "prototype_ml/veriyi_incele.py": {
+    "current_path": "prototype_ml/veriyi_incele.py",
+    "sha256": "6ec61405f1ad4a271afcf925543c6802a6cce990a757c65781563dc584770ca0",
+    "bytes": 1968
+  },
+  "prototype_ml/artifacts/ambiguous_training_queries.json": {
+    "current_path": "prototype_ml/artifacts/ambiguous_training_queries.json",
+    "sha256": "5ed8b627b3fccfc97450997dd5f88bf387a3ec3abb2b0f7544fe9a75e515f368",
+    "bytes": 17398
+  },
+  "prototype_ml/artifacts/behavior_scenarios.json": {
+    "current_path": "prototype_ml/artifacts/behavior_scenarios.json",
+    "sha256": "a386e9a0e4194804194787e1a81a0587211ce47dcf98212fd65a94590cf5bef3",
+    "bytes": 6212
+  },
+  "prototype_ml/artifacts/disease_profiles.json": {
+    "current_path": "prototype_ml/artifacts/disease_profiles.json",
+    "sha256": "9a003e1373b75050b7d2fd6a5b7e10f9b84e9a556dd7b229df1dfe648e6d778c",
+    "bytes": 3620701
+  },
+  "prototype_ml/artifacts/experiment_report.txt": {
+    "current_path": "prototype_ml/artifacts/experiment_report.txt",
+    "sha256": "51329b89c55d473aca59d328fe60d9ce15c0af71f2356b4b2c31110a20fd3ecd",
+    "bytes": 14374
+  },
+  "prototype_ml/artifacts/logistic_regression.joblib": {
+    "current_path": "prototype_ml/artifacts/logistic_regression.joblib",
+    "sha256": "5775c6a833462bcf20fe96b2d927279f9338b568e3553377ffdf7a825a38fa25",
+    "bytes": 64839
+  },
+  "prototype_ml/artifacts/logistic_regression_mixed_stress_results.json": {
+    "current_path": "prototype_ml/artifacts/logistic_regression_mixed_stress_results.json",
+    "sha256": "8d5329cd6b7b9214c86fb8cfe326558d34b41680eaf9a76a12b6783a422bc50e",
+    "bytes": 137266
+  },
+  "prototype_ml/artifacts/metadata.json": {
+    "current_path": "prototype_ml/artifacts/metadata.json",
+    "sha256": "5a101a7c8e5a7c8d328e1d030c2b4c028e80cffbf2237015643ef919aaeb9c6b",
+    "bytes": 3939424
+  },
+  "prototype_ml/artifacts/model_comparison.json": {
+    "current_path": "prototype_ml/artifacts/model_comparison.json",
+    "sha256": "d20d2c3912feef563108a19d31df7581da8020b86673228ad01c5069694b00b6",
+    "bytes": 8253
+  },
+  "prototype_ml/artifacts/normalization_review.json": {
+    "current_path": "prototype_ml/artifacts/normalization_review.json",
+    "sha256": "e7285f328844af06c21777268ca8f1ce4643aee669048d36cca4e40ac6cbdf0c",
+    "bytes": 3261
+  },
+  "prototype_ml/artifacts/profile_pair_probes.csv": {
+    "current_path": "prototype_ml/artifacts/profile_pair_probes.csv",
+    "sha256": "4cafc39d0660ba94ffed0a355c6d1daef6880f4cd0e28d069dce0f1263f4cae0",
+    "bytes": 125754
+  },
+  "prototype_ml/artifacts/random_forest.joblib": {
+    "current_path": "prototype_ml/artifacts/random_forest.joblib",
+    "sha256": "0d3463e9da3fb1ccc9175de8e59be2e27dd7365e244c2d11d4bc29fbe5d6b1bc",
+    "bytes": 43709913
+  },
+  "prototype_ml/artifacts/random_forest_mixed_stress_results.json": {
+    "current_path": "prototype_ml/artifacts/random_forest_mixed_stress_results.json",
+    "sha256": "8d5329cd6b7b9214c86fb8cfe326558d34b41680eaf9a76a12b6783a422bc50e",
+    "bytes": 137266
+  },
+  "prototype_ml/artifacts/recommendation.json": {
+    "current_path": "prototype_ml/artifacts/recommendation.json",
+    "sha256": "50ab8c6a00e33ee3cdbb6fc2f0e94efbac75beb15f4a491ea6dcd93d31d9faf8",
+    "bytes": 353
+  },
+  "prototype_ml/artifacts/regression_test_results.txt": {
+    "current_path": "prototype_ml/artifacts/regression_test_results.txt",
+    "sha256": "5f1b4a695eba4a73d4eff412ad6802925b515a16797745d211e4af7ecf169965",
+    "bytes": 1707
+  },
+  "prototype_ml/artifacts/scenario_results.json": {
+    "current_path": "prototype_ml/artifacts/scenario_results.json",
+    "sha256": "f51f1a55fb6dc830c91455a36f56c190798c8ee634f0abbaf6faa9b684f2ad43",
+    "bytes": 72073
+  },
+  "prototype_ml/artifacts/source_manifest.json": {
+    "current_path": "prototype_ml/artifacts/source_manifest.json",
+    "sha256": "7dec9898b1f02cbd07c2159e0cf3b5f842295fe6f5104bf2b53af821df5d6fea",
+    "bytes": 3210
+  },
+  "prototype_ml/artifacts/split_manifest.json": {
+    "current_path": "prototype_ml/artifacts/split_manifest.json",
+    "sha256": "16704619975b8ae6bf98fc1a71fe7d81d81872998b0b9e54efc8cfe2b53d2df5",
+    "bytes": 909
+  },
+  "prototype_ml/artifacts/symptom_dictionary.csv": {
+    "current_path": "prototype_ml/artifacts/symptom_dictionary.csv",
+    "sha256": "814ad04319daa8a821be1c3551b43b5302f855209763bda58fd64e7c335969d3",
+    "bytes": 16176
+  },
+  "prototype_ml/artifacts/synthetic_train.csv": {
+    "current_path": "prototype_ml/artifacts/synthetic_train.csv",
+    "sha256": "206507f91cb27eb6a7dee5cdf2edb5885688936423f14f6b10a23393e4541157",
+    "bytes": 424224
+  },
+  "prototype_ml/__pycache__/assistant.cpython-313.pyc": {
+    "current_path": "prototype_ml/__pycache__/assistant.cpython-313.pyc",
+    "sha256": "4384b879648d2ac15fb07f970192ae8bb985c5d3a41784888a73fa6e2195fd98",
+    "bytes": 16773
+  },
+  "prototype_ml/__pycache__/test_assistant.cpython-313.pyc": {
+    "current_path": "prototype_ml/__pycache__/test_assistant.cpython-313.pyc",
+    "sha256": "f09735f1a7536767dc8578d0e4eef1e4843bbf20393ebc1ec190be8388a678f2",
+    "bytes": 10478
+  },
+  "data/cleaned_dataset.csv": {
+    "current_path": "data/cleaned_dataset.csv",
+    "sha256": "2469dbeb657bc25c178fd0a00dac99d8ee91f9372ebae0b7151c47b2a9ccb14c",
+    "bytes": 37600
+  },
+  "data/dataset.csv": {
+    "current_path": "data/dataset.csv",
+    "sha256": "ebbd391c4ba4d64f57a00eb3d0a55f0ca9b920b0c5de6b9af4234e72519c9618",
+    "bytes": 632202
+  },
+  "data/disease_knowledge_candidates.csv": {
+    "current_path": "data/disease_knowledge_candidates.csv",
+    "sha256": "eda1e54aec4106364885be9dfe16f100a16a2b23bbd4ddc4e0fd3e79b731ec41",
+    "bytes": 2428
+  },
+  "data/disease_knowledge_candidates_updated.csv": {
+    "current_path": "data/disease_knowledge_candidates_updated.csv",
+    "sha256": "5049b8fe3d9bdef9bb1918e07f3ac59ef3166fdf68bf5a5756814305a6b44dc1",
+    "bytes": 5150
+  },
+  "data/disease_knowledge_candidates_v2.csv": {
+    "current_path": "data/disease_knowledge_candidates_v2.csv",
+    "sha256": "d889f834f2897ca2ca83a13784191c9f93b49f642e4f9605cbc887a4d0e17284",
+    "bytes": 7779
+  },
+  "data/disease_knowledge_candidates_v4.csv": {
+    "current_path": "data/disease_knowledge_candidates_v4.csv",
+    "sha256": "7cd7355bd3984e230226b6bb8a67ef651c83df27dfc3d99ce99131ca46d7d854",
+    "bytes": 14091
+  },
+  "data/disease_knowledge_candidates_v5.csv": {
+    "current_path": "data/disease_knowledge_candidates_v5.csv",
+    "sha256": "3a397755889ec65ea80f5c045e4e2b6ea31f086af7bf427b93e3d41a5518d67b",
+    "bytes": 20772
+  },
+  "data/Symptom-severity.csv": {
+    "current_path": "data/Symptom-severity.csv",
+    "sha256": "cb5a84b5ebde81bb18738b7e7733bcbc5abdc667b4376893fb1774d8c444bc8d",
+    "bytes": 2332
+  },
+  "data/symptom_Description.csv": {
+    "current_path": "data/symptom_Description.csv",
+    "sha256": "e0581662e815509596707ebb5b31efb44539562b451ecef8c1246aa713b7d832",
+    "bytes": 11025
+  },
+  "data/symptom_precaution.csv": {
+    "current_path": "data/symptom_precaution.csv",
+    "sha256": "49371294708232b928f68fc60e9837e5cab8b90d450b7bd90f7305795bb6d311",
+    "bytes": 3488
+  },
+  "data/processed/cleaned_dataset.csv": {
+    "current_path": "data/processed/cleaned_dataset.csv",
+    "sha256": "7285240babf535bfca14ad675328324f15d701387da37a4ca6eb60311a5c7d32",
+    "bytes": 37584
+  },
+  "data/processed/cleaned_descriptions.csv": {
+    "current_path": "data/processed/cleaned_descriptions.csv",
+    "sha256": "263d4f8eb24d67a3b219020820e65d62d8638ab7e4efe97da75eff8a631aa3d6",
+    "bytes": 11066
+  },
+  "data/processed/cleaned_precautions.csv": {
+    "current_path": "data/processed/cleaned_precautions.csv",
+    "sha256": "c37d321426248b9195fd0f0c46cdb4b876306bb85050b45428c23d29e008db8a",
+    "bytes": 3527
+  },
+  "data/processed/cleaned_weights.csv": {
+    "current_path": "data/processed/cleaned_weights.csv",
+    "sha256": "3fe7ac3fc8a8a3c25bd0cfb93e4d61cf720a1661a58c19bd50fc751b8a20948f",
+    "bytes": 2466
+  },
+  "data/processed/conflicting_records.csv": {
+    "current_path": "data/processed/conflicting_records.csv",
+    "sha256": "c5bac01bd9bb7f4505c62935a0fac176461a0cc91dfe2fea1eb950f53ee24a04",
+    "bytes": 187
+  },
+  "data/processed/disease_knowledge_final.csv": {
+    "current_path": "data/processed/disease_knowledge_final.csv",
+    "sha256": "d931b57ac2cb39a1ca77d058b47724d4f75432d3e639294eaadf1e9371da9a10",
+    "bytes": 36816
+  },
+  "data/processed/disease_knowledge_merged.csv": {
+    "current_path": "data/processed/disease_knowledge_merged.csv",
+    "sha256": "d4cb4aa71c311e023d32e93f207d7404304b075867792ba512f30b7d6989ac45",
+    "bytes": 36736
+  },
+  "data/processed/disease_name_mapping.csv": {
+    "current_path": "data/processed/disease_name_mapping.csv",
+    "sha256": "5a8986b57c7b0834990f133982742ec58f5763db715fbb64dc82041e91108326",
+    "bytes": 35373
+  },
+  "data/processed/final_quality_report.txt": {
+    "current_path": "data/processed/final_quality_report.txt",
+    "sha256": "ec16bb6803a8713d6c0af658b66adc74af01a3600e24701f5e79a210f01ee825",
+    "bytes": 123590
+  },
+  "data/processed/merge_knowledge.py": {
+    "current_path": "data/processed/merge_knowledge.py",
+    "sha256": "ab055ca964e53d1ed2faac8d16a8a0c0ac87913c5cc803845d1cb24138d36224",
+    "bytes": 2537
+  },
+  "data/processed/quality_report.txt": {
+    "current_path": "data/processed/quality_report.txt",
+    "sha256": "dff969a90224beb579a20e3cdc4ae77fc27ab4d37baaff1e4030bb27c019637b",
+    "bytes": 747
+  },
+  "data/processed/training_data_quality_report.txt": {
+    "current_path": "data/processed/training_data_quality_report.txt",
+    "sha256": "49ee8c517ba47b1b07c555cd5adfd4f52d5cfd9e7a3425679228b5b11b052eda",
+    "bytes": 121094
+  },
+  "health_web/data/medicines.csv": {
+    "current_path": "health_web/data/medicines.csv",
+    "sha256": "2a4c20e3790231803348daea1bbd20f9286ed6954a2b2a2e494fc4d8460a0ccc",
+    "bytes": 34822
+  },
+  "health_web/data/medisense_200_hastalik_egitim.csv": {
+    "current_path": "health_web/archive/legacy_200/data/medisense_200_hastalik_egitim.csv",
+    "sha256": "c796f2373227a9d15bc9d1d39417466ce197c964570ca39e7b2fdafc77d9bcd1",
+    "bytes": 65484964
+  },
+  "health_web/data/medisense_secili_hastaliklar.csv": {
+    "current_path": "health_web/data/medisense_secili_hastaliklar.csv",
+    "sha256": "3f8edd76d2faf3376673f29485c9be251865471a235c513c9d7926b857e19640",
+    "bytes": 36352782
+  },
+  "health_web/models_102/comparison.csv": {
+    "current_path": "health_web/models_102/comparison.csv",
+    "sha256": "a685b6ff9297f249b65d41da3b33076168a1a309582436e9529e0ed795fd3a42",
+    "bytes": 659
+  },
+  "health_web/models_102/extra_trees.joblib": {
+    "current_path": "health_web/models_102/extra_trees.joblib",
+    "sha256": "8fe3ccdacb246e9c28007c0c607bb99d352067f3b688808ec36e08bdf22860c3",
+    "bytes": 3820987065
+  },
+  "health_web/models_102/logistic_regression.joblib": {
+    "current_path": "health_web/models_102/logistic_regression.joblib",
+    "sha256": "4a292c6b1571c8550f5d07171e89f99d8bd582ccc4eaea04159ddbbe87455601",
+    "bytes": 218359
+  },
+  "health_web/models_102/metadata.json": {
+    "current_path": "health_web/models_102/metadata.json",
+    "sha256": "e56f0ea13bec0c90f18796ab3d1634c0e773085ab02ee4d9c53a9a94df9745aa",
+    "bytes": 9583
+  },
+  "health_web/models_102/random_forest.joblib": {
+    "current_path": "health_web/models_102/random_forest.joblib",
+    "sha256": "10749e2de6980ee8c91efd94c77dd9016d6569e0ed80de32c5bb76424d0cb82b",
+    "bytes": 2752086265
+  },
+  "health_web/models_200/extra_trees.joblib": {
+    "current_path": "health_web/archive/legacy_200/models_200/extra_trees.joblib",
+    "sha256": "ea30d5346959e561de55912c0fdfdb9e40682056fb8b6d11523271267f492d24",
+    "bytes": 154588218
+  },
+  "health_web/models_200/extra_trees_sinif_raporu.csv": {
+    "current_path": "health_web/archive/legacy_200/models_200/extra_trees_sinif_raporu.csv",
+    "sha256": "3248bb6068817cd43050a213163d4597459c5358863a0da3c1f97295c4cd1c94",
+    "bytes": 15415
+  },
+  "health_web/models_200/logistic_regression.joblib": {
+    "current_path": "health_web/archive/legacy_200/models_200/logistic_regression.joblib",
+    "sha256": "b52efa865a42c34b59867bf3ddb58addb766817e91f0eb952eea13f3e01e312d",
+    "bytes": 406022
+  },
+  "health_web/models_200/logistic_regression_sinif_raporu.csv": {
+    "current_path": "health_web/archive/legacy_200/models_200/logistic_regression_sinif_raporu.csv",
+    "sha256": "295a00d7b0a800089fb3e758d5d2c41d2b7a3f2c52fa6ada830974db3c7ec266",
+    "bytes": 15376
+  },
+  "health_web/models_200/metadata.json": {
+    "current_path": "health_web/archive/legacy_200/models_200/metadata.json",
+    "sha256": "79c90b20228805873ee3c257cc1f0c872dabc2565e33928885c65236665d8823",
+    "bytes": 12611
+  },
+  "health_web/models_200/model_karsilastirma.csv": {
+    "current_path": "health_web/archive/legacy_200/models_200/model_karsilastirma.csv",
+    "sha256": "3b5fa8374179336dc796bd7108579d6ae66d04a002655420eea0ed5c9992e550",
+    "bytes": 143
+  },
+  "health_web/models_200/random_forest.joblib": {
+    "current_path": "health_web/archive/legacy_200/models_200/random_forest.joblib",
+    "sha256": "c81683fb1383252d4e548920c98f7a52f4246dd64c026fa9b5d51053e1657713",
+    "bytes": 114504948
+  },
+  "health_web/models_200/random_forest_sinif_raporu.csv": {
+    "current_path": "health_web/archive/legacy_200/models_200/random_forest_sinif_raporu.csv",
+    "sha256": "f1a576f19e5c92d3b9be529583dfbc72fdf035ef4f514ac3360c70b4f89aeb05",
+    "bytes": 15255
+  },
+  "health_web/models_200_experimental/comparison.csv": {
+    "current_path": "health_web/archive/legacy_200/models_200_experimental/comparison.csv",
+    "sha256": "8b0d3ab66c693fa404a3dcf37a968284cb13f73654f506aea991d07fdda8435a",
+    "bytes": 519
+  },
+  "health_web/models_200_experimental/logistic_regression_experimental.joblib": {
+    "current_path": "health_web/archive/legacy_200/models_200_experimental/logistic_regression_experimental.joblib",
+    "sha256": "8bd05d94a7d41da00aa6acd5b6b7e9fdc539f0ded128e022ce29f8093c4fb19f",
+    "bytes": 405988
+  },
+  "health_web/models_200_experimental/metadata.json": {
+    "current_path": "health_web/archive/legacy_200/models_200_experimental/metadata.json",
+    "sha256": "ad582799d0d7f56e1f2869f064c50f7c0b75f7d74fee092ecb87e77419bdbdf4",
+    "bytes": 12233
+  },
+  "health_web/static/app.js": {
+    "current_path": "health_web/static/app.js",
+    "sha256": "8513ff3a40dc3cad55c7334a06ff314dffdbe7b536ee31e87e0f47f4b0e75fb6",
+    "bytes": 7347
+  },
+  "health_web/static/favicon.svg": {
+    "current_path": "health_web/static/favicon.svg",
+    "sha256": "f61dc03c29748c1eb503a4fc5b1b2071f25a71c271d9b68bb603dabd8c65d2fe",
+    "bytes": 205
+  },
+  "health_web/static/style.css": {
+    "current_path": "health_web/static/style.css",
+    "sha256": "7d77a5faab2b1b663dffa65f17055da3c57870e3334c477c7c8eea574cffd595",
+    "bytes": 13131
+  },
+  "health_web/templates/index.html": {
+    "current_path": "health_web/templates/index.html",
+    "sha256": "7fdf1e3de0700ab150fb489c79f595d9c9244acc8d1a1a2565afa717c464875c",
+    "bytes": 5930
+  },
+  "health_web/medical_information.json": {
+    "current_path": "health_web/medical_information.json",
+    "sha256": "45da5c518373bf2d89ae8db34f312f4cb724016382964638afda5e7bd91f598e",
+    "bytes": 15397
+  },
+  "health_web/medical_information.py": {
+    "current_path": "health_web/medical_information.py",
+    "sha256": "0eb86493c082c95dae2384d7b3dce603eba24aaa3ab6e5ec657798ec6b17e4a3",
+    "bytes": 2757
+  },
+  "health_web/drug_knowledge.json": {
+    "current_path": "health_web/drug_knowledge.json",
+    "sha256": "b965cc3abfeff25b00a676f168eddd0a0989903f74ddb8e86d35641d5b10b4db",
+    "bytes": 123002
+  },
+  "health_web/train_medisense_200.py": {
+    "current_path": "health_web/archive/legacy_200/train_medisense_200.py",
+    "sha256": "35be0be1930b870f3154de56904a97307b82d444e86eaaf648ca4dffb179ad05",
+    "bytes": 5366
+  },
+  "health_web/train_medisense_200_experimental.py": {
+    "current_path": "health_web/archive/legacy_200/train_medisense_200_experimental.py",
+    "sha256": "a4882ab388a0d7bacf38ffe6b969b7e86c6accd5ef83269d3a10fc736f0aa6cb",
+    "bytes": 6704
+  },
+  "health_web/analiz_medisense_200.py": {
+    "current_path": "health_web/archive/legacy_200/analiz_medisense_200.py",
+    "sha256": "2eafa4765df53161e572783ef8a27c4321be5621e5045012cae73997dbb8fa70",
+    "bytes": 4084
+  },
+  "health_web/test_medisense_200.py": {
+    "current_path": "health_web/archive/legacy_200/test_medisense_200.py",
+    "sha256": "500de9988b73cd814505e2309908175fe57d37ec77e6b9225140d670b1ca6cf9",
+    "bytes": 3316
+  }
+}

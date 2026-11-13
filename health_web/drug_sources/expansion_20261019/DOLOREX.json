@@ -1,0 +1,25 @@
+{
+  "draw": 1,
+  "recordsTotal": 15824,
+  "recordsFiltered": 2,
+  "data": [
+    {
+      "name": "DOLOREX 50 MG KAPLI TABLET",
+      "element": "DİKLOFENAK POTASYUM",
+      "firmName": "ABDİ İBRAHİM İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "26/12/2025",
+      "confirmationDateKt": "26/12/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/ONAYLIKB_20_01_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/ONAYLIKT_20_01_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "DOLOREX %1 JEL",
+      "element": "DIKLOFENAK POTASYUM",
+      "firmName": "Abdi İbrahim İlaç San ve Tic. A.Ş.",
+      "confirmationDateKub": "30/11/2022",
+      "confirmationDateKt": "30/11/2022",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/dolorexuygunkbyaynlanan_b7223d20-888f-48b4-a715-11db354f1c07.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/dolorexuygunktyaynlanan_a880d2a8-01ec-4034-bd20-bf59c5b3052c.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

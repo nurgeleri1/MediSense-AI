@@ -1,0 +1,3064 @@
+{
+  "turns": [
+    {
+      "input": "Boğaz ağrısı ve bulantı var",
+      "question": [
+        {
+          "id": "cough",
+          "text": "Öksürüyor musunuz?",
+          "reason": "Yanıtınız, anlattığınız yakınmaların hangi durumla daha uyumlu olduğunu netleştirmeye yardımcı olabilir.",
+          "related_conditions": [
+            "Grip",
+            "Soğuk algınlığı"
+          ]
+        }
+      ],
+      "complete": false,
+      "count": 1,
+      "lead": null
+    },
+    {
+      "input": "Var",
+      "question": [
+        {
+          "id": "blocked_nose",
+          "text": "Burun tıkanıklığı var mı?",
+          "reason": "Yanıtınız, anlattığınız yakınmaların hangi durumla daha uyumlu olduğunu netleştirmeye yardımcı olabilir.",
+          "related_conditions": [
+            "Soğuk algınlığı"
+          ]
+        }
+      ],
+      "complete": false,
+      "count": 2,
+      "lead": null
+    },
+    {
+      "input": "Var",
+      "question": [
+        {
+          "id": "sneezing",
+          "text": "Hapşırma var mı?",
+          "reason": "Yanıtınız, anlattığınız yakınmaların hangi durumla daha uyumlu olduğunu netleştirmeye yardımcı olabilir.",
+          "related_conditions": [
+            "Soğuk algınlığı",
+            "Mevsimsel alerji (saman nezlesi)"
+          ]
+        }
+      ],
+      "complete": false,
+      "count": 3,
+      "lead": null
+    },
+    {
+      "input": "Var",
+      "question": [
+        {
+          "id": "hoarse_voice",
+          "text": "Ses kısıklığı var mı?",
+          "reason": "Yanıtınız, anlattığınız yakınmaların hangi durumla daha uyumlu olduğunu netleştirmeye yardımcı olabilir.",
+          "related_conditions": [
+            "Soğuk algınlığı"
+          ]
+        }
+      ],
+      "complete": false,
+      "count": 4,
+      "lead": null
+    },
+    {
+      "input": "Var",
+      "question": [],
+      "complete": true,
+      "count": 4,
+      "lead": null
+    }
+  ],
+  "facts": {
+    "sore_throat": "var",
+    "nausea": "var",
+    "cough": "var",
+    "blocked_nose": "var",
+    "sneezing": "var",
+    "hoarse_voice": "var"
+  },
+  "candidate_audit": [
+    {
+      "disease": "common cold",
+      "display_name": "Soğuk algınlığı",
+      "model_rank": 17,
+      "matched_symptoms": [
+        "blocked_nose",
+        "cough",
+        "hoarse_voice",
+        "sneezing",
+        "sore_throat"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_common_cold",
+          "title": "NHS · Common cold",
+          "url": "https://www.nhs.uk/conditions/common-cold/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "supported",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.002014767575781072
+    },
+    {
+      "disease": "seasonal allergies (hay fever)",
+      "display_name": "Mevsimsel alerji (saman nezlesi)",
+      "model_rank": 1,
+      "matched_symptoms": [
+        "blocked_nose",
+        "cough",
+        "sneezing"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_seasonal_allergies_hay_fever",
+          "title": "NHS · Hay fever",
+          "url": "https://www.nhs.uk/conditions/hay-fever/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "supported",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.44246830949471594
+    },
+    {
+      "disease": "laryngitis",
+      "display_name": "Larenjit",
+      "model_rank": 2,
+      "matched_symptoms": [
+        "cough",
+        "hoarse_voice",
+        "sore_throat"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_laryngitis",
+          "title": "NHS · Laryngitis",
+          "url": "https://www.nhs.uk/conditions/laryngitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "supported",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "Ses değişikliği bilinmiyorsa larenjit dışlanmaz; önce ayırt edici bilgi istenir.",
+      "model_score": 0.2801079909610726
+    },
+    {
+      "disease": "flu",
+      "display_name": "Grip",
+      "model_rank": 5,
+      "matched_symptoms": [
+        "cough",
+        "sore_throat"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_flu",
+          "title": "NHS · Flu",
+          "url": "https://www.nhs.uk/conditions/flu/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "supported",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.029734989951642813
+    },
+    {
+      "disease": "acute sinusitis",
+      "display_name": "Akut sinüzit",
+      "model_rank": 9,
+      "matched_symptoms": [
+        "blocked_nose"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_acute_sinusitis",
+          "title": "NHS · Sinusitis",
+          "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "supported",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.010935113512600523
+    },
+    {
+      "disease": "acute bronchitis",
+      "display_name": "Akut bronşit",
+      "model_rank": 11,
+      "matched_symptoms": [
+        "cough"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_acute_bronchitis",
+          "title": "NHS · Bronchitis",
+          "url": "https://www.nhs.uk/conditions/bronchitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "supported",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.006653879271706206
+    },
+    {
+      "disease": "pneumonia",
+      "display_name": "Zatürre",
+      "model_rank": 13,
+      "matched_symptoms": [
+        "cough"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_pneumonia",
+          "title": "NHS · Pneumonia",
+          "url": "https://www.nhs.uk/conditions/pneumonia/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "supported",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "Zatürre olasılığı muayene gerektirir; belirtiler tanı koydurmaz.",
+      "model_score": 0.005629312501472486
+    },
+    {
+      "disease": "gastroesophageal reflux disease (gerd)",
+      "display_name": "Gastroözofageal reflü",
+      "model_rank": 4,
+      "matched_symptoms": [
+        "cough",
+        "hoarse_voice",
+        "nausea"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "heartburn",
+        "regurgitation"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_gastroesophageal_reflux_disease_gerd",
+          "title": "NHS · Heartburn and acid reflux",
+          "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.04976027657714973
+    },
+    {
+      "disease": "acute bronchiolitis",
+      "display_name": "Akut bronşiolit",
+      "model_rank": 30,
+      "matched_symptoms": [
+        "blocked_nose",
+        "cough"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "under_two_age"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_acute_bronchiolitis",
+          "title": "NHS · Bronchiolitis",
+          "url": "https://www.nhs.uk/conditions/bronchiolitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00044866660597084313
+    },
+    {
+      "disease": "chronic obstructive pulmonary disease (copd)",
+      "display_name": "KOAH",
+      "model_rank": 12,
+      "matched_symptoms": [
+        "cough"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "persistent_respiratory"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_chronic_obstructive_pulmonary_disease_copd",
+          "title": "NHS · COPD symptoms",
+          "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.006188651731652131
+    },
+    {
+      "disease": "strep throat",
+      "display_name": "Streptokokal boğaz enfeksiyonu",
+      "model_rank": 15,
+      "matched_symptoms": [
+        "sore_throat"
+      ],
+      "explicit_conflicts": [
+        "cough",
+        "hoarse_voice"
+      ],
+      "missing_discriminators": [],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_strep_throat",
+          "title": "CDC · About Strep Throat",
+          "url": "https://www.cdc.gov/group-a-strep/about/strep-throat.html",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "Öksürük gibi bildirilen viral belirtiler bu ilişki için desteği azaltır; streptokok enfeksiyonunu kesin dışlamaz.",
+      "model_score": 0.004192454406553604
+    },
+    {
+      "disease": "migraine",
+      "display_name": "Migren",
+      "model_rank": 25,
+      "matched_symptoms": [
+        "nausea"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "headache"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_migraine",
+          "title": "NHS · Migraine",
+          "url": "https://www.nhs.uk/conditions/migraine/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0005548239976836345
+    },
+    {
+      "disease": "pyelonephritis",
+      "display_name": "Böbrek enfeksiyonu (piyelonefrit)",
+      "model_rank": 27,
+      "matched_symptoms": [
+        "nausea"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "flank_pain",
+        "lower_back_pain"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_pyelonephritis",
+          "title": "NHS · Kidney infection",
+          "url": "https://www.nhs.uk/conditions/kidney-infection/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0005231176427271552
+    },
+    {
+      "disease": "chronic sinusitis",
+      "display_name": "Kronik sinüzit",
+      "model_rank": 28,
+      "matched_symptoms": [
+        "blocked_nose"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "sinus_over_three_months"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_chronic_sinusitis",
+          "title": "MedlinePlus · Sinusitis",
+          "url": "https://medlineplus.gov/ency/article/000647.htm",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0004814042323091537
+    },
+    {
+      "disease": "allergy",
+      "display_name": "Alerji",
+      "model_rank": 36,
+      "matched_symptoms": [
+        "sneezing"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "known_allergen_exposure"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_allergy",
+          "title": "NHS · Allergies",
+          "url": "https://www.nhs.uk/conditions/allergies/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00024442204350466764
+    },
+    {
+      "disease": "cholecystitis",
+      "display_name": "Safra kesesi iltihabı",
+      "model_rank": 40,
+      "matched_symptoms": [
+        "nausea"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "right_upper_abdominal_pain"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_cholecystitis",
+          "title": "NHS · Acute cholecystitis",
+          "url": "https://www.nhs.uk/conditions/acute-cholecystitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0001560011413406705
+    },
+    {
+      "disease": "labyrinthitis",
+      "display_name": "İç kulak iltihabı (labirentit)",
+      "model_rank": 46,
+      "matched_symptoms": [
+        "nausea"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "hearing_difficulty",
+        "ringing_in_ear",
+        "vertigo"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_labyrinthitis",
+          "title": "NHS · Labyrinthitis",
+          "url": "https://www.nhs.uk/conditions/labyrinthitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00012946246048145654
+    },
+    {
+      "disease": "panic disorder",
+      "display_name": "Panik bozukluğu",
+      "model_rank": 54,
+      "matched_symptoms": [
+        "nausea"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "recurrent_panic_concern"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_panic_disorder",
+          "title": "NHS · Panic disorder",
+          "url": "https://www.nhs.uk/mental-health/conditions/panic-disorder/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "Fiziksel belirtiler tek başına panik bozukluğu tanısı değildir; tekrarlayan ataklar ve sürekli endişe bağlamı gerekir.",
+      "model_score": 9.899724751670025e-05
+    },
+    {
+      "disease": "asthma",
+      "display_name": "Astım",
+      "model_rank": 57,
+      "matched_symptoms": [
+        "cough"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "chest_tightness",
+        "shortness_of_breath",
+        "wheezing"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_asthma",
+          "title": "NHS · Asthma",
+          "url": "https://www.nhs.uk/conditions/asthma/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 9.269224513612699e-05
+    },
+    {
+      "disease": "gallstone",
+      "display_name": "Safra taşı",
+      "model_rank": 58,
+      "matched_symptoms": [
+        "nausea"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "right_upper_abdominal_pain",
+        "upper_abdominal_pain"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_gallstone",
+          "title": "NHS · Gallstones",
+          "url": "https://www.nhs.uk/conditions/gallstones/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 8.85100354750976e-05
+    },
+    {
+      "disease": "gastritis",
+      "display_name": "Gastrit",
+      "model_rank": 63,
+      "matched_symptoms": [
+        "nausea"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "abdominal_pain",
+        "indigestion",
+        "stomach_pain"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_gastritis",
+          "title": "NHS · Gastritis",
+          "url": "https://www.nhs.uk/conditions/gastritis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 6.86996088325406e-05
+    },
+    {
+      "disease": "diverticulitis",
+      "display_name": "Divertikülit",
+      "model_rank": 64,
+      "matched_symptoms": [
+        "nausea"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "left_lower_abdominal_pain",
+        "lower_abdominal_pain"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_diverticulitis",
+          "title": "NIDDK · Diverticular disease symptoms",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diverticulosis-diverticulitis/symptoms-causes",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 6.836204425434832e-05
+    },
+    {
+      "disease": "noninfectious gastroenteritis",
+      "display_name": "Enfeksiyon dışı gastroenterit",
+      "model_rank": 65,
+      "matched_symptoms": [
+        "nausea"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "noninfectious_exposure"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_noninfectious_gastroenteritis",
+          "title": "Cleveland Clinic · Gastroenteritis",
+          "url": "https://my.clevelandclinic.org/health/articles/gastroenteritis",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 6.71909021887635e-05
+    },
+    {
+      "disease": "infectious gastroenteritis",
+      "display_name": "Enfeksiyöz gastroenterit",
+      "model_rank": 76,
+      "matched_symptoms": [
+        "nausea"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "diarrhoea",
+        "vomiting"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_infectious_gastroenteritis",
+          "title": "NIDDK · Gastroenteritis symptoms",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/symptoms-causes",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 4.580616271559407e-05
+    },
+    {
+      "disease": "hiatal hernia",
+      "display_name": "Mide fıtığı",
+      "model_rank": 85,
+      "matched_symptoms": [
+        "nausea"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "heartburn",
+        "regurgitation"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_hiatal_hernia",
+          "title": "NHS · Hiatus hernia",
+          "url": "https://www.nhs.uk/conditions/hiatus-hernia/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 2.767132936414319e-05
+    },
+    {
+      "disease": "kidney stone",
+      "display_name": "Böbrek taşı",
+      "model_rank": 101,
+      "matched_symptoms": [
+        "nausea"
+      ],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "flank_pain",
+        "groin_pain"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_kidney_stone",
+          "title": "NHS · Kidney stones",
+          "url": "https://www.nhs.uk/conditions/kidney-stones/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "needs_clarification",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 3.925856325256871e-06
+    },
+    {
+      "disease": "conjunctivitis due to allergy",
+      "display_name": "Alerjik konjonktivit",
+      "model_rank": 3,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "eye_tearing",
+        "itchy_eyes"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_conjunctivitis_due_to_allergy",
+          "title": "NHS · Conjunctivitis: allergy",
+          "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "Göz belirtileri alerjik nedeni tek başına doğrulamaz.",
+      "model_score": 0.06906327634209176
+    },
+    {
+      "disease": "oral thrush (yeast infection)",
+      "display_name": "Ağızda pamukçuk",
+      "model_rank": 6,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "mouth_pain",
+        "white_mouth_patches"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_oral_thrush_yeast_infection",
+          "title": "NHS · Oral thrush",
+          "url": "https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "Bademcikteki beyazlık, ağız içi pamukçuk plağına eşlenmez.",
+      "model_score": 0.024908630214080078
+    },
+    {
+      "disease": "esophagitis",
+      "display_name": "Yemek borusu iltihabı",
+      "model_rank": 7,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "difficulty_swallowing",
+        "heartburn",
+        "painful_swallowing"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_esophagitis",
+          "title": "Cleveland Clinic · Esophagitis",
+          "url": "https://my.clevelandclinic.org/health/diseases/10138-esophagitis",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.01962107269216888
+    },
+    {
+      "disease": "conjunctivitis",
+      "display_name": "Konjonktivit",
+      "model_rank": 8,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "eye_burning",
+        "eye_tearing",
+        "itchy_eyes",
+        "redness_of_eyes"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_conjunctivitis",
+          "title": "NHS · Conjunctivitis",
+          "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.017566613862154447
+    },
+    {
+      "disease": "acute otitis media",
+      "display_name": "Akut orta kulak iltihabı",
+      "model_rank": 10,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "ear_discharge",
+        "ear_pain",
+        "hearing_difficulty"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_acute_otitis_media",
+          "title": "NHS · Ear infections",
+          "url": "https://www.nhs.uk/conditions/ear-infections/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.008314185136869197
+    },
+    {
+      "disease": "otitis media",
+      "display_name": "Orta kulak iltihabı",
+      "model_rank": 14,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "ear_pain",
+        "hearing_difficulty",
+        "plugged_ear"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_otitis_media",
+          "title": "NHS · Middle ear infection",
+          "url": "https://www.nhs.uk/conditions/ear-infections/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.004586308827028931
+    },
+    {
+      "disease": "impetigo",
+      "display_name": "İmpetigo",
+      "model_rank": 16,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "blisters",
+        "yellow_crust_ooze"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_impetigo",
+          "title": "NHS · Impetigo",
+          "url": "https://www.nhs.uk/conditions/impetigo/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.002104359946262925
+    },
+    {
+      "disease": "eustachian tube dysfunction (ear disorder)",
+      "display_name": "Östaki tüpü işlev bozukluğu",
+      "model_rank": 18,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "ear_pain",
+        "hearing_difficulty",
+        "plugged_ear"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_eustachian_tube_dysfunction_ear_disorder",
+          "title": "Cleveland Clinic · Eustachian tube dysfunction",
+          "url": "https://my.clevelandclinic.org/health/diseases/22527-eustachian-tube-dysfunction",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.001406228474253561
+    },
+    {
+      "disease": "diaper rash",
+      "display_name": "Pişik",
+      "model_rank": 19,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "diaper_rash",
+        "nappy_area"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_diaper_rash",
+          "title": "NHS · Nappy rash",
+          "url": "https://www.nhs.uk/baby/caring-for-a-newborn/nappy-rash/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0013997957560831834
+    },
+    {
+      "disease": "hypoglycemia",
+      "display_name": "Kan şekeri düşüklüğü",
+      "model_rank": 20,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_hypoglycemia",
+          "title": "NHS · Low blood sugar",
+          "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "Belirtiler kan şekeri düşüklüğünü doğrulamaz. Diyabet ve kan şekerini düşüren ilaç kullanımı önemli bağlamdır.",
+      "model_score": 0.001131004113261893
+    },
+    {
+      "disease": "viral exanthem",
+      "display_name": "Viral döküntü",
+      "model_rank": 21,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "skin_rash"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_viral_exanthem",
+          "title": "Cleveland Clinic · Viral exanthem rash",
+          "url": "https://my.clevelandclinic.org/health/diseases/22510-viral-exanthem-rash",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0007781106293812816
+    },
+    {
+      "disease": "vulvodynia",
+      "display_name": "Vulvodini",
+      "model_rank": 22,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "vulvar_pain_over_three_months"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_vulvodynia",
+          "title": "NHS · Vulvodynia",
+          "url": "https://www.nhs.uk/conditions/vulvodynia/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0007496165419119942
+    },
+    {
+      "disease": "eczema",
+      "display_name": "Egzama",
+      "model_rank": 23,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "cracked_skin",
+        "skin_dryness_peeling"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_eczema",
+          "title": "NHS · Atopic eczema",
+          "url": "https://www.nhs.uk/conditions/atopic-eczema/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0007472976796394977
+    },
+    {
+      "disease": "chronic otitis media",
+      "display_name": "Kronik orta kulak iltihabı",
+      "model_rank": 24,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "recurrent_ear_symptoms"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_chronic_otitis_media",
+          "title": "MedlinePlus · Chronic ear infection",
+          "url": "https://medlineplus.gov/ency/article/000619.htm",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0005986047970649886
+    },
+    {
+      "disease": "tension headache",
+      "display_name": "Gerilim tipi baş ağrısı",
+      "model_rank": 26,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "headache"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_tension_headache",
+          "title": "NHS · Tension headaches",
+          "url": "https://www.nhs.uk/conditions/tension-headaches/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0005323279245153075
+    },
+    {
+      "disease": "otitis externa (swimmer's ear)",
+      "display_name": "Dış kulak iltihabı",
+      "model_rank": 29,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "ear_discharge",
+        "ear_itching",
+        "ear_pain"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_otitis_externa_swimmer_s_ear",
+          "title": "NHS · Outer ear infections",
+          "url": "https://www.nhs.uk/conditions/ear-infections/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00045329855733580704
+    },
+    {
+      "disease": "irritable bowel syndrome",
+      "display_name": "İrritabl bağırsak sendromu",
+      "model_rank": 31,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "recurrent_bowel_symptoms"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_irritable_bowel_syndrome",
+          "title": "NHS · IBS symptoms",
+          "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00038927127704762703
+    },
+    {
+      "disease": "diverticulosis",
+      "display_name": "Divertiküloz",
+      "model_rank": 32,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "known_diverticula"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_diverticulosis",
+          "title": "NIDDK · Chronic symptoms of diverticula",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diverticulosis-diverticulitis/symptoms-causes",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0003115724126654969
+    },
+    {
+      "disease": "ear wax impaction",
+      "display_name": "Kulak kiri tıkanıklığı",
+      "model_rank": 33,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "hearing_difficulty",
+        "plugged_ear"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_ear_wax_impaction",
+          "title": "NHS · Earwax build-up",
+          "url": "https://www.nhs.uk/conditions/earwax-build-up/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00030583915234905326
+    },
+    {
+      "disease": "urinary tract infection",
+      "display_name": "İdrar yolu enfeksiyonu",
+      "model_rank": 34,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "burning_micturition",
+        "frequent_urination",
+        "painful_urination"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_urinary_tract_infection",
+          "title": "NHS · Urinary tract infections",
+          "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0002904603922409693
+    },
+    {
+      "disease": "chronic constipation",
+      "display_name": "Kronik kabızlık",
+      "model_rank": 35,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "persistent_constipation"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_chronic_constipation",
+          "title": "NHS · Constipation",
+          "url": "https://www.nhs.uk/conditions/constipation/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00028088155940577335
+    },
+    {
+      "disease": "depression",
+      "display_name": "Depresyon",
+      "model_rank": 37,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "depression",
+        "loss_of_interest"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_depression",
+          "title": "NHS · Depression symptoms",
+          "url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0001597454601622783
+    },
+    {
+      "disease": "bursitis",
+      "display_name": "Bursit",
+      "model_rank": 38,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "joint_pain",
+        "swelling_joints"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_bursitis",
+          "title": "NHS · Bursitis",
+          "url": "https://www.nhs.uk/conditions/bursitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0001581016435271442
+    },
+    {
+      "disease": "varicocele of the testicles",
+      "display_name": "Varikosel",
+      "model_rank": 39,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "scrotal_mass",
+        "scrotal_swelling",
+        "testicular_pain"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_varicocele_of_the_testicles",
+          "title": "Cleveland Clinic · Varicocele",
+          "url": "https://my.clevelandclinic.org/health/diseases/15239-varicocele of the testicles",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00015712285519381536
+    },
+    {
+      "disease": "benign prostatic hyperplasia (bph)",
+      "display_name": "İyi huylu prostat büyümesi",
+      "model_rank": 41,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "prostate_context"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_benign_prostatic_hyperplasia_bph",
+          "title": "NHS · Enlarged prostate",
+          "url": "https://www.nhs.uk/conditions/enlarged-prostate/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00015282712435365687
+    },
+    {
+      "disease": "gout",
+      "display_name": "Gut",
+      "model_rank": 42,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "sudden_joint_attack"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_gout",
+          "title": "NHS · Gout",
+          "url": "https://www.nhs.uk/conditions/gout/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00015259087565428647
+    },
+    {
+      "disease": "ingrown toe nail",
+      "display_name": "Tırnak batması",
+      "model_rank": 43,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "ingrowing_nail"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_ingrown_toe_nail",
+          "title": "NHS · Ingrown toenail",
+          "url": "https://www.nhs.uk/conditions/ingrown-toenail/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00013757126839402975
+    },
+    {
+      "disease": "carpal tunnel syndrome",
+      "display_name": "Karpal tünel sendromu",
+      "model_rank": 44,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "hand_numbness",
+        "hand_or_finger_pain"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_carpal_tunnel_syndrome",
+          "title": "NHS · Carpal tunnel syndrome",
+          "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0001352426561001453
+    },
+    {
+      "disease": "lipoma",
+      "display_name": "Lipom",
+      "model_rank": 45,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "soft_mobile_lump"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_lipoma",
+          "title": "NHS · Lipoma",
+          "url": "https://www.nhs.uk/conditions/lipoma/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00013169139586311705
+    },
+    {
+      "disease": "ganglion cyst",
+      "display_name": "Ganglion kisti",
+      "model_rank": 47,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "hand_mass",
+        "wrist_mass"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_ganglion_cyst",
+          "title": "NHS · Ganglion cyst",
+          "url": "https://www.nhs.uk/conditions/ganglion-cyst/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00012849269039104779
+    },
+    {
+      "disease": "sciatica",
+      "display_name": "Siyatik",
+      "model_rank": 48,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "pain_down_back_leg"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_sciatica",
+          "title": "NHS · Sciatica",
+          "url": "https://www.nhs.uk/conditions/sciatica/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00012237721841015944
+    },
+    {
+      "disease": "iron deficiency anemia",
+      "display_name": "Demir eksikliği anemisi",
+      "model_rank": 49,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_iron_deficiency_anemia",
+          "title": "NHS · Iron deficiency anaemia",
+          "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.0001180702846794496
+    },
+    {
+      "disease": "rheumatoid arthritis",
+      "display_name": "Romatoid artrit",
+      "model_rank": 50,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "morning_joint_stiffness",
+        "swelling_joints"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_rheumatoid_arthritis",
+          "title": "NHS · Rheumatoid arthritis symptoms",
+          "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00011734478686306752
+    },
+    {
+      "disease": "conjunctivitis due to virus",
+      "display_name": "Viral konjonktivit",
+      "model_rank": 51,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "eye_tearing",
+        "redness_of_eyes"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_conjunctivitis_due_to_virus",
+          "title": "CDC · Viral pink eye symptoms",
+          "url": "https://www.cdc.gov/conjunctivitis/signs-symptoms/index.html",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00011578079169719597
+    },
+    {
+      "disease": "osteoarthritis",
+      "display_name": "Osteoartrit",
+      "model_rank": 52,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "joint_pain",
+        "joint_stiffness"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_osteoarthritis",
+          "title": "NHS · Osteoarthritis symptoms",
+          "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00010290765227921866
+    },
+    {
+      "disease": "tooth abscess",
+      "display_name": "Diş apsesi",
+      "model_rank": 53,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "gum_pain",
+        "toothache"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_tooth_abscess",
+          "title": "NHS · Dental abscess",
+          "url": "https://www.nhs.uk/conditions/dental-abscess/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 0.00010141622065882753
+    },
+    {
+      "disease": "sebaceous cyst",
+      "display_name": "Sebase kist",
+      "model_rank": 55,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "skin_growth"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_sebaceous_cyst",
+          "title": "NHS · Skin cyst types",
+          "url": "https://www.nhs.uk/conditions/skin-cyst/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 9.733389994795912e-05
+    },
+    {
+      "disease": "dental caries",
+      "display_name": "Diş çürüğü",
+      "model_rank": 56,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "tooth_discoloration",
+        "tooth_sensitivity",
+        "toothache"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_dental_caries",
+          "title": "NHS · Tooth decay",
+          "url": "https://www.nhs.uk/conditions/tooth-decay/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 9.597597694109406e-05
+    },
+    {
+      "disease": "vaginal yeast infection",
+      "display_name": "Vajinal mantar enfeksiyonu",
+      "model_rank": 59,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "thick_white_vaginal_discharge",
+        "vaginal_itching"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_vaginal_yeast_infection",
+          "title": "NHS · Thrush",
+          "url": "https://www.nhs.uk/conditions/thrush-in-men-and-women/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 8.77611547527542e-05
+    },
+    {
+      "disease": "inguinal hernia",
+      "display_name": "Kasık fıtığı",
+      "model_rank": 60,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "groin_mass"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_inguinal_hernia",
+          "title": "NHS · Inguinal hernia",
+          "url": "https://www.nhs.uk/tests-and-treatments/inguinal-hernia-repair/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 8.717269996318396e-05
+    },
+    {
+      "disease": "sinus bradycardia",
+      "display_name": "Sinüs bradikardisi",
+      "model_rank": 61,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "decreased_heart_rate"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_sinus_bradycardia",
+          "title": "Cleveland Clinic · Sinus bradycardia",
+          "url": "https://my.clevelandclinic.org/health/diseases/22473-sinus-bradycardia",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 7.772561155255395e-05
+    },
+    {
+      "disease": "onychomycosis",
+      "display_name": "Tırnak mantarı",
+      "model_rank": 62,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "thick_discolored_nails"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_onychomycosis",
+          "title": "CDC · Ringworm nail infections",
+          "url": "https://www.cdc.gov/ringworm/signs-symptoms/index.html",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 7.356337412743171e-05
+    },
+    {
+      "disease": "peripheral nerve disorder",
+      "display_name": "Periferik sinir bozukluğu",
+      "model_rank": 66,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "loss_of_sensation",
+        "tingling"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_peripheral_nerve_disorder",
+          "title": "NHS · Peripheral neuropathy symptoms",
+          "url": "https://www.nhs.uk/conditions/peripheral-neuropathy/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 6.553509794298441e-05
+    },
+    {
+      "disease": "chronic back pain",
+      "display_name": "Kronik sırt ağrısı",
+      "model_rank": 67,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "persistent_back_pain"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_chronic_back_pain",
+          "title": "NHS · Back pain",
+          "url": "https://www.nhs.uk/conditions/back-pain/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 6.544535823641598e-05
+    },
+    {
+      "disease": "hemorrhoids",
+      "display_name": "Hemoroid",
+      "model_rank": 68,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "anal_mass",
+        "itching_of_anus",
+        "pain_in_anal_region"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_hemorrhoids",
+          "title": "NHS · Piles",
+          "url": "https://www.nhs.uk/conditions/piles-haemorrhoids/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 6.431270865589107e-05
+    },
+    {
+      "disease": "tendinitis",
+      "display_name": "Tendinit",
+      "model_rank": 69,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "pain_worse_movement",
+        "tendon_creaking"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_tendinitis",
+          "title": "NHS · Tendonitis",
+          "url": "https://www.nhs.uk/conditions/tendonitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 6.359430086664116e-05
+    },
+    {
+      "disease": "tooth disorder",
+      "display_name": "Diş hastalığı",
+      "model_rank": 70,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "abnormal_tooth_shape",
+        "tooth_discoloration",
+        "toothache"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_tooth_disorder",
+          "title": "MedlinePlus · Tooth disorders",
+          "url": "https://medlineplus.gov/toothdisorders.html",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 6.137810800224537e-05
+    },
+    {
+      "disease": "itching of unknown cause",
+      "display_name": "Nedeni belirlenmemiş kaşıntı",
+      "model_rank": 71,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "itching"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_itching_of_unknown_cause",
+          "title": "NHS · Itchy skin",
+          "url": "https://www.nhs.uk/symptoms/itchy-skin/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 5.996952226754059e-05
+    },
+    {
+      "disease": "sprain or strain",
+      "display_name": "Burkulma veya zorlanma",
+      "model_rank": 72,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "recent_injury"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_sprain_or_strain",
+          "title": "NHS · Sprains and strains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 5.881288402340516e-05
+    },
+    {
+      "disease": "acne",
+      "display_name": "Akne",
+      "model_rank": 73,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "acne_or_pimples"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_acne",
+          "title": "NHS · Acne",
+          "url": "https://www.nhs.uk/conditions/acne/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 5.559303654086439e-05
+    },
+    {
+      "disease": "anxiety",
+      "display_name": "Kaygı bozukluğu",
+      "model_rank": 74,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "anxiety",
+        "persistent_worry"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_anxiety",
+          "title": "NHS · Anxiety fear and panic",
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 5.478496630137701e-05
+    },
+    {
+      "disease": "herniated disk",
+      "display_name": "Disk fıtığı",
+      "model_rank": 75,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "leg_pain",
+        "lower_back_pain",
+        "neck_pain"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_herniated_disk",
+          "title": "NHS · Slipped disc",
+          "url": "https://www.nhs.uk/conditions/slipped-disc/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 5.3512570161021564e-05
+    },
+    {
+      "disease": "muscle spasm",
+      "display_name": "Kas spazmı",
+      "model_rank": 77,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "cramps",
+        "leg_cramps",
+        "muscle_spasm"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_muscle_spasm",
+          "title": "Cleveland Clinic · Muscle spasms",
+          "url": "https://my.clevelandclinic.org/health/diseases/muscle-spasms-muscle-cramps",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 4.177073408615146e-05
+    },
+    {
+      "disease": "rosacea",
+      "display_name": "Rozasea",
+      "model_rank": 78,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "facial_flushing"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_rosacea",
+          "title": "NHS · Rosacea",
+          "url": "https://www.nhs.uk/conditions/rosacea/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 3.8564620560716066e-05
+    },
+    {
+      "disease": "seborrheic dermatitis",
+      "display_name": "Seboreik dermatit",
+      "model_rank": 79,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "flaky_scalp",
+        "greasy_scales"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_seborrheic_dermatitis",
+          "title": "Mayo Clinic · Seborrheic dermatitis",
+          "url": "https://www.mayoclinic.org/diseases-conditions/seborrheic-dermatitis/symptoms-causes/syc-20352710",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 3.7922387490219064e-05
+    },
+    {
+      "disease": "degenerative disc disease",
+      "display_name": "Dejeneratif disk hastalığı",
+      "model_rank": 80,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "lower_back_pain",
+        "neck_pain"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_degenerative_disc_disease",
+          "title": "Cleveland Clinic · Degenerative disk disease",
+          "url": "https://my.clevelandclinic.org/health/diseases/16912-degenerative-disk-disease",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 3.7405170785585874e-05
+    },
+    {
+      "disease": "vaginitis",
+      "display_name": "Vajinit",
+      "model_rank": 81,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "vaginal_discharge",
+        "vaginal_dryness",
+        "vaginal_itching"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_vaginitis",
+          "title": "NHS · Vaginitis",
+          "url": "https://www.nhs.uk/conditions/vaginitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 3.2122174591745685e-05
+    },
+    {
+      "disease": "urinary tract obstruction",
+      "display_name": "İdrar yolu tıkanıklığı",
+      "model_rank": 82,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "retention_of_urine",
+        "urinary_hesitancy",
+        "weak_urine_stream"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_urinary_tract_obstruction",
+          "title": "NIDDK · Urinary retention symptoms and causes",
+          "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 3.20966523334878e-05
+    },
+    {
+      "disease": "fibromyalgia",
+      "display_name": "Fibromiyalji",
+      "model_rank": 83,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "widespread_pain"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_fibromyalgia",
+          "title": "NHS · Fibromyalgia symptoms",
+          "url": "https://www.nhs.uk/conditions/fibromyalgia/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 3.141304995803687e-05
+    },
+    {
+      "disease": "molluscum contagiosum",
+      "display_name": "Molluskum kontagiozum",
+      "model_rank": 84,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "umbilicated_spots"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_molluscum_contagiosum",
+          "title": "NHS · Molluscum contagiosum",
+          "url": "https://www.nhs.uk/conditions/molluscum-contagiosum/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 2.950287422868319e-05
+    },
+    {
+      "disease": "spinal stenosis",
+      "display_name": "Omurga kanalında daralma",
+      "model_rank": 86,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "lower_back_pain",
+        "neck_pain",
+        "tingling"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_spinal_stenosis",
+          "title": "Cleveland Clinic · Spinal stenosis",
+          "url": "https://my.clevelandclinic.org/health/diseases/17499-spinal-stenosis",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 2.469084095328548e-05
+    },
+    {
+      "disease": "dry eye of unknown cause",
+      "display_name": "Nedeni belirlenmemiş göz kuruluğu",
+      "model_rank": 87,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "dry_eyes"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_dry_eye_of_unknown_cause",
+          "title": "NHS · Dry eyes",
+          "url": "https://www.nhs.uk/symptoms/dry-eyes/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 2.2912869781263154e-05
+    },
+    {
+      "disease": "cystitis",
+      "display_name": "Sistit",
+      "model_rank": 88,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "burning_micturition",
+        "frequent_urination",
+        "painful_urination"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_cystitis",
+          "title": "NHS · UTIs including cystitis",
+          "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 2.2687130458115385e-05
+    },
+    {
+      "disease": "fungal infection of the skin",
+      "display_name": "Deri mantarı enfeksiyonu",
+      "model_rank": 89,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "ring_shaped_rash"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_fungal_infection_of_the_skin",
+          "title": "CDC · Ringworm: skin",
+          "url": "https://www.cdc.gov/ringworm/signs-symptoms/index.html",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 2.2233750886826786e-05
+    },
+    {
+      "disease": "chalazion",
+      "display_name": "Şalazyon",
+      "model_rank": 90,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "eyelid_mass"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_chalazion",
+          "title": "Cleveland Clinic · Chalazion",
+          "url": "https://my.clevelandclinic.org/health/diseases/17657-chalazion",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 2.2187745117131684e-05
+    },
+    {
+      "disease": "psoriasis",
+      "display_name": "Sedef hastalığı",
+      "model_rank": 91,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "nail_pitting",
+        "silvery_scales"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_psoriasis",
+          "title": "NHS · Psoriasis",
+          "url": "https://www.nhs.uk/conditions/psoriasis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 2.2116695299965982e-05
+    },
+    {
+      "disease": "actinic keratosis",
+      "display_name": "Aktinik keratoz",
+      "model_rank": 92,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "sun_exposed_patch"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_actinic_keratosis",
+          "title": "NHS · Actinic keratoses",
+          "url": "https://www.nhs.uk/conditions/actinic-keratoses/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 2.172832514423046e-05
+    },
+    {
+      "disease": "stye",
+      "display_name": "Arpacık",
+      "model_rank": 93,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "eyelid_mass"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_stye",
+          "title": "NHS · Stye",
+          "url": "https://www.nhs.uk/conditions/stye/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 1.9616902610540817e-05
+    },
+    {
+      "disease": "prostatitis",
+      "display_name": "Prostatit",
+      "model_rank": 94,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "prostate_context"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_prostatitis",
+          "title": "NHS · Prostatitis",
+          "url": "https://www.nhs.uk/conditions/prostatitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 1.8577996777308817e-05
+    },
+    {
+      "disease": "neuralgia",
+      "display_name": "Nevralji",
+      "model_rank": 95,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "electric_shock_pain"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_neuralgia",
+          "title": "MedlinePlus · Neuralgia",
+          "url": "https://medlineplus.gov/ency/article/001407.htm",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 1.8445006594103153e-05
+    },
+    {
+      "disease": "gum disease",
+      "display_name": "Diş eti hastalığı",
+      "model_rank": 96,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "bleeding_gums",
+        "gum_pain",
+        "swollen_gums"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_gum_disease",
+          "title": "NHS · Gum disease",
+          "url": "https://www.nhs.uk/conditions/gum-disease/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 1.675734903415134e-05
+    },
+    {
+      "disease": "spondylosis",
+      "display_name": "Spondiloz",
+      "model_rank": 97,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "neck_pain",
+        "neck_tension"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_spondylosis",
+          "title": "NHS · Cervical spondylosis",
+          "url": "https://www.nhs.uk/conditions/cervical-spondylosis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 1.4109761330510127e-05
+    },
+    {
+      "disease": "fungal infection of the hair",
+      "display_name": "Saç mantarı enfeksiyonu",
+      "model_rank": 98,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "scalp_bald_patch"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_fungal_infection_of_the_hair",
+          "title": "CDC · Ringworm: scalp and beard",
+          "url": "https://www.cdc.gov/ringworm/signs-symptoms/index.html",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 1.3921499869729679e-05
+    },
+    {
+      "disease": "contact dermatitis",
+      "display_name": "Temas dermatiti",
+      "model_rank": 99,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "contact_exposure"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_contact_dermatitis",
+          "title": "NHS · Contact dermatitis symptoms",
+          "url": "https://www.nhs.uk/conditions/contact-dermatitis/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 1.0898374627547069e-05
+    },
+    {
+      "disease": "seborrheic keratosis",
+      "display_name": "Seboreik keratoz",
+      "model_rank": 100,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "waxy_stuck_on_patch"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_seborrheic_keratosis",
+          "title": "Cleveland Clinic · Seborrheic keratosis",
+          "url": "https://my.clevelandclinic.org/health/diseases/21721-seborrheic-keratosis",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 9.394983961359204e-06
+    },
+    {
+      "disease": "blepharitis",
+      "display_name": "Göz kapağı iltihabı",
+      "model_rank": 102,
+      "matched_symptoms": [],
+      "explicit_conflicts": [],
+      "missing_discriminators": [
+        "eyelash_crusts",
+        "eyelid_swelling"
+      ],
+      "denied_discriminators": [],
+      "sources": [
+        {
+          "id": "condition102_blepharitis",
+          "title": "NHS · Blepharitis",
+          "url": "https://www.nhs.uk/conditions/blepharitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "compatibility": "no_reported_support",
+      "denied_symptoms": [],
+      "uncertain_discriminators": [],
+      "compatibility_note": "",
+      "model_score": 9.13081022581506e-07
+    }
+  ],
+  "final_text": "Değerlendirme tamamlandı.\n\nBelirtiler birkaç durumla uyumlu; tek bir durumu güvenle öne çıkaramıyorum. Bu değerlendirme kesin tanı değildir.\n\nBildirdiğiniz belirtiler: Boğaz ağrısı, Bulantı, Öksürük, Burun tıkanıklığı, Hapşırma, Ses kısıklığı.\n\nSize Önerilerim\n• Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın.\n• Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin.\n• Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun.\n\nNe Zaman Doktora Başvurmalısınız?\n• Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın.\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n• Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun.\n\nHangi Bölüme Başvurmalısınız?\n• Aile Hekimliği: Şikâyetlerinizi birlikte değerlendirmek ve gerekirse uygun uzmana yönlendirmek için ilk başvuru olabilir.\nBu öneriler kesin tanı veya zorunlu sevk anlamına gelmez.\n\nYeni bir belirti ekleyebilir veya önceki yanıtınızı düzeltebilirsiniz."
+}

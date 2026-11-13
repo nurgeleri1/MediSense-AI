@@ -1,0 +1,5424 @@
+{
+  "version": 1,
+  "checked_on": "2026-10-18",
+  "conditions": [
+    {
+      "disease": "acne",
+      "display_name": "Akne",
+      "verification_status": "verified",
+      "description": "Akne ciltte sivilceler, siyah veya beyaz noktalar ve bazen ağrılı derin şişliklerle görülebilir. Cilt yağlanması eşlik edebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_acne",
+          "title": "NHS · Acne",
+          "url": "https://www.nhs.uk/conditions/acne/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Akne ciltte sivilceler, siyah veya beyaz noktalar ve bazen ağrılı derin şişliklerle görülebilir. Cilt yağlanması eşlik edebilir.",
+      "group": "stage_08_digestive_skin",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "acne_or_pimples",
+        "oily_skin",
+        "painful_skin_lump"
+      ],
+      "questions": [
+        "oily_skin",
+        "painful_skin_lump"
+      ],
+      "anchor_any": [
+        "acne_or_pimples"
+      ],
+      "distinctive_symptoms": [
+        "acne_or_pimples"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_acne"
+        ],
+        "support": [
+          "condition102_acne"
+        ],
+        "distinctive_symptoms": [
+          "condition102_acne"
+        ],
+        "questions": [
+          "condition102_acne"
+        ]
+      }
+    },
+    {
+      "disease": "actinic keratosis",
+      "display_name": "Aktinik keratoz",
+      "verification_status": "verified",
+      "description": "Aktinik keratoz güneş hasarıyla ilişkili kuru ve pürtüklü cilt alanlarıdır. Pullanma ve kaşıntı olabilir; değişen veya kanayan lezyonlar değerlendirilmelidir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_actinic_keratosis",
+          "title": "NHS · Actinic keratoses",
+          "url": "https://www.nhs.uk/conditions/actinic-keratoses/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Aktinik keratoz güneş hasarıyla ilişkili kuru ve pürtüklü cilt alanlarıdır. Pullanma ve kaşıntı olabilir; değişen veya kanayan lezyonlar değerlendirilmelidir.",
+      "group": "stage_08_digestive_skin",
+      "scope_note": "Cilt görüntüsü veya metinden kanser tanısı konmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "skin_dryness_peeling",
+        "itching",
+        "skin_lesion"
+      ],
+      "questions": [
+        "sun_exposed_patch",
+        "itching"
+      ],
+      "anchor_any": [
+        "sun_exposed_patch"
+      ],
+      "distinctive_symptoms": [
+        "sun_exposed_patch"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_actinic_keratosis"
+        ],
+        "support": [
+          "condition102_actinic_keratosis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_actinic_keratosis"
+        ],
+        "questions": [
+          "condition102_actinic_keratosis"
+        ]
+      }
+    },
+    {
+      "disease": "acute bronchiolitis",
+      "display_name": "Akut bronşiolit",
+      "verification_status": "verified",
+      "description": "Bronşiolit çoğunlukla iki yaş altındaki çocukları etkileyen göğüs enfeksiyonudur. Öksürük, hızlı veya hırıltılı solunum ve beslenmede güçlük görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_acute_bronchiolitis",
+          "title": "NHS · Bronchiolitis",
+          "url": "https://www.nhs.uk/conditions/bronchiolitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Bronşiolit çoğunlukla iki yaş altındaki çocukları etkileyen göğüs enfeksiyonudur. Öksürük, hızlı veya hırıltılı solunum ve beslenmede güçlük görülebilir.",
+      "group": "stage_04_ent_a",
+      "scope_note": "Yaş bilinmeden erişkine özgü hastalık gibi sunulmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "cough",
+        "breathing_fast",
+        "wheezing",
+        "difficulty_eating",
+        "blocked_nose"
+      ],
+      "questions": [
+        "under_two_age",
+        "wheezing"
+      ],
+      "anchor_any": [
+        "under_two_age"
+      ],
+      "distinctive_symptoms": [
+        "under_two_age"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_acute_bronchiolitis"
+        ],
+        "support": [
+          "condition102_acute_bronchiolitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_acute_bronchiolitis"
+        ],
+        "questions": [
+          "condition102_acute_bronchiolitis"
+        ]
+      }
+    },
+    {
+      "disease": "acute bronchitis",
+      "display_name": "Akut bronşit",
+      "verification_status": "verified",
+      "description": "Akut bronşit hava yollarını etkileyen bir durumdur. Öksürük ön plandadır ve balgam eşlik edebilir. Öksürük tek başına nedeni doğrulamaz.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_acute_bronchitis",
+          "title": "NHS · Bronchitis",
+          "url": "https://www.nhs.uk/conditions/bronchitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Akut bronşit hava yollarını etkileyen bir durumdur. Öksürük ön plandadır ve balgam eşlik edebilir. Öksürük tek başına nedeni doğrulamaz.",
+      "group": "stage_03_existing_c",
+      "scope_note": "",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "cough"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_acute_bronchitis"
+        ],
+        "support": [
+          "condition102_acute_bronchitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_acute_bronchitis"
+        ],
+        "questions": [
+          "condition102_acute_bronchitis"
+        ]
+      }
+    },
+    {
+      "disease": "acute otitis media",
+      "display_name": "Akut orta kulak iltihabı",
+      "verification_status": "verified",
+      "description": "Akut orta kulak enfeksiyonunda kulak ağrısı, ateş, işitmede azalma veya kulaktan akıntı görülebilir. Türü kulak muayenesiyle değerlendirilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_acute_otitis_media",
+          "title": "NHS · Ear infections",
+          "url": "https://www.nhs.uk/conditions/ear-infections/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Akut orta kulak enfeksiyonunda kulak ağrısı, ateş, işitmede azalma veya kulaktan akıntı görülebilir. Türü kulak muayenesiyle değerlendirilir.",
+      "group": "stage_04_ent_a",
+      "scope_note": "Akutluk ve orta kulak yerleşimi yalnız belirtilerle doğrulanmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "ear_pain",
+        "fever",
+        "hearing_difficulty",
+        "ear_discharge",
+        "plugged_ear"
+      ],
+      "questions": [
+        "hearing_difficulty",
+        "ear_discharge"
+      ],
+      "anchor_any": [
+        "ear_pain",
+        "ear_discharge",
+        "hearing_difficulty"
+      ],
+      "distinctive_symptoms": [
+        "ear_pain",
+        "ear_discharge",
+        "hearing_difficulty"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_acute_otitis_media"
+        ],
+        "support": [
+          "condition102_acute_otitis_media"
+        ],
+        "distinctive_symptoms": [
+          "condition102_acute_otitis_media"
+        ],
+        "questions": [
+          "condition102_acute_otitis_media"
+        ]
+      }
+    },
+    {
+      "disease": "acute sinusitis",
+      "display_name": "Akut sinüzit",
+      "verification_status": "verified",
+      "description": "Sinüzit sinüslerde şişmedir. Yüz çevresinde ağrı veya basınç, burun tıkanıklığı ve koku almada azalma görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_acute_sinusitis",
+          "title": "NHS · Sinusitis",
+          "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Sinüzit sinüslerde şişmedir. Yüz çevresinde ağrı veya basınç, burun tıkanıklığı ve koku almada azalma görülebilir.",
+      "group": "stage_03_existing_c",
+      "scope_note": "Akut sınıf için uzun süreli yakınmaların varlığı ayrıca değerlendirilir.",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "facial_pain",
+        "blocked_nose"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_acute_sinusitis"
+        ],
+        "support": [
+          "condition102_acute_sinusitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_acute_sinusitis"
+        ],
+        "questions": [
+          "condition102_acute_sinusitis"
+        ]
+      }
+    },
+    {
+      "disease": "allergy",
+      "display_name": "Alerji",
+      "verification_status": "verified",
+      "description": "Alerjide bir maddeye tepki olarak hapşırma, burun akıntısı, göz sulanması, kaşıntılı döküntü veya başka belirtiler olabilir. Ani dil veya boğaz şişmesi acil değerlendirilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_allergy",
+          "title": "NHS · Allergies",
+          "url": "https://www.nhs.uk/conditions/allergies/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Alerjide bir maddeye tepki olarak hapşırma, burun akıntısı, göz sulanması, kaşıntılı döküntü veya başka belirtiler olabilir. Ani dil veya boğaz şişmesi acil değerlendirilir.",
+      "group": "stage_11_skin_c",
+      "scope_note": "Genel sınıftır; belirli bir alerjen veya alerji alt türü varsayılmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "sneezing",
+        "runny_nose",
+        "eye_tearing",
+        "itching",
+        "skin_rash"
+      ],
+      "questions": [
+        "known_allergen_exposure",
+        "sneezing"
+      ],
+      "anchor_any": [
+        "known_allergen_exposure"
+      ],
+      "distinctive_symptoms": [
+        "known_allergen_exposure"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_allergy"
+        ],
+        "support": [
+          "condition102_allergy"
+        ],
+        "distinctive_symptoms": [
+          "condition102_allergy"
+        ],
+        "questions": [
+          "condition102_allergy"
+        ]
+      }
+    },
+    {
+      "disease": "anxiety",
+      "display_name": "Kaygı bozukluğu",
+      "verification_status": "verified",
+      "description": "Kaygı; endişe, gerginlik ve bazen çarpıntı, terleme veya uyku güçlüğüyle birlikte olabilir. Fiziksel belirtilerin başka nedenleri de vardır; belirli kaygı bozukluğu tanısı konmaz.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_anxiety",
+          "title": "NHS · Anxiety fear and panic",
+          "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Kaygı; endişe, gerginlik ve bazen çarpıntı, terleme veya uyku güçlüğüyle birlikte olabilir. Fiziksel belirtilerin başka nedenleri de vardır; belirli kaygı bozukluğu tanısı konmaz.",
+      "group": "stage_15_neuro_mental_cardiac",
+      "scope_note": "Genel model etiketi yaygın kaygı bozukluğu olarak yeniden adlandırılmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "anxiety",
+        "persistent_worry",
+        "insomnia",
+        "palpitations",
+        "sweating"
+      ],
+      "questions": [
+        "persistent_worry",
+        "insomnia"
+      ],
+      "anchor_any": [
+        "anxiety",
+        "persistent_worry"
+      ],
+      "distinctive_symptoms": [
+        "anxiety",
+        "persistent_worry"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_anxiety"
+        ],
+        "support": [
+          "condition102_anxiety"
+        ],
+        "distinctive_symptoms": [
+          "condition102_anxiety"
+        ],
+        "questions": [
+          "condition102_anxiety"
+        ]
+      }
+    },
+    {
+      "disease": "asthma",
+      "display_name": "Astım",
+      "verification_status": "verified",
+      "description": "Astım öksürük, hırıltı, nefes darlığı ve göğüste sıkışmaya yol açabilen bir solunum yolu durumudur. Belirtiler zaman içinde değişebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_asthma",
+          "title": "NHS · Asthma",
+          "url": "https://www.nhs.uk/conditions/asthma/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Astım öksürük, hırıltı, nefes darlığı ve göğüste sıkışmaya yol açabilen bir solunum yolu durumudur. Belirtiler zaman içinde değişebilir.",
+      "group": "stage_03_existing_c",
+      "scope_note": "",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "wheezing",
+        "shortness_of_breath",
+        "chest_tightness"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_asthma"
+        ],
+        "support": [
+          "condition102_asthma"
+        ],
+        "distinctive_symptoms": [
+          "condition102_asthma"
+        ],
+        "questions": [
+          "condition102_asthma"
+        ]
+      }
+    },
+    {
+      "disease": "benign prostatic hyperplasia (bph)",
+      "display_name": "İyi huylu prostat büyümesi",
+      "verification_status": "verified",
+      "description": "İyi huylu prostat büyümesinde idrara başlama güçlüğü, zayıf akım, tam boşaltamama hissi ve gece sık idrara çıkma görülebilir. Prostatın varlığı ve belirtilerin gelişimi varsayılmaz.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_benign_prostatic_hyperplasia_bph",
+          "title": "NHS · Enlarged prostate",
+          "url": "https://www.nhs.uk/conditions/enlarged-prostate/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "İyi huylu prostat büyümesinde idrara başlama güçlüğü, zayıf akım, tam boşaltamama hissi ve gece sık idrara çıkma görülebilir. Prostatın varlığı ve belirtilerin gelişimi varsayılmaz.",
+      "group": "stage_16_urinary_a",
+      "scope_note": "Belirtiler prostat büyümesini kanıtlamaz; cinsiyet veya anatomi tahmin edilmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "urinary_hesitancy",
+        "weak_urine_stream",
+        "nocturia",
+        "frequent_urination"
+      ],
+      "questions": [
+        "prostate_context",
+        "weak_urine_stream"
+      ],
+      "anchor_any": [
+        "prostate_context"
+      ],
+      "distinctive_symptoms": [
+        "prostate_context"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_benign_prostatic_hyperplasia_bph"
+        ],
+        "support": [
+          "condition102_benign_prostatic_hyperplasia_bph"
+        ],
+        "distinctive_symptoms": [
+          "condition102_benign_prostatic_hyperplasia_bph"
+        ],
+        "questions": [
+          "condition102_benign_prostatic_hyperplasia_bph"
+        ]
+      }
+    },
+    {
+      "disease": "blepharitis",
+      "display_name": "Göz kapağı iltihabı",
+      "verification_status": "verified",
+      "description": "Blefarit göz kapağı kenarlarında tahriş ve iltihaplanmayla ilişkilidir. Kaşıntı, kumlanma, kirpik diplerinde kabuklanma ve sabah kapakların yapışması görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_blepharitis",
+          "title": "NHS · Blepharitis",
+          "url": "https://www.nhs.uk/conditions/blepharitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Blefarit göz kapağı kenarlarında tahriş ve iltihaplanmayla ilişkilidir. Kaşıntı, kumlanma, kirpik diplerinde kabuklanma ve sabah kapakların yapışması görülebilir.",
+      "group": "stage_05_ent_eye",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "itchy_eyes",
+        "gritty_eyes",
+        "eyelid_swelling",
+        "eyelash_crusts"
+      ],
+      "questions": [
+        "eyelash_crusts",
+        "gritty_eyes"
+      ],
+      "anchor_any": [
+        "eyelash_crusts",
+        "eyelid_swelling"
+      ],
+      "distinctive_symptoms": [
+        "eyelash_crusts",
+        "eyelid_swelling"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_blepharitis"
+        ],
+        "support": [
+          "condition102_blepharitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_blepharitis"
+        ],
+        "questions": [
+          "condition102_blepharitis"
+        ]
+      }
+    },
+    {
+      "disease": "bursitis",
+      "display_name": "Bursit",
+      "verification_status": "verified",
+      "description": "Bursitte eklem çevresindeki sıvı kesecikleri iltihaplanır. Ağrı, hassasiyet, şişlik ve hareketle veya bastırmayla artan ağrı olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_bursitis",
+          "title": "NHS · Bursitis",
+          "url": "https://www.nhs.uk/conditions/bursitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Bursitte eklem çevresindeki sıvı kesecikleri iltihaplanır. Ağrı, hassasiyet, şişlik ve hareketle veya bastırmayla artan ağrı olabilir.",
+      "group": "stage_12_musculoskeletal_a",
+      "scope_note": "Ateşli ve şiddetli şiş eklem yalnız bursite bağlanmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "joint_pain",
+        "swelling_joints",
+        "joint_warmth",
+        "pain_worse_movement"
+      ],
+      "questions": [
+        "joint_warmth",
+        "pain_worse_movement"
+      ],
+      "anchor_any": [
+        "joint_pain",
+        "swelling_joints"
+      ],
+      "distinctive_symptoms": [
+        "joint_pain",
+        "swelling_joints"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_bursitis"
+        ],
+        "support": [
+          "condition102_bursitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_bursitis"
+        ],
+        "questions": [
+          "condition102_bursitis"
+        ]
+      }
+    },
+    {
+      "disease": "carpal tunnel syndrome",
+      "display_name": "Karpal tünel sendromu",
+      "verification_status": "verified",
+      "description": "Karpal tünelde el bileğindeki sinir basısı el ve parmaklarda ağrı, uyuşma veya karıncalanma yapabilir. Kavrama güçlüğü ve gece artan yakınmalar sorulabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_carpal_tunnel_syndrome",
+          "title": "NHS · Carpal tunnel syndrome",
+          "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Karpal tünelde el bileğindeki sinir basısı el ve parmaklarda ağrı, uyuşma veya karıncalanma yapabilir. Kavrama güçlüğü ve gece artan yakınmalar sorulabilir.",
+      "group": "stage_15_neuro_mental_cardiac",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "hand_or_finger_pain",
+        "hand_numbness",
+        "tingling",
+        "hand_weakness"
+      ],
+      "questions": [
+        "hand_numbness",
+        "worse_at_night"
+      ],
+      "anchor_any": [
+        "hand_numbness",
+        "hand_or_finger_pain"
+      ],
+      "distinctive_symptoms": [
+        "hand_numbness",
+        "hand_or_finger_pain"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_carpal_tunnel_syndrome"
+        ],
+        "support": [
+          "condition102_carpal_tunnel_syndrome"
+        ],
+        "distinctive_symptoms": [
+          "condition102_carpal_tunnel_syndrome"
+        ],
+        "questions": [
+          "condition102_carpal_tunnel_syndrome"
+        ]
+      }
+    },
+    {
+      "disease": "chalazion",
+      "display_name": "Şalazyon",
+      "verification_status": "verified",
+      "description": "Şalazyon göz kapağındaki yağ bezinin tıkanmasıyla oluşan şişliktir. Başlangıçta hassas olsa da çoğunlukla ağrısızlaşır; büyük olduğunda bulanık görme yapabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_chalazion",
+          "title": "Cleveland Clinic · Chalazion",
+          "url": "https://my.clevelandclinic.org/health/diseases/17657-chalazion",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Şalazyon göz kapağındaki yağ bezinin tıkanmasıyla oluşan şişliktir. Başlangıçta hassas olsa da çoğunlukla ağrısızlaşır; büyük olduğunda bulanık görme yapabilir.",
+      "group": "stage_06_eye_digestive",
+      "scope_note": "Arpacıkla yalnız sohbet üzerinden kesin ayırt edilmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "eyelid_mass",
+        "eyelid_swelling",
+        "eye_tearing",
+        "blurred_vision"
+      ],
+      "questions": [
+        "eyelid_swelling",
+        "blurred_vision"
+      ],
+      "anchor_any": [
+        "eyelid_mass"
+      ],
+      "distinctive_symptoms": [
+        "eyelid_mass"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_chalazion"
+        ],
+        "support": [
+          "condition102_chalazion"
+        ],
+        "distinctive_symptoms": [
+          "condition102_chalazion"
+        ],
+        "questions": [
+          "condition102_chalazion"
+        ]
+      }
+    },
+    {
+      "disease": "cholecystitis",
+      "display_name": "Safra kesesi iltihabı",
+      "verification_status": "verified",
+      "description": "Safra kesesi iltihabında özellikle sağ üst karında kalıcı ve keskin ağrı görülebilir. Ateş, bulantı veya kusma eşlik edebilir; gecikmeden sağlık değerlendirmesi gerekir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_cholecystitis",
+          "title": "NHS · Acute cholecystitis",
+          "url": "https://www.nhs.uk/conditions/acute-cholecystitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Safra kesesi iltihabında özellikle sağ üst karında kalıcı ve keskin ağrı görülebilir. Ateş, bulantı veya kusma eşlik edebilir; gecikmeden sağlık değerlendirmesi gerekir.",
+      "group": "stage_06_eye_digestive",
+      "scope_note": "Kaynak akut kolesistiti açıklar; modelin genel etiketinden kronik alt tür çıkarılmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "upper_abdominal_pain",
+        "right_upper_abdominal_pain",
+        "fever",
+        "nausea",
+        "vomiting"
+      ],
+      "questions": [
+        "right_upper_abdominal_pain",
+        "fever"
+      ],
+      "anchor_any": [
+        "right_upper_abdominal_pain"
+      ],
+      "distinctive_symptoms": [
+        "right_upper_abdominal_pain"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_cholecystitis"
+        ],
+        "support": [
+          "condition102_cholecystitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_cholecystitis"
+        ],
+        "questions": [
+          "condition102_cholecystitis"
+        ]
+      }
+    },
+    {
+      "disease": "chronic back pain",
+      "display_name": "Kronik sırt ağrısı",
+      "verification_status": "verified",
+      "description": "Uzun süren veya tekrarlayan sırt-bel ağrısının birden çok nedeni olabilir. Ağrının süresi, yeri, günlük etkinliklere etkisi ve eşlik eden belirtiler değerlendirilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_chronic_back_pain",
+          "title": "NHS · Back pain",
+          "url": "https://www.nhs.uk/conditions/back-pain/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Uzun süren veya tekrarlayan sırt-bel ağrısının birden çok nedeni olabilir. Ağrının süresi, yeri, günlük etkinliklere etkisi ve eşlik eden belirtiler değerlendirilir.",
+      "group": "stage_12_musculoskeletal_a",
+      "scope_note": "Süre belirtilmeden kronik kabul edilmez ve belirli bir yapısal neden atanmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "back_pain",
+        "lower_back_pain",
+        "persistent_back_pain"
+      ],
+      "questions": [
+        "persistent_back_pain",
+        "lower_back_pain"
+      ],
+      "anchor_any": [
+        "persistent_back_pain"
+      ],
+      "distinctive_symptoms": [
+        "persistent_back_pain"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_chronic_back_pain"
+        ],
+        "support": [
+          "condition102_chronic_back_pain"
+        ],
+        "distinctive_symptoms": [
+          "condition102_chronic_back_pain"
+        ],
+        "questions": [
+          "condition102_chronic_back_pain"
+        ]
+      }
+    },
+    {
+      "disease": "chronic constipation",
+      "display_name": "Kronik kabızlık",
+      "verification_status": "verified",
+      "description": "Kabızlıkta dışkılama seyrekleşebilir; dışkı sert olabilir ve ıkınma gerekebilir. Kronik sınıf için yakınmanın sürekli veya tekrarlayan olup olmadığı ayrıca sorulur.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_chronic_constipation",
+          "title": "NHS · Constipation",
+          "url": "https://www.nhs.uk/conditions/constipation/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Kabızlıkta dışkılama seyrekleşebilir; dışkı sert olabilir ve ıkınma gerekebilir. Kronik sınıf için yakınmanın sürekli veya tekrarlayan olup olmadığı ayrıca sorulur.",
+      "group": "stage_07_digestive_b",
+      "scope_note": "Tek kabızlık mesajından kronik olduğu varsayılmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "constipation",
+        "hard_stools",
+        "straining",
+        "bloating"
+      ],
+      "questions": [
+        "persistent_constipation",
+        "hard_stools"
+      ],
+      "anchor_any": [
+        "persistent_constipation"
+      ],
+      "distinctive_symptoms": [
+        "persistent_constipation"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_chronic_constipation"
+        ],
+        "support": [
+          "condition102_chronic_constipation"
+        ],
+        "distinctive_symptoms": [
+          "condition102_chronic_constipation"
+        ],
+        "questions": [
+          "condition102_chronic_constipation"
+        ]
+      }
+    },
+    {
+      "disease": "chronic obstructive pulmonary disease (copd)",
+      "display_name": "KOAH",
+      "verification_status": "verified",
+      "description": "KOAH yavaş gelişen solunum güçlüğüyle ilişkili bir akciğer hastalığıdır. Kalıcı balgamlı öksürük, hırıltı ve eforla nefes darlığı görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_chronic_obstructive_pulmonary_disease_copd",
+          "title": "NHS · COPD symptoms",
+          "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "KOAH yavaş gelişen solunum güçlüğüyle ilişkili bir akciğer hastalığıdır. Kalıcı balgamlı öksürük, hırıltı ve eforla nefes darlığı görülebilir.",
+      "group": "stage_04_ent_a",
+      "scope_note": "Tek akut öksürükten KOAH sonucu çıkarılmaz; tanı için solunum testleri gerekir.",
+      "uses_existing_rule": false,
+      "support": [
+        "cough",
+        "sputum",
+        "wheezing",
+        "shortness_of_breath",
+        "fatigue"
+      ],
+      "questions": [
+        "persistent_respiratory",
+        "wheezing"
+      ],
+      "anchor_any": [
+        "persistent_respiratory"
+      ],
+      "distinctive_symptoms": [
+        "persistent_respiratory"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_chronic_obstructive_pulmonary_disease_copd"
+        ],
+        "support": [
+          "condition102_chronic_obstructive_pulmonary_disease_copd"
+        ],
+        "distinctive_symptoms": [
+          "condition102_chronic_obstructive_pulmonary_disease_copd"
+        ],
+        "questions": [
+          "condition102_chronic_obstructive_pulmonary_disease_copd"
+        ]
+      }
+    },
+    {
+      "disease": "chronic otitis media",
+      "display_name": "Kronik orta kulak iltihabı",
+      "verification_status": "verified",
+      "description": "Kronik orta kulak enfeksiyonu geçmeyen veya tekrarlayan bir durumdur. Kulakta basınç veya hafif ağrı, irinli akıntı ve işitme kaybı görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_chronic_otitis_media",
+          "title": "MedlinePlus · Chronic ear infection",
+          "url": "https://medlineplus.gov/ency/article/000619.htm",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Kronik orta kulak enfeksiyonu geçmeyen veya tekrarlayan bir durumdur. Kulakta basınç veya hafif ağrı, irinli akıntı ve işitme kaybı görülebilir.",
+      "group": "stage_04_ent_a",
+      "scope_note": "Süre ve tekrarlama bilinmeden kronik olduğu varsayılmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "ear_pain",
+        "plugged_ear",
+        "pus_draining_from_ear",
+        "hearing_difficulty"
+      ],
+      "questions": [
+        "recurrent_ear_symptoms",
+        "pus_draining_from_ear"
+      ],
+      "anchor_any": [
+        "recurrent_ear_symptoms"
+      ],
+      "distinctive_symptoms": [
+        "recurrent_ear_symptoms"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_chronic_otitis_media"
+        ],
+        "support": [
+          "condition102_chronic_otitis_media"
+        ],
+        "distinctive_symptoms": [
+          "condition102_chronic_otitis_media"
+        ],
+        "questions": [
+          "condition102_chronic_otitis_media"
+        ]
+      }
+    },
+    {
+      "disease": "chronic sinusitis",
+      "display_name": "Kronik sinüzit",
+      "verification_status": "verified",
+      "description": "Kronik sinüzitte sinüs yakınmaları uzun sürer. Burun tıkanıklığı, yüz çevresinde basınç, koku kaybı ve akıntı görülebilir; kaynak on iki haftayı aşan süreden söz eder.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_chronic_sinusitis",
+          "title": "MedlinePlus · Sinusitis",
+          "url": "https://medlineplus.gov/ency/article/000647.htm",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Kronik sinüzitte sinüs yakınmaları uzun sürer. Burun tıkanıklığı, yüz çevresinde basınç, koku kaybı ve akıntı görülebilir; kaynak on iki haftayı aşan süreden söz eder.",
+      "group": "stage_04_ent_a",
+      "scope_note": "Akut ve kronik sınıflar süre bilgisi olmadan eşitlenmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "blocked_nose",
+        "facial_pain",
+        "loss_of_smell",
+        "runny_nose"
+      ],
+      "questions": [
+        "sinus_over_three_months",
+        "loss_of_smell"
+      ],
+      "anchor_any": [
+        "sinus_over_three_months"
+      ],
+      "distinctive_symptoms": [
+        "sinus_over_three_months"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_chronic_sinusitis"
+        ],
+        "support": [
+          "condition102_chronic_sinusitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_chronic_sinusitis"
+        ],
+        "questions": [
+          "condition102_chronic_sinusitis"
+        ]
+      }
+    },
+    {
+      "disease": "common cold",
+      "display_name": "Soğuk algınlığı",
+      "verification_status": "verified",
+      "description": "Soğuk algınlığı burun ve boğazı etkiler; burun akıntısı veya tıkanıklığı, hapşırma, boğaz ağrısı ve öksürük görülebilir. Belirtiler genellikle birkaç günde gelişir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_common_cold",
+          "title": "NHS · Common cold",
+          "url": "https://www.nhs.uk/conditions/common-cold/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Soğuk algınlığı burun ve boğazı etkiler; burun akıntısı veya tıkanıklığı, hapşırma, boğaz ağrısı ve öksürük görülebilir. Belirtiler genellikle birkaç günde gelişir.",
+      "group": "stage_01_existing_a",
+      "scope_note": "",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "blocked_nose",
+        "sneezing",
+        "hoarse_voice",
+        "cough"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_common_cold"
+        ],
+        "support": [
+          "condition102_common_cold"
+        ],
+        "distinctive_symptoms": [
+          "condition102_common_cold"
+        ],
+        "questions": [
+          "condition102_common_cold"
+        ]
+      }
+    },
+    {
+      "disease": "conjunctivitis",
+      "display_name": "Konjonktivit",
+      "verification_status": "verified",
+      "description": "Konjonktivit enfeksiyon veya alerjiyle ilişkili bir göz durumudur. Gözde kızarıklık, kaşıntı, yanma, sulanma veya yapışkan akıntı görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_conjunctivitis",
+          "title": "NHS · Conjunctivitis",
+          "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Konjonktivit enfeksiyon veya alerjiyle ilişkili bir göz durumudur. Gözde kızarıklık, kaşıntı, yanma, sulanma veya yapışkan akıntı görülebilir.",
+      "group": "stage_01_existing_a",
+      "scope_note": "Belirtiler nedeni tek başına ayırmaz.",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "redness_of_eyes",
+        "itchy_eyes",
+        "watering_from_eyes",
+        "eye_burning"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_conjunctivitis"
+        ],
+        "support": [
+          "condition102_conjunctivitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_conjunctivitis"
+        ],
+        "questions": [
+          "condition102_conjunctivitis"
+        ]
+      }
+    },
+    {
+      "disease": "conjunctivitis due to allergy",
+      "display_name": "Alerjik konjonktivit",
+      "verification_status": "verified",
+      "description": "Alerjiyle ilişkili konjonktivitte gözlerde kızarıklık, kaşıntı ve sulanma görülebilir. Göz bulguları tek başına alerjik nedeni doğrulamaz.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_conjunctivitis_due_to_allergy",
+          "title": "NHS · Conjunctivitis: allergy",
+          "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Alerjiyle ilişkili konjonktivitte gözlerde kızarıklık, kaşıntı ve sulanma görülebilir. Göz bulguları tek başına alerjik nedeni doğrulamaz.",
+      "group": "stage_01_existing_a",
+      "scope_note": "Alerjik alt tür açıkça kaynakta anılır; genel konjonktivit bulguları kesin alt tür tanısı değildir.",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "itchy_eyes",
+        "watering_from_eyes"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_conjunctivitis_due_to_allergy"
+        ],
+        "support": [
+          "condition102_conjunctivitis_due_to_allergy"
+        ],
+        "distinctive_symptoms": [
+          "condition102_conjunctivitis_due_to_allergy"
+        ],
+        "questions": [
+          "condition102_conjunctivitis_due_to_allergy"
+        ]
+      }
+    },
+    {
+      "disease": "conjunctivitis due to virus",
+      "display_name": "Viral konjonktivit",
+      "verification_status": "verified",
+      "description": "Viral konjonktivitte kızarıklık ve genellikle sulu akıntı görülebilir. Bir gözde başlayıp diğerine geçebilir ve solunum enfeksiyonuyla birlikte olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_conjunctivitis_due_to_virus",
+          "title": "CDC · Viral pink eye symptoms",
+          "url": "https://www.cdc.gov/conjunctivitis/signs-symptoms/index.html",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Viral konjonktivitte kızarıklık ve genellikle sulu akıntı görülebilir. Bir gözde başlayıp diğerine geçebilir ve solunum enfeksiyonuyla birlikte olabilir.",
+      "group": "stage_06_eye_digestive",
+      "scope_note": "Sulu akıntı viral nedeni kesin doğrulamaz; alerjik ve diğer nedenlerle örtüşür.",
+      "uses_existing_rule": false,
+      "support": [
+        "redness_of_eyes",
+        "eye_tearing",
+        "eye_burning",
+        "eye_one_then_other"
+      ],
+      "questions": [
+        "eye_one_then_other",
+        "eye_tearing"
+      ],
+      "anchor_any": [
+        "redness_of_eyes",
+        "eye_tearing"
+      ],
+      "distinctive_symptoms": [
+        "redness_of_eyes",
+        "eye_tearing"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_conjunctivitis_due_to_virus"
+        ],
+        "support": [
+          "condition102_conjunctivitis_due_to_virus"
+        ],
+        "distinctive_symptoms": [
+          "condition102_conjunctivitis_due_to_virus"
+        ],
+        "questions": [
+          "condition102_conjunctivitis_due_to_virus"
+        ]
+      }
+    },
+    {
+      "disease": "contact dermatitis",
+      "display_name": "Temas dermatiti",
+      "verification_status": "verified",
+      "description": "Temas dermatitinde bir maddeyle temas sonrası ciltte kuruluk, kızarıklık, kaşıntı, yanma veya kabarcıklar gelişebilir. Tahriş edici ve alerjik nedenler yalnız belirtilerle kesin ayrılmaz.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_contact_dermatitis",
+          "title": "NHS · Contact dermatitis symptoms",
+          "url": "https://www.nhs.uk/conditions/contact-dermatitis/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Temas dermatitinde bir maddeyle temas sonrası ciltte kuruluk, kızarıklık, kaşıntı, yanma veya kabarcıklar gelişebilir. Tahriş edici ve alerjik nedenler yalnız belirtilerle kesin ayrılmaz.",
+      "group": "stage_09_skin_a",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "itching",
+        "skin_redness",
+        "skin_dryness_peeling",
+        "blisters"
+      ],
+      "questions": [
+        "contact_exposure",
+        "blisters"
+      ],
+      "anchor_any": [
+        "contact_exposure"
+      ],
+      "distinctive_symptoms": [
+        "contact_exposure"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_contact_dermatitis"
+        ],
+        "support": [
+          "condition102_contact_dermatitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_contact_dermatitis"
+        ],
+        "questions": [
+          "condition102_contact_dermatitis"
+        ]
+      }
+    },
+    {
+      "disease": "cystitis",
+      "display_name": "Sistit",
+      "verification_status": "verified",
+      "description": "Sistit mesaneyi etkileyen idrar yolu enfeksiyonudur. İdrar yaparken yanma veya ağrı, sık idrara çıkma ve alt karın yakınmaları olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_cystitis",
+          "title": "NHS · UTIs including cystitis",
+          "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Sistit mesaneyi etkileyen idrar yolu enfeksiyonudur. İdrar yaparken yanma veya ağrı, sık idrara çıkma ve alt karın yakınmaları olabilir.",
+      "group": "stage_16_urinary_a",
+      "scope_note": "Mesane ile üst idrar yolu enfeksiyonu yalnız belirtilerle kesin ayrılmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "painful_urination",
+        "burning_micturition",
+        "frequent_urination",
+        "lower_abdominal_pain"
+      ],
+      "questions": [
+        "frequent_urination",
+        "fever"
+      ],
+      "anchor_any": [
+        "painful_urination",
+        "burning_micturition",
+        "frequent_urination"
+      ],
+      "distinctive_symptoms": [
+        "painful_urination",
+        "burning_micturition",
+        "frequent_urination"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_cystitis"
+        ],
+        "support": [
+          "condition102_cystitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_cystitis"
+        ],
+        "questions": [
+          "condition102_cystitis"
+        ]
+      }
+    },
+    {
+      "disease": "degenerative disc disease",
+      "display_name": "Dejeneratif disk hastalığı",
+      "verification_status": "verified",
+      "description": "Dejeneratif disk değişiklikleri omurlar arasındaki disklerin yıpranmasıdır ve her zaman belirti vermez. Boyun veya bel ağrısı, oturma ve eğilmeyle artış görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_degenerative_disc_disease",
+          "title": "Cleveland Clinic · Degenerative disk disease",
+          "url": "https://my.clevelandclinic.org/health/diseases/16912-degenerative-disk-disease",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Dejeneratif disk değişiklikleri omurlar arasındaki disklerin yıpranmasıdır ve her zaman belirti vermez. Boyun veya bel ağrısı, oturma ve eğilmeyle artış görülebilir.",
+      "group": "stage_12_musculoskeletal_a",
+      "scope_note": "Görüntüleme bulgusu sohbetle doğrulanmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "neck_pain",
+        "lower_back_pain",
+        "back_pain",
+        "pain_worse_sitting"
+      ],
+      "questions": [
+        "pain_worse_sitting",
+        "neck_pain"
+      ],
+      "anchor_any": [
+        "neck_pain",
+        "lower_back_pain"
+      ],
+      "distinctive_symptoms": [
+        "neck_pain",
+        "lower_back_pain"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_degenerative_disc_disease"
+        ],
+        "support": [
+          "condition102_degenerative_disc_disease"
+        ],
+        "distinctive_symptoms": [
+          "condition102_degenerative_disc_disease"
+        ],
+        "questions": [
+          "condition102_degenerative_disc_disease"
+        ]
+      }
+    },
+    {
+      "disease": "dental caries",
+      "display_name": "Diş çürüğü",
+      "verification_status": "verified",
+      "description": "Diş çürüğü başlangıçta belirti vermeyebilir. İlerlediğinde dişte delik veya renk değişimi, diş ağrısı ve sıcak, soğuk ya da tatlıyla hassasiyet görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_dental_caries",
+          "title": "NHS · Tooth decay",
+          "url": "https://www.nhs.uk/conditions/tooth-decay/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Diş çürüğü başlangıçta belirti vermeyebilir. İlerlediğinde dişte delik veya renk değişimi, diş ağrısı ve sıcak, soğuk ya da tatlıyla hassasiyet görülebilir.",
+      "group": "stage_18_dental",
+      "scope_note": "Diş hekimi incelemesi gerekir.",
+      "uses_existing_rule": false,
+      "support": [
+        "toothache",
+        "tooth_sensitivity",
+        "tooth_discoloration"
+      ],
+      "questions": [
+        "tooth_sensitivity",
+        "visible_tooth_cavity"
+      ],
+      "anchor_any": [
+        "toothache",
+        "tooth_discoloration",
+        "tooth_sensitivity"
+      ],
+      "distinctive_symptoms": [
+        "toothache",
+        "tooth_discoloration",
+        "tooth_sensitivity"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_dental_caries"
+        ],
+        "support": [
+          "condition102_dental_caries"
+        ],
+        "distinctive_symptoms": [
+          "condition102_dental_caries"
+        ],
+        "questions": [
+          "condition102_dental_caries"
+        ]
+      }
+    },
+    {
+      "disease": "depression",
+      "display_name": "Depresyon",
+      "verification_status": "verified",
+      "description": "Depresyonda haftalar süren düşük ruh hali veya ilgi ve haz kaybı olabilir. Uyku, iştah ve enerji değişiklikleri eşlik edebilir; tek yorgunluk belirtisi tanı koydurmaz.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_depression",
+          "title": "NHS · Depression symptoms",
+          "url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Depresyonda haftalar süren düşük ruh hali veya ilgi ve haz kaybı olabilir. Uyku, iştah ve enerji değişiklikleri eşlik edebilir; tek yorgunluk belirtisi tanı koydurmaz.",
+      "group": "stage_15_neuro_mental_cardiac",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "depression",
+        "loss_of_interest",
+        "insomnia",
+        "fatigue",
+        "loss_of_appetite"
+      ],
+      "questions": [
+        "loss_of_interest",
+        "persistent_low_mood"
+      ],
+      "anchor_any": [
+        "depression",
+        "loss_of_interest"
+      ],
+      "distinctive_symptoms": [
+        "depression",
+        "loss_of_interest"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_depression"
+        ],
+        "support": [
+          "condition102_depression"
+        ],
+        "distinctive_symptoms": [
+          "condition102_depression"
+        ],
+        "questions": [
+          "condition102_depression"
+        ]
+      }
+    },
+    {
+      "disease": "diaper rash",
+      "display_name": "Pişik",
+      "verification_status": "verified",
+      "description": "Pişik bez bölgesinde kızarıklık, tahriş, pullanma, kaşıntı veya ağrı yapabilir. Bölge ve bez kullanımı bilgisi diğer cilt sorunlarından ayırmaya yardımcı olur.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_diaper_rash",
+          "title": "NHS · Nappy rash",
+          "url": "https://www.nhs.uk/baby/caring-for-a-newborn/nappy-rash/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Pişik bez bölgesinde kızarıklık, tahriş, pullanma, kaşıntı veya ağrı yapabilir. Bölge ve bez kullanımı bilgisi diğer cilt sorunlarından ayırmaya yardımcı olur.",
+      "group": "stage_09_skin_a",
+      "scope_note": "Kaynak bebeklerdeki pişiği açıklar; yaş ve yerleşim varsayılmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "diaper_rash",
+        "skin_redness",
+        "skin_irritation",
+        "skin_dryness_peeling"
+      ],
+      "questions": [
+        "nappy_area",
+        "skin_irritation"
+      ],
+      "anchor_any": [
+        "nappy_area",
+        "diaper_rash"
+      ],
+      "distinctive_symptoms": [
+        "nappy_area",
+        "diaper_rash"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_diaper_rash"
+        ],
+        "support": [
+          "condition102_diaper_rash"
+        ],
+        "distinctive_symptoms": [
+          "condition102_diaper_rash"
+        ],
+        "questions": [
+          "condition102_diaper_rash"
+        ]
+      }
+    },
+    {
+      "disease": "diverticulitis",
+      "display_name": "Divertikülit",
+      "verification_status": "verified",
+      "description": "Divertikülitte bağırsak duvarındaki keseciklerde iltihaplanma olur. Genellikle sol alt karında ağrı, ateş, kabızlık veya ishal ve bulantı görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_diverticulitis",
+          "title": "NIDDK · Diverticular disease symptoms",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diverticulosis-diverticulitis/symptoms-causes",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Divertikülitte bağırsak duvarındaki keseciklerde iltihaplanma olur. Genellikle sol alt karında ağrı, ateş, kabızlık veya ishal ve bulantı görülebilir.",
+      "group": "stage_07_digestive_b",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "lower_abdominal_pain",
+        "left_lower_abdominal_pain",
+        "fever",
+        "constipation",
+        "diarrhoea",
+        "nausea"
+      ],
+      "questions": [
+        "left_lower_abdominal_pain",
+        "fever"
+      ],
+      "anchor_any": [
+        "lower_abdominal_pain",
+        "left_lower_abdominal_pain"
+      ],
+      "distinctive_symptoms": [
+        "lower_abdominal_pain",
+        "left_lower_abdominal_pain"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_diverticulitis"
+        ],
+        "support": [
+          "condition102_diverticulitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_diverticulitis"
+        ],
+        "questions": [
+          "condition102_diverticulitis"
+        ]
+      }
+    },
+    {
+      "disease": "diverticulosis",
+      "display_name": "Divertiküloz",
+      "verification_status": "verified",
+      "description": "Divertiküloz bağırsak duvarında keseciklerin bulunmasıdır ve çoğunlukla belirti vermez. Kesecikleri olan bazı kişilerde şişkinlik, kabızlık veya alt karın ağrısı bulunabilir; bunlar tek başına tanı koydurmaz.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_diverticulosis",
+          "title": "NIDDK · Chronic symptoms of diverticula",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diverticulosis-diverticulitis/symptoms-causes",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Divertiküloz bağırsak duvarında keseciklerin bulunmasıdır ve çoğunlukla belirti vermez. Kesecikleri olan bazı kişilerde şişkinlik, kabızlık veya alt karın ağrısı bulunabilir; bunlar tek başına tanı koydurmaz.",
+      "group": "stage_07_digestive_b",
+      "scope_note": "Belirtisiz durum semptomdan saptanmaz. Önceden saptanmış divertikül bağlamı sorulur; divertikülit ile aynı sayılmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "bloating",
+        "constipation",
+        "lower_abdominal_pain"
+      ],
+      "questions": [
+        "known_diverticula",
+        "constipation"
+      ],
+      "anchor_any": [
+        "known_diverticula"
+      ],
+      "distinctive_symptoms": [
+        "known_diverticula"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_diverticulosis"
+        ],
+        "support": [
+          "condition102_diverticulosis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_diverticulosis"
+        ],
+        "questions": [
+          "condition102_diverticulosis"
+        ]
+      }
+    },
+    {
+      "disease": "dry eye of unknown cause",
+      "display_name": "Nedeni belirlenmemiş göz kuruluğu",
+      "verification_status": "verified",
+      "description": "Göz kuruluğunda kuruluk, kumlanma, kaşıntı veya bulanık görme olabilir. Sulanma da eşlik edebilir; bu sınıf nedenin belirlenmiş olduğunu ifade etmez.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_dry_eye_of_unknown_cause",
+          "title": "NHS · Dry eyes",
+          "url": "https://www.nhs.uk/symptoms/dry-eyes/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Göz kuruluğunda kuruluk, kumlanma, kaşıntı veya bulanık görme olabilir. Sulanma da eşlik edebilir; bu sınıf nedenin belirlenmiş olduğunu ifade etmez.",
+      "group": "stage_05_ent_eye",
+      "scope_note": "Neden bilinmiyorsa belirli bir hastalık veya ekran kullanımı neden olarak atanmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "dry_eyes",
+        "gritty_eyes",
+        "itchy_eyes",
+        "blurred_vision",
+        "eye_tearing"
+      ],
+      "questions": [
+        "gritty_eyes",
+        "blurred_vision"
+      ],
+      "anchor_any": [
+        "dry_eyes"
+      ],
+      "distinctive_symptoms": [
+        "dry_eyes"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_dry_eye_of_unknown_cause"
+        ],
+        "support": [
+          "condition102_dry_eye_of_unknown_cause"
+        ],
+        "distinctive_symptoms": [
+          "condition102_dry_eye_of_unknown_cause"
+        ],
+        "questions": [
+          "condition102_dry_eye_of_unknown_cause"
+        ]
+      }
+    },
+    {
+      "disease": "ear wax impaction",
+      "display_name": "Kulak kiri tıkanıklığı",
+      "verification_status": "verified",
+      "description": "Kulak kiri tıkanıklığı işitmede azalma, kulakta doluluk veya ağrı ve çınlamaya neden olabilir. Muayene başka nedenleri ayırır.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_ear_wax_impaction",
+          "title": "NHS · Earwax build-up",
+          "url": "https://www.nhs.uk/conditions/earwax-build-up/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Kulak kiri tıkanıklığı işitmede azalma, kulakta doluluk veya ağrı ve çınlamaya neden olabilir. Muayene başka nedenleri ayırır.",
+      "group": "stage_04_ent_a",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "plugged_ear",
+        "hearing_difficulty",
+        "ear_pain",
+        "ringing_in_ear"
+      ],
+      "questions": [
+        "hearing_difficulty",
+        "ringing_in_ear"
+      ],
+      "anchor_any": [
+        "plugged_ear",
+        "hearing_difficulty"
+      ],
+      "distinctive_symptoms": [
+        "plugged_ear",
+        "hearing_difficulty"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_ear_wax_impaction"
+        ],
+        "support": [
+          "condition102_ear_wax_impaction"
+        ],
+        "distinctive_symptoms": [
+          "condition102_ear_wax_impaction"
+        ],
+        "questions": [
+          "condition102_ear_wax_impaction"
+        ]
+      }
+    },
+    {
+      "disease": "eczema",
+      "display_name": "Egzama",
+      "verification_status": "verified",
+      "description": "Egzamada kaşıntılı, kuru, çatlak veya pullu cilt alanları görülebilir. Yakınmalar alevlenmelerle tekrarlayabilir; modelin genel etiketi belirli bir alt türü kanıtlamaz.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_eczema",
+          "title": "NHS · Atopic eczema",
+          "url": "https://www.nhs.uk/conditions/atopic-eczema/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Egzamada kaşıntılı, kuru, çatlak veya pullu cilt alanları görülebilir. Yakınmalar alevlenmelerle tekrarlayabilir; modelin genel etiketi belirli bir alt türü kanıtlamaz.",
+      "group": "stage_09_skin_a",
+      "scope_note": "Kaynak atopik egzama örneğidir; diğer dermatitler aynı kabul edilmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "itching",
+        "skin_dryness_peeling",
+        "cracked_skin",
+        "skin_redness"
+      ],
+      "questions": [
+        "recurrent_itchy_patches",
+        "cracked_skin"
+      ],
+      "anchor_any": [
+        "skin_dryness_peeling",
+        "cracked_skin"
+      ],
+      "distinctive_symptoms": [
+        "skin_dryness_peeling",
+        "cracked_skin"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_eczema"
+        ],
+        "support": [
+          "condition102_eczema"
+        ],
+        "distinctive_symptoms": [
+          "condition102_eczema"
+        ],
+        "questions": [
+          "condition102_eczema"
+        ]
+      }
+    },
+    {
+      "disease": "esophagitis",
+      "display_name": "Yemek borusu iltihabı",
+      "verification_status": "verified",
+      "description": "Özofajit yemek borusunda iltihaplanmadır. Göğüste veya boğazda ağrı, yanma, yutarken ağrı ya da yutma güçlüğü ve reflü olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_esophagitis",
+          "title": "Cleveland Clinic · Esophagitis",
+          "url": "https://my.clevelandclinic.org/health/diseases/10138-esophagitis",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Özofajit yemek borusunda iltihaplanmadır. Göğüste veya boğazda ağrı, yanma, yutarken ağrı ya da yutma güçlüğü ve reflü olabilir.",
+      "group": "stage_08_digestive_skin",
+      "scope_note": "Yutamama ve acil göğüs bulguları önce değerlendirilir.",
+      "uses_existing_rule": false,
+      "support": [
+        "heartburn",
+        "difficulty_swallowing",
+        "painful_swallowing",
+        "regurgitation"
+      ],
+      "questions": [
+        "painful_swallowing",
+        "regurgitation"
+      ],
+      "anchor_any": [
+        "difficulty_swallowing",
+        "painful_swallowing",
+        "heartburn"
+      ],
+      "distinctive_symptoms": [
+        "difficulty_swallowing",
+        "painful_swallowing",
+        "heartburn"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_esophagitis"
+        ],
+        "support": [
+          "condition102_esophagitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_esophagitis"
+        ],
+        "questions": [
+          "condition102_esophagitis"
+        ]
+      }
+    },
+    {
+      "disease": "eustachian tube dysfunction (ear disorder)",
+      "display_name": "Östaki tüpü işlev bozukluğu",
+      "verification_status": "verified",
+      "description": "Östaki tüpü işlev bozukluğu kulakta doluluk, boğuk işitme, ağrı ve bazen çınlama veya baş dönmesiyle görülebilir. Basınç değişiklikleriyle ilişkisi değerlendirilebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_eustachian_tube_dysfunction_ear_disorder",
+          "title": "Cleveland Clinic · Eustachian tube dysfunction",
+          "url": "https://my.clevelandclinic.org/health/diseases/22527-eustachian-tube-dysfunction",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Östaki tüpü işlev bozukluğu kulakta doluluk, boğuk işitme, ağrı ve bazen çınlama veya baş dönmesiyle görülebilir. Basınç değişiklikleriyle ilişkisi değerlendirilebilir.",
+      "group": "stage_05_ent_eye",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "plugged_ear",
+        "hearing_difficulty",
+        "ear_pain",
+        "ringing_in_ear",
+        "dizziness"
+      ],
+      "questions": [
+        "plugged_ear",
+        "ringing_in_ear"
+      ],
+      "anchor_any": [
+        "plugged_ear",
+        "hearing_difficulty",
+        "ear_pain"
+      ],
+      "distinctive_symptoms": [
+        "plugged_ear",
+        "hearing_difficulty",
+        "ear_pain"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_eustachian_tube_dysfunction_ear_disorder"
+        ],
+        "support": [
+          "condition102_eustachian_tube_dysfunction_ear_disorder"
+        ],
+        "distinctive_symptoms": [
+          "condition102_eustachian_tube_dysfunction_ear_disorder"
+        ],
+        "questions": [
+          "condition102_eustachian_tube_dysfunction_ear_disorder"
+        ]
+      }
+    },
+    {
+      "disease": "fibromyalgia",
+      "display_name": "Fibromiyalji",
+      "verification_status": "verified",
+      "description": "Fibromiyaljide yaygın ağrı, yorgunluk, uyku sorunları ve vücutta sertlik görülebilir. Belirtiler başka durumlarla örtüşebilir; tanı sağlık değerlendirmesi gerektirir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_fibromyalgia",
+          "title": "NHS · Fibromyalgia symptoms",
+          "url": "https://www.nhs.uk/conditions/fibromyalgia/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Fibromiyaljide yaygın ağrı, yorgunluk, uyku sorunları ve vücutta sertlik görülebilir. Belirtiler başka durumlarla örtüşebilir; tanı sağlık değerlendirmesi gerektirir.",
+      "group": "stage_12_musculoskeletal_a",
+      "scope_note": "Tek bölgedeki ağrı yaygın ağrı olarak varsayılmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "widespread_pain",
+        "fatigue",
+        "stiffness_all_over",
+        "insomnia"
+      ],
+      "questions": [
+        "stiffness_all_over",
+        "insomnia"
+      ],
+      "anchor_any": [
+        "widespread_pain"
+      ],
+      "distinctive_symptoms": [
+        "widespread_pain"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_fibromyalgia"
+        ],
+        "support": [
+          "condition102_fibromyalgia"
+        ],
+        "distinctive_symptoms": [
+          "condition102_fibromyalgia"
+        ],
+        "questions": [
+          "condition102_fibromyalgia"
+        ]
+      }
+    },
+    {
+      "disease": "flu",
+      "display_name": "Grip",
+      "verification_status": "verified",
+      "description": "Grip; hızlı başlayan ateş, kas ağrısı, öksürük, boğaz ağrısı ve belirgin yorgunluk yapabilen bir enfeksiyondur.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_flu",
+          "title": "NHS · Flu",
+          "url": "https://www.nhs.uk/conditions/flu/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Grip; hızlı başlayan ateş, kas ağrısı, öksürük, boğaz ağrısı ve belirgin yorgunluk yapabilen bir enfeksiyondur.",
+      "group": "stage_01_existing_a",
+      "scope_note": "",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "muscle_pain",
+        "cough",
+        "fever",
+        "sore_throat"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_flu"
+        ],
+        "support": [
+          "condition102_flu"
+        ],
+        "distinctive_symptoms": [
+          "condition102_flu"
+        ],
+        "questions": [
+          "condition102_flu"
+        ]
+      }
+    },
+    {
+      "disease": "fungal infection of the hair",
+      "display_name": "Saç mantarı enfeksiyonu",
+      "verification_status": "verified",
+      "description": "Saçlı deri mantarında kaşıntılı, pullu alanlar ve bölgesel saç kaybı olabilir. Saç veya sakal bölgesi ve dökülmenin biçimi sorulmalıdır.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_fungal_infection_of_the_hair",
+          "title": "CDC · Ringworm: scalp and beard",
+          "url": "https://www.cdc.gov/ringworm/signs-symptoms/index.html",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Saçlı deri mantarında kaşıntılı, pullu alanlar ve bölgesel saç kaybı olabilir. Saç veya sakal bölgesi ve dökülmenin biçimi sorulmalıdır.",
+      "group": "stage_09_skin_a",
+      "scope_note": "Saçlı deri ve sakal alt türleri kendiliğinden aynı tanı olarak seçilmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "itchy_scalp",
+        "hair_loss",
+        "flaky_scalp",
+        "scalp_bald_patch"
+      ],
+      "questions": [
+        "scalp_bald_patch",
+        "hair_loss"
+      ],
+      "anchor_any": [
+        "scalp_bald_patch"
+      ],
+      "distinctive_symptoms": [
+        "scalp_bald_patch"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_fungal_infection_of_the_hair"
+        ],
+        "support": [
+          "condition102_fungal_infection_of_the_hair"
+        ],
+        "distinctive_symptoms": [
+          "condition102_fungal_infection_of_the_hair"
+        ],
+        "questions": [
+          "condition102_fungal_infection_of_the_hair"
+        ]
+      }
+    },
+    {
+      "disease": "fungal infection of the skin",
+      "display_name": "Deri mantarı enfeksiyonu",
+      "verification_status": "verified",
+      "description": "Deri mantarı enfeksiyonlarında kaşıntılı, pullu ve bazen halka biçimli döküntüler görülebilir. Etkilenen vücut bölgesi ve lezyon şekli önemlidir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_fungal_infection_of_the_skin",
+          "title": "CDC · Ringworm: skin",
+          "url": "https://www.cdc.gov/ringworm/signs-symptoms/index.html",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Deri mantarı enfeksiyonlarında kaşıntılı, pullu ve bazen halka biçimli döküntüler görülebilir. Etkilenen vücut bölgesi ve lezyon şekli önemlidir.",
+      "group": "stage_09_skin_a",
+      "scope_note": "Kaynak dermatofit enfeksiyonlarını açıklar; tüm mantar etkenleri eşitlenmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "itching",
+        "skin_rash",
+        "skin_dryness_peeling",
+        "ring_shaped_rash"
+      ],
+      "questions": [
+        "ring_shaped_rash",
+        "skin_dryness_peeling"
+      ],
+      "anchor_any": [
+        "ring_shaped_rash"
+      ],
+      "distinctive_symptoms": [
+        "ring_shaped_rash"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_fungal_infection_of_the_skin"
+        ],
+        "support": [
+          "condition102_fungal_infection_of_the_skin"
+        ],
+        "distinctive_symptoms": [
+          "condition102_fungal_infection_of_the_skin"
+        ],
+        "questions": [
+          "condition102_fungal_infection_of_the_skin"
+        ]
+      }
+    },
+    {
+      "disease": "gallstone",
+      "display_name": "Safra taşı",
+      "verification_status": "verified",
+      "description": "Safra taşları çoğu kişide belirti vermez. Belirti verdiğinde üst veya sağ üst karında süren ağrı, bulantı ve kusma görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_gallstone",
+          "title": "NHS · Gallstones",
+          "url": "https://www.nhs.uk/conditions/gallstones/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Safra taşları çoğu kişide belirti vermez. Belirti verdiğinde üst veya sağ üst karında süren ağrı, bulantı ve kusma görülebilir.",
+      "group": "stage_06_eye_digestive",
+      "scope_note": "Belirtisiz taşlar bu sohbetle saptanamaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "upper_abdominal_pain",
+        "right_upper_abdominal_pain",
+        "nausea",
+        "vomiting"
+      ],
+      "questions": [
+        "pain_over_half_hour",
+        "right_upper_abdominal_pain"
+      ],
+      "anchor_any": [
+        "upper_abdominal_pain",
+        "right_upper_abdominal_pain"
+      ],
+      "distinctive_symptoms": [
+        "upper_abdominal_pain",
+        "right_upper_abdominal_pain"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_gallstone"
+        ],
+        "support": [
+          "condition102_gallstone"
+        ],
+        "distinctive_symptoms": [
+          "condition102_gallstone"
+        ],
+        "questions": [
+          "condition102_gallstone"
+        ]
+      }
+    },
+    {
+      "disease": "ganglion cyst",
+      "display_name": "Ganglion kisti",
+      "verification_status": "verified",
+      "description": "Ganglion eklem veya tendon yakınında gelişen sıvı dolu bir şişliktir; sıkça el bileğinde görülür. Hareketle ağrı veya rahatsızlık olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_ganglion_cyst",
+          "title": "NHS · Ganglion cyst",
+          "url": "https://www.nhs.uk/conditions/ganglion-cyst/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Ganglion eklem veya tendon yakınında gelişen sıvı dolu bir şişliktir; sıkça el bileğinde görülür. Hareketle ağrı veya rahatsızlık olabilir.",
+      "group": "stage_12_musculoskeletal_a",
+      "scope_note": "Her el bileği kitlesi ganglion değildir.",
+      "uses_existing_rule": false,
+      "support": [
+        "wrist_mass",
+        "hand_mass",
+        "wrist_pain"
+      ],
+      "questions": [
+        "wrist_mass",
+        "wrist_pain"
+      ],
+      "anchor_any": [
+        "wrist_mass",
+        "hand_mass"
+      ],
+      "distinctive_symptoms": [
+        "wrist_mass",
+        "hand_mass"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_ganglion_cyst"
+        ],
+        "support": [
+          "condition102_ganglion_cyst"
+        ],
+        "distinctive_symptoms": [
+          "condition102_ganglion_cyst"
+        ],
+        "questions": [
+          "condition102_ganglion_cyst"
+        ]
+      }
+    },
+    {
+      "disease": "gastritis",
+      "display_name": "Gastrit",
+      "verification_status": "verified",
+      "description": "Gastrit mide iç yüzeyinin iltihaplanmasıdır. Karın ağrısı, hazımsızlık, şişkinlik, bulantı veya kusma görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_gastritis",
+          "title": "NHS · Gastritis",
+          "url": "https://www.nhs.uk/conditions/gastritis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Gastrit mide iç yüzeyinin iltihaplanmasıdır. Karın ağrısı, hazımsızlık, şişkinlik, bulantı veya kusma görülebilir.",
+      "group": "stage_06_eye_digestive",
+      "scope_note": "Sadece bulantıdan gastrit sonucu çıkarılmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "stomach_pain",
+        "abdominal_pain",
+        "indigestion",
+        "bloating",
+        "nausea",
+        "vomiting",
+        "loss_of_appetite"
+      ],
+      "questions": [
+        "indigestion",
+        "bloating"
+      ],
+      "anchor_any": [
+        "stomach_pain",
+        "abdominal_pain",
+        "indigestion"
+      ],
+      "distinctive_symptoms": [
+        "stomach_pain",
+        "abdominal_pain",
+        "indigestion"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_gastritis"
+        ],
+        "support": [
+          "condition102_gastritis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_gastritis"
+        ],
+        "questions": [
+          "condition102_gastritis"
+        ]
+      }
+    },
+    {
+      "disease": "gastroesophageal reflux disease (gerd)",
+      "display_name": "Gastroözofageal reflü",
+      "verification_status": "verified",
+      "description": "Reflü mide asidinin boğaza doğru geri gelmesiyle ilişkilidir. Göğüste yanma, ağızda ekşi tat, tekrarlayan öksürük veya ses kısıklığı görülebilir; yemek ve yatmayla ilişkisi sorulabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_gastroesophageal_reflux_disease_gerd",
+          "title": "NHS · Heartburn and acid reflux",
+          "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Reflü mide asidinin boğaza doğru geri gelmesiyle ilişkilidir. Göğüste yanma, ağızda ekşi tat, tekrarlayan öksürük veya ses kısıklığı görülebilir; yemek ve yatmayla ilişkisi sorulabilir.",
+      "group": "stage_06_eye_digestive",
+      "scope_note": "Göğüs yakınmalarında acil güvenlik akışı reflüden önce değerlendirilir.",
+      "uses_existing_rule": false,
+      "support": [
+        "heartburn",
+        "regurgitation",
+        "hoarse_voice",
+        "cough",
+        "bloating",
+        "nausea"
+      ],
+      "questions": [
+        "worse_after_meals",
+        "regurgitation"
+      ],
+      "anchor_any": [
+        "heartburn",
+        "regurgitation"
+      ],
+      "distinctive_symptoms": [
+        "heartburn",
+        "regurgitation"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_gastroesophageal_reflux_disease_gerd"
+        ],
+        "support": [
+          "condition102_gastroesophageal_reflux_disease_gerd"
+        ],
+        "distinctive_symptoms": [
+          "condition102_gastroesophageal_reflux_disease_gerd"
+        ],
+        "questions": [
+          "condition102_gastroesophageal_reflux_disease_gerd"
+        ]
+      }
+    },
+    {
+      "disease": "gout",
+      "display_name": "Gut",
+      "verification_status": "verified",
+      "description": "Gut ani ve şiddetli eklem ağrısı atakları yapabilir; sıklıkla ayak başparmağı etkilenir. Eklemde sıcaklık, şişlik ve kızarıklık olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_gout",
+          "title": "NHS · Gout",
+          "url": "https://www.nhs.uk/conditions/gout/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Gut ani ve şiddetli eklem ağrısı atakları yapabilir; sıklıkla ayak başparmağı etkilenir. Eklemde sıcaklık, şişlik ve kızarıklık olabilir.",
+      "group": "stage_13_musculoskeletal_b",
+      "scope_note": "Ateşli sıcak eklem enfeksiyon açısından da değerlendirilmelidir.",
+      "uses_existing_rule": false,
+      "support": [
+        "joint_pain",
+        "foot_or_toe_pain",
+        "swelling_joints",
+        "joint_warmth"
+      ],
+      "questions": [
+        "sudden_joint_attack",
+        "joint_warmth"
+      ],
+      "anchor_any": [
+        "sudden_joint_attack"
+      ],
+      "distinctive_symptoms": [
+        "sudden_joint_attack"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_gout"
+        ],
+        "support": [
+          "condition102_gout"
+        ],
+        "distinctive_symptoms": [
+          "condition102_gout"
+        ],
+        "questions": [
+          "condition102_gout"
+        ]
+      }
+    },
+    {
+      "disease": "gum disease",
+      "display_name": "Diş eti hastalığı",
+      "verification_status": "verified",
+      "description": "Diş eti hastalığında diş etleri kızarabilir, şişebilir, ağrıyabilir ve fırçalamayla kanayabilir. Ağız kokusu veya dişlerde sallanma gelişebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_gum_disease",
+          "title": "NHS · Gum disease",
+          "url": "https://www.nhs.uk/conditions/gum-disease/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Diş eti hastalığında diş etleri kızarabilir, şişebilir, ağrıyabilir ve fırçalamayla kanayabilir. Ağız kokusu veya dişlerde sallanma gelişebilir.",
+      "group": "stage_18_dental",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "bleeding_gums",
+        "gum_pain",
+        "swollen_gums",
+        "bad_breath"
+      ],
+      "questions": [
+        "bleeding_gums",
+        "swollen_gums"
+      ],
+      "anchor_any": [
+        "bleeding_gums",
+        "gum_pain",
+        "swollen_gums"
+      ],
+      "distinctive_symptoms": [
+        "bleeding_gums",
+        "gum_pain",
+        "swollen_gums"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_gum_disease"
+        ],
+        "support": [
+          "condition102_gum_disease"
+        ],
+        "distinctive_symptoms": [
+          "condition102_gum_disease"
+        ],
+        "questions": [
+          "condition102_gum_disease"
+        ]
+      }
+    },
+    {
+      "disease": "hemorrhoids",
+      "display_name": "Hemoroid",
+      "verification_status": "verified",
+      "description": "Hemoroidler makat çevresindeki damarsal şişliklerdir. Dışkılama sonrası parlak kırmızı kan, kaşıntı, ağrı veya makat çevresinde kitle görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_hemorrhoids",
+          "title": "NHS · Piles",
+          "url": "https://www.nhs.uk/conditions/piles-haemorrhoids/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Hemoroidler makat çevresindeki damarsal şişliklerdir. Dışkılama sonrası parlak kırmızı kan, kaşıntı, ağrı veya makat çevresinde kitle görülebilir.",
+      "group": "stage_08_digestive_skin",
+      "scope_note": "Kanama otomatik olarak hemoroide bağlanmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "rectal_bleeding",
+        "itching_of_anus",
+        "anal_mass",
+        "pain_in_anal_region"
+      ],
+      "questions": [
+        "anal_mass",
+        "itching_of_anus"
+      ],
+      "anchor_any": [
+        "anal_mass",
+        "itching_of_anus",
+        "pain_in_anal_region"
+      ],
+      "distinctive_symptoms": [
+        "anal_mass",
+        "itching_of_anus",
+        "pain_in_anal_region"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_hemorrhoids"
+        ],
+        "support": [
+          "condition102_hemorrhoids"
+        ],
+        "distinctive_symptoms": [
+          "condition102_hemorrhoids"
+        ],
+        "questions": [
+          "condition102_hemorrhoids"
+        ]
+      }
+    },
+    {
+      "disease": "herniated disk",
+      "display_name": "Disk fıtığı",
+      "verification_status": "verified",
+      "description": "Disk fıtığında disk dokusu dışarı taşarak sinirleri etkileyebilir. Bel veya boyun ağrısı, kola ya da bacağa yayılan ağrı, uyuşma veya güçsüzlük olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_herniated_disk",
+          "title": "NHS · Slipped disc",
+          "url": "https://www.nhs.uk/conditions/slipped-disc/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Disk fıtığında disk dokusu dışarı taşarak sinirleri etkileyebilir. Bel veya boyun ağrısı, kola ya da bacağa yayılan ağrı, uyuşma veya güçsüzlük olabilir.",
+      "group": "stage_13_musculoskeletal_b",
+      "scope_note": "İdrar yapamama ve bel ağrısı gibi acil birleşimler önceliklidir.",
+      "uses_existing_rule": false,
+      "support": [
+        "lower_back_pain",
+        "neck_pain",
+        "tingling",
+        "muscle_weakness",
+        "leg_pain"
+      ],
+      "questions": [
+        "tingling",
+        "leg_pain"
+      ],
+      "anchor_any": [
+        "lower_back_pain",
+        "neck_pain",
+        "leg_pain"
+      ],
+      "distinctive_symptoms": [
+        "lower_back_pain",
+        "neck_pain",
+        "leg_pain"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_herniated_disk"
+        ],
+        "support": [
+          "condition102_herniated_disk"
+        ],
+        "distinctive_symptoms": [
+          "condition102_herniated_disk"
+        ],
+        "questions": [
+          "condition102_herniated_disk"
+        ]
+      }
+    },
+    {
+      "disease": "hiatal hernia",
+      "display_name": "Mide fıtığı",
+      "verification_status": "verified",
+      "description": "Mide fıtığında midenin bir kısmı göğüs boşluğuna doğru yer değiştirir. Belirti vermeyebilir; reflü, göğüste yanma, şişkinlik veya yutma yakınmaları olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_hiatal_hernia",
+          "title": "NHS · Hiatus hernia",
+          "url": "https://www.nhs.uk/conditions/hiatus-hernia/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Mide fıtığında midenin bir kısmı göğüs boşluğuna doğru yer değiştirir. Belirti vermeyebilir; reflü, göğüste yanma, şişkinlik veya yutma yakınmaları olabilir.",
+      "group": "stage_07_digestive_b",
+      "scope_note": "Reflü belirtileri fıtığı kesin göstermez.",
+      "uses_existing_rule": false,
+      "support": [
+        "heartburn",
+        "regurgitation",
+        "bloating",
+        "nausea",
+        "difficulty_swallowing"
+      ],
+      "questions": [
+        "regurgitation",
+        "bloating"
+      ],
+      "anchor_any": [
+        "heartburn",
+        "regurgitation"
+      ],
+      "distinctive_symptoms": [
+        "heartburn",
+        "regurgitation"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_hiatal_hernia"
+        ],
+        "support": [
+          "condition102_hiatal_hernia"
+        ],
+        "distinctive_symptoms": [
+          "condition102_hiatal_hernia"
+        ],
+        "questions": [
+          "condition102_hiatal_hernia"
+        ]
+      }
+    },
+    {
+      "disease": "hypoglycemia",
+      "display_name": "Kan şekeri düşüklüğü",
+      "verification_status": "verified",
+      "description": "Kan şekeri düşüklüğünde terleme, titreme, baş dönmesi, çarpıntı ve halsizlik görülebilir. Diyabet ve kan şekerini düşüren ilaç kullanımı önemli bağlamdır; belirtiler ölçüm yerine geçmez.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_hypoglycemia",
+          "title": "NHS · Low blood sugar",
+          "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Kan şekeri düşüklüğünde terleme, titreme, baş dönmesi, çarpıntı ve halsizlik görülebilir. Diyabet ve kan şekerini düşüren ilaç kullanımı önemli bağlamdır; belirtiler ölçüm yerine geçmez.",
+      "group": "stage_02_existing_b",
+      "scope_note": "",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "diabetes_medication_context",
+        "trembling"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_hypoglycemia"
+        ],
+        "support": [
+          "condition102_hypoglycemia"
+        ],
+        "distinctive_symptoms": [
+          "condition102_hypoglycemia"
+        ],
+        "questions": [
+          "condition102_hypoglycemia"
+        ]
+      }
+    },
+    {
+      "disease": "impetigo",
+      "display_name": "İmpetigo",
+      "verification_status": "verified",
+      "description": "İmpetigo bulaşıcı bir cilt enfeksiyonudur. Yaralar veya kabarcıklar açılarak altın-kahverengi kabuklar bırakabilir; kaşıntı ve ağrı olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_impetigo",
+          "title": "NHS · Impetigo",
+          "url": "https://www.nhs.uk/conditions/impetigo/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "İmpetigo bulaşıcı bir cilt enfeksiyonudur. Yaralar veya kabarcıklar açılarak altın-kahverengi kabuklar bırakabilir; kaşıntı ve ağrı olabilir.",
+      "group": "stage_09_skin_a",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "skin_lesion",
+        "blisters",
+        "yellow_crust_ooze",
+        "itching"
+      ],
+      "questions": [
+        "yellow_crust_ooze",
+        "blisters"
+      ],
+      "anchor_any": [
+        "yellow_crust_ooze",
+        "blisters"
+      ],
+      "distinctive_symptoms": [
+        "yellow_crust_ooze",
+        "blisters"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_impetigo"
+        ],
+        "support": [
+          "condition102_impetigo"
+        ],
+        "distinctive_symptoms": [
+          "condition102_impetigo"
+        ],
+        "questions": [
+          "condition102_impetigo"
+        ]
+      }
+    },
+    {
+      "disease": "infectious gastroenteritis",
+      "display_name": "Enfeksiyöz gastroenterit",
+      "verification_status": "verified",
+      "description": "Enfeksiyöz gastroenteritte ishal, karında kramp, bulantı ve kusma görülebilir; bazen ateş olur. Enfeksiyon etkeni yalnız belirtilerle belirlenemez.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_infectious_gastroenteritis",
+          "title": "NIDDK · Gastroenteritis symptoms",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/symptoms-causes",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Enfeksiyöz gastroenteritte ishal, karında kramp, bulantı ve kusma görülebilir; bazen ateş olur. Enfeksiyon etkeni yalnız belirtilerle belirlenemez.",
+      "group": "stage_08_digestive_skin",
+      "scope_note": "Kaynak viral alt türü açıklar; bütün enfeksiyon etkenleri aynı sayılmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "diarrhoea",
+        "abdominal_cramps",
+        "nausea",
+        "vomiting",
+        "fever"
+      ],
+      "questions": [
+        "vomiting",
+        "diarrhoea"
+      ],
+      "anchor_any": [
+        "diarrhoea",
+        "vomiting"
+      ],
+      "distinctive_symptoms": [
+        "diarrhoea",
+        "vomiting"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_infectious_gastroenteritis"
+        ],
+        "support": [
+          "condition102_infectious_gastroenteritis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_infectious_gastroenteritis"
+        ],
+        "questions": [
+          "condition102_infectious_gastroenteritis"
+        ]
+      }
+    },
+    {
+      "disease": "ingrown toe nail",
+      "display_name": "Tırnak batması",
+      "verification_status": "verified",
+      "description": "Tırnak batmasında tırnak kenarı parmak derisine doğru büyür. Parmakta ağrı, kızarıklık ve şişlik olabilir; irin enfeksiyona işaret edebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_ingrown_toe_nail",
+          "title": "NHS · Ingrown toenail",
+          "url": "https://www.nhs.uk/conditions/ingrown-toenail/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Tırnak batmasında tırnak kenarı parmak derisine doğru büyür. Parmakta ağrı, kızarıklık ve şişlik olabilir; irin enfeksiyona işaret edebilir.",
+      "group": "stage_10_skin_b",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "foot_or_toe_pain",
+        "foot_or_toe_swelling",
+        "ingrowing_nail"
+      ],
+      "questions": [
+        "ingrowing_nail",
+        "foot_or_toe_swelling"
+      ],
+      "anchor_any": [
+        "ingrowing_nail"
+      ],
+      "distinctive_symptoms": [
+        "ingrowing_nail"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_ingrown_toe_nail"
+        ],
+        "support": [
+          "condition102_ingrown_toe_nail"
+        ],
+        "distinctive_symptoms": [
+          "condition102_ingrown_toe_nail"
+        ],
+        "questions": [
+          "condition102_ingrown_toe_nail"
+        ]
+      }
+    },
+    {
+      "disease": "inguinal hernia",
+      "display_name": "Kasık fıtığı",
+      "verification_status": "verified",
+      "description": "Kasık fıtığı kasık bölgesindeki zayıf bir noktadan dokunun dışarı doğru kabarmasıdır. Kasıkta şişlik veya kitle ve ağrı olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_inguinal_hernia",
+          "title": "NHS · Inguinal hernia",
+          "url": "https://www.nhs.uk/tests-and-treatments/inguinal-hernia-repair/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Kasık fıtığı kasık bölgesindeki zayıf bir noktadan dokunun dışarı doğru kabarmasıdır. Kasıkta şişlik veya kitle ve ağrı olabilir.",
+      "group": "stage_07_digestive_b",
+      "scope_note": "Yeni, ağrılı veya kötüleşen kitle sağlık değerlendirmesi gerektirir.",
+      "uses_existing_rule": false,
+      "support": [
+        "groin_mass",
+        "groin_pain"
+      ],
+      "questions": [
+        "groin_pain",
+        "groin_mass"
+      ],
+      "anchor_any": [
+        "groin_mass"
+      ],
+      "distinctive_symptoms": [
+        "groin_mass"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_inguinal_hernia"
+        ],
+        "support": [
+          "condition102_inguinal_hernia"
+        ],
+        "distinctive_symptoms": [
+          "condition102_inguinal_hernia"
+        ],
+        "questions": [
+          "condition102_inguinal_hernia"
+        ]
+      }
+    },
+    {
+      "disease": "iron deficiency anemia",
+      "display_name": "Demir eksikliği anemisi",
+      "verification_status": "verified",
+      "description": "Demir eksikliği anemisi yorgunluk, solukluk, nefes darlığı, çarpıntı veya baş ağrısıyla görülebilir. Doğrulama için kan testleri ve nedenin değerlendirilmesi gerekir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_iron_deficiency_anemia",
+          "title": "NHS · Iron deficiency anaemia",
+          "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Demir eksikliği anemisi yorgunluk, solukluk, nefes darlığı, çarpıntı veya baş ağrısıyla görülebilir. Doğrulama için kan testleri ve nedenin değerlendirilmesi gerekir.",
+      "group": "stage_02_existing_b",
+      "scope_note": "",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "fatigue",
+        "pale_skin"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_iron_deficiency_anemia"
+        ],
+        "support": [
+          "condition102_iron_deficiency_anemia"
+        ],
+        "distinctive_symptoms": [
+          "condition102_iron_deficiency_anemia"
+        ],
+        "questions": [
+          "condition102_iron_deficiency_anemia"
+        ]
+      }
+    },
+    {
+      "disease": "irritable bowel syndrome",
+      "display_name": "İrritabl bağırsak sendromu",
+      "verification_status": "verified",
+      "description": "İrritabl bağırsak sendromunda tekrarlayan karın ağrısı veya kramp, şişkinlik ve dışkılama değişiklikleri görülebilir. Ağrı yemekle artıp dışkılama sonrası hafifleyebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_irritable_bowel_syndrome",
+          "title": "NHS · IBS symptoms",
+          "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "İrritabl bağırsak sendromunda tekrarlayan karın ağrısı veya kramp, şişkinlik ve dışkılama değişiklikleri görülebilir. Ağrı yemekle artıp dışkılama sonrası hafifleyebilir.",
+      "group": "stage_07_digestive_b",
+      "scope_note": "Kanama veya belirgin kilo kaybı IBS olarak geçiştirilmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "abdominal_cramps",
+        "abdominal_pain",
+        "bloating",
+        "diarrhoea",
+        "constipation",
+        "flatulence"
+      ],
+      "questions": [
+        "better_after_stool",
+        "recurrent_bowel_symptoms"
+      ],
+      "anchor_any": [
+        "recurrent_bowel_symptoms"
+      ],
+      "distinctive_symptoms": [
+        "recurrent_bowel_symptoms"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_irritable_bowel_syndrome"
+        ],
+        "support": [
+          "condition102_irritable_bowel_syndrome"
+        ],
+        "distinctive_symptoms": [
+          "condition102_irritable_bowel_syndrome"
+        ],
+        "questions": [
+          "condition102_irritable_bowel_syndrome"
+        ]
+      }
+    },
+    {
+      "disease": "itching of unknown cause",
+      "display_name": "Nedeni belirlenmemiş kaşıntı",
+      "verification_status": "verified",
+      "description": "Kaşıntının birden çok nedeni olabilir ve neden ilk görüşmede belirlenemeyebilir. Kuruluk, tahriş, döküntü veya şişlik olup olmadığı sorulur; belirtiler belirli bir nedeni kanıtlamaz.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_itching_of_unknown_cause",
+          "title": "NHS · Itchy skin",
+          "url": "https://www.nhs.uk/symptoms/itchy-skin/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Kaşıntının birden çok nedeni olabilir ve neden ilk görüşmede belirlenemeyebilir. Kuruluk, tahriş, döküntü veya şişlik olup olmadığı sorulur; belirtiler belirli bir nedeni kanıtlamaz.",
+      "group": "stage_10_skin_b",
+      "scope_note": "Bu sınıf nedenin bilinmediğini ifade eder; alerji ya da enfeksiyon olarak yeniden adlandırılmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "itching",
+        "skin_dryness_peeling"
+      ],
+      "questions": [
+        "skin_rash",
+        "skin_dryness_peeling"
+      ],
+      "anchor_any": [
+        "itching"
+      ],
+      "distinctive_symptoms": [
+        "itching"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_itching_of_unknown_cause"
+        ],
+        "support": [
+          "condition102_itching_of_unknown_cause"
+        ],
+        "distinctive_symptoms": [
+          "condition102_itching_of_unknown_cause"
+        ],
+        "questions": [
+          "condition102_itching_of_unknown_cause"
+        ]
+      }
+    },
+    {
+      "disease": "kidney stone",
+      "display_name": "Böbrek taşı",
+      "verification_status": "verified",
+      "description": "Böbrek taşları küçükse belirti vermeyebilir. Büyük taşlarda yan veya belden kasığa yayılabilen, gelip giden şiddetli ağrı, bulantı veya kusma olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_kidney_stone",
+          "title": "NHS · Kidney stones",
+          "url": "https://www.nhs.uk/conditions/kidney-stones/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Böbrek taşları küçükse belirti vermeyebilir. Büyük taşlarda yan veya belden kasığa yayılabilen, gelip giden şiddetli ağrı, bulantı veya kusma olabilir.",
+      "group": "stage_16_urinary_a",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "flank_pain",
+        "lower_back_pain",
+        "groin_pain",
+        "nausea",
+        "vomiting"
+      ],
+      "questions": [
+        "pain_comes_in_waves",
+        "groin_pain"
+      ],
+      "anchor_any": [
+        "flank_pain",
+        "groin_pain"
+      ],
+      "distinctive_symptoms": [
+        "flank_pain",
+        "groin_pain"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_kidney_stone"
+        ],
+        "support": [
+          "condition102_kidney_stone"
+        ],
+        "distinctive_symptoms": [
+          "condition102_kidney_stone"
+        ],
+        "questions": [
+          "condition102_kidney_stone"
+        ]
+      }
+    },
+    {
+      "disease": "labyrinthitis",
+      "display_name": "İç kulak iltihabı (labirentit)",
+      "verification_status": "verified",
+      "description": "Labirentit dengeyi etkileyen iç kulak enfeksiyonudur. Dönme hissi, bulantı, dengesizlik, işitmede azalma veya kulak çınlaması görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_labyrinthitis",
+          "title": "NHS · Labyrinthitis",
+          "url": "https://www.nhs.uk/conditions/labyrinthitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Labirentit dengeyi etkileyen iç kulak enfeksiyonudur. Dönme hissi, bulantı, dengesizlik, işitmede azalma veya kulak çınlaması görülebilir.",
+      "group": "stage_02_existing_b",
+      "scope_note": "",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "vertigo",
+        "hearing_difficulty",
+        "ringing_in_ear"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_labyrinthitis"
+        ],
+        "support": [
+          "condition102_labyrinthitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_labyrinthitis"
+        ],
+        "questions": [
+          "condition102_labyrinthitis"
+        ]
+      }
+    },
+    {
+      "disease": "laryngitis",
+      "display_name": "Larenjit",
+      "verification_status": "verified",
+      "description": "Larenjit ses kutusu veya ses tellerinde tahriş ve şişmedir. Ses kısıklığı, ses kaybı, boğaz ağrısı ve tahriş edici öksürük görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_laryngitis",
+          "title": "NHS · Laryngitis",
+          "url": "https://www.nhs.uk/conditions/laryngitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Larenjit ses kutusu veya ses tellerinde tahriş ve şişmedir. Ses kısıklığı, ses kaybı, boğaz ağrısı ve tahriş edici öksürük görülebilir.",
+      "group": "stage_01_existing_a",
+      "scope_note": "Ateş yalnız çocuklara ilişkin kaynak bölümünde yer alır; genel erişkin belirtisi olarak eklenmedi.",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "hoarse_voice"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_laryngitis"
+        ],
+        "support": [
+          "condition102_laryngitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_laryngitis"
+        ],
+        "questions": [
+          "condition102_laryngitis"
+        ]
+      }
+    },
+    {
+      "disease": "lipoma",
+      "display_name": "Lipom",
+      "verification_status": "verified",
+      "description": "Lipom cilt altında yavaş büyüyen yumuşak yağ dokusu kitlesidir. Genellikle ağrısız ve hafif hareketlidir; yeni veya değişen kitle muayene edilmelidir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_lipoma",
+          "title": "NHS · Lipoma",
+          "url": "https://www.nhs.uk/conditions/lipoma/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Lipom cilt altında yavaş büyüyen yumuşak yağ dokusu kitlesidir. Genellikle ağrısız ve hafif hareketlidir; yeni veya değişen kitle muayene edilmelidir.",
+      "group": "stage_10_skin_b",
+      "scope_note": "Her cilt altı kitle lipom sayılmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "skin_growth",
+        "soft_mobile_lump",
+        "slow_growing_lump"
+      ],
+      "questions": [
+        "soft_mobile_lump",
+        "slow_growing_lump"
+      ],
+      "anchor_any": [
+        "soft_mobile_lump"
+      ],
+      "distinctive_symptoms": [
+        "soft_mobile_lump"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_lipoma"
+        ],
+        "support": [
+          "condition102_lipoma"
+        ],
+        "distinctive_symptoms": [
+          "condition102_lipoma"
+        ],
+        "questions": [
+          "condition102_lipoma"
+        ]
+      }
+    },
+    {
+      "disease": "migraine",
+      "display_name": "Migren",
+      "verification_status": "verified",
+      "description": "Migren ataklarında zonklayıcı baş ağrısı, bulantı ve ışık veya sese hassasiyet görülebilir. Bazı kişilerde görsel veya duyusal aura belirtileri olur.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_migraine",
+          "title": "NHS · Migraine",
+          "url": "https://www.nhs.uk/conditions/migraine/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Migren ataklarında zonklayıcı baş ağrısı, bulantı ve ışık veya sese hassasiyet görülebilir. Bazı kişilerde görsel veya duyusal aura belirtileri olur.",
+      "group": "stage_03_existing_c",
+      "scope_note": "Ani nörolojik bulgular migrene bağlanmaz; acil akış önceliklidir.",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "headache"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_migraine"
+        ],
+        "support": [
+          "condition102_migraine"
+        ],
+        "distinctive_symptoms": [
+          "condition102_migraine"
+        ],
+        "questions": [
+          "condition102_migraine"
+        ]
+      }
+    },
+    {
+      "disease": "molluscum contagiosum",
+      "display_name": "Molluskum kontagiozum",
+      "verification_status": "verified",
+      "description": "Molluskum kontagiozum ciltte küçük, kubbemsi ve ortası çökük kabarıklıklar yapan viral enfeksiyondur. Görünüm tek başına bu sohbetle doğrulanamaz.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_molluscum_contagiosum",
+          "title": "NHS · Molluscum contagiosum",
+          "url": "https://www.nhs.uk/conditions/molluscum-contagiosum/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Molluskum kontagiozum ciltte küçük, kubbemsi ve ortası çökük kabarıklıklar yapan viral enfeksiyondur. Görünüm tek başına bu sohbetle doğrulanamaz.",
+      "group": "stage_10_skin_b",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "skin_lesion",
+        "skin_growth",
+        "umbilicated_spots"
+      ],
+      "questions": [
+        "umbilicated_spots",
+        "skin_growth"
+      ],
+      "anchor_any": [
+        "umbilicated_spots"
+      ],
+      "distinctive_symptoms": [
+        "umbilicated_spots"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_molluscum_contagiosum"
+        ],
+        "support": [
+          "condition102_molluscum_contagiosum"
+        ],
+        "distinctive_symptoms": [
+          "condition102_molluscum_contagiosum"
+        ],
+        "questions": [
+          "condition102_molluscum_contagiosum"
+        ]
+      }
+    },
+    {
+      "disease": "muscle spasm",
+      "display_name": "Kas spazmı",
+      "verification_status": "verified",
+      "description": "Kas spazmı kasın istemsiz kasılmasıdır. Ani gerginlik, kramp ve ağrı olabilir; kasılmanın yeri, süresi ve tekrar edip etmediği sorulabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_muscle_spasm",
+          "title": "Cleveland Clinic · Muscle spasms",
+          "url": "https://my.clevelandclinic.org/health/diseases/muscle-spasms-muscle-cramps",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Kas spazmı kasın istemsiz kasılmasıdır. Ani gerginlik, kramp ve ağrı olabilir; kasılmanın yeri, süresi ve tekrar edip etmediği sorulabilir.",
+      "group": "stage_13_musculoskeletal_b",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "muscle_spasm",
+        "cramps",
+        "leg_cramps",
+        "muscle_pain"
+      ],
+      "questions": [
+        "visible_muscle_tightening",
+        "leg_cramps"
+      ],
+      "anchor_any": [
+        "muscle_spasm",
+        "cramps",
+        "leg_cramps"
+      ],
+      "distinctive_symptoms": [
+        "muscle_spasm",
+        "cramps",
+        "leg_cramps"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_muscle_spasm"
+        ],
+        "support": [
+          "condition102_muscle_spasm"
+        ],
+        "distinctive_symptoms": [
+          "condition102_muscle_spasm"
+        ],
+        "questions": [
+          "condition102_muscle_spasm"
+        ]
+      }
+    },
+    {
+      "disease": "neuralgia",
+      "display_name": "Nevralji",
+      "verification_status": "verified",
+      "description": "Nevralji sinir yolu boyunca keskin, batıcı veya elektrik çarpar gibi ağrıdır. Dokunma hassasiyeti olabilir; ağrının yeri ve dağılımı sorulur.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_neuralgia",
+          "title": "MedlinePlus · Neuralgia",
+          "url": "https://medlineplus.gov/ency/article/001407.htm",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Nevralji sinir yolu boyunca keskin, batıcı veya elektrik çarpar gibi ağrıdır. Dokunma hassasiyeti olabilir; ağrının yeri ve dağılımı sorulur.",
+      "group": "stage_15_neuro_mental_cardiac",
+      "scope_note": "Genel sınıf trigeminal nevraljiyle kendiliğinden eşitlenmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "electric_shock_pain",
+        "burning_pain",
+        "touch_triggered_pain"
+      ],
+      "questions": [
+        "touch_triggered_pain",
+        "electric_shock_pain"
+      ],
+      "anchor_any": [
+        "electric_shock_pain"
+      ],
+      "distinctive_symptoms": [
+        "electric_shock_pain"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_neuralgia"
+        ],
+        "support": [
+          "condition102_neuralgia"
+        ],
+        "distinctive_symptoms": [
+          "condition102_neuralgia"
+        ],
+        "questions": [
+          "condition102_neuralgia"
+        ]
+      }
+    },
+    {
+      "disease": "noninfectious gastroenteritis",
+      "display_name": "Enfeksiyon dışı gastroenterit",
+      "verification_status": "verified",
+      "description": "Enfeksiyon dışı gastroenteritte bazı kimyasallar veya ilaçlarla ilişkili mide-bağırsak tahrişi olabilir. İshal, karın krampı, bulantı ve kusma enfeksiyonla da örtüşür.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_noninfectious_gastroenteritis",
+          "title": "Cleveland Clinic · Gastroenteritis",
+          "url": "https://my.clevelandclinic.org/health/articles/gastroenteritis",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Enfeksiyon dışı gastroenteritte bazı kimyasallar veya ilaçlarla ilişkili mide-bağırsak tahrişi olabilir. İshal, karın krampı, bulantı ve kusma enfeksiyonla da örtüşür.",
+      "group": "stage_08_digestive_skin",
+      "scope_note": "Ateşin yokluğu enfeksiyon dışı neden kanıtı sayılmaz. İlaç veya kimyasal maruziyetinde güvenlik akışı önceliklidir.",
+      "uses_existing_rule": false,
+      "support": [
+        "diarrhoea",
+        "abdominal_cramps",
+        "nausea",
+        "vomiting"
+      ],
+      "questions": [
+        "noninfectious_exposure",
+        "vomiting"
+      ],
+      "anchor_any": [
+        "noninfectious_exposure"
+      ],
+      "distinctive_symptoms": [
+        "noninfectious_exposure"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_noninfectious_gastroenteritis"
+        ],
+        "support": [
+          "condition102_noninfectious_gastroenteritis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_noninfectious_gastroenteritis"
+        ],
+        "questions": [
+          "condition102_noninfectious_gastroenteritis"
+        ]
+      }
+    },
+    {
+      "disease": "onychomycosis",
+      "display_name": "Tırnak mantarı",
+      "verification_status": "verified",
+      "description": "Tırnak mantarı tırnakta renk değişikliği, kalınlaşma, kırılganlık veya tırnak yatağından ayrılmayla görülebilir. Benzer değişikliklerin başka nedenleri de vardır.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_onychomycosis",
+          "title": "CDC · Ringworm nail infections",
+          "url": "https://www.cdc.gov/ringworm/signs-symptoms/index.html",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Tırnak mantarı tırnakta renk değişikliği, kalınlaşma, kırılganlık veya tırnak yatağından ayrılmayla görülebilir. Benzer değişikliklerin başka nedenleri de vardır.",
+      "group": "stage_10_skin_b",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "irregular_nails",
+        "thick_discolored_nails",
+        "brittle_nails"
+      ],
+      "questions": [
+        "thick_discolored_nails",
+        "brittle_nails"
+      ],
+      "anchor_any": [
+        "thick_discolored_nails"
+      ],
+      "distinctive_symptoms": [
+        "thick_discolored_nails"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_onychomycosis"
+        ],
+        "support": [
+          "condition102_onychomycosis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_onychomycosis"
+        ],
+        "questions": [
+          "condition102_onychomycosis"
+        ]
+      }
+    },
+    {
+      "disease": "oral thrush (yeast infection)",
+      "display_name": "Ağızda pamukçuk",
+      "verification_status": "verified",
+      "description": "Ağızda pamukçuk Candida mantarıyla ilişkili bir enfeksiyondur. Ağız içinde beyaz plaklar ve ağrı, tat değişiklikleri veya yemek yemede güçlük görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_oral_thrush_yeast_infection",
+          "title": "NHS · Oral thrush",
+          "url": "https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Ağızda pamukçuk Candida mantarıyla ilişkili bir enfeksiyondur. Ağız içinde beyaz plaklar ve ağrı, tat değişiklikleri veya yemek yemede güçlük görülebilir.",
+      "group": "stage_02_existing_b",
+      "scope_note": "",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "white_mouth_patches",
+        "mouth_pain"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_oral_thrush_yeast_infection"
+        ],
+        "support": [
+          "condition102_oral_thrush_yeast_infection"
+        ],
+        "distinctive_symptoms": [
+          "condition102_oral_thrush_yeast_infection"
+        ],
+        "questions": [
+          "condition102_oral_thrush_yeast_infection"
+        ]
+      }
+    },
+    {
+      "disease": "osteoarthritis",
+      "display_name": "Osteoartrit",
+      "verification_status": "verified",
+      "description": "Osteoartrit eklem ağrısı, hareketle artan yakınmalar ve sertlikle görülebilir. Etkilenen eklemde hareket kısıtlılığı veya şişlik olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_osteoarthritis",
+          "title": "NHS · Osteoarthritis symptoms",
+          "url": "https://www.nhs.uk/conditions/osteoarthritis/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Osteoartrit eklem ağrısı, hareketle artan yakınmalar ve sertlikle görülebilir. Etkilenen eklemde hareket kısıtlılığı veya şişlik olabilir.",
+      "group": "stage_13_musculoskeletal_b",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "joint_pain",
+        "joint_stiffness",
+        "swelling_joints",
+        "pain_worse_movement"
+      ],
+      "questions": [
+        "joint_stiffness",
+        "pain_worse_movement"
+      ],
+      "anchor_any": [
+        "joint_pain",
+        "joint_stiffness"
+      ],
+      "distinctive_symptoms": [
+        "joint_pain",
+        "joint_stiffness"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_osteoarthritis"
+        ],
+        "support": [
+          "condition102_osteoarthritis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_osteoarthritis"
+        ],
+        "questions": [
+          "condition102_osteoarthritis"
+        ]
+      }
+    },
+    {
+      "disease": "otitis externa (swimmer's ear)",
+      "display_name": "Dış kulak iltihabı",
+      "verification_status": "verified",
+      "description": "Dış kulak iltihabı kulak kanalını etkiler. Kulakta ağrı, kaşıntı, tahriş veya akıntı görülebilir; yerleşimi muayeneyle ayırt edilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_otitis_externa_swimmer_s_ear",
+          "title": "NHS · Outer ear infections",
+          "url": "https://www.nhs.uk/conditions/ear-infections/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Dış kulak iltihabı kulak kanalını etkiler. Kulakta ağrı, kaşıntı, tahriş veya akıntı görülebilir; yerleşimi muayeneyle ayırt edilir.",
+      "group": "stage_05_ent_eye",
+      "scope_note": "Belirtiler tek başına dış ve orta kulağı kesin ayıramaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "ear_pain",
+        "ear_itching",
+        "ear_discharge",
+        "hearing_difficulty"
+      ],
+      "questions": [
+        "ear_itching",
+        "ear_discharge"
+      ],
+      "anchor_any": [
+        "ear_pain",
+        "ear_itching",
+        "ear_discharge"
+      ],
+      "distinctive_symptoms": [
+        "ear_pain",
+        "ear_itching",
+        "ear_discharge"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_otitis_externa_swimmer_s_ear"
+        ],
+        "support": [
+          "condition102_otitis_externa_swimmer_s_ear"
+        ],
+        "distinctive_symptoms": [
+          "condition102_otitis_externa_swimmer_s_ear"
+        ],
+        "questions": [
+          "condition102_otitis_externa_swimmer_s_ear"
+        ]
+      }
+    },
+    {
+      "disease": "otitis media",
+      "display_name": "Orta kulak iltihabı",
+      "verification_status": "verified",
+      "description": "Orta kulak iltihabı kulak zarının arkasındaki bölgeyle ilişkili enfeksiyondur. Kulak ağrısı, ateş, doluluk ve işitme değişikliği görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_otitis_media",
+          "title": "NHS · Middle ear infection",
+          "url": "https://www.nhs.uk/conditions/ear-infections/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Orta kulak iltihabı kulak zarının arkasındaki bölgeyle ilişkili enfeksiyondur. Kulak ağrısı, ateş, doluluk ve işitme değişikliği görülebilir.",
+      "group": "stage_05_ent_eye",
+      "scope_note": "Genel sınıftır; akut veya kronik alt tür otomatik seçilmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "ear_pain",
+        "fever",
+        "plugged_ear",
+        "hearing_difficulty",
+        "ear_discharge"
+      ],
+      "questions": [
+        "plugged_ear",
+        "hearing_difficulty"
+      ],
+      "anchor_any": [
+        "ear_pain",
+        "plugged_ear",
+        "hearing_difficulty"
+      ],
+      "distinctive_symptoms": [
+        "ear_pain",
+        "plugged_ear",
+        "hearing_difficulty"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_otitis_media"
+        ],
+        "support": [
+          "condition102_otitis_media"
+        ],
+        "distinctive_symptoms": [
+          "condition102_otitis_media"
+        ],
+        "questions": [
+          "condition102_otitis_media"
+        ]
+      }
+    },
+    {
+      "disease": "panic disorder",
+      "display_name": "Panik bozukluğu",
+      "verification_status": "verified",
+      "description": "Panik bozukluğunda tekrarlayan beklenmedik panik atakları ve yeni ataklarla ilgili sürekli endişe görülebilir. Çarpıntı, terleme ve baş dönmesi başka nedenlerle de oluşabilir; tek başına tanı koydurmaz.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_panic_disorder",
+          "title": "NHS · Panic disorder",
+          "url": "https://www.nhs.uk/mental-health/conditions/panic-disorder/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Panik bozukluğunda tekrarlayan beklenmedik panik atakları ve yeni ataklarla ilgili sürekli endişe görülebilir. Çarpıntı, terleme ve baş dönmesi başka nedenlerle de oluşabilir; tek başına tanı koydurmaz.",
+      "group": "stage_02_existing_b",
+      "scope_note": "",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "recurrent_panic_concern"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_panic_disorder"
+        ],
+        "support": [
+          "condition102_panic_disorder"
+        ],
+        "distinctive_symptoms": [
+          "condition102_panic_disorder"
+        ],
+        "questions": [
+          "condition102_panic_disorder"
+        ]
+      }
+    },
+    {
+      "disease": "peripheral nerve disorder",
+      "display_name": "Periferik sinir bozukluğu",
+      "verification_status": "verified",
+      "description": "Periferik sinir bozukluklarında duyu, hareket veya otonom işlev belirtileri değişebilir. Karıncalanma, duyu kaybı, yanıcı ağrı veya kas güçsüzlüğü görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_peripheral_nerve_disorder",
+          "title": "NHS · Peripheral neuropathy symptoms",
+          "url": "https://www.nhs.uk/conditions/peripheral-neuropathy/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Periferik sinir bozukluklarında duyu, hareket veya otonom işlev belirtileri değişebilir. Karıncalanma, duyu kaybı, yanıcı ağrı veya kas güçsüzlüğü görülebilir.",
+      "group": "stage_15_neuro_mental_cardiac",
+      "scope_note": "Genel model sınıfından tek bir sinir, neden veya nöropati alt türü seçilmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "tingling",
+        "loss_of_sensation",
+        "burning_pain",
+        "muscle_weakness"
+      ],
+      "questions": [
+        "loss_of_sensation",
+        "muscle_weakness"
+      ],
+      "anchor_any": [
+        "tingling",
+        "loss_of_sensation"
+      ],
+      "distinctive_symptoms": [
+        "tingling",
+        "loss_of_sensation"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_peripheral_nerve_disorder"
+        ],
+        "support": [
+          "condition102_peripheral_nerve_disorder"
+        ],
+        "distinctive_symptoms": [
+          "condition102_peripheral_nerve_disorder"
+        ],
+        "questions": [
+          "condition102_peripheral_nerve_disorder"
+        ]
+      }
+    },
+    {
+      "disease": "pneumonia",
+      "display_name": "Zatürre",
+      "verification_status": "verified",
+      "description": "Zatürre akciğer enfeksiyonudur; öksürük, ateş, nefes darlığı veya göğüs ağrısıyla görülebilir. Muayene gerektirir ve bu sohbetle doğrulanamaz.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_pneumonia",
+          "title": "NHS · Pneumonia",
+          "url": "https://www.nhs.uk/conditions/pneumonia/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Zatürre akciğer enfeksiyonudur; öksürük, ateş, nefes darlığı veya göğüs ağrısıyla görülebilir. Muayene gerektirir ve bu sohbetle doğrulanamaz.",
+      "group": "stage_03_existing_c",
+      "scope_note": "",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "cough",
+        "shortness_of_breath"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_pneumonia"
+        ],
+        "support": [
+          "condition102_pneumonia"
+        ],
+        "distinctive_symptoms": [
+          "condition102_pneumonia"
+        ],
+        "questions": [
+          "condition102_pneumonia"
+        ]
+      }
+    },
+    {
+      "disease": "prostatitis",
+      "display_name": "Prostatit",
+      "verification_status": "verified",
+      "description": "Prostatit prostat iltihabıdır. İdrarda yanma veya ağrı, sık ya da zor idrara çıkma, genital bölgede ağrı ve ateş olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_prostatitis",
+          "title": "NHS · Prostatitis",
+          "url": "https://www.nhs.uk/conditions/prostatitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Prostatit prostat iltihabıdır. İdrarda yanma veya ağrı, sık ya da zor idrara çıkma, genital bölgede ağrı ve ateş olabilir.",
+      "group": "stage_16_urinary_a",
+      "scope_note": "Prostat anatomisi kullanıcı adına varsayılmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "painful_urination",
+        "burning_micturition",
+        "frequent_urination",
+        "testicular_pain",
+        "fever"
+      ],
+      "questions": [
+        "prostate_context",
+        "testicular_pain"
+      ],
+      "anchor_any": [
+        "prostate_context"
+      ],
+      "distinctive_symptoms": [
+        "prostate_context"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_prostatitis"
+        ],
+        "support": [
+          "condition102_prostatitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_prostatitis"
+        ],
+        "questions": [
+          "condition102_prostatitis"
+        ]
+      }
+    },
+    {
+      "disease": "psoriasis",
+      "display_name": "Sedef hastalığı",
+      "verification_status": "verified",
+      "description": "Sedef hastalığında kuru, kaşıntılı ve bazen ağrılı pullu cilt yamaları olabilir. Gümüşi pullanma veya tırnak yüzeyinde çukurlaşma görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_psoriasis",
+          "title": "NHS · Psoriasis",
+          "url": "https://www.nhs.uk/conditions/psoriasis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Sedef hastalığında kuru, kaşıntılı ve bazen ağrılı pullu cilt yamaları olabilir. Gümüşi pullanma veya tırnak yüzeyinde çukurlaşma görülebilir.",
+      "group": "stage_10_skin_b",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "skin_dryness_peeling",
+        "itching",
+        "silvery_scales",
+        "nail_pitting"
+      ],
+      "questions": [
+        "silvery_scales",
+        "nail_pitting"
+      ],
+      "anchor_any": [
+        "silvery_scales",
+        "nail_pitting"
+      ],
+      "distinctive_symptoms": [
+        "silvery_scales",
+        "nail_pitting"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_psoriasis"
+        ],
+        "support": [
+          "condition102_psoriasis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_psoriasis"
+        ],
+        "questions": [
+          "condition102_psoriasis"
+        ]
+      }
+    },
+    {
+      "disease": "pyelonephritis",
+      "display_name": "Böbrek enfeksiyonu (piyelonefrit)",
+      "verification_status": "verified",
+      "description": "Piyelonefrit böbreği etkileyen enfeksiyondur. Ateş, yan veya bel ağrısı, bulantı-kusma ve idrar yakınmaları görülebilir; gecikmeden sağlık değerlendirmesi gerekebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_pyelonephritis",
+          "title": "NHS · Kidney infection",
+          "url": "https://www.nhs.uk/conditions/kidney-infection/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Piyelonefrit böbreği etkileyen enfeksiyondur. Ateş, yan veya bel ağrısı, bulantı-kusma ve idrar yakınmaları görülebilir; gecikmeden sağlık değerlendirmesi gerekebilir.",
+      "group": "stage_16_urinary_a",
+      "scope_note": "Belirtiler muayene ve idrar incelemesinin yerine geçmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "flank_pain",
+        "lower_back_pain",
+        "fever",
+        "nausea",
+        "vomiting",
+        "painful_urination",
+        "frequent_urination"
+      ],
+      "questions": [
+        "flank_pain",
+        "fever"
+      ],
+      "anchor_any": [
+        "flank_pain",
+        "lower_back_pain"
+      ],
+      "distinctive_symptoms": [
+        "flank_pain",
+        "lower_back_pain"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_pyelonephritis"
+        ],
+        "support": [
+          "condition102_pyelonephritis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_pyelonephritis"
+        ],
+        "questions": [
+          "condition102_pyelonephritis"
+        ]
+      }
+    },
+    {
+      "disease": "rheumatoid arthritis",
+      "display_name": "Romatoid artrit",
+      "verification_status": "verified",
+      "description": "Romatoid artrit eklemlerde ağrı, şişlik ve sertlik yapabilir. Sabah sertliği ve el-ayak küçük eklemlerinin iki taraflı etkilenmesi ayırt edici bilgiler arasındadır.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_rheumatoid_arthritis",
+          "title": "NHS · Rheumatoid arthritis symptoms",
+          "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Romatoid artrit eklemlerde ağrı, şişlik ve sertlik yapabilir. Sabah sertliği ve el-ayak küçük eklemlerinin iki taraflı etkilenmesi ayırt edici bilgiler arasındadır.",
+      "group": "stage_13_musculoskeletal_b",
+      "scope_note": "Belirtiler romatoid artrit tanısını doğrulamaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "joint_pain",
+        "swelling_joints",
+        "hand_stiffness",
+        "morning_joint_stiffness"
+      ],
+      "questions": [
+        "morning_joint_stiffness",
+        "bilateral_small_joints"
+      ],
+      "anchor_any": [
+        "swelling_joints",
+        "morning_joint_stiffness"
+      ],
+      "distinctive_symptoms": [
+        "swelling_joints",
+        "morning_joint_stiffness"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_rheumatoid_arthritis"
+        ],
+        "support": [
+          "condition102_rheumatoid_arthritis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_rheumatoid_arthritis"
+        ],
+        "questions": [
+          "condition102_rheumatoid_arthritis"
+        ]
+      }
+    },
+    {
+      "disease": "rosacea",
+      "display_name": "Rozasea",
+      "verification_status": "verified",
+      "description": "Rozasea çoğunlukla yüzü etkileyen uzun süreli cilt durumudur. Tekrarlayan yüz kızarması, yanma veya batma ve bazen kabarıklıklar olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_rosacea",
+          "title": "NHS · Rosacea",
+          "url": "https://www.nhs.uk/conditions/rosacea/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Rozasea çoğunlukla yüzü etkileyen uzun süreli cilt durumudur. Tekrarlayan yüz kızarması, yanma veya batma ve bazen kabarıklıklar olabilir.",
+      "group": "stage_11_skin_c",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "facial_flushing",
+        "skin_redness",
+        "skin_irritation"
+      ],
+      "questions": [
+        "facial_flushing",
+        "skin_irritation"
+      ],
+      "anchor_any": [
+        "facial_flushing"
+      ],
+      "distinctive_symptoms": [
+        "facial_flushing"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_rosacea"
+        ],
+        "support": [
+          "condition102_rosacea"
+        ],
+        "distinctive_symptoms": [
+          "condition102_rosacea"
+        ],
+        "questions": [
+          "condition102_rosacea"
+        ]
+      }
+    },
+    {
+      "disease": "sciatica",
+      "display_name": "Siyatik",
+      "verification_status": "verified",
+      "description": "Siyatikte kalçadan bacağın arkasına ve ayağa yayılan ağrı olabilir. Karıncalanma, uyuşma veya güçsüzlük eşlik edebilir; yalnız bel ağrısı siyatiği doğrulamaz.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_sciatica",
+          "title": "NHS · Sciatica",
+          "url": "https://www.nhs.uk/conditions/sciatica/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Siyatikte kalçadan bacağın arkasına ve ayağa yayılan ağrı olabilir. Karıncalanma, uyuşma veya güçsüzlük eşlik edebilir; yalnız bel ağrısı siyatiği doğrulamaz.",
+      "group": "stage_14_musculoskeletal_c",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "leg_pain",
+        "tingling",
+        "loss_of_sensation",
+        "leg_weakness",
+        "pain_down_back_leg"
+      ],
+      "questions": [
+        "pain_down_back_leg",
+        "tingling"
+      ],
+      "anchor_any": [
+        "pain_down_back_leg"
+      ],
+      "distinctive_symptoms": [
+        "pain_down_back_leg"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_sciatica"
+        ],
+        "support": [
+          "condition102_sciatica"
+        ],
+        "distinctive_symptoms": [
+          "condition102_sciatica"
+        ],
+        "questions": [
+          "condition102_sciatica"
+        ]
+      }
+    },
+    {
+      "disease": "seasonal allergies (hay fever)",
+      "display_name": "Mevsimsel alerji (saman nezlesi)",
+      "verification_status": "verified",
+      "description": "Saman nezlesi polenle ilişkili alerjik bir durumdur. Hapşırma, burun akıntısı veya tıkanıklığı ve gözlerde kaşıntı, kızarıklık, sulanma görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_seasonal_allergies_hay_fever",
+          "title": "NHS · Hay fever",
+          "url": "https://www.nhs.uk/conditions/hay-fever/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Saman nezlesi polenle ilişkili alerjik bir durumdur. Hapşırma, burun akıntısı veya tıkanıklığı ve gözlerde kaşıntı, kızarıklık, sulanma görülebilir.",
+      "group": "stage_02_existing_b",
+      "scope_note": "",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "sneezing",
+        "runny_nose",
+        "blocked_nose"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_seasonal_allergies_hay_fever"
+        ],
+        "support": [
+          "condition102_seasonal_allergies_hay_fever"
+        ],
+        "distinctive_symptoms": [
+          "condition102_seasonal_allergies_hay_fever"
+        ],
+        "questions": [
+          "condition102_seasonal_allergies_hay_fever"
+        ]
+      }
+    },
+    {
+      "disease": "sebaceous cyst",
+      "display_name": "Sebase kist",
+      "verification_status": "verified",
+      "description": "Sebase kist adı farklı cilt kistleri için kullanılabilir. Cilt altında yavaş büyüyen yuvarlak bir kitle ve bazen ortada koyu bir nokta görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_sebaceous_cyst",
+          "title": "NHS · Skin cyst types",
+          "url": "https://www.nhs.uk/conditions/skin-cyst/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Sebase kist adı farklı cilt kistleri için kullanılabilir. Cilt altında yavaş büyüyen yuvarlak bir kitle ve bazen ortada koyu bir nokta görülebilir.",
+      "group": "stage_11_skin_c",
+      "scope_note": "Kaynak epidermoid ve pilar kist için bu adın kullanılabildiğini belirtir; histolojik alt tür seçilmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "skin_growth",
+        "slow_growing_lump",
+        "central_punctum"
+      ],
+      "questions": [
+        "central_punctum",
+        "slow_growing_lump"
+      ],
+      "anchor_any": [
+        "skin_growth"
+      ],
+      "distinctive_symptoms": [
+        "skin_growth"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_sebaceous_cyst"
+        ],
+        "support": [
+          "condition102_sebaceous_cyst"
+        ],
+        "distinctive_symptoms": [
+          "condition102_sebaceous_cyst"
+        ],
+        "questions": [
+          "condition102_sebaceous_cyst"
+        ]
+      }
+    },
+    {
+      "disease": "seborrheic dermatitis",
+      "display_name": "Seboreik dermatit",
+      "verification_status": "verified",
+      "description": "Seboreik dermatit saçlı deri ve yüz gibi yağlı bölgelerde pullanma, kepek ve kaşıntı yapabilir. Yağlı, beyaz veya sarı pullu alanlar görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_seborrheic_dermatitis",
+          "title": "Mayo Clinic · Seborrheic dermatitis",
+          "url": "https://www.mayoclinic.org/diseases-conditions/seborrheic-dermatitis/symptoms-causes/syc-20352710",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Seboreik dermatit saçlı deri ve yüz gibi yağlı bölgelerde pullanma, kepek ve kaşıntı yapabilir. Yağlı, beyaz veya sarı pullu alanlar görülebilir.",
+      "group": "stage_11_skin_c",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "flaky_scalp",
+        "itchy_scalp",
+        "skin_dryness_peeling",
+        "greasy_scales"
+      ],
+      "questions": [
+        "greasy_scales",
+        "flaky_scalp"
+      ],
+      "anchor_any": [
+        "flaky_scalp",
+        "greasy_scales"
+      ],
+      "distinctive_symptoms": [
+        "flaky_scalp",
+        "greasy_scales"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_seborrheic_dermatitis"
+        ],
+        "support": [
+          "condition102_seborrheic_dermatitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_seborrheic_dermatitis"
+        ],
+        "questions": [
+          "condition102_seborrheic_dermatitis"
+        ]
+      }
+    },
+    {
+      "disease": "seborrheic keratosis",
+      "display_name": "Seboreik keratoz",
+      "verification_status": "verified",
+      "description": "Seboreik keratoz cilt üzerinde yapışmış gibi görünen, mumsu veya pullu bir oluşumdur. Bazen kaşıntı veya tahriş olabilir; başka lezyonlarla karışabileceğinden muayene önemlidir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_seborrheic_keratosis",
+          "title": "Cleveland Clinic · Seborrheic keratosis",
+          "url": "https://my.clevelandclinic.org/health/diseases/21721-seborrheic-keratosis",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Seboreik keratoz cilt üzerinde yapışmış gibi görünen, mumsu veya pullu bir oluşumdur. Bazen kaşıntı veya tahriş olabilir; başka lezyonlarla karışabileceğinden muayene önemlidir.",
+      "group": "stage_11_skin_c",
+      "scope_note": "Fotoğrafsız veya muayenesiz iyi huylu olduğu kesin söylenmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "skin_growth",
+        "waxy_stuck_on_patch",
+        "itching"
+      ],
+      "questions": [
+        "waxy_stuck_on_patch",
+        "itching"
+      ],
+      "anchor_any": [
+        "waxy_stuck_on_patch"
+      ],
+      "distinctive_symptoms": [
+        "waxy_stuck_on_patch"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_seborrheic_keratosis"
+        ],
+        "support": [
+          "condition102_seborrheic_keratosis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_seborrheic_keratosis"
+        ],
+        "questions": [
+          "condition102_seborrheic_keratosis"
+        ]
+      }
+    },
+    {
+      "disease": "sinus bradycardia",
+      "display_name": "Sinüs bradikardisi",
+      "verification_status": "verified",
+      "description": "Sinüs bradikardisi kalp hızının yavaş olduğu bir ritimdir ve her zaman belirti vermez. Bazı kişilerde yorgunluk, baş dönmesi, çarpıntı veya nefes darlığı olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_sinus_bradycardia",
+          "title": "Cleveland Clinic · Sinus bradycardia",
+          "url": "https://my.clevelandclinic.org/health/diseases/22473-sinus-bradycardia",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Sinüs bradikardisi kalp hızının yavaş olduğu bir ritimdir ve her zaman belirti vermez. Bazı kişilerde yorgunluk, baş dönmesi, çarpıntı veya nefes darlığı olabilir.",
+      "group": "stage_15_neuro_mental_cardiac",
+      "scope_note": "Çarpıntı hızlı kalp atımıyla ya da ölçülmüş yavaş ritimle otomatik eşitlenmez; ritim değerlendirmesi gerekir.",
+      "uses_existing_rule": false,
+      "support": [
+        "decreased_heart_rate",
+        "dizziness",
+        "fatigue",
+        "palpitations"
+      ],
+      "questions": [
+        "decreased_heart_rate",
+        "fatigue"
+      ],
+      "anchor_any": [
+        "decreased_heart_rate"
+      ],
+      "distinctive_symptoms": [
+        "decreased_heart_rate"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_sinus_bradycardia"
+        ],
+        "support": [
+          "condition102_sinus_bradycardia"
+        ],
+        "distinctive_symptoms": [
+          "condition102_sinus_bradycardia"
+        ],
+        "questions": [
+          "condition102_sinus_bradycardia"
+        ]
+      }
+    },
+    {
+      "disease": "spinal stenosis",
+      "display_name": "Omurga kanalında daralma",
+      "verification_status": "verified",
+      "description": "Omurga kanalındaki daralma sinirleri etkileyebilir. Boyun veya bel ağrısı, kol veya bacaklarda karıncalanma ve güçsüzlük olabilir; yerleşim ve yürümeyle ilişki sorulur.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_spinal_stenosis",
+          "title": "Cleveland Clinic · Spinal stenosis",
+          "url": "https://my.clevelandclinic.org/health/diseases/17499-spinal-stenosis",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Omurga kanalındaki daralma sinirleri etkileyebilir. Boyun veya bel ağrısı, kol veya bacaklarda karıncalanma ve güçsüzlük olabilir; yerleşim ve yürümeyle ilişki sorulur.",
+      "group": "stage_14_musculoskeletal_c",
+      "scope_note": "Kanal daralması metinle doğrulanmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "neck_pain",
+        "lower_back_pain",
+        "tingling",
+        "leg_weakness"
+      ],
+      "questions": [
+        "worse_walking_better_sitting",
+        "tingling"
+      ],
+      "anchor_any": [
+        "neck_pain",
+        "lower_back_pain",
+        "tingling"
+      ],
+      "distinctive_symptoms": [
+        "neck_pain",
+        "lower_back_pain",
+        "tingling"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_spinal_stenosis"
+        ],
+        "support": [
+          "condition102_spinal_stenosis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_spinal_stenosis"
+        ],
+        "questions": [
+          "condition102_spinal_stenosis"
+        ]
+      }
+    },
+    {
+      "disease": "spondylosis",
+      "display_name": "Spondiloz",
+      "verification_status": "verified",
+      "description": "Spondiloz omurgada yaşla ilişkili yıpranma değişikliklerini anlatır. Boyun bölgesinde olduğunda boyun-omuz ağrısı veya sertlik ve baş ağrısı görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_spondylosis",
+          "title": "NHS · Cervical spondylosis",
+          "url": "https://www.nhs.uk/conditions/cervical-spondylosis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Spondiloz omurgada yaşla ilişkili yıpranma değişikliklerini anlatır. Boyun bölgesinde olduğunda boyun-omuz ağrısı veya sertlik ve baş ağrısı görülebilir.",
+      "group": "stage_14_musculoskeletal_c",
+      "scope_note": "Kaynak boyun alt türünü açıklar; model etiketinden omurga seviyesi kesin atanmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "neck_pain",
+        "shoulder_pain",
+        "neck_tension",
+        "headache"
+      ],
+      "questions": [
+        "shoulder_pain",
+        "neck_tension"
+      ],
+      "anchor_any": [
+        "neck_pain",
+        "neck_tension"
+      ],
+      "distinctive_symptoms": [
+        "neck_pain",
+        "neck_tension"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_spondylosis"
+        ],
+        "support": [
+          "condition102_spondylosis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_spondylosis"
+        ],
+        "questions": [
+          "condition102_spondylosis"
+        ]
+      }
+    },
+    {
+      "disease": "sprain or strain",
+      "display_name": "Burkulma veya zorlanma",
+      "verification_status": "verified",
+      "description": "Burkulma veya zorlanmada ağrı, hassasiyet, şişlik, morarma veya kas spazmı olabilir. Yakınmanın yaralanma veya zorlanma sonrasında başlaması önemli bağlamdır.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_sprain_or_strain",
+          "title": "NHS · Sprains and strains",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Burkulma veya zorlanmada ağrı, hassasiyet, şişlik, morarma veya kas spazmı olabilir. Yakınmanın yaralanma veya zorlanma sonrasında başlaması önemli bağlamdır.",
+      "group": "stage_14_musculoskeletal_c",
+      "scope_note": "Kırık ya da ciddi yaralanma bu sohbetle dışlanmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "joint_pain",
+        "muscle_pain",
+        "bruising",
+        "swelling_joints",
+        "muscle_spasm"
+      ],
+      "questions": [
+        "recent_injury",
+        "bruising"
+      ],
+      "anchor_any": [
+        "recent_injury"
+      ],
+      "distinctive_symptoms": [
+        "recent_injury"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_sprain_or_strain"
+        ],
+        "support": [
+          "condition102_sprain_or_strain"
+        ],
+        "distinctive_symptoms": [
+          "condition102_sprain_or_strain"
+        ],
+        "questions": [
+          "condition102_sprain_or_strain"
+        ]
+      }
+    },
+    {
+      "disease": "strep throat",
+      "display_name": "Streptokokal boğaz enfeksiyonu",
+      "verification_status": "verified",
+      "description": "Streptokokal boğaz enfeksiyonu boğaz ve bademciklerde bakteriyel enfeksiyondur. Ateş, yutarken ağrı ve şiş bademcikler görülebilir; doğrulama için sağlık değerlendirmesi ve test gerekebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_strep_throat",
+          "title": "CDC · About Strep Throat",
+          "url": "https://www.cdc.gov/group-a-strep/about/strep-throat.html",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Streptokokal boğaz enfeksiyonu boğaz ve bademciklerde bakteriyel enfeksiyondur. Ateş, yutarken ağrı ve şiş bademcikler görülebilir; doğrulama için sağlık değerlendirmesi ve test gerekebilir.",
+      "group": "stage_01_existing_a",
+      "scope_note": "",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "sore_throat",
+        "painful_swallowing",
+        "swollen_tonsils"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_strep_throat"
+        ],
+        "support": [
+          "condition102_strep_throat"
+        ],
+        "distinctive_symptoms": [
+          "condition102_strep_throat"
+        ],
+        "questions": [
+          "condition102_strep_throat"
+        ]
+      }
+    },
+    {
+      "disease": "stye",
+      "display_name": "Arpacık",
+      "verification_status": "verified",
+      "description": "Arpacık göz kapağında gelişen küçük ve ağrılı bir şişliktir. Kapağın çevresinde kızarıklık, şişlik ve sulanma görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_stye",
+          "title": "NHS · Stye",
+          "url": "https://www.nhs.uk/conditions/stye/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Arpacık göz kapağında gelişen küçük ve ağrılı bir şişliktir. Kapağın çevresinde kızarıklık, şişlik ve sulanma görülebilir.",
+      "group": "stage_05_ent_eye",
+      "scope_note": "",
+      "uses_existing_rule": false,
+      "support": [
+        "eyelid_mass",
+        "eyelid_pain",
+        "eyelid_swelling",
+        "eye_tearing"
+      ],
+      "questions": [
+        "eyelid_pain",
+        "eyelid_swelling"
+      ],
+      "anchor_any": [
+        "eyelid_mass"
+      ],
+      "distinctive_symptoms": [
+        "eyelid_mass"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_stye"
+        ],
+        "support": [
+          "condition102_stye"
+        ],
+        "distinctive_symptoms": [
+          "condition102_stye"
+        ],
+        "questions": [
+          "condition102_stye"
+        ]
+      }
+    },
+    {
+      "disease": "tendinitis",
+      "display_name": "Tendinit",
+      "verification_status": "verified",
+      "description": "Tendinit kası kemiğe bağlayan tendonda tahriş ve şişmedir. Hareketle artan ağrı, şişlik ve bazen gıcırtı hissi olabilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_tendinitis",
+          "title": "NHS · Tendonitis",
+          "url": "https://www.nhs.uk/conditions/tendonitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Tendinit kası kemiğe bağlayan tendonda tahriş ve şişmedir. Hareketle artan ağrı, şişlik ve bazen gıcırtı hissi olabilir.",
+      "group": "stage_14_musculoskeletal_c",
+      "scope_note": "Ağrının yeri ve muayene olmadan belirli tendon tanısı konmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "joint_pain",
+        "pain_worse_movement",
+        "swelling_joints",
+        "tendon_creaking"
+      ],
+      "questions": [
+        "tendon_creaking",
+        "pain_worse_movement"
+      ],
+      "anchor_any": [
+        "pain_worse_movement",
+        "tendon_creaking"
+      ],
+      "distinctive_symptoms": [
+        "pain_worse_movement",
+        "tendon_creaking"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_tendinitis"
+        ],
+        "support": [
+          "condition102_tendinitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_tendinitis"
+        ],
+        "questions": [
+          "condition102_tendinitis"
+        ]
+      }
+    },
+    {
+      "disease": "tension headache",
+      "display_name": "Gerilim tipi baş ağrısı",
+      "verification_status": "verified",
+      "description": "Gerilim tipi baş ağrısında başın iki tarafında, yüzde veya boyunda baskı ve sıkışma hissi olabilir. Hassasiyet eşlik edebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_tension_headache",
+          "title": "NHS · Tension headaches",
+          "url": "https://www.nhs.uk/conditions/tension-headaches/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Gerilim tipi baş ağrısında başın iki tarafında, yüzde veya boyunda baskı ve sıkışma hissi olabilir. Hassasiyet eşlik edebilir.",
+      "group": "stage_03_existing_c",
+      "scope_note": "",
+      "uses_existing_rule": true,
+      "distinctive_symptoms": [
+        "headache"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_tension_headache"
+        ],
+        "support": [
+          "condition102_tension_headache"
+        ],
+        "distinctive_symptoms": [
+          "condition102_tension_headache"
+        ],
+        "questions": [
+          "condition102_tension_headache"
+        ]
+      }
+    },
+    {
+      "disease": "tooth abscess",
+      "display_name": "Diş apsesi",
+      "verification_status": "verified",
+      "description": "Diş apsesi diş veya diş etinde enfeksiyona bağlı irin birikmesidir. Şiddetli diş ağrısı, yüz veya çenede şişlik, kötü tat, hassasiyet ve ateş olabilir; acil diş hekimi değerlendirmesi gerekir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_tooth_abscess",
+          "title": "NHS · Dental abscess",
+          "url": "https://www.nhs.uk/conditions/dental-abscess/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Diş apsesi diş veya diş etinde enfeksiyona bağlı irin birikmesidir. Şiddetli diş ağrısı, yüz veya çenede şişlik, kötü tat, hassasiyet ve ateş olabilir; acil diş hekimi değerlendirmesi gerekir.",
+      "group": "stage_18_dental",
+      "scope_note": "Nefes alma veya yutma güçlüğü gibi acil bulgular ayrıca önceliklendirilir.",
+      "uses_existing_rule": false,
+      "support": [
+        "toothache",
+        "gum_pain",
+        "facial_swelling",
+        "fever",
+        "tooth_sensitivity"
+      ],
+      "questions": [
+        "facial_swelling",
+        "bad_taste_in_mouth"
+      ],
+      "anchor_any": [
+        "toothache",
+        "gum_pain"
+      ],
+      "distinctive_symptoms": [
+        "toothache",
+        "gum_pain"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_tooth_abscess"
+        ],
+        "support": [
+          "condition102_tooth_abscess"
+        ],
+        "distinctive_symptoms": [
+          "condition102_tooth_abscess"
+        ],
+        "questions": [
+          "condition102_tooth_abscess"
+        ]
+      }
+    },
+    {
+      "disease": "tooth disorder",
+      "display_name": "Diş hastalığı",
+      "verification_status": "verified",
+      "description": "Diş hastalığı çürük, apse, gömülü diş ve diş yaralanmaları gibi farklı durumları kapsayan genel bir addır. Diş ağrısı, dişin renginde veya biçiminde değişiklik ve aşınma görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_tooth_disorder",
+          "title": "MedlinePlus · Tooth disorders",
+          "url": "https://medlineplus.gov/toothdisorders.html",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Diş hastalığı çürük, apse, gömülü diş ve diş yaralanmaları gibi farklı durumları kapsayan genel bir addır. Diş ağrısı, dişin renginde veya biçiminde değişiklik ve aşınma görülebilir.",
+      "group": "stage_18_dental",
+      "scope_note": "Genel sınıftan belirli bir diş hastalığı sonucu çıkarılmaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "toothache",
+        "tooth_discoloration",
+        "abnormal_tooth_shape"
+      ],
+      "questions": [
+        "tooth_discoloration",
+        "abnormal_tooth_shape"
+      ],
+      "anchor_any": [
+        "toothache",
+        "tooth_discoloration",
+        "abnormal_tooth_shape"
+      ],
+      "distinctive_symptoms": [
+        "toothache",
+        "tooth_discoloration",
+        "abnormal_tooth_shape"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_tooth_disorder"
+        ],
+        "support": [
+          "condition102_tooth_disorder"
+        ],
+        "distinctive_symptoms": [
+          "condition102_tooth_disorder"
+        ],
+        "questions": [
+          "condition102_tooth_disorder"
+        ]
+      }
+    },
+    {
+      "disease": "urinary tract infection",
+      "display_name": "İdrar yolu enfeksiyonu",
+      "verification_status": "verified",
+      "description": "İdrar yolu enfeksiyonu farklı idrar yolu bölgelerini etkileyebilir. İdrarda yanma veya ağrı, sık idrara çıkma, kanlı idrar ve alt karın yakınmaları görülebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_urinary_tract_infection",
+          "title": "NHS · Urinary tract infections",
+          "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "İdrar yolu enfeksiyonu farklı idrar yolu bölgelerini etkileyebilir. İdrarda yanma veya ağrı, sık idrara çıkma, kanlı idrar ve alt karın yakınmaları görülebilir.",
+      "group": "stage_16_urinary_a",
+      "scope_note": "Genel sınıftan enfeksiyon bölgesi veya etkeni kesin seçilmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "painful_urination",
+        "burning_micturition",
+        "frequent_urination",
+        "blood_in_urine",
+        "lower_abdominal_pain"
+      ],
+      "questions": [
+        "fever",
+        "blood_in_urine"
+      ],
+      "anchor_any": [
+        "painful_urination",
+        "burning_micturition",
+        "frequent_urination"
+      ],
+      "distinctive_symptoms": [
+        "painful_urination",
+        "burning_micturition",
+        "frequent_urination"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_urinary_tract_infection"
+        ],
+        "support": [
+          "condition102_urinary_tract_infection"
+        ],
+        "distinctive_symptoms": [
+          "condition102_urinary_tract_infection"
+        ],
+        "questions": [
+          "condition102_urinary_tract_infection"
+        ]
+      }
+    },
+    {
+      "disease": "urinary tract obstruction",
+      "display_name": "İdrar yolu tıkanıklığı",
+      "verification_status": "verified",
+      "description": "İdrar yolunda tıkanma mesanenin boşalmasını güçleştirebilir. Zayıf akım, idrara başlama güçlüğü, az idrar ve alt karın yakınmaları olabilir. İdrar yapamama acil değerlendirme gerektirir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_urinary_tract_obstruction",
+          "title": "NIDDK · Urinary retention symptoms and causes",
+          "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "İdrar yolunda tıkanma mesanenin boşalmasını güçleştirebilir. Zayıf akım, idrara başlama güçlüğü, az idrar ve alt karın yakınmaları olabilir. İdrar yapamama acil değerlendirme gerektirir.",
+      "group": "stage_17_urinary_b",
+      "scope_note": "Kaynak idrar retansiyonunu açıklar; her retansiyon tıkanıklık değildir ve neden muayenesiz seçilmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "urinary_hesitancy",
+        "weak_urine_stream",
+        "retention_of_urine",
+        "lower_abdominal_pain"
+      ],
+      "questions": [
+        "weak_urine_stream",
+        "retention_of_urine"
+      ],
+      "anchor_any": [
+        "urinary_hesitancy",
+        "weak_urine_stream",
+        "retention_of_urine"
+      ],
+      "distinctive_symptoms": [
+        "urinary_hesitancy",
+        "weak_urine_stream",
+        "retention_of_urine"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_urinary_tract_obstruction"
+        ],
+        "support": [
+          "condition102_urinary_tract_obstruction"
+        ],
+        "distinctive_symptoms": [
+          "condition102_urinary_tract_obstruction"
+        ],
+        "questions": [
+          "condition102_urinary_tract_obstruction"
+        ]
+      }
+    },
+    {
+      "disease": "vaginal yeast infection",
+      "display_name": "Vajinal mantar enfeksiyonu",
+      "verification_status": "verified",
+      "description": "Vajinal mantar enfeksiyonunda kaşıntı, tahriş, beyaz yoğun akıntı ve idrar yaparken veya cinsel ilişkide sızlama olabilir. Bu yakınmalar tek başına mantar tanısı koydurmaz.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_vaginal_yeast_infection",
+          "title": "NHS · Thrush",
+          "url": "https://www.nhs.uk/conditions/thrush-in-men-and-women/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Vajinal mantar enfeksiyonunda kaşıntı, tahriş, beyaz yoğun akıntı ve idrar yaparken veya cinsel ilişkide sızlama olabilir. Bu yakınmalar tek başına mantar tanısı koydurmaz.",
+      "group": "stage_17_urinary_b",
+      "scope_note": "Diğer vajinit nedenleri değerlendirilmelidir.",
+      "uses_existing_rule": false,
+      "support": [
+        "vaginal_itching",
+        "thick_white_vaginal_discharge",
+        "painful_urination",
+        "pain_during_intercourse"
+      ],
+      "questions": [
+        "thick_white_vaginal_discharge",
+        "vaginal_itching"
+      ],
+      "anchor_any": [
+        "vaginal_itching",
+        "thick_white_vaginal_discharge"
+      ],
+      "distinctive_symptoms": [
+        "vaginal_itching",
+        "thick_white_vaginal_discharge"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_vaginal_yeast_infection"
+        ],
+        "support": [
+          "condition102_vaginal_yeast_infection"
+        ],
+        "distinctive_symptoms": [
+          "condition102_vaginal_yeast_infection"
+        ],
+        "questions": [
+          "condition102_vaginal_yeast_infection"
+        ]
+      }
+    },
+    {
+      "disease": "vaginitis",
+      "display_name": "Vajinit",
+      "verification_status": "verified",
+      "description": "Vajinit vajinanın iltihaplanmasıdır; kaşıntı, ağrı, kuruluk, değişen akıntı ve idrar veya ilişki sırasında ağrı olabilir. Enfeksiyon veya tahriş gibi farklı nedenleri vardır.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_vaginitis",
+          "title": "NHS · Vaginitis",
+          "url": "https://www.nhs.uk/conditions/vaginitis/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Vajinit vajinanın iltihaplanmasıdır; kaşıntı, ağrı, kuruluk, değişen akıntı ve idrar veya ilişki sırasında ağrı olabilir. Enfeksiyon veya tahriş gibi farklı nedenleri vardır.",
+      "group": "stage_17_urinary_b",
+      "scope_note": "Neden veya etken yalnız belirtilerden seçilmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "vaginal_itching",
+        "vaginal_discharge",
+        "vaginal_dryness",
+        "pain_during_intercourse"
+      ],
+      "questions": [
+        "vaginal_discharge",
+        "vaginal_dryness"
+      ],
+      "anchor_any": [
+        "vaginal_itching",
+        "vaginal_discharge",
+        "vaginal_dryness"
+      ],
+      "distinctive_symptoms": [
+        "vaginal_itching",
+        "vaginal_discharge",
+        "vaginal_dryness"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_vaginitis"
+        ],
+        "support": [
+          "condition102_vaginitis"
+        ],
+        "distinctive_symptoms": [
+          "condition102_vaginitis"
+        ],
+        "questions": [
+          "condition102_vaginitis"
+        ]
+      }
+    },
+    {
+      "disease": "varicocele of the testicles",
+      "display_name": "Varikosel",
+      "verification_status": "verified",
+      "description": "Varikosel testis torbasındaki toplardamarların genişlemesidir. Sıklıkla belirti vermez; künt ağrı, şişlik veya damarların belirginleşmesi olabilir. Ağrı yatınca hafifleyebilir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_varicocele_of_the_testicles",
+          "title": "Cleveland Clinic · Varicocele",
+          "url": "https://my.clevelandclinic.org/health/diseases/15239-varicocele of the testicles",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Varikosel testis torbasındaki toplardamarların genişlemesidir. Sıklıkla belirti vermez; künt ağrı, şişlik veya damarların belirginleşmesi olabilir. Ağrı yatınca hafifleyebilir.",
+      "group": "stage_17_urinary_b",
+      "scope_note": "Ani şiddetli testis ağrısı bu kayda dayanarak açıklanamaz.",
+      "uses_existing_rule": false,
+      "support": [
+        "testicular_pain",
+        "scrotal_swelling",
+        "scrotal_mass"
+      ],
+      "questions": [
+        "scrotal_swelling",
+        "better_lying_down"
+      ],
+      "anchor_any": [
+        "testicular_pain",
+        "scrotal_swelling",
+        "scrotal_mass"
+      ],
+      "distinctive_symptoms": [
+        "testicular_pain",
+        "scrotal_swelling",
+        "scrotal_mass"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_varicocele_of_the_testicles"
+        ],
+        "support": [
+          "condition102_varicocele_of_the_testicles"
+        ],
+        "distinctive_symptoms": [
+          "condition102_varicocele_of_the_testicles"
+        ],
+        "questions": [
+          "condition102_varicocele_of_the_testicles"
+        ]
+      }
+    },
+    {
+      "disease": "viral exanthem",
+      "display_name": "Viral döküntü",
+      "verification_status": "verified",
+      "description": "Viral ekzantem viral enfeksiyonla birlikte görülen yaygın döküntüdür. Ateş, yorgunluk veya vücut ağrısı eşlik edebilir; ilaç ve diğer döküntü nedenlerinden ayırmak gerekir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_viral_exanthem",
+          "title": "Cleveland Clinic · Viral exanthem rash",
+          "url": "https://my.clevelandclinic.org/health/diseases/22510-viral-exanthem-rash",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Viral ekzantem viral enfeksiyonla birlikte görülen yaygın döküntüdür. Ateş, yorgunluk veya vücut ağrısı eşlik edebilir; ilaç ve diğer döküntü nedenlerinden ayırmak gerekir.",
+      "group": "stage_11_skin_c",
+      "scope_note": "Her döküntü viral kabul edilmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "skin_rash",
+        "fever",
+        "fatigue",
+        "muscle_pain"
+      ],
+      "questions": [
+        "skin_rash",
+        "fever"
+      ],
+      "anchor_any": [
+        "skin_rash"
+      ],
+      "distinctive_symptoms": [
+        "skin_rash"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_viral_exanthem"
+        ],
+        "support": [
+          "condition102_viral_exanthem"
+        ],
+        "distinctive_symptoms": [
+          "condition102_viral_exanthem"
+        ],
+        "questions": [
+          "condition102_viral_exanthem"
+        ]
+      }
+    },
+    {
+      "disease": "vulvodynia",
+      "display_name": "Vulvodini",
+      "verification_status": "verified",
+      "description": "Vulvodini dış genital bölgede en az üç ay süren, belirli bir nedeni saptanamayan ağrıdır. Yanma, batma veya dokunmayla ve cinsel ilişkiyle ağrı olabilir; diğer nedenlerin dışlanması gerekir.",
+      "checked_on": "2026-10-18",
+      "references": [
+        {
+          "id": "condition102_vulvodynia",
+          "title": "NHS · Vulvodynia",
+          "url": "https://www.nhs.uk/conditions/vulvodynia/",
+          "checked_on": "2026-10-18",
+          "sections": [
+            "Overview and symptom statements reviewed"
+          ],
+          "verification": "Content opened and reviewed; not clinician approval"
+        }
+      ],
+      "evidence_paraphrase": "Vulvodini dış genital bölgede en az üç ay süren, belirli bir nedeni saptanamayan ağrıdır. Yanma, batma veya dokunmayla ve cinsel ilişkiyle ağrı olabilir; diğer nedenlerin dışlanması gerekir.",
+      "group": "stage_17_urinary_b",
+      "scope_note": "Süre ve nedenin bilinmemesi otomatik kabul edilmez.",
+      "uses_existing_rule": false,
+      "support": [
+        "vulvar_pain",
+        "pain_during_intercourse",
+        "vulvar_irritation"
+      ],
+      "questions": [
+        "vulvar_pain_over_three_months",
+        "touch_triggered_vulvar_pain"
+      ],
+      "anchor_any": [
+        "vulvar_pain_over_three_months"
+      ],
+      "distinctive_symptoms": [
+        "vulvar_pain_over_three_months"
+      ],
+      "relation_sources": {
+        "description": [
+          "condition102_vulvodynia"
+        ],
+        "support": [
+          "condition102_vulvodynia"
+        ],
+        "distinctive_symptoms": [
+          "condition102_vulvodynia"
+        ],
+        "questions": [
+          "condition102_vulvodynia"
+        ]
+      }
+    }
+  ],
+  "context_labels": {
+    "abdominal_cramps": "Karında kramp",
+    "skin_redness": "Ciltte kızarıklık",
+    "acute_airway_swelling": "Dudak, dil veya boğazda ani şişme",
+    "sudden_onset": "Saatler içinde ani başlangıç",
+    "gradual_onset": "Birkaç günde yavaş başlangıç",
+    "under_two_age": "Hastanın iki yaşından küçük olması",
+    "persistent_respiratory": "Uzun süredir devam eden solunum yakınmaları",
+    "recurrent_ear_symptoms": "Geçmeyen veya tekrarlayan kulak yakınmaları",
+    "sinus_over_three_months": "Sinüs yakınmalarının üç aydan uzun sürmesi",
+    "eyelash_crusts": "Kirpik diplerinde kabuklanma",
+    "eyelid_pain": "Göz kapağında ağrı",
+    "eye_one_then_other": "Göz yakınmasının bir gözden diğerine geçmesi",
+    "right_upper_abdominal_pain": "Sağ üst karın ağrısı",
+    "pain_over_half_hour": "Karın ağrısının yarım saatten uzun sürmesi",
+    "worse_after_meals": "Yakınmanın yemek sonrasında artması",
+    "persistent_constipation": "Sürekli veya tekrarlayan kabızlık",
+    "left_lower_abdominal_pain": "Sol alt karın ağrısı",
+    "known_diverticula": "Daha önce tetkikte divertikül saptanması",
+    "better_after_stool": "Karın ağrısının dışkılama sonrasında hafiflemesi",
+    "recurrent_bowel_symptoms": "Tekrarlayan karın ve dışkılama yakınmaları",
+    "noninfectious_exposure": "Yakınma öncesinde bildirilen ilaç veya kimyasal maruziyeti",
+    "oily_skin": "Ciltte yağlanma",
+    "painful_skin_lump": "Ciltte ağrılı derin şişlik",
+    "sun_exposed_patch": "Güneş gören ciltte pürtüklü yama",
+    "contact_exposure": "Yakınmadan önce yeni ürün veya maddeyle cilt teması",
+    "nappy_area": "Döküntünün bez bölgesinde olması",
+    "recurrent_itchy_patches": "Tekrarlayan kaşıntılı cilt yamaları",
+    "scalp_bald_patch": "Saçlı deride bölgesel saçsız ve pullu alan",
+    "ring_shaped_rash": "Halka biçimli kaşıntılı döküntü",
+    "ingrowing_nail": "Tırnak kenarının parmak derisine batması",
+    "soft_mobile_lump": "Cilt altında yumuşak ve hareketli kitle",
+    "slow_growing_lump": "Kitlenin yavaş büyümesi",
+    "umbilicated_spots": "Ortası çökük küçük kubbemsi kabarıklıklar",
+    "thick_discolored_nails": "Tırnakta kalınlaşma ve renk değişikliği",
+    "brittle_nails": "Tırnakta kırılganlık",
+    "nail_pitting": "Tırnak yüzeyinde çukurlaşma",
+    "silvery_scales": "Gümüşi beyaz pullanma",
+    "facial_flushing": "Yüzde tekrarlayan kızarma ve sıcaklık hissi",
+    "central_punctum": "Cilt kitlesinin ortasında küçük koyu nokta",
+    "greasy_scales": "Ciltte yağlı beyaz veya sarı pullanma",
+    "waxy_stuck_on_patch": "Cilde yapışmış gibi duran mumsu veya pullu oluşum",
+    "known_allergen_exposure": "Yakınma öncesinde bilinen alerjenle temas",
+    "joint_warmth": "Eklem çevresinde sıcaklık ve hassasiyet",
+    "pain_worse_movement": "Ağrının ilgili bölgeyi hareket ettirmekle artması",
+    "persistent_back_pain": "Uzun süren veya tekrarlayan sırt-bel ağrısı",
+    "pain_worse_sitting": "Bel veya boyun ağrısının oturmakla ya da eğilmekle artması",
+    "sudden_joint_attack": "Eklemde ani şiddetli ağrı atağı",
+    "joint_stiffness": "Eklemde sertlik ve tutukluk",
+    "morning_joint_stiffness": "Sabah belirgin eklem tutukluğu",
+    "bilateral_small_joints": "El veya ayaktaki küçük eklemlerin iki taraflı etkilenmesi",
+    "visible_muscle_tightening": "Kasın istemsiz ve belirgin biçimde kasılması",
+    "pain_down_back_leg": "Kalçadan bacağın arkasına yayılan ağrı",
+    "worse_walking_better_sitting": "Bacak yakınmasının yürümekle artıp oturmakla hafiflemesi",
+    "recent_injury": "Yakınma öncesinde yaralanma veya zorlanma",
+    "tendon_creaking": "Hareket sırasında tendon boyunca gıcırtı hissi",
+    "hand_numbness": "El ve parmaklarda uyuşma",
+    "worse_at_night": "Yakınmaların geceleri artması",
+    "electric_shock_pain": "Sinir yolu boyunca elektrik çarpar gibi ağrı",
+    "touch_triggered_pain": "Hafif dokunmayla tetiklenen ağrı",
+    "loss_of_interest": "Önceden sevilen etkinliklere ilgi veya haz kaybı",
+    "persistent_low_mood": "Haftalar süren düşük ruh hali",
+    "prostate_context": "Prostat anatomisinin bulunması",
+    "weak_urine_stream": "İdrar akımında zayıflama",
+    "pain_comes_in_waves": "Ağrının dalgalar halinde gelip gitmesi",
+    "thick_white_vaginal_discharge": "Yoğun beyaz vajinal akıntı",
+    "vaginal_itching": "Vajinada kaşıntı",
+    "vaginal_dryness": "Vajinada kuruluk",
+    "pain_during_intercourse": "Cinsel ilişkide ağrı",
+    "scrotal_swelling": "Testis torbasında şişlik",
+    "scrotal_mass": "Testis torbasında kitle",
+    "better_lying_down": "Ağrının yatınca hafiflemesi",
+    "vulvar_pain": "Dış genital bölgede ağrı",
+    "vulvar_irritation": "Dış genital bölgede tahriş",
+    "vulvar_pain_over_three_months": "Dış genital bölge ağrısının en az üç aydır sürmesi",
+    "touch_triggered_vulvar_pain": "Dış genital bölgeye dokunmayla ağrı",
+    "tooth_sensitivity": "Sıcak, soğuk veya tatlıyla diş hassasiyeti",
+    "tooth_discoloration": "Dişte renk değişikliği",
+    "visible_tooth_cavity": "Dişte görünen delik",
+    "swollen_gums": "Diş etinde şişlik",
+    "bad_breath": "Ağız kokusu",
+    "facial_swelling": "Yüz veya çenede şişlik",
+    "bad_taste_in_mouth": "Ağızda kötü tat",
+    "abnormal_tooth_shape": "Dişin biçiminde değişiklik"
+  }
+}

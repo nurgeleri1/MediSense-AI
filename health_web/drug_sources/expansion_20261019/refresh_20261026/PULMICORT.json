@@ -1,0 +1,52 @@
+{
+  "draw": 1,
+  "recordsTotal": 15832,
+  "recordsFiltered": 5,
+  "data": [
+    {
+      "name": "PULMICORT TURBUHALER 100 MCG",
+      "element": "BUDESONID",
+      "firmName": "ASTRAZENECA İLAÇ SAN.VE TİC.LTD.ŞTİ.",
+      "confirmationDateKub": "05/06/2018",
+      "confirmationDateKt": "05/06/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/pbUnslhEmt0B7.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/gAJ12wQXPCXQeY.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PULMICORT TURBUHALER 200 MCG",
+      "element": "BUDESONID",
+      "firmName": "ASTRAZENECA İLAÇ SAN.VE TİC.LTD.ŞTİ.",
+      "confirmationDateKub": "05/06/2018",
+      "confirmationDateKt": "05/06/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/Rz3dw4TxNGS1D.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/Zi0pmNMhFXpGW9.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PULMICORT TURBUHALER 400 MCG",
+      "element": "BUDESONID",
+      "firmName": "ASTRAZENECA İLAÇ SAN.VE TİC.LTD.ŞTİ.",
+      "confirmationDateKub": "05/06/2018",
+      "confirmationDateKt": "05/06/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/Y5tKkioABwc1K.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/KvZIhx9oDYHkJG.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PULMICORT 0.5 MG/ML NEBÜLIZER SÜSPANSIYON",
+      "element": "BUDESONID",
+      "firmName": "ASTRAZENECA İLAÇ SAN.VE TİC.LTD.ŞTİ.",
+      "confirmationDateKub": "20/03/2018",
+      "confirmationDateKt": "20/03/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/alnr8Odgm693i.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/UezHEsUXt0ox01.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PULMİCORT 0.25 MG/ML NEBÜLİZER SÜSPANSİYON",
+      "element": "BUDESONİD",
+      "firmName": "ASTRAZENECA İLAÇ SAN.VE TİC.LTD.ŞTİ.",
+      "confirmationDateKub": "20/03/2018",
+      "confirmationDateKt": "20/03/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/STSBduv2NY99Q.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/NCEygQZ4RssP60.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

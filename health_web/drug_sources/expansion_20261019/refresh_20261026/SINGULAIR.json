@@ -1,0 +1,34 @@
+{
+  "draw": 1,
+  "recordsTotal": 15832,
+  "recordsFiltered": 3,
+  "data": [
+    {
+      "name": "SINGULAIR 5 MG ÇİĞNEME TABLETİ",
+      "element": "MONTELUKAST SODYUM",
+      "firmName": "ORGANON TURKEY İLAÇLARI LTD. ŞTİ.",
+      "confirmationDateKub": "27/05/2025",
+      "confirmationDateKt": "27/05/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/5mgkb_29_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/5mgkt_29_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "SINGULAIR 4 MG ÇİĞNEME TABLETİ",
+      "element": "MONTELUKAST SODYUM",
+      "firmName": "ORGANON TURKEY İLAÇLARI LTD. ŞTİ.",
+      "confirmationDateKub": "27/05/2025",
+      "confirmationDateKt": "27/05/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/4mgkb_29_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/4mgkt_29_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "SINGULAIR 10 MG FILM KAPLI TABLET",
+      "element": "MONTELUKAST SODYUM",
+      "firmName": "ORGANON TURKEY İLAÇLARI LTD. ŞTİ.",
+      "confirmationDateKub": "27/05/2025",
+      "confirmationDateKt": "27/05/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/10mgkb_29_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/10mgkt_29_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

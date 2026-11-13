@@ -1,0 +1,43 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 4,
+  "data": [
+    {
+      "name": "MINOSET 500 MG TABLET",
+      "element": "PARASETAMOL",
+      "firmName": "BAYER TÜRK KİMYA SAN. LTD. ŞTİ.",
+      "confirmationDateKub": "20/06/2026",
+      "confirmationDateKt": "20/06/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKBMNOSET500MGTB_22_06_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKTMNOOSET500MGTB_22_06_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "MINOSET PLUS 250 MG/150 MG/50 MGTABLET (ÜRETİM YERİ: SANOFI İLAç SAN. VE TIC. A.Ş.  )",
+      "element": "PARASETAMOL, PROPIFENAZON, KAFEIN",
+      "firmName": "BAYER TÜRK KİMYA SAN. LTD. ŞTİ.",
+      "confirmationDateKub": "06/05/2026",
+      "confirmationDateKt": "06/05/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKBMNOSETPLUS_11_05_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKTMNOSETPLUSSANOF_11_05_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "MINOSET PLUS 250 MG/150 MG/50 MGTABLET (ÜRETİM YERİ: SANDOZ GRUP SAğLıK ÜRüNLERI İLAçLARı SAN. VE TIC. A.Ş.)",
+      "element": "PARASETAMOL, PROPIFENAZON, KAFEIN",
+      "firmName": "BAYER TÜRK KİMYA SAN. LTD. ŞTİ.",
+      "confirmationDateKub": "06/05/2026",
+      "confirmationDateKt": "06/05/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKBMNOSETPLUSSANDOZ_11_05_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKTMNOSETPLUSSANDOZ_11_05_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "MINOSET PEDIATRIK ŞURUP",
+      "element": "PARASETAMOL",
+      "firmName": "BAYER TÜRK KİMYA SAN. LTD. ŞTİ.\t",
+      "confirmationDateKub": "09/02/2015",
+      "confirmationDateKt": "09/02/2015",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/0a14042574028.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/33c77eca25094.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

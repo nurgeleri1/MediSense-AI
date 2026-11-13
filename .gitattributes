@@ -1,0 +1,4 @@
+# Git hiçbir dosyanın satır sonunu dönüştürmesin.
+# model_102.py ve asset_integrity.py SHA-256 özetlerini bayt bayt doğrular;
+# CRLF/LF dönüşümü bu özetleri bozup uygulamanın açılmasını engeller.
+* -text

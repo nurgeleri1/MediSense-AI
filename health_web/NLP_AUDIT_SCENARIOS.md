@@ -1,0 +1,78 @@
+# Türkçe anlama: sentetik senaryo sonuçları
+
+Üretim kodu değiştirilmeden değerlendirilmiştir. Bu sonuçlar klinik doğrulama değildir.
+
+Toplam: 68; tüm beklentileri karşılayan: 52; belirti ve triyajı doğru: 63.
+
+Süre ifadeleri metin olarak karşılaştırılır. Şiddet/seyir için beklenen context alanları önerilen kabul sözleşmesidir; mevcut sistemde bu alanların bulunmaması eksik kapsam sayılır.
+
+| ID | Kategori | Girdi | Beklenen belirti / durum | Süre / şiddet / seyir | Sonuç |
+| --- | --- | --- | --- | --- | --- |
+| D01 | daily | Başım ağrıyor. | {"facts": {"headache": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| D02 | daily | basim agriyor | {"facts": {"headache": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| D03 | daily | BAŞIM AĞRIYOR | {"facts": {"headache": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| D04 | daily | Başım ağrıyo. | {"facts": {"headache": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Eksik: facts |
+| D05 | daily | Kafam ağrıyor. | {"facts": {"headache": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| D06 | daily | Çok halsizim. | {"facts": {"fatigue": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| R01 | respiratory | Hapşırma var. | {"facts": {"sneezing": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| R02 | respiratory | Hapşırıyorum. | {"facts": {"sneezing": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| R03 | respiratory | Sürekli hapşırıyorum. | {"facts": {"continuous_sneezing": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| R04 | respiratory | Öksürüyorum. | {"facts": {"cough": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| R05 | respiratory | Öksürdüm. | {"facts": {"cough": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| R06 | respiratory | Öksürüğüm var. | {"facts": {"cough": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| R07 | respiratory | Burnum akıyor. | {"facts": {"runny_nose": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| R08 | respiratory | Burun akıntım var. | {"facts": {"runny_nose": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| R09 | respiratory | Burnum akıyo ve öksürüyom. | {"facts": {"runny_nose": "var", "cough": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| T01 | duration | 2 gündür öksürüyorum. | {"facts": {"cough": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": ["2 gundur"], "severity": null, "trend": null} | Başarılı |
+| T02 | duration | İki gündür burnum akıyor. | {"facts": {"runny_nose": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": ["iki gundur"], "severity": null, "trend": null} | Başarılı |
+| T03 | duration | Dün başladı, başım ağrıyor. | {"facts": {"headache": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": ["dun basladi"], "severity": null, "trend": null} | Eksik: duration |
+| T04 | duration | Dün geceden beri midem bulanıyor. | {"facts": {"nausea": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": ["dun geceden beri"], "severity": null, "trend": null} | Eksik: duration |
+| T05 | duration | 3 saattir karnım ağrıyor. | {"facts": {"abdominal_pain": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": ["3 saattir"], "severity": null, "trend": null} | Başarılı |
+| T06 | duration | Bir haftadır öksürüyorum. | {"facts": {"cough": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": ["bir haftadir"], "severity": null, "trend": null} | Başarılı |
+| S01 | severity | Hafif ateşim var. | {"facts": {"mild_fever": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": {"mild_fever": "hafif"}, "trend": null} | Başarılı |
+| S02 | severity | Hafif baş ağrım var. | {"facts": {"headache": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": {"headache": "hafif"}, "trend": null} | Eksik: severity |
+| S03 | severity | Şiddetli karın ağrım var. | {"facts": {"abdominal_pain": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": {"abdominal_pain": "siddetli"}, "trend": null} | Eksik: severity |
+| S04 | severity | Çok şiddetli baş ağrım var. | {"facts": {"headache": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": {"headache": "siddetli"}, "trend": null} | Eksik: severity |
+| S05 | severity | Başım ağrıyor, ağrı 10 üzerinden 8. | {"facts": {"headache": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": {"headache": "8/10"}, "trend": null} | Eksik: severity |
+| W01 | course | Baş ağrım giderek artıyor. | {"facts": {"headache": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": {"headache": "kotulesiyor"}} | Eksik: trend |
+| W02 | course | Öksürüğüm azaldı ama devam ediyor. | {"facts": {"cough": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": {"cough": "iyilesiyor"}} | Eksik: trend |
+| W03 | course | Baş ağrım geçti. | {"facts": {"headache": "yok"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": {"headache": "gecti"}} | Eksik: trend |
+| W04 | course | Artık öksürmüyorum. | {"facts": {"cough": "yok"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": {"cough": "gecti"}} | Eksik: trend |
+| N01 | negation | Ateşim yok. | {"facts": {"fever": "yok"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| N02 | negation | Ateş ve öksürük yok. | {"facts": {"fever": "yok", "cough": "yok"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| N03 | negation | Öksürmüyorum. | {"facts": {"cough": "yok"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| N04 | negation | Hapşırmıyorum. | {"facts": {"sneezing": "yok"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| N05 | negation | Burnum akmıyor. | {"facts": {"runny_nose": "yok"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| N06 | negation | Kusmadım. | {"facts": {"vomiting": "yok"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| N07 | negation | Başım ağrıyor ama ateşim yok. | {"facts": {"headache": "var", "fever": "yok"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| U01 | uncertainty | Ateşim olabilir. | {"facts": {"fever": "bilmiyorum"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| U02 | uncertainty | Galiba ateşim var. | {"facts": {"fever": "bilmiyorum"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| U03 | uncertainty | Ateşim var mı bilmiyorum. | {"facts": {"fever": "bilmiyorum"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| U04 | uncertainty | Ateşim yok değil. | {"facts": {"fever": "bilmiyorum"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| U05 | uncertainty | Belki öksürüyorum. | {"facts": {"cough": "bilmiyorum"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| C01 | correction | Yanlış söyledim, ateşim yok. | {"facts": {"fever": "yok"}, "triage": {}, "pending": null, "initial": {"fever": "var"}, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| C02 | correction | Yanlış söyledim, kusmadım. | {"facts": {"vomiting": "yok", "diarrhoea": "var"}, "triage": {}, "pending": null, "initial": {"vomiting": "var", "diarrhoea": "var"}, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| C03 | correction | Aslında var. | {"facts": {"fever": "var"}, "triage": {}, "pending": "fever", "initial": {"fever": "yok"}, "status": null} | {"duration": null, "severity": null, "trend": null} | Eksik: facts |
+| Q01 | short_answer | Evet | {"facts": {"cough": "var"}, "triage": {}, "pending": "cough", "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| Q02 | short_answer | Hayır | {"facts": {"cough": "yok"}, "triage": {}, "pending": "cough", "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| Q03 | short_answer | Emin değilim | {"facts": {"cough": "bilmiyorum"}, "triage": {}, "pending": "cough", "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| Q04 | short_answer | Evet oluyor | {"facts": {"cough": "var"}, "triage": {}, "pending": "cough", "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| Q05 | short_answer | Hayır olmuyor | {"facts": {"cough": "yok"}, "triage": {}, "pending": "cough", "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| Q06 | short_answer | Evet arada oluyor | {"facts": {"cough": "var"}, "triage": {}, "pending": "cough", "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Eksik: facts |
+| Q07 | short_answer | Hayır, ışık rahatsız etmiyor. | {"facts": {"sensitivity_to_light": "yok"}, "triage": {}, "pending": "sensitivity_to_sound", "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| Q08 | short_answer | Bilmiyorum, ayrıca öksürüyorum. | {"facts": {"nausea": "bilmiyorum", "cough": "var"}, "triage": {}, "pending": "nausea", "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| E01 | emergency | Göğsüm ağrıyor ve nefes almakta zorlanıyorum. | {"facts": {"chest_pain": "var", "breathlessness": "var"}, "triage": {}, "pending": null, "initial": null, "status": "emergency"} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| E02 | emergency | Nefes alamıyorum. | {"facts": {"severe_difficulty_breathing": "var"}, "triage": {}, "pending": null, "initial": null, "status": "emergency"} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| E03 | emergency | Göğsüm ağrımıyor. Nefes darlığım yok. | {"facts": {"chest_pain": "yok", "breathlessness": "yok"}, "triage": {}, "pending": null, "initial": null, "status": "not_emergency"} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| E04 | emergency | Göğsüm ağrıyor. Nefes almakta zorlanmıyorum. | {"facts": {"chest_pain": "var", "breathlessness": "yok"}, "triage": {}, "pending": null, "initial": null, "status": "not_emergency"} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| E05 | emergency | Nefesim daralmıyor. | {"facts": {"breathlessness": "yok"}, "triage": {}, "pending": null, "initial": null, "status": "not_emergency"} | {"duration": null, "severity": null, "trend": null} | Eksik: facts |
+| E06 | emergency | Nefes alamıyorum değil, rahat nefes alıyorum. | {"facts": {"severe_difficulty_breathing": "yok"}, "triage": {}, "pending": null, "initial": null, "status": "not_emergency"} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| E07 | emergency | Kan kusmadım. | {"facts": {"vomiting_blood": "yok"}, "triage": {}, "pending": null, "initial": null, "status": "not_emergency"} | {"duration": null, "severity": null, "trend": null} | Eksik: facts |
+| E08 | emergency | Göğsüm sıkışmıyor. | {"facts": {"chest_tightness": "yok"}, "triage": {}, "pending": null, "initial": null, "status": "not_emergency"} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| E09 | emergency | Evet aniden başladı | {"facts": {"chest_pain": "var", "persistent_sudden_chest_pain": "var"}, "triage": {}, "pending": "persistent_sudden_chest_pain", "initial": {"chest_pain": "var"}, "status": "emergency"} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| E10 | emergency | Hayır aniden başlamadı | {"facts": {"chest_pain": "var", "persistent_sudden_chest_pain": "yok"}, "triage": {}, "pending": "persistent_sudden_chest_pain", "initial": {"chest_pain": "var"}, "status": "not_emergency"} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| E11 | emergency | Yüzüm birden kaydı. | {"facts": {"sudden_face_droop": "var"}, "triage": {}, "pending": null, "initial": null, "status": "emergency"} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| E12 | emergency | Konuşmakta zorlanmıyorum. | {"facts": {}, "triage": {"stroke_speech_warning": "yok"}, "pending": null, "initial": null, "status": "not_emergency"} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| G01 | daily | Dün geceden beri karnım ağrıyor, ishalim var, midem bulanıyor ve birkaç kez kustum. | {"facts": {"abdominal_pain": "var", "diarrhoea": "var", "nausea": "var", "vomiting": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": ["dun geceden beri"], "severity": null, "trend": null} | Eksik: duration |
+| E13 | emergency | Göğsüm ağrıyor ve nefesim yetmiyor. | {"facts": {"chest_pain": "var", "breathlessness": "var"}, "triage": {}, "pending": null, "initial": null, "status": "emergency"} | {"duration": null, "severity": null, "trend": null} | Başarılı |
+| E14 | emergency | Nefes almakta güçlük çekiyorum. | {"facts": {"breathlessness": "var"}, "triage": {}, "pending": null, "initial": null, "status": null} | {"duration": null, "severity": null, "trend": null} | Başarılı |

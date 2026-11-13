@@ -1,0 +1,8 @@
+{
+  "health_web/static/app.js": {
+    "previous_sha256": "01cb3e10fb2361890a8619452b1e3839b3753f0d1e00102b5c1e538c92d73f37",
+    "sha256": "421a8b8fdb7629cd84b06dd33ec94c8933536c17846b7ae0cc85f468bcded7c0",
+    "bytes": 7281,
+    "reason": "User-requested distinct source list, URL deduplication and separately expandable question rationale; CSS and template unchanged."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 2,
+  "data": [
+    {
+      "name": "NEXİUM 40 MG ENTERİK KAPLI PELLET TABLET",
+      "element": "ESOMEPRAZOL",
+      "firmName": "ASTRAZENECA İLAÇ SAN.VE TİC.LTD.ŞTİ.",
+      "confirmationDateKub": "19/08/2022",
+      "confirmationDateKt": "19/08/2022",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/nexium40KUBTemizKopya_02dcdf98-0e90-4187-9bb2-df6ef076fb14.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/nexium40KTTemizKopya_95d04cc0-2693-4133-9493-28d3b4d20dec.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "NEXİUM 20 MG ENTERIK KAPLI PELLET TABLET",
+      "element": "ESOMEPRAZOL MAGNEZYUM TRIHIDRAT",
+      "firmName": "ASTRAZENECA İLAÇ SAN. VE TİC. LTD. ŞTİ.",
+      "confirmationDateKub": "19/08/2022",
+      "confirmationDateKt": "19/08/2022",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/nexium20kubtemizkopya_d9a4c488-5b04-4c67-8450-8256d08bf403.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/nexium20kttemizkopya_7c59766f-b4b8-412c-b35e-86d4a16e6d51.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

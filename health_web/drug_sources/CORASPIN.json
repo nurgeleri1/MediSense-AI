@@ -1,0 +1,25 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 2,
+  "data": [
+    {
+      "name": "CORASPIN 300 MG ENTERIK KAPLI TABLET",
+      "element": "ASETILSALISILIK ASIT",
+      "firmName": "BAYER TÜRK KİMYA SAN. LTD. ŞTİ.",
+      "confirmationDateKub": "29/08/2024",
+      "confirmationDateKt": "24/12/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/Coraspin300KB_234afc0f-74ba-4c9d-8467-adcbcb9d000b.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/Coraspin300KT23.12.2025_25_12_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "CORASPIN 100 MG ENTERIK KAPLI TABLET",
+      "element": "ASETILSALISILIK ASIT",
+      "firmName": "BAYER TÜRK KİMYA SAN. LTD. ŞTİ.",
+      "confirmationDateKub": "29/08/2024",
+      "confirmationDateKt": "29/08/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/Coraspin100KB_8b4502da-ab23-4128-80df-7de6fe3985b1.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/Coraspin100KT_b106829a-e8be-473a-b4b3-92bef696ed36.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

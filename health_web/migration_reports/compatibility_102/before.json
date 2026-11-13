@@ -1,0 +1,818 @@
+[
+  {
+    "scenario": "throat_fever_fatigue",
+    "input": "Boğazım ağrıyor, ateşim var, halsizim.",
+    "extracted": {
+      "facts": {
+        "sore_throat": "var",
+        "fever": "var",
+        "fatigue": "var"
+      },
+      "triage": {},
+      "context": {},
+      "mentions": [
+        {
+          "symptom": "sore_throat",
+          "value": "var",
+          "evidence": "bogazim agriyor"
+        },
+        {
+          "symptom": "fever",
+          "value": "var",
+          "evidence": "atesim"
+        },
+        {
+          "symptom": "fatigue",
+          "value": "var",
+          "evidence": "halsizim"
+        }
+      ],
+      "clarifications": [],
+      "durations": [],
+      "recall": false,
+      "greeting": false
+    },
+    "http_status": 200,
+    "response": {
+      "chat": {
+        "active_question": "throat_tightness",
+        "assessment_finished": false,
+        "followup_count": 1,
+        "max_followup_questions": 5,
+        "messages": [
+          {
+            "candidates": [],
+            "questions": [],
+            "role": "assistant",
+            "status": "welcome",
+            "text": "Merhaba, ben MediSense. Nasıl hissettiğinizi kendi cümlelerinizle anlatabilirsiniz. Belirtilerinizi birlikte netleştirip olası durumları değerlendirebiliriz. Bu görüşme kesin tanı koymaz. Bugün sizi ne rahatsız ediyor?"
+          },
+          {
+            "role": "user",
+            "text": "Boğazım ağrıyor, ateşim var, halsizim."
+          },
+          {
+            "candidates": [
+              {
+                "disease": "conjunctivitis",
+                "display_name": "Konjonktivit",
+                "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+                "matched_symptoms": [
+                  "Boğaz ağrısı",
+                  "Ateş"
+                ]
+              },
+              {
+                "disease": "oral thrush (yeast infection)",
+                "display_name": "Ağızda pamukçuk",
+                "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+                "matched_symptoms": [
+                  "Boğaz ağrısı",
+                  "Ateş"
+                ]
+              },
+              {
+                "disease": "laryngitis",
+                "display_name": "Larenjit",
+                "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+                "matched_symptoms": [
+                  "Boğaz ağrısı",
+                  "Ateş"
+                ]
+              }
+            ],
+            "clinical_probability": false,
+            "followup_count": 1,
+            "is_diagnosis": false,
+            "max_followup_questions": 5,
+            "model_backend": "models_102",
+            "narrative_candidates": true,
+            "questions": [
+              {
+                "id": "throat_tightness",
+                "reason": "Bu belirti veri setinde Larenjit ile Konjonktivit sınıflarında farklı sıklıkta yer aldığı için soruyorum.",
+                "related_conditions": [
+                  "Larenjit",
+                  "Konjonktivit"
+                ],
+                "text": "Boğazda sıkışma var mı? Bu belirti veri setinde Larenjit ile Konjonktivit sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+              }
+            ],
+            "result_updated": true,
+            "role": "assistant",
+            "safety_pending": false,
+            "sources": [
+              {
+                "checked_on": "2026-10-17",
+                "id": "cough",
+                "sections": [
+                  "Self care",
+                  "When to get help"
+                ],
+                "title": "NHS · Öksürük",
+                "url": "https://www.nhs.uk/symptoms/cough/"
+              },
+              {
+                "checked_on": "2026-10-17",
+                "id": "throat",
+                "sections": [
+                  "Self care",
+                  "See a GP if",
+                  "Immediate action required"
+                ],
+                "title": "NHS · Boğaz ağrısı",
+                "url": "https://www.nhs.uk/symptoms/sore-throat/"
+              }
+            ],
+            "status": "possible_conditions",
+            "text": "Boğaz ağrısı, Ateş, Yorgunluk yaşadığınızı anladım.\n\nAnlattıklarınızla modelde öne çıkan en fazla üç aday aşağıda. Bunlar kesin tanı veya klinik hastalık olasılığı değildir:\n\nKonjonktivit: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Boğaz ağrısı, Ateş.\n\nAğızda pamukçuk: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Boğaz ağrısı, Ateş.\n\nLarenjit: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Boğaz ağrısı, Ateş.\n\nNeler yapabilirsiniz?\n• Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın.\n• Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin.\n• Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun.\n\nNe zaman doktora başvurmalı?\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n\nBoğazda sıkışma var mı? Bu belirti veri setinde Larenjit ile Konjonktivit sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+          }
+        ],
+        "observations": [
+          {
+            "id": "fatigue",
+            "label": "Yorgunluk",
+            "value": "var"
+          },
+          {
+            "id": "fever",
+            "label": "Ateş",
+            "value": "var"
+          },
+          {
+            "id": "sore_throat",
+            "label": "Boğaz ağrısı",
+            "value": "var"
+          }
+        ],
+        "status": "possible_conditions"
+      },
+      "message": {
+        "candidates": [
+          {
+            "disease": "conjunctivitis",
+            "display_name": "Konjonktivit",
+            "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+            "matched_symptoms": [
+              "Boğaz ağrısı",
+              "Ateş"
+            ]
+          },
+          {
+            "disease": "oral thrush (yeast infection)",
+            "display_name": "Ağızda pamukçuk",
+            "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+            "matched_symptoms": [
+              "Boğaz ağrısı",
+              "Ateş"
+            ]
+          },
+          {
+            "disease": "laryngitis",
+            "display_name": "Larenjit",
+            "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+            "matched_symptoms": [
+              "Boğaz ağrısı",
+              "Ateş"
+            ]
+          }
+        ],
+        "clinical_probability": false,
+        "followup_count": 1,
+        "is_diagnosis": false,
+        "max_followup_questions": 5,
+        "model_backend": "models_102",
+        "narrative_candidates": true,
+        "questions": [
+          {
+            "id": "throat_tightness",
+            "reason": "Bu belirti veri setinde Larenjit ile Konjonktivit sınıflarında farklı sıklıkta yer aldığı için soruyorum.",
+            "related_conditions": [
+              "Larenjit",
+              "Konjonktivit"
+            ],
+            "text": "Boğazda sıkışma var mı? Bu belirti veri setinde Larenjit ile Konjonktivit sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+          }
+        ],
+        "result_updated": true,
+        "role": "assistant",
+        "safety_pending": false,
+        "sources": [
+          {
+            "checked_on": "2026-10-17",
+            "id": "cough",
+            "sections": [
+              "Self care",
+              "When to get help"
+            ],
+            "title": "NHS · Öksürük",
+            "url": "https://www.nhs.uk/symptoms/cough/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "throat",
+            "sections": [
+              "Self care",
+              "See a GP if",
+              "Immediate action required"
+            ],
+            "title": "NHS · Boğaz ağrısı",
+            "url": "https://www.nhs.uk/symptoms/sore-throat/"
+          }
+        ],
+        "status": "possible_conditions",
+        "text": "Boğaz ağrısı, Ateş, Yorgunluk yaşadığınızı anladım.\n\nAnlattıklarınızla modelde öne çıkan en fazla üç aday aşağıda. Bunlar kesin tanı veya klinik hastalık olasılığı değildir:\n\nKonjonktivit: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Boğaz ağrısı, Ateş.\n\nAğızda pamukçuk: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Boğaz ağrısı, Ateş.\n\nLarenjit: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Boğaz ağrısı, Ateş.\n\nNeler yapabilirsiniz?\n• Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın.\n• Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin.\n• Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun.\n\nNe zaman doktora başvurmalı?\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n\nBoğazda sıkışma var mı? Bu belirti veri setinde Larenjit ile Konjonktivit sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+      }
+    }
+  },
+  {
+    "scenario": "cough_fever_throat",
+    "input": "Öksürüyorum, ateşim var, boğazım ağrıyor.",
+    "extracted": {
+      "facts": {
+        "cough": "var",
+        "fever": "var",
+        "sore_throat": "var"
+      },
+      "triage": {},
+      "context": {},
+      "mentions": [
+        {
+          "symptom": "cough",
+          "value": "var",
+          "evidence": "oksuruyorum"
+        },
+        {
+          "symptom": "fever",
+          "value": "var",
+          "evidence": "atesim"
+        },
+        {
+          "symptom": "sore_throat",
+          "value": "var",
+          "evidence": "bogazim agriyor"
+        }
+      ],
+      "clarifications": [],
+      "durations": [],
+      "recall": false,
+      "greeting": false
+    },
+    "http_status": 200,
+    "response": {
+      "chat": {
+        "active_question": "constipation",
+        "assessment_finished": false,
+        "followup_count": 1,
+        "max_followup_questions": 5,
+        "messages": [
+          {
+            "candidates": [],
+            "questions": [],
+            "role": "assistant",
+            "status": "welcome",
+            "text": "Merhaba, ben MediSense. Nasıl hissettiğinizi kendi cümlelerinizle anlatabilirsiniz. Belirtilerinizi birlikte netleştirip olası durumları değerlendirebiliriz. Bu görüşme kesin tanı koymaz. Bugün sizi ne rahatsız ediyor?"
+          },
+          {
+            "role": "user",
+            "text": "Öksürüyorum, ateşim var, boğazım ağrıyor."
+          },
+          {
+            "candidates": [
+              {
+                "disease": "conjunctivitis",
+                "display_name": "Konjonktivit",
+                "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+                "matched_symptoms": [
+                  "Boğaz ağrısı",
+                  "Öksürük",
+                  "Ateş"
+                ]
+              },
+              {
+                "disease": "flu",
+                "display_name": "Grip",
+                "explanation": "Grip, aniden başlayabilen ateş, kas ağrısı, öksürük ve belirgin yorgunlukla seyreden viral bir enfeksiyondur.",
+                "matched_symptoms": [
+                  "Boğaz ağrısı",
+                  "Öksürük",
+                  "Ateş"
+                ]
+              },
+              {
+                "disease": "oral thrush (yeast infection)",
+                "display_name": "Ağızda pamukçuk",
+                "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+                "matched_symptoms": [
+                  "Boğaz ağrısı",
+                  "Öksürük",
+                  "Ateş"
+                ]
+              }
+            ],
+            "clinical_probability": false,
+            "followup_count": 1,
+            "is_diagnosis": false,
+            "max_followup_questions": 5,
+            "model_backend": "models_102",
+            "narrative_candidates": true,
+            "questions": [
+              {
+                "id": "constipation",
+                "reason": "Bu belirti veri setinde Ağızda pamukçuk ile Konjonktivit sınıflarında farklı sıklıkta yer aldığı için soruyorum.",
+                "related_conditions": [
+                  "Ağızda pamukçuk",
+                  "Konjonktivit"
+                ],
+                "text": "Kabızlık var mı? Bu belirti veri setinde Ağızda pamukçuk ile Konjonktivit sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+              }
+            ],
+            "result_updated": true,
+            "role": "assistant",
+            "safety_pending": false,
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "flu",
+                "sections": [
+                  "Symptoms",
+                  "How to treat flu yourself",
+                  "When to get help"
+                ],
+                "title": "NHS · Grip",
+                "url": "https://www.nhs.uk/conditions/flu/"
+              },
+              {
+                "checked_on": "2026-10-17",
+                "id": "cough",
+                "sections": [
+                  "Self care",
+                  "When to get help"
+                ],
+                "title": "NHS · Öksürük",
+                "url": "https://www.nhs.uk/symptoms/cough/"
+              },
+              {
+                "checked_on": "2026-10-17",
+                "id": "throat",
+                "sections": [
+                  "Self care",
+                  "See a GP if",
+                  "Immediate action required"
+                ],
+                "title": "NHS · Boğaz ağrısı",
+                "url": "https://www.nhs.uk/symptoms/sore-throat/"
+              }
+            ],
+            "status": "possible_conditions",
+            "text": "Öksürük, Ateş, Boğaz ağrısı yaşadığınızı anladım.\n\nAnlattıklarınızla modelde öne çıkan en fazla üç aday aşağıda. Bunlar kesin tanı veya klinik hastalık olasılığı değildir:\n\nKonjonktivit: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Boğaz ağrısı, Öksürük, Ateş.\n\nGrip: Grip, aniden başlayabilen ateş, kas ağrısı, öksürük ve belirgin yorgunlukla seyreden viral bir enfeksiyondur. Modelin ilişkilendirdiği bildirilen belirtiler: Boğaz ağrısı, Öksürük, Ateş.\n\nAğızda pamukçuk: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Boğaz ağrısı, Öksürük, Ateş.\n\nNeler yapabilirsiniz?\n• Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın.\n• Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin.\n• Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun.\n\nNe zaman doktora başvurmalı?\n• Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın.\n• Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın.\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n\nKabızlık var mı? Bu belirti veri setinde Ağızda pamukçuk ile Konjonktivit sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+          }
+        ],
+        "observations": [
+          {
+            "id": "cough",
+            "label": "Öksürük",
+            "value": "var"
+          },
+          {
+            "id": "fever",
+            "label": "Ateş",
+            "value": "var"
+          },
+          {
+            "id": "sore_throat",
+            "label": "Boğaz ağrısı",
+            "value": "var"
+          }
+        ],
+        "status": "possible_conditions"
+      },
+      "message": {
+        "candidates": [
+          {
+            "disease": "conjunctivitis",
+            "display_name": "Konjonktivit",
+            "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+            "matched_symptoms": [
+              "Boğaz ağrısı",
+              "Öksürük",
+              "Ateş"
+            ]
+          },
+          {
+            "disease": "flu",
+            "display_name": "Grip",
+            "explanation": "Grip, aniden başlayabilen ateş, kas ağrısı, öksürük ve belirgin yorgunlukla seyreden viral bir enfeksiyondur.",
+            "matched_symptoms": [
+              "Boğaz ağrısı",
+              "Öksürük",
+              "Ateş"
+            ]
+          },
+          {
+            "disease": "oral thrush (yeast infection)",
+            "display_name": "Ağızda pamukçuk",
+            "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+            "matched_symptoms": [
+              "Boğaz ağrısı",
+              "Öksürük",
+              "Ateş"
+            ]
+          }
+        ],
+        "clinical_probability": false,
+        "followup_count": 1,
+        "is_diagnosis": false,
+        "max_followup_questions": 5,
+        "model_backend": "models_102",
+        "narrative_candidates": true,
+        "questions": [
+          {
+            "id": "constipation",
+            "reason": "Bu belirti veri setinde Ağızda pamukçuk ile Konjonktivit sınıflarında farklı sıklıkta yer aldığı için soruyorum.",
+            "related_conditions": [
+              "Ağızda pamukçuk",
+              "Konjonktivit"
+            ],
+            "text": "Kabızlık var mı? Bu belirti veri setinde Ağızda pamukçuk ile Konjonktivit sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+          }
+        ],
+        "result_updated": true,
+        "role": "assistant",
+        "safety_pending": false,
+        "sources": [
+          {
+            "checked_on": "2026-10-18",
+            "id": "flu",
+            "sections": [
+              "Symptoms",
+              "How to treat flu yourself",
+              "When to get help"
+            ],
+            "title": "NHS · Grip",
+            "url": "https://www.nhs.uk/conditions/flu/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "cough",
+            "sections": [
+              "Self care",
+              "When to get help"
+            ],
+            "title": "NHS · Öksürük",
+            "url": "https://www.nhs.uk/symptoms/cough/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "throat",
+            "sections": [
+              "Self care",
+              "See a GP if",
+              "Immediate action required"
+            ],
+            "title": "NHS · Boğaz ağrısı",
+            "url": "https://www.nhs.uk/symptoms/sore-throat/"
+          }
+        ],
+        "status": "possible_conditions",
+        "text": "Öksürük, Ateş, Boğaz ağrısı yaşadığınızı anladım.\n\nAnlattıklarınızla modelde öne çıkan en fazla üç aday aşağıda. Bunlar kesin tanı veya klinik hastalık olasılığı değildir:\n\nKonjonktivit: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Boğaz ağrısı, Öksürük, Ateş.\n\nGrip: Grip, aniden başlayabilen ateş, kas ağrısı, öksürük ve belirgin yorgunlukla seyreden viral bir enfeksiyondur. Modelin ilişkilendirdiği bildirilen belirtiler: Boğaz ağrısı, Öksürük, Ateş.\n\nAğızda pamukçuk: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Boğaz ağrısı, Öksürük, Ateş.\n\nNeler yapabilirsiniz?\n• Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın.\n• Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin.\n• Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun.\n\nNe zaman doktora başvurmalı?\n• Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın.\n• Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın.\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n\nKabızlık var mı? Bu belirti veri setinde Ağızda pamukçuk ile Konjonktivit sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+      }
+    }
+  },
+  {
+    "scenario": "eye_redness_itch",
+    "input": "Göz kızarıklığı ve kaşıntı",
+    "extracted": {
+      "facts": {
+        "itching": "var"
+      },
+      "triage": {},
+      "context": {},
+      "mentions": [
+        {
+          "symptom": "itching",
+          "value": "var",
+          "evidence": "kasinti"
+        }
+      ],
+      "clarifications": [],
+      "durations": [],
+      "recall": false,
+      "greeting": false
+    },
+    "http_status": 200,
+    "response": {
+      "chat": {
+        "active_question": "suprapubic_pain",
+        "assessment_finished": false,
+        "followup_count": 1,
+        "max_followup_questions": 5,
+        "messages": [
+          {
+            "candidates": [],
+            "questions": [],
+            "role": "assistant",
+            "status": "welcome",
+            "text": "Merhaba, ben MediSense. Nasıl hissettiğinizi kendi cümlelerinizle anlatabilirsiniz. Belirtilerinizi birlikte netleştirip olası durumları değerlendirebiliriz. Bu görüşme kesin tanı koymaz. Bugün sizi ne rahatsız ediyor?"
+          },
+          {
+            "role": "user",
+            "text": "Göz kızarıklığı ve kaşıntı"
+          },
+          {
+            "candidates": [
+              {
+                "disease": "vaginal yeast infection",
+                "display_name": "Vajinal mantar enfeksiyonu",
+                "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+                "matched_symptoms": [
+                  "Kaşıntı"
+                ]
+              },
+              {
+                "disease": "itching of unknown cause",
+                "display_name": "Nedeni belirlenmemiş kaşıntı",
+                "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+                "matched_symptoms": [
+                  "Kaşıntı"
+                ]
+              },
+              {
+                "disease": "viral exanthem",
+                "display_name": "Viral döküntü",
+                "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+                "matched_symptoms": [
+                  "Kaşıntı"
+                ]
+              }
+            ],
+            "clinical_probability": false,
+            "followup_count": 1,
+            "is_diagnosis": false,
+            "max_followup_questions": 5,
+            "model_backend": "models_102",
+            "narrative_candidates": true,
+            "questions": [
+              {
+                "id": "suprapubic_pain",
+                "reason": "Bu belirti veri setinde Vajinal mantar enfeksiyonu ile Nedeni belirlenmemiş kaşıntı sınıflarında farklı sıklıkta yer aldığı için soruyorum.",
+                "related_conditions": [
+                  "Vajinal mantar enfeksiyonu",
+                  "Nedeni belirlenmemiş kaşıntı"
+                ],
+                "text": "Kasık kemiğinin üstünde ağrı var mı? Bu belirti veri setinde Vajinal mantar enfeksiyonu ile Nedeni belirlenmemiş kaşıntı sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+              }
+            ],
+            "result_updated": true,
+            "role": "assistant",
+            "safety_pending": false,
+            "sources": [],
+            "status": "possible_conditions",
+            "text": "Kaşıntı yaşadığınızı anladım.\n\nAnlattıklarınızla modelde öne çıkan en fazla üç aday aşağıda. Bunlar kesin tanı veya klinik hastalık olasılığı değildir:\n\nVajinal mantar enfeksiyonu: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Kaşıntı.\n\nNedeni belirlenmemiş kaşıntı: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Kaşıntı.\n\nViral döküntü: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Kaşıntı.\n\nKasık kemiğinin üstünde ağrı var mı? Bu belirti veri setinde Vajinal mantar enfeksiyonu ile Nedeni belirlenmemiş kaşıntı sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+          }
+        ],
+        "observations": [
+          {
+            "id": "itching",
+            "label": "Kaşıntı",
+            "value": "var"
+          }
+        ],
+        "status": "possible_conditions"
+      },
+      "message": {
+        "candidates": [
+          {
+            "disease": "vaginal yeast infection",
+            "display_name": "Vajinal mantar enfeksiyonu",
+            "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+            "matched_symptoms": [
+              "Kaşıntı"
+            ]
+          },
+          {
+            "disease": "itching of unknown cause",
+            "display_name": "Nedeni belirlenmemiş kaşıntı",
+            "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+            "matched_symptoms": [
+              "Kaşıntı"
+            ]
+          },
+          {
+            "disease": "viral exanthem",
+            "display_name": "Viral döküntü",
+            "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+            "matched_symptoms": [
+              "Kaşıntı"
+            ]
+          }
+        ],
+        "clinical_probability": false,
+        "followup_count": 1,
+        "is_diagnosis": false,
+        "max_followup_questions": 5,
+        "model_backend": "models_102",
+        "narrative_candidates": true,
+        "questions": [
+          {
+            "id": "suprapubic_pain",
+            "reason": "Bu belirti veri setinde Vajinal mantar enfeksiyonu ile Nedeni belirlenmemiş kaşıntı sınıflarında farklı sıklıkta yer aldığı için soruyorum.",
+            "related_conditions": [
+              "Vajinal mantar enfeksiyonu",
+              "Nedeni belirlenmemiş kaşıntı"
+            ],
+            "text": "Kasık kemiğinin üstünde ağrı var mı? Bu belirti veri setinde Vajinal mantar enfeksiyonu ile Nedeni belirlenmemiş kaşıntı sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+          }
+        ],
+        "result_updated": true,
+        "role": "assistant",
+        "safety_pending": false,
+        "sources": [],
+        "status": "possible_conditions",
+        "text": "Kaşıntı yaşadığınızı anladım.\n\nAnlattıklarınızla modelde öne çıkan en fazla üç aday aşağıda. Bunlar kesin tanı veya klinik hastalık olasılığı değildir:\n\nVajinal mantar enfeksiyonu: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Kaşıntı.\n\nNedeni belirlenmemiş kaşıntı: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Kaşıntı.\n\nViral döküntü: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Kaşıntı.\n\nKasık kemiğinin üstünde ağrı var mı? Bu belirti veri setinde Vajinal mantar enfeksiyonu ile Nedeni belirlenmemiş kaşıntı sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+      }
+    }
+  },
+  {
+    "scenario": "palpitations_dizziness_sweating",
+    "input": "Çarpıntım var, başım dönüyor ve terliyorum.",
+    "extracted": {
+      "facts": {
+        "palpitations": "var",
+        "dizziness": "var",
+        "sweating": "var"
+      },
+      "triage": {},
+      "context": {},
+      "mentions": [
+        {
+          "symptom": "palpitations",
+          "value": "var",
+          "evidence": "carpintim"
+        },
+        {
+          "symptom": "dizziness",
+          "value": "var",
+          "evidence": "basim donuyor"
+        },
+        {
+          "symptom": "sweating",
+          "value": "var",
+          "evidence": "terliyorum"
+        }
+      ],
+      "clarifications": [],
+      "durations": [],
+      "recall": false,
+      "greeting": false
+    },
+    "http_status": 200,
+    "response": {
+      "chat": {
+        "active_question": "ear_pain",
+        "assessment_finished": false,
+        "followup_count": 1,
+        "max_followup_questions": 5,
+        "messages": [
+          {
+            "candidates": [],
+            "questions": [],
+            "role": "assistant",
+            "status": "welcome",
+            "text": "Merhaba, ben MediSense. Nasıl hissettiğinizi kendi cümlelerinizle anlatabilirsiniz. Belirtilerinizi birlikte netleştirip olası durumları değerlendirebiliriz. Bu görüşme kesin tanı koymaz. Bugün sizi ne rahatsız ediyor?"
+          },
+          {
+            "role": "user",
+            "text": "Çarpıntım var, başım dönüyor ve terliyorum."
+          },
+          {
+            "candidates": [
+              {
+                "disease": "labyrinthitis",
+                "display_name": "İç kulak iltihabı (labirentit)",
+                "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+                "matched_symptoms": [
+                  "Baş dönmesi",
+                  "Terleme"
+                ]
+              },
+              {
+                "disease": "hypoglycemia",
+                "display_name": "Kan şekeri düşüklüğü",
+                "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+                "matched_symptoms": [
+                  "Baş dönmesi",
+                  "Terleme"
+                ]
+              },
+              {
+                "disease": "sinus bradycardia",
+                "display_name": "Sinüs bradikardisi",
+                "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+                "matched_symptoms": [
+                  "Baş dönmesi",
+                  "Çarpıntı"
+                ]
+              }
+            ],
+            "clinical_probability": false,
+            "followup_count": 1,
+            "is_diagnosis": false,
+            "max_followup_questions": 5,
+            "model_backend": "models_102",
+            "narrative_candidates": true,
+            "questions": [
+              {
+                "id": "ear_pain",
+                "reason": "Bu belirti veri setinde İç kulak iltihabı (labirentit) ile Kan şekeri düşüklüğü sınıflarında farklı sıklıkta yer aldığı için soruyorum.",
+                "related_conditions": [
+                  "İç kulak iltihabı (labirentit)",
+                  "Kan şekeri düşüklüğü"
+                ],
+                "text": "Kulak ağrısı var mı? Bu belirti veri setinde İç kulak iltihabı (labirentit) ile Kan şekeri düşüklüğü sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+              }
+            ],
+            "result_updated": true,
+            "role": "assistant",
+            "safety_pending": false,
+            "sources": [],
+            "status": "possible_conditions",
+            "text": "Çarpıntı, Baş dönmesi, Terleme yaşadığınızı anladım.\n\nAnlattıklarınızla modelde öne çıkan en fazla üç aday aşağıda. Bunlar kesin tanı veya klinik hastalık olasılığı değildir:\n\nİç kulak iltihabı (labirentit): Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Baş dönmesi, Terleme.\n\nKan şekeri düşüklüğü: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Baş dönmesi, Terleme.\n\nSinüs bradikardisi: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Baş dönmesi, Çarpıntı.\n\nKulak ağrısı var mı? Bu belirti veri setinde İç kulak iltihabı (labirentit) ile Kan şekeri düşüklüğü sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+          }
+        ],
+        "observations": [
+          {
+            "id": "dizziness",
+            "label": "Baş dönmesi",
+            "value": "var"
+          },
+          {
+            "id": "palpitations",
+            "label": "Çarpıntı",
+            "value": "var"
+          },
+          {
+            "id": "sweating",
+            "label": "Terleme",
+            "value": "var"
+          }
+        ],
+        "status": "possible_conditions"
+      },
+      "message": {
+        "candidates": [
+          {
+            "disease": "labyrinthitis",
+            "display_name": "İç kulak iltihabı (labirentit)",
+            "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+            "matched_symptoms": [
+              "Baş dönmesi",
+              "Terleme"
+            ]
+          },
+          {
+            "disease": "hypoglycemia",
+            "display_name": "Kan şekeri düşüklüğü",
+            "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+            "matched_symptoms": [
+              "Baş dönmesi",
+              "Terleme"
+            ]
+          },
+          {
+            "disease": "sinus bradycardia",
+            "display_name": "Sinüs bradikardisi",
+            "explanation": "Bu eşleşme tanı koymaz; kaynakla kontrol edilmiş açıklama kayıtlı değil.",
+            "matched_symptoms": [
+              "Baş dönmesi",
+              "Çarpıntı"
+            ]
+          }
+        ],
+        "clinical_probability": false,
+        "followup_count": 1,
+        "is_diagnosis": false,
+        "max_followup_questions": 5,
+        "model_backend": "models_102",
+        "narrative_candidates": true,
+        "questions": [
+          {
+            "id": "ear_pain",
+            "reason": "Bu belirti veri setinde İç kulak iltihabı (labirentit) ile Kan şekeri düşüklüğü sınıflarında farklı sıklıkta yer aldığı için soruyorum.",
+            "related_conditions": [
+              "İç kulak iltihabı (labirentit)",
+              "Kan şekeri düşüklüğü"
+            ],
+            "text": "Kulak ağrısı var mı? Bu belirti veri setinde İç kulak iltihabı (labirentit) ile Kan şekeri düşüklüğü sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+          }
+        ],
+        "result_updated": true,
+        "role": "assistant",
+        "safety_pending": false,
+        "sources": [],
+        "status": "possible_conditions",
+        "text": "Çarpıntı, Baş dönmesi, Terleme yaşadığınızı anladım.\n\nAnlattıklarınızla modelde öne çıkan en fazla üç aday aşağıda. Bunlar kesin tanı veya klinik hastalık olasılığı değildir:\n\nİç kulak iltihabı (labirentit): Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Baş dönmesi, Terleme.\n\nKan şekeri düşüklüğü: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Baş dönmesi, Terleme.\n\nSinüs bradikardisi: Bu durum için kaynakla kontrol edilmiş kısa açıklama henüz kayıtlı değil. Modelin ilişkilendirdiği bildirilen belirtiler: Baş dönmesi, Çarpıntı.\n\nKulak ağrısı var mı? Bu belirti veri setinde İç kulak iltihabı (labirentit) ile Kan şekeri düşüklüğü sınıflarında farklı sıklıkta yer aldığı için soruyorum."
+      }
+    }
+  }
+]

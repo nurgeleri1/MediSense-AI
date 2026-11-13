@@ -1,0 +1,25 @@
+{
+  "draw": 1,
+  "recordsTotal": 15824,
+  "recordsFiltered": 2,
+  "data": [
+    {
+      "name": "PANTPAS 40 MG IV ENJEKSIYONLUK TOZ İçEREN FLAKON",
+      "element": "PANTOPRAZOL",
+      "firmName": "Acino Turkey İlaç A.Ş.",
+      "confirmationDateKub": "16/07/2021",
+      "confirmationDateKt": "16/07/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/kb_c5da94e2-a131-4187-beb9-dc1262acf4eb.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/kt_af8a640e-2b50-43db-b84f-0532ceb413f9.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "PANTPAS 40 MG ENTERİK KAPLI TABLET",
+      "element": "PANTOPRAZOL SODYUM",
+      "firmName": "ACİNO TURKEY İLAÇ A.Ş.",
+      "confirmationDateKub": "30/10/2020",
+      "confirmationDateKt": "30/10/2020",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KUBPantpastablet_2ffae829-8bd3-4bd8-bfc5-4aaedf2de5ea.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KTPantpastablet_d224a33e-62ba-4090-86b8-226e104818a7.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "checked_on":"2026-10-18",
+  "sources": {
+    "flu_support":{"id":"flu_support","title":"NHS · Grip: belirtilerin giderilmesi","url":"https://www.nhs.uk/conditions/flu/","checked_on":"2026-10-18","sections":["How to treat flu yourself","Antibiotics"]},
+    "cold_antibiotics":{"id":"cold_antibiotics","title":"NHS · Soğuk algınlığı ve antibiyotikler","url":"https://www.nhs.uk/conditions/common-cold/","checked_on":"2026-10-18","sections":["A pharmacist can help with cold medicines","Antibiotics"]}
+  },
+  "general": {
+    "Parol":{"products":["parol_7"],"text":"Parol 500 mg tablet, parasetamol içeren bir ağrı kesici ve ateş düşürücüdür; hafif ve orta şiddette ağrı ile ateş belirtilerinin giderilmesinde kullanılır. Bu açıklama yalnızca doğrulanmış Parol 500 mg tablet kaydına aittir; Parol Plus ürününü kapsamaz. Genel kullanım bilgisidir; kişisel doz önerisi veya kullanım onayı değildir."},
+    "Arveles":{"products":["arveles_2"],"text":"Arveles, deksketoprofen içeren, iltihap giderici bir ağrı kesicidir (NSAİİ). Kontrol edilmiş ürün belgesinde belirli eklem hastalıkları, akut kas-iskelet ağrısı, ameliyat sonrası ağrı ve adet ağrısı kullanım alanları arasında yer alır."},
+    "Augmentin":{"products":["augment_1","augment_2"],"text":"Augmentin, amoksisilin ve klavulanik asit içeren bir antibiyotiktir. Duyarlı bakterilerin yol açtığı belirli enfeksiyonlarda kullanılır; her enfeksiyona uygun değildir. Antibiyotik seçimini hekim yapar."}
+  },
+  "relations": [
+    {"brand":"Arveles","conditions":["panic_attack","panic_disorder"],"products":["arveles_2"],"sources":[],"text":"Arveles panik atak tedavisi için kullanılan bir ilaç değildir. Kontrol edilen KÜB'de panik atak veya panik bozukluğu tedavisi kullanım alanları arasında yer almıyor; bu ilaç belirli ağrı ve iltihap durumları için kullanılır."},
+    {"brand":"Parol","conditions":["flu","cold"],"products":["parol_7"],"sources":["flu_support","cold_antibiotics"],"text":"Parasetamol içeren standart Parol, grip veya soğuk algınlığında ateş ve ağrı belirtilerini hafifletebilir; virüsü ortadan kaldırmaz ve hastalığı tedavi etmez. Parol Plus, Hot ve K gibi farklı içerikleri aynı ürün saymayın. Bu açıklama parasetamol içeren standart ürün içindir."},
+    {"brand":"Augmentin","conditions":["cold","flu"],"products":["augment_1","augment_2"],"sources":["cold_antibiotics","flu_support"],"text":"Augmentin bir antibiyotiktir; virüslerin yol açtığı soğuk algınlığı veya gribi tedavi etmez. Bu hastalıklar için kendi kendinize antibiyotik başlamayın. Eşlik eden bakteriyel bir enfeksiyon olup olmadığını ve antibiyotik gerekip gerekmediğini hekim değerlendirir."}
+  ]
+}

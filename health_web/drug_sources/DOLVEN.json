@@ -1,0 +1,34 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 3,
+  "data": [
+    {
+      "name": "DOLVEN 100 MG/5ML PEDİATRIK ŞURUP",
+      "element": "İBUPROFEN",
+      "firmName": "OPELLA HEALTHCARE TÜKETİCİ SAĞLIĞI A.Ş",
+      "confirmationDateKub": "15/05/2026",
+      "confirmationDateKt": "15/05/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/DolvenKBONAY_18_05_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/DolvenKTONAY_18_05_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "DOLVEN COLD&FLU 200 MG/30 MG FILM KAPLI TABLET",
+      "element": "İBUPROFEN+PSEUDOEFEDRİN HCL",
+      "firmName": "OPELLA HEALTHCARE TÜKETİCİ SAĞLIĞI A.Ş",
+      "confirmationDateKub": "02/05/2025",
+      "confirmationDateKt": "02/05/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKBDOLVENCOLD_05_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKTDOLVENCOLD_05_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "DOLVEN 600 MG FİLM KAPLI TABLET",
+      "element": "İBUPROFEN",
+      "firmName": "OPELLA HEALTHCARE TÜKETİCİ SAĞLIĞI A.Ş",
+      "confirmationDateKub": "24/11/2021",
+      "confirmationDateKt": "24/11/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/yaynlanacakkbdolven600_8b5b2e21-a66c-4d44-a7c3-c2e6b4cb049f.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/yaynlanacakktdolven600_aea4019d-56d4-4ae6-a5d7-f48f0b327057.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

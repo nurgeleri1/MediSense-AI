@@ -1,0 +1,63 @@
+test_answers_persist_and_are_not_reasked (test_app.WebTests.test_answers_persist_and_are_not_reasked) ... ok
+test_candidate_cap_and_no_model_percentages (test_app.WebTests.test_candidate_cap_and_no_model_percentages) ... ok
+test_catalog_translation_completeness (test_app.WebTests.test_catalog_translation_completeness) ... ok
+test_csrf_and_origin (test_app.WebTests.test_csrf_and_origin) ... ok
+test_emergency_never_shows_candidates (test_app.WebTests.test_emergency_never_shows_candidates) ... ok
+test_forces_existing_logistic_model (test_app.WebTests.test_forces_existing_logistic_model) ... ok
+test_free_text_question_is_guidance_not_fake_model_input (test_app.WebTests.test_free_text_question_is_guidance_not_fake_model_input) ... ok
+test_home_and_local_assets (test_app.WebTests.test_home_and_local_assets) ... ok
+test_model_failure_has_actionable_error (test_app.WebTests.test_model_failure_has_actionable_error) ... ok
+test_positive_answers_added_to_existing_selection (test_app.WebTests.test_positive_answers_added_to_existing_selection) ... ok
+test_real_model_and_safety_progression (test_app.WebTests.test_real_model_and_safety_progression) ... ok
+test_refresh_restores_answers (test_app.WebTests.test_refresh_restores_answers) ... ok
+test_rejects_invented_question_answers (test_app.WebTests.test_rejects_invented_question_answers) ... ok
+test_rejects_unknown_symptom_and_bad_schema (test_app.WebTests.test_rejects_unknown_symptom_and_bad_schema) ... ok
+test_safety_uncertainty_blocks_completion_without_reasking (test_app.WebTests.test_safety_uncertainty_blocks_completion_without_reasking) ... ok
+test_sessions_isolated_and_reset (test_app.WebTests.test_sessions_isolated_and_reset) ... ok
+test_unknown_is_not_negative (test_app.WebTests.test_unknown_is_not_negative) ... ok
+test_update_previous_answer (test_app.WebTests.test_update_previous_answer) ... ok
+test_aggregated_facts_not_transcript (test_chat.ChatTests.test_aggregated_facts_not_transcript) ... ok
+test_api_validation_and_csrf (test_chat.ChatTests.test_api_validation_and_csrf) ... ok
+test_correction_replaces_not_duplicates (test_chat.ChatTests.test_correction_replaces_not_duplicates) ... ok
+test_failed_inference_does_not_mutate_conversation (test_chat.ChatTests.test_failed_inference_does_not_mutate_conversation) ... ok
+test_legacy_answer_only_request_does_not_erase_positive_selection (test_chat.ChatTests.test_legacy_answer_only_request_does_not_erase_positive_selection) ... ok
+test_low_compatibility_does_not_end_chat (test_chat.ChatTests.test_low_compatibility_does_not_end_chat) ... ok
+test_model_candidates_only_and_recall (test_chat.ChatTests.test_model_candidates_only_and_recall) ... ok
+test_more_than_two_rounds_and_no_repeated_questions (test_chat.ChatTests.test_more_than_two_rounds_and_no_repeated_questions) ... ok
+test_real_model_safety_and_low_compatibility_mechanism (test_chat.ChatTests.test_real_model_safety_and_low_compatibility_mechanism) ... ok
+test_refresh_and_reset (test_chat.ChatTests.test_refresh_and_reset) ... ok
+test_safety_preempts_ordinary_pending (test_chat.ChatTests.test_safety_preempts_ordinary_pending) ... ok
+test_unknown_expression_asks_clarification_without_fact (test_chat.ChatTests.test_unknown_expression_asks_clarification_without_fact) ... ok
+test_unknown_urgent_flag_cannot_yield_disease_list (test_chat.ChatTests.test_unknown_urgent_flag_cannot_yield_disease_list) ... ok
+test_correction_and_latest_mention (test_chat.TurkishExtractionTests.test_correction_and_latest_mention) ... ok
+test_do_not_invent (test_chat.TurkishExtractionTests.test_do_not_invent) ... ok
+test_negation_cases (test_chat.TurkishExtractionTests.test_negation_cases) ... ok
+test_safety_phrases (test_chat.TurkishExtractionTests.test_safety_phrases) ... ok
+test_short_answer_requires_context (test_chat.TurkishExtractionTests.test_short_answer_requires_context) ... ok
+test_specific_tokens_not_merged (test_chat.TurkishExtractionTests.test_specific_tokens_not_merged) ... ok
+test_uncertainty (test_chat.TurkishExtractionTests.test_uncertainty) ... ok
+test_user_example (test_chat.TurkishExtractionTests.test_user_example) ... ok
+test_care_question_does_not_repeat_conditions_or_guess_symptoms (test_information.InformationTests.test_care_question_does_not_repeat_conditions_or_guess_symptoms) ... ok
+test_daily_phrases_and_negation (test_information.InformationTests.test_daily_phrases_and_negation) ... ok
+test_information_question_cannot_erase_existing_emergency_statement (test_information.InformationTests.test_information_question_cannot_erase_existing_emergency_statement) ... ok
+test_initial_result_is_narrative_with_sourced_care (test_information.InformationTests.test_initial_result_is_narrative_with_sourced_care) ... ok
+test_missing_medical_entry_never_uses_training_text (test_information.InformationTests.test_missing_medical_entry_never_uses_training_text) ... ok
+test_multiple_conditions_need_definition_target (test_information.InformationTests.test_multiple_conditions_need_definition_target) ... ok
+test_negative_or_uncertain_signs_do_not_enable_care (test_information.InformationTests.test_negative_or_uncertain_signs_do_not_enable_care) ... ok
+test_new_evidence_changes_assessment (test_information.InformationTests.test_new_evidence_changes_assessment) ... ok
+test_repeated_symptoms_do_not_repeat_results (test_information.InformationTests.test_repeated_symptoms_do_not_repeat_results) ... ok
+test_reported_fluid_restriction_is_preserved_outside_model (test_information.InformationTests.test_reported_fluid_restriction_is_preserved_outside_model) ... ok
+test_single_condition_definition_uses_context (test_information.InformationTests.test_single_condition_definition_uses_context) ... ok
+test_source_integrity_and_no_drug_doses (test_information.InformationTests.test_source_integrity_and_no_drug_doses) ... ok
+test_swallow_safety_precedes_advice_and_stays_outside_model (test_information.InformationTests.test_swallow_safety_precedes_advice_and_stays_outside_model) ... ok
+test_unable_to_swallow_emergency_even_when_model_unavailable (test_information.InformationTests.test_unable_to_swallow_emergency_even_when_model_unavailable) ... ok
+
+----------------------------------------------------------------------
+Ran 53 tests in 3.547s
+
+OK
+
+JavaScript syntax: PASS
+PASS: real local HTTP; 6 conversations, 23 user turns; model files unchanged; server stopped.
+
+Browser rendering not verified; HTML and CSS unchanged.

@@ -1,0 +1,25 @@
+{
+  "draw": 1,
+  "recordsTotal": 15824,
+  "recordsFiltered": 2,
+  "data": [
+    {
+      "name": "TELFAST 120 MG FILM TABLET",
+      "element": "Feksofenadin HCl",
+      "firmName": "",
+      "confirmationDateKub": "16/11/2011",
+      "confirmationDateKt": "16/11/2011",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/4c93e25b36952.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/5f22ca6537457.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "TELFAST 180 MG FILM TABLET",
+      "element": "Feksofenadin HCl",
+      "firmName": "",
+      "confirmationDateKub": "16/11/2011",
+      "confirmationDateKt": "16/11/2011",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/6f8d6ee744917.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/4e8e554095492.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

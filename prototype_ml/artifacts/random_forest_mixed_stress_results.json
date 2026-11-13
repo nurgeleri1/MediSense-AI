@@ -1,0 +1,4355 @@
+[
+  {
+    "id": "mixed_000",
+    "positive": [
+      "spinning_movements",
+      "unsteadiness",
+      "abdominal_pain"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "nausea",
+          "text": "bulantı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "yellowish_skin",
+          "text": "yellowish skin (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "itching",
+          "text": "kaşıntı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "(vertigo) Paroymsal Positional Vertigo",
+          "display_name": "Pozisyonel vertigo",
+          "matched_symptoms": [
+            "spinning_movements",
+            "unsteadiness"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.7734,
+          "explanation": "Pozisyonel vertigo: bildirilen spinning movements (kaynak terimi), unsteadiness (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_001",
+    "positive": [
+      "muscle_wasting",
+      "patches_in_throat",
+      "abnormal_menstruation"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "brittle_nails",
+          "text": "brittle nails (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "cold_hands_and_feets",
+          "text": "cold hands and feets (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "depression",
+          "text": "depression (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "AIDS",
+          "display_name": "AIDS",
+          "matched_symptoms": [
+            "muscle_wasting",
+            "patches_in_throat"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6864,
+          "explanation": "AIDS: bildirilen muscle wasting (kaynak terimi), patches in throat (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_002",
+    "positive": [
+      "blackheads",
+      "pus_filled_pimples",
+      "acidity"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "blurred_and_distorted_vision",
+          "text": "blurred and distorted vision (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "chest_pain",
+          "text": "göğüs ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "cough",
+          "text": "öksürük var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Acne",
+          "display_name": "Akne",
+          "matched_symptoms": [
+            "blackheads",
+            "pus_filled_pimples"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6864,
+          "explanation": "Akne: bildirilen blackheads (kaynak terimi), pus filled pimples (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_003",
+    "positive": [
+      "sputum",
+      "runny_nose",
+      "altered_sensorium"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "blocked_nose",
+          "text": "burun tıkanıklığı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "cough",
+          "text": "öksürük var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fever",
+          "text": "ateş var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_004",
+    "positive": [
+      "facial_pain",
+      "reduced_smell",
+      "anxiety"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "blocked_nose",
+          "text": "burun tıkanıklığı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "blurred_and_distorted_vision",
+          "text": "blurred and distorted vision (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "drying_and_tingling_lips",
+          "text": "drying and tingling lips (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Acute sinusitis",
+          "display_name": "Akut sinüzit",
+          "matched_symptoms": [
+            "facial_pain",
+            "reduced_smell"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Akut sinüzit: bildirilen facial pain (kaynak terimi), reduced smell (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_005",
+    "positive": [
+      "distention_of_abdomen",
+      "fluid_overload",
+      "balance_problems"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "abdominal_pain",
+          "text": "karın ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "numbness",
+          "text": "numbness (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Alcoholic hepatitis",
+          "display_name": "Alkolle ilişkili hepatit",
+          "matched_symptoms": [
+            "distention_of_abdomen",
+            "fluid_overload"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Alkolle ilişkili hepatit: bildirilen distention of abdomen (kaynak terimi), fluid overload (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_006",
+    "positive": [
+      "itchy_nose",
+      "sneezing",
+      "balance_problems"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "blocked_nose",
+          "text": "burun tıkanıklığı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "itchy_eyes",
+          "text": "itchy eyes (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Allergic rhinitis",
+          "display_name": "Alerjik rinit",
+          "matched_symptoms": [
+            "itchy_nose",
+            "sneezing"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Alerjik rinit: bildirilen itchy nose (kaynak terimi), sneezing (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_007",
+    "positive": [
+      "shivering",
+      "watering_from_eyes",
+      "belly_pain"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "abdominal_pain",
+          "text": "karın ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "constipation",
+          "text": "constipation (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "continuous_sneezing",
+          "text": "continuous sneezing (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Allergy",
+          "display_name": "Alerji",
+          "matched_symptoms": [
+            "shivering",
+            "watering_from_eyes"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Alerji: bildirilen shivering (kaynak terimi), watering from eyes (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_008",
+    "positive": [
+      "movement_stiffness",
+      "painful_walking",
+      "blackheads"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "hip_joint_pain",
+          "text": "hip joint pain (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "joint_pain",
+          "text": "joint pain (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "knee_pain",
+          "text": "knee pain (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Arthritis",
+          "display_name": "Artrit",
+          "matched_symptoms": [
+            "movement_stiffness",
+            "painful_walking"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6568,
+          "explanation": "Artrit: bildirilen movement stiffness (kaynak terimi), painful walking (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_009",
+    "positive": [
+      "cracked_skin",
+      "dry_skin",
+      "bladder_discomfort"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "blisters",
+          "text": "blisters (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "burning_micturition",
+          "text": "burning micturition (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "continuous_feel_of_urine",
+          "text": "continuous feel of urine (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Atopic dermatitis",
+          "display_name": "Atopik dermatit",
+          "matched_symptoms": [
+            "cracked_skin",
+            "dry_skin"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6568,
+          "explanation": "Atopik dermatit: bildirilen cracked skin (kaynak terimi), dry skin (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_010",
+    "positive": [
+      "mucoid_sputum",
+      "breathlessness",
+      "blister"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "status": "safety_clarification",
+      "candidates": [],
+      "questions": [
+        {
+          "symptom": "severe_difficulty_breathing",
+          "text": "Solunum güçlüğü ciddi mi; konuşmayı engelliyor mu?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "message": "Önce acil bulguları netleştirin. Yeni veya açıklanamayan göğüs ağrısı/nefes darlığı için sağlık değerlendirmesi alın. Ani felç bulguları ya da ciddi solunum güçlüğü varsa 112’yi arayın.",
+      "sources": [
+        "https://www.nhs.uk/symptoms/chest-pain/",
+        "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "https://www.nhs.uk/conditions/stroke/symptoms/",
+        "https://www.112.gov.tr/112-acm-projesi"
+      ]
+    }
+  },
+  {
+    "id": "mixed_011",
+    "positive": [
+      "loss_of_smell",
+      "sore_throat",
+      "blisters"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fever",
+          "text": "ateş var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "headache",
+          "text": "baş ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_012",
+    "positive": [
+      "grip_weakness",
+      "hand_numbness",
+      "bloating"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "diarrhoea",
+          "text": "ishal var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "nausea",
+          "text": "bulantı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "abdominal_pain",
+          "text": "karın ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Carpal tunnel syndrome",
+          "display_name": "Karpal tünel sendromu",
+          "matched_symptoms": [
+            "grip_weakness",
+            "hand_numbness"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.7011,
+          "explanation": "Karpal tünel sendromu: bildirilen grip weakness (kaynak terimi), hand numbness (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_013",
+    "positive": [
+      "weakness_in_limbs",
+      "neck_pain",
+      "blood_in_sputum"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "back_pain",
+          "text": "back pain (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "breathlessness",
+          "text": "nefes darlığı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "chest_pain",
+          "text": "göğüs ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Cervical spondylosis",
+          "display_name": "Servikal spondiloz",
+          "matched_symptoms": [
+            "neck_pain",
+            "weakness_in_limbs"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6568,
+          "explanation": "Servikal spondiloz: bildirilen neck pain (kaynak terimi), weakness in limbs (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_014",
+    "positive": [
+      "red_spots_over_body",
+      "mild_fever",
+      "blood_in_sputum"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "chills",
+          "text": "chills (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "headache",
+          "text": "baş ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "joint_pain",
+          "text": "joint pain (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Tuberculosis",
+          "display_name": "Tüberküloz",
+          "matched_symptoms": [
+            "blood_in_sputum",
+            "mild_fever"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6697,
+          "explanation": "Tüberküloz: bildirilen blood in sputum (kaynak terimi), mild fever (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_015",
+    "positive": [
+      "yellowing_of_eyes",
+      "yellowish_skin",
+      "bloody_stool"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "joint_pain",
+          "text": "joint pain (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "dark_urine",
+          "text": "dark urine (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_016",
+    "positive": [
+      "eye_tearing",
+      "severe_one_sided_headache",
+      "bloody_stool"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "constipation",
+          "text": "constipation (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "irritation_in_anus",
+          "text": "irritation in anus (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "pain_during_bowel_movements",
+          "text": "pain during bowel movements (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Cluster headache",
+          "display_name": "Küme baş ağrısı",
+          "matched_symptoms": [
+            "eye_tearing",
+            "severe_one_sided_headache"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Küme baş ağrısı: bildirilen eye tearing (kaynak terimi), severe one sided headache (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_017",
+    "positive": [
+      "congestion",
+      "redness_of_eyes",
+      "blurred_and_distorted_vision"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "irritability",
+          "text": "irritability (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "acidity",
+          "text": "acidity (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "anxiety",
+          "text": "anxiety (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Common Cold",
+          "display_name": "Soğuk algınlığı",
+          "matched_symptoms": [
+            "congestion",
+            "redness_of_eyes"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.7011,
+          "explanation": "Soğuk algınlığı: bildirilen congestion (kaynak terimi), redness of eyes (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_018",
+    "positive": [
+      "eye_discharge",
+      "itchy_eyes",
+      "blurred_vision"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "blocked_nose",
+          "text": "burun tıkanıklığı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "dry_eyes",
+          "text": "dry eyes (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "gritty_eyes",
+          "text": "gritty eyes (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Conjunctivitis",
+          "display_name": "Konjonktivit",
+          "matched_symptoms": [
+            "eye_discharge",
+            "itchy_eyes"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6568,
+          "explanation": "Konjonktivit: bildirilen eye discharge (kaynak terimi), itchy eyes (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_019",
+    "positive": [
+      "hard_stools",
+      "straining",
+      "breathlessness"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "status": "safety_clarification",
+      "candidates": [],
+      "questions": [
+        {
+          "symptom": "severe_difficulty_breathing",
+          "text": "Solunum güçlüğü ciddi mi; konuşmayı engelliyor mu?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "message": "Önce acil bulguları netleştirin. Yeni veya açıklanamayan göğüs ağrısı/nefes darlığı için sağlık değerlendirmesi alın. Ani felç bulguları ya da ciddi solunum güçlüğü varsa 112’yi arayın.",
+      "sources": [
+        "https://www.nhs.uk/symptoms/chest-pain/",
+        "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "https://www.nhs.uk/conditions/stroke/symptoms/",
+        "https://www.112.gov.tr/112-acm-projesi"
+      ]
+    }
+  },
+  {
+    "id": "mixed_020",
+    "positive": [
+      "blisters",
+      "dry_skin",
+      "breathlessness"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "status": "safety_clarification",
+      "candidates": [],
+      "questions": [
+        {
+          "symptom": "severe_difficulty_breathing",
+          "text": "Solunum güçlüğü ciddi mi; konuşmayı engelliyor mu?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "message": "Önce acil bulguları netleştirin. Yeni veya açıklanamayan göğüs ağrısı/nefes darlığı için sağlık değerlendirmesi alın. Ani felç bulguları ya da ciddi solunum güçlüğü varsa 112’yi arayın.",
+      "sources": [
+        "https://www.nhs.uk/symptoms/chest-pain/",
+        "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "https://www.nhs.uk/conditions/stroke/symptoms/",
+        "https://www.112.gov.tr/112-acm-projesi"
+      ]
+    }
+  },
+  {
+    "id": "mixed_021",
+    "positive": [
+      "dry_mouth",
+      "thirst",
+      "breathlessness"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "status": "safety_clarification",
+      "candidates": [],
+      "questions": [
+        {
+          "symptom": "severe_difficulty_breathing",
+          "text": "Solunum güçlüğü ciddi mi; konuşmayı engelliyor mu?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "message": "Önce acil bulguları netleştirin. Yeni veya açıklanamayan göğüs ağrısı/nefes darlığı için sağlık değerlendirmesi alın. Ani felç bulguları ya da ciddi solunum güçlüğü varsa 112’yi arayın.",
+      "sources": [
+        "https://www.nhs.uk/symptoms/chest-pain/",
+        "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "https://www.nhs.uk/conditions/stroke/symptoms/",
+        "https://www.112.gov.tr/112-acm-projesi"
+      ]
+    }
+  },
+  {
+    "id": "mixed_022",
+    "positive": [
+      "pain_behind_the_eyes",
+      "red_spots_over_body",
+      "bruising"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "back_pain",
+          "text": "back pain (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "chills",
+          "text": "chills (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "cramps",
+          "text": "cramps (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Dengue",
+          "display_name": "Dang humması",
+          "matched_symptoms": [
+            "pain_behind_the_eyes",
+            "red_spots_over_body"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6568,
+          "explanation": "Dang humması: bildirilen pain behind the eyes (kaynak terimi), red spots over body (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_023",
+    "positive": [
+      "increased_appetite",
+      "polyuria",
+      "burning_micturition"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "bladder_discomfort",
+          "text": "bladder discomfort (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "blurred_and_distorted_vision",
+          "text": "blurred and distorted vision (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "continuous_feel_of_urine",
+          "text": "continuous feel of urine (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Diabetes",
+          "display_name": "Diyabet",
+          "matched_symptoms": [
+            "increased_appetite",
+            "polyuria"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6864,
+          "explanation": "Diyabet: bildirilen increased appetite (kaynak terimi), polyuria (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_024",
+    "positive": [
+      "bloody_stool",
+      "irritation_in_anus",
+      "burning_pain"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "constipation",
+          "text": "constipation (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "numbness",
+          "text": "numbness (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "pain_during_bowel_movements",
+          "text": "pain during bowel movements (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Dimorphic hemorrhoids(piles)",
+          "display_name": "Hemoroid",
+          "matched_symptoms": [
+            "bloody_stool",
+            "irritation_in_anus"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Hemoroid: bildirilen bloody stool (kaynak terimi), irritation in anus (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_025",
+    "positive": [
+      "spotting_urination",
+      "burning_micturition",
+      "chest_pain"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "status": "safety_clarification",
+      "candidates": [],
+      "questions": [
+        {
+          "symptom": "persistent_sudden_chest_pain",
+          "text": "Göğüs ağrısı aniden başladı ve geçmiyor mu?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "chest_pressure_radiating",
+          "text": "Göğüste baskı ya da kola, sırta veya çeneye yayılan ağrı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "severe_difficulty_breathing",
+          "text": "Solunum güçlüğü ciddi mi; konuşmayı engelliyor mu?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "message": "Önce acil bulguları netleştirin. Yeni veya açıklanamayan göğüs ağrısı/nefes darlığı için sağlık değerlendirmesi alın. Ani felç bulguları ya da ciddi solunum güçlüğü varsa 112’yi arayın.",
+      "sources": [
+        "https://www.nhs.uk/symptoms/chest-pain/",
+        "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "https://www.nhs.uk/conditions/stroke/symptoms/",
+        "https://www.112.gov.tr/112-acm-projesi"
+      ]
+    }
+  },
+  {
+    "id": "mixed_026",
+    "positive": [
+      "blurred_vision",
+      "dry_eyes",
+      "chills"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "headache",
+          "text": "baş ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "malaise",
+          "text": "malaise (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Dry eye disease",
+          "display_name": "Kuru göz",
+          "matched_symptoms": [
+            "blurred_vision",
+            "dry_eyes"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.7393,
+          "explanation": "Kuru göz: bildirilen blurred vision (kaynak terimi), dry eyes (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_027",
+    "positive": [
+      "cognitive_difficulty",
+      "sleep_problems",
+      "chills"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "headache",
+          "text": "baş ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "malaise",
+          "text": "malaise (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "muscle_pain",
+          "text": "kas ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Fibromyalgia",
+          "display_name": "Fibromiyalji",
+          "matched_symptoms": [
+            "cognitive_difficulty",
+            "sleep_problems"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.7393,
+          "explanation": "Fibromiyalji: bildirilen cognitive difficulty (kaynak terimi), sleep problems (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_028",
+    "positive": [
+      "mouth_sores",
+      "pale_skin",
+      "cognitive_difficulty"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "balance_problems",
+          "text": "balance problems (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "numbness",
+          "text": "numbness (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "sleep_problems",
+          "text": "sleep problems (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Folate deficiency",
+          "display_name": "Folat eksikliği",
+          "matched_symptoms": [
+            "mouth_sores",
+            "pale_skin"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6568,
+          "explanation": "Folat eksikliği: bildirilen mouth sores (kaynak terimi), pale skin (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_029",
+    "positive": [
+      "dehydration",
+      "fever",
+      "coma"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "status": "emergency",
+      "candidates": [],
+      "questions": [],
+      "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+      "triggered_rules": [
+        "coma"
+      ],
+      "sources": [
+        "https://www.nhs.uk/symptoms/chest-pain/",
+        "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "https://www.nhs.uk/conditions/stroke/symptoms/",
+        "https://www.112.gov.tr/112-acm-projesi"
+      ]
+    }
+  },
+  {
+    "id": "mixed_030",
+    "positive": [
+      "dischromic_patches",
+      "nodal_skin_eruptions",
+      "coma"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "status": "emergency",
+      "candidates": [],
+      "questions": [],
+      "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+      "triggered_rules": [
+        "coma"
+      ],
+      "sources": [
+        "https://www.nhs.uk/symptoms/chest-pain/",
+        "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "https://www.nhs.uk/conditions/stroke/symptoms/",
+        "https://www.112.gov.tr/112-acm-projesi"
+      ]
+    }
+  },
+  {
+    "id": "mixed_031",
+    "positive": [
+      "ulcers_on_tongue",
+      "acidity",
+      "continuous_feel_of_urine"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "bladder_discomfort",
+          "text": "bladder discomfort (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "blurred_and_distorted_vision",
+          "text": "blurred and distorted vision (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "burning_micturition",
+          "text": "burning micturition (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "GERD",
+          "display_name": "Gastroözofageal reflü",
+          "matched_symptoms": [
+            "acidity",
+            "ulcers_on_tongue"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6568,
+          "explanation": "Gastroözofageal reflü: bildirilen acidity (kaynak terimi), ulcers on tongue (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_032",
+    "positive": [
+      "upper_abdominal_pain",
+      "indigestion",
+      "constipation"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "abdominal_pain",
+          "text": "karın ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "nausea",
+          "text": "bulantı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "vomiting",
+          "text": "kusma var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Gastritis",
+          "display_name": "Gastrit",
+          "matched_symptoms": [
+            "indigestion",
+            "upper_abdominal_pain"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6848,
+          "explanation": "Gastrit: bildirilen indigestion (kaynak terimi), upper abdominal pain (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_033",
+    "positive": [
+      "sunken_eyes",
+      "dehydration",
+      "continuous_feel_of_urine"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "abdominal_pain",
+          "text": "karın ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "bladder_discomfort",
+          "text": "bladder discomfort (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "burning_micturition",
+          "text": "burning micturition (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Gastroenteritis",
+          "display_name": "Gastroenterit",
+          "matched_symptoms": [
+            "dehydration",
+            "sunken_eyes"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6568,
+          "explanation": "Gastroenterit: bildirilen dehydration (kaynak terimi), sunken eyes (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_034",
+    "positive": [
+      "insomnia",
+      "persistent_worry",
+      "continuous_sneezing"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "chest_pain",
+          "text": "göğüs ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "chills",
+          "text": "chills (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "congestion",
+          "text": "congestion (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Generalized anxiety disorder",
+          "display_name": "Yaygın kaygı bozukluğu",
+          "matched_symptoms": [
+            "insomnia",
+            "persistent_worry"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6864,
+          "explanation": "Yaygın kaygı bozukluğu: bildirilen insomnia (kaynak terimi), persistent worry (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_035",
+    "positive": [
+      "breathlessness",
+      "chest_pain",
+      "cramps"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "status": "emergency",
+      "candidates": [],
+      "questions": [],
+      "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+      "triggered_rules": [
+        "chest_pain_with_associated_symptoms"
+      ],
+      "sources": [
+        "https://www.nhs.uk/symptoms/chest-pain/",
+        "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "https://www.nhs.uk/conditions/stroke/symptoms/",
+        "https://www.112.gov.tr/112-acm-projesi"
+      ]
+    }
+  },
+  {
+    "id": "mixed_036",
+    "positive": [
+      "yellow_urine",
+      "lethargy",
+      "cramps"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "itching",
+          "text": "kaşıntı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "loss_of_appetite",
+          "text": "loss of appetite (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "malaise",
+          "text": "malaise (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_037",
+    "positive": [
+      "yellowing_of_eyes",
+      "yellowish_skin",
+      "cramps"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "joint_pain",
+          "text": "joint pain (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "dark_urine",
+          "text": "dark urine (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_038",
+    "positive": [
+      "dark_urine",
+      "joint_pain",
+      "dehydration"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "diarrhoea",
+          "text": "ishal var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "loss_of_appetite",
+          "text": "loss of appetite (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_039",
+    "positive": [
+      "coma",
+      "stomach_bleeding",
+      "diarrhoea"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "status": "emergency",
+      "candidates": [],
+      "questions": [],
+      "message": "Acil değerlendirme gerektirebilecek bulgular var. Türkiye’de 112’yi arayın. Bu bir hastalık tanısı değildir.",
+      "triggered_rules": [
+        "coma"
+      ],
+      "sources": [
+        "https://www.nhs.uk/symptoms/chest-pain/",
+        "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "https://www.nhs.uk/conditions/stroke/symptoms/",
+        "https://www.112.gov.tr/112-acm-projesi"
+      ]
+    }
+  },
+  {
+    "id": "mixed_040",
+    "positive": [
+      "lack_of_concentration",
+      "loss_of_balance",
+      "depression"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "dizziness",
+          "text": "baş dönmesi var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "headache",
+          "text": "baş ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "irritability",
+          "text": "irritability (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Hypertension",
+          "display_name": "Hipertansiyon",
+          "matched_symptoms": [
+            "lack_of_concentration",
+            "loss_of_balance"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6697,
+          "explanation": "Hipertansiyon: bildirilen lack of concentration (kaynak terimi), loss of balance (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_041",
+    "positive": [
+      "abnormal_menstruation",
+      "fast_heart_rate",
+      "difficulty_eating"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "irritability",
+          "text": "irritability (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "mood_swings",
+          "text": "mood swings (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "sweating",
+          "text": "terleme var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_042",
+    "positive": [
+      "anxiety",
+      "drying_and_tingling_lips",
+      "difficulty_swallowing"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "blurred_and_distorted_vision",
+          "text": "blurred and distorted vision (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "ear_pain",
+          "text": "kulak ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "excessive_hunger",
+          "text": "excessive hunger (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Hypoglycemia",
+          "display_name": "Hipoglisemi",
+          "matched_symptoms": [
+            "anxiety",
+            "drying_and_tingling_lips"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Hipoglisemi: bildirilen anxiety (kaynak terimi), drying and tingling lips (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_043",
+    "positive": [
+      "brittle_nails",
+      "cold_hands_and_feets",
+      "dry_eyes"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "abnormal_menstruation",
+          "text": "abnormal menstruation (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "blurred_vision",
+          "text": "blurred vision (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "depression",
+          "text": "depression (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Hypothyroidism",
+          "display_name": "Hipotiroidi",
+          "matched_symptoms": [
+            "brittle_nails",
+            "cold_hands_and_feets"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Hipotiroidi: bildirilen brittle nails (kaynak terimi), cold hands and feets (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_044",
+    "positive": [
+      "blister",
+      "red_sore_around_nose",
+      "dischromic_patches"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "high_fever",
+          "text": "yüksek ateş var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "itching",
+          "text": "kaşıntı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "nodal_skin_eruptions",
+          "text": "nodal skin eruptions (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Impetigo",
+          "display_name": "İmpetigo",
+          "matched_symptoms": [
+            "blister",
+            "red_sore_around_nose"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "İmpetigo: bildirilen blister (kaynak terimi), red sore around nose (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_045",
+    "positive": [
+      "muscle_ache",
+      "sore_throat",
+      "distention_of_abdomen"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "cough",
+          "text": "öksürük var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fever",
+          "text": "ateş var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_046",
+    "positive": [
+      "pallor",
+      "palpitations",
+      "dizziness"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "nausea",
+          "text": "bulantı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "sweating",
+          "text": "terleme var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Iron deficiency anemia",
+          "display_name": "Demir eksikliği anemisi",
+          "matched_symptoms": [
+            "pallor",
+            "palpitations"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.7066,
+          "explanation": "Demir eksikliği anemisi: bildirilen pallor (kaynak terimi), çarpıntı belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_047",
+    "positive": [
+      "bloating",
+      "constipation",
+      "drying_and_tingling_lips"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "diarrhoea",
+          "text": "ishal var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "abdominal_pain",
+          "text": "karın ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_048",
+    "positive": [
+      "weight_loss",
+      "dark_urine",
+      "dry_skin"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "itching",
+          "text": "kaşıntı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "excessive_hunger",
+          "text": "excessive hunger (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_049",
+    "positive": [
+      "blood_in_urine",
+      "flank_pain",
+      "dry_skin"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "blisters",
+          "text": "blisters (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "cracked_skin",
+          "text": "cracked skin (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "groin_pain",
+          "text": "groin pain (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Kidney stones",
+          "display_name": "Böbrek taşı",
+          "matched_symptoms": [
+            "blood_in_urine",
+            "flank_pain"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6864,
+          "explanation": "Böbrek taşı: bildirilen blood in urine (kaynak terimi), flank pain (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_050",
+    "positive": [
+      "flatulence",
+      "bloating",
+      "ear_itching"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "diarrhoea",
+          "text": "ishal var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "nausea",
+          "text": "bulantı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "abdominal_pain",
+          "text": "karın ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_051",
+    "positive": [
+      "muscle_spasm",
+      "tenderness",
+      "drying_and_tingling_lips"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "anxiety",
+          "text": "anxiety (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "blurred_and_distorted_vision",
+          "text": "blurred and distorted vision (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "excessive_hunger",
+          "text": "excessive hunger (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Lumbar muscle strain",
+          "display_name": "Bel kası zorlanması",
+          "matched_symptoms": [
+            "muscle_spasm",
+            "tenderness"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Bel kası zorlanması: bildirilen muscle spasm (kaynak terimi), tenderness (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_052",
+    "positive": [
+      "muscle_pain",
+      "chills",
+      "ear_pain"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "high_fever",
+          "text": "yüksek ateş var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "ear_discharge",
+          "text": "ear discharge (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_053",
+    "positive": [
+      "visual_disturbances",
+      "acidity",
+      "eye_discharge"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "blurred_and_distorted_vision",
+          "text": "blurred and distorted vision (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "chest_pain",
+          "text": "göğüs ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "cough",
+          "text": "öksürük var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Migraine",
+          "display_name": "Migren",
+          "matched_symptoms": [
+            "acidity",
+            "visual_disturbances"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6568,
+          "explanation": "Migren: bildirilen acidity (kaynak terimi), visual disturbances (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_054",
+    "positive": [
+      "breathing_pauses_sleep",
+      "daytime_sleepiness",
+      "excessive_hunger"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "blurred_and_distorted_vision",
+          "text": "blurred and distorted vision (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "headache",
+          "text": "baş ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Obstructive sleep apnea",
+          "display_name": "Obstrüktif uyku apnesi",
+          "matched_symptoms": [
+            "breathing_pauses_sleep",
+            "daytime_sleepiness"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.713,
+          "explanation": "Obstrüktif uyku apnesi: bildirilen breathing pauses sleep (kaynak terimi), daytime sleepiness (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_055",
+    "positive": [
+      "difficulty_eating",
+      "mouth_pain",
+      "excessive_hunger"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "blurred_and_distorted_vision",
+          "text": "blurred and distorted vision (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "headache",
+          "text": "baş ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Oral candidiasis",
+          "display_name": "Ağız kandidiyazı",
+          "matched_symptoms": [
+            "difficulty_eating",
+            "mouth_pain"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.713,
+          "explanation": "Ağız kandidiyazı: bildirilen difficulty eating (kaynak terimi), mouth pain (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_056",
+    "positive": [
+      "hip_joint_pain",
+      "knee_pain",
+      "excessive_hunger"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "blurred_and_distorted_vision",
+          "text": "blurred and distorted vision (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "headache",
+          "text": "baş ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Osteoarthristis",
+          "display_name": "Osteoartrit",
+          "matched_symptoms": [
+            "hip_joint_pain",
+            "knee_pain"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.713,
+          "explanation": "Osteoartrit: bildirilen hip joint pain (kaynak terimi), knee pain (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_057",
+    "positive": [
+      "ear_itching",
+      "ear_discharge",
+      "fast_heart_rate"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "ear_pain",
+          "text": "kulak ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "hearing_difficulty",
+          "text": "hearing difficulty (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Otitis externa",
+          "display_name": "Dış kulak yolu iltihabı",
+          "matched_symptoms": [
+            "ear_discharge",
+            "ear_itching"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6768,
+          "explanation": "Dış kulak yolu iltihabı: bildirilen ear discharge (kaynak terimi), ear itching (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_058",
+    "positive": [
+      "ear_discharge",
+      "hearing_difficulty",
+      "fast_heart_rate"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "ear_pain",
+          "text": "kulak ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "sweating",
+          "text": "terleme var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Otitis externa",
+          "display_name": "Dış kulak yolu iltihabı",
+          "matched_symptoms": [
+            "ear_discharge",
+            "hearing_difficulty"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Dış kulak yolu iltihabı: bildirilen ear discharge (kaynak terimi), hearing difficulty (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        },
+        {
+          "disease": "Otitis media",
+          "display_name": "Orta kulak iltihabı",
+          "matched_symptoms": [
+            "ear_discharge",
+            "hearing_difficulty"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Orta kulak iltihabı: bildirilen ear discharge (kaynak terimi), hearing difficulty (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_059",
+    "positive": [
+      "shortness_of_breath",
+      "trembling",
+      "fatigue"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "status": "safety_clarification",
+      "candidates": [],
+      "questions": [
+        {
+          "symptom": "severe_difficulty_breathing",
+          "text": "Solunum güçlüğü ciddi mi; konuşmayı engelliyor mu?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "message": "Önce acil bulguları netleştirin. Yeni veya açıklanamayan göğüs ağrısı/nefes darlığı için sağlık değerlendirmesi alın. Ani felç bulguları ya da ciddi solunum güçlüğü varsa 112’yi arayın.",
+      "sources": [
+        "https://www.nhs.uk/symptoms/chest-pain/",
+        "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "https://www.nhs.uk/conditions/stroke/symptoms/",
+        "https://www.112.gov.tr/112-acm-projesi"
+      ]
+    }
+  },
+  {
+    "id": "mixed_060",
+    "positive": [
+      "trembling",
+      "palpitations",
+      "flank_pain"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "sweating",
+          "text": "terleme var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "breathlessness",
+          "text": "nefes darlığı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_061",
+    "positive": [
+      "altered_sensorium",
+      "weakness_of_one_body_side",
+      "fever"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "status": "safety_clarification",
+      "candidates": [],
+      "questions": [
+        {
+          "symptom": "sudden_one_sided_weakness",
+          "text": "Güçsüzlük aniden ve vücudun tek tarafında mı başladı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "message": "Önce acil bulguları netleştirin. Yeni veya açıklanamayan göğüs ağrısı/nefes darlığı için sağlık değerlendirmesi alın. Ani felç bulguları ya da ciddi solunum güçlüğü varsa 112’yi arayın.",
+      "sources": [
+        "https://www.nhs.uk/symptoms/chest-pain/",
+        "https://www.nhs.uk/symptoms/shortness-of-breath/",
+        "https://www.nhs.uk/conditions/stroke/symptoms/",
+        "https://www.112.gov.tr/112-acm-projesi"
+      ]
+    }
+  },
+  {
+    "id": "mixed_062",
+    "positive": [
+      "internal_itching",
+      "passage_of_gases",
+      "flank_pain"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "abdominal_pain",
+          "text": "karın ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "blood_in_urine",
+          "text": "blood in urine (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "groin_pain",
+          "text": "groin pain (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Peptic ulcer diseae",
+          "display_name": "Peptik ülser",
+          "matched_symptoms": [
+            "internal_itching",
+            "passage_of_gases"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Peptik ülser: bildirilen internal itching (kaynak terimi), passage of gases (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_063",
+    "positive": [
+      "burning_pain",
+      "weakness",
+      "flatulence"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "abdominal_pain",
+          "text": "karın ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "bloating",
+          "text": "bloating (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "diarrhoea",
+          "text": "ishal var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Peripheral neuropathy",
+          "display_name": "Periferik nöropati",
+          "matched_symptoms": [
+            "burning_pain",
+            "weakness"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6568,
+          "explanation": "Periferik nöropati: bildirilen burning pain (kaynak terimi), weakness (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_064",
+    "positive": [
+      "painful_swallowing",
+      "swollen_neck_glands",
+      "fluid_overload"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "abdominal_pain",
+          "text": "karın ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "cough",
+          "text": "öksürük var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "distention_of_abdomen",
+          "text": "distention of abdomen (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Pharyngitis",
+          "display_name": "Farenjit",
+          "matched_symptoms": [
+            "painful_swallowing",
+            "swollen_neck_glands"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Farenjit: bildirilen painful swallowing (kaynak terimi), swollen neck glands (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_065",
+    "positive": [
+      "rusty_sputum",
+      "fast_heart_rate",
+      "hand_tingling"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "abnormal_menstruation",
+          "text": "abnormal menstruation (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "breathlessness",
+          "text": "nefes darlığı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "chest_pain",
+          "text": "göğüs ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Pneumonia",
+          "display_name": "Zatürre",
+          "matched_symptoms": [
+            "fast_heart_rate",
+            "rusty_sputum"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6568,
+          "explanation": "Zatürre: bildirilen fast heart rate (kaynak terimi), rusty sputum (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_066",
+    "positive": [
+      "lower_abdominal_pain",
+      "menstrual_cramps",
+      "grip_weakness"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "back_pain",
+          "text": "back pain (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "hand_numbness",
+          "text": "hand numbness (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "hand_tingling",
+          "text": "hand tingling (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Primary dysmenorrhea",
+          "display_name": "Primer dismenore",
+          "matched_symptoms": [
+            "lower_abdominal_pain",
+            "menstrual_cramps"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Primer dismenore: bildirilen lower abdominal pain (kaynak terimi), menstrual cramps (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_067",
+    "positive": [
+      "inflammatory_nails",
+      "silver_like_dusting",
+      "grip_weakness"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "hand_numbness",
+          "text": "hand numbness (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "hand_tingling",
+          "text": "hand tingling (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "joint_pain",
+          "text": "joint pain (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Psoriasis",
+          "display_name": "Sedef hastalığı",
+          "matched_symptoms": [
+            "inflammatory_nails",
+            "silver_like_dusting"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Sedef hastalığı: bildirilen inflammatory nails (kaynak terimi), silver like dusting (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_068",
+    "positive": [
+      "leg_weakness",
+      "radiating_leg_pain",
+      "gritty_eyes"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "blurred_vision",
+          "text": "blurred vision (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "dry_eyes",
+          "text": "dry eyes (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "numbness",
+          "text": "numbness (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Sciatica",
+          "display_name": "Siyatik",
+          "matched_symptoms": [
+            "leg_weakness",
+            "radiating_leg_pain"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Siyatik: bildirilen leg weakness (kaynak terimi), radiating leg pain (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_069",
+    "positive": [
+      "neck_tension",
+      "scalp_tenderness",
+      "groin_pain"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "blood_in_urine",
+          "text": "blood in urine (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "flank_pain",
+          "text": "flank pain (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "headache",
+          "text": "baş ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Tension-type headache",
+          "display_name": "Gerilim tipi baş ağrısı",
+          "matched_symptoms": [
+            "neck_tension",
+            "scalp_tenderness"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Gerilim tipi baş ağrısı: bildirilen boyunda gerginlik, saçlı deride hassasiyet belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_070",
+    "positive": [
+      "difficulty_swallowing",
+      "swollen_lymph_nodes",
+      "hearing_difficulty"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "ear_discharge",
+          "text": "ear discharge (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "ear_itching",
+          "text": "ear itching (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "fever",
+          "text": "ateş var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Tonsillitis",
+          "display_name": "Tonsillit",
+          "matched_symptoms": [
+            "difficulty_swallowing",
+            "swollen_lymph_nodes"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6864,
+          "explanation": "Tonsillit: bildirilen difficulty swallowing (kaynak terimi), swollen lymph nodes (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_071",
+    "positive": [
+      "blood_in_sputum",
+      "mild_fever",
+      "increased_appetite"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "high_fever",
+          "text": "yüksek ateş var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "lethargy",
+          "text": "lethargy (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "malaise",
+          "text": "malaise (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_072",
+    "positive": [
+      "belly_pain",
+      "toxic_look_(typhos)",
+      "inflammatory_nails"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "abdominal_pain",
+          "text": "karın ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "chills",
+          "text": "chills (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "constipation",
+          "text": "constipation (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Typhoid",
+          "display_name": "Tifo",
+          "matched_symptoms": [
+            "belly_pain",
+            "toxic_look_(typhos)"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Tifo: bildirilen belly pain (kaynak terimi), toxic look (typhos) (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_073",
+    "positive": [
+      "bladder_discomfort",
+      "continuous_feel_of_urine",
+      "imbalance"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "burning_micturition",
+          "text": "burning micturition (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "foul_smell_of_urine",
+          "text": "foul smell of urine (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "nausea",
+          "text": "bulantı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Urinary tract infection",
+          "display_name": "İdrar yolu enfeksiyonu",
+          "matched_symptoms": [
+            "bladder_discomfort",
+            "continuous_feel_of_urine"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "İdrar yolu enfeksiyonu: bildirilen bladder discomfort (kaynak terimi), continuous feel of urine (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_074",
+    "positive": [
+      "raised_wheals",
+      "itching",
+      "hearing_difficulty"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "skin_rash",
+          "text": "deri döküntüsü var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "ear_discharge",
+          "text": "ear discharge (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "ear_pain",
+          "text": "kulak ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_075",
+    "positive": [
+      "bruising",
+      "cramps",
+      "increased_appetite"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "blurred_and_distorted_vision",
+          "text": "blurred and distorted vision (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "excessive_hunger",
+          "text": "excessive hunger (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "lethargy",
+          "text": "lethargy (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Varicose veins",
+          "display_name": "Varis",
+          "matched_symptoms": [
+            "bruising",
+            "cramps"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Varis: bildirilen bruising (kaynak terimi), cramps (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "legacy_unverified"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_076",
+    "positive": [
+      "imbalance",
+      "vertigo",
+      "hip_joint_pain"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "joint_pain",
+          "text": "joint pain (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "knee_pain",
+          "text": "knee pain (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "nausea",
+          "text": "bulantı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Vestibular neuritis",
+          "display_name": "Vestibüler nörit",
+          "matched_symptoms": [
+            "imbalance",
+            "vertigo"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6667,
+          "explanation": "Vestibüler nörit: bildirilen imbalance (kaynak terimi), vertigo (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_077",
+    "positive": [
+      "balance_problems",
+      "pale_skin",
+      "indigestion"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "vomiting",
+          "text": "kusma var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "abdominal_pain",
+          "text": "karın ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "possible_conditions",
+      "candidates": [
+        {
+          "disease": "Vitamin B12 deficiency",
+          "display_name": "B12 vitamini eksikliği",
+          "matched_symptoms": [
+            "balance_problems",
+            "pale_skin"
+          ],
+          "explicit_conflicts": [],
+          "compatibility": 0.6918,
+          "explanation": "B12 vitamini eksikliği: bildirilen balance problems (kaynak terimi), pale skin (kaynak terimi) belirtileri kaynak profilinde yer alıyor. Yanıtlanmayan belirtiler bilinmiyor kabul edildi; bu eşleşme tanı koymaz.",
+          "source_review_status": "source_checked_needs_clinical_review"
+        }
+      ],
+      "message": "En fazla üç olası durum; kesin tanı veya hastalık olasılığı değildir. Yakınmalar sürüyor ya da kötüleşiyorsa sağlık değerlendirmesi alın."
+    }
+  },
+  {
+    "id": "mixed_078",
+    "positive": [
+      "bone_pain",
+      "muscle_weakness",
+      "inflammatory_nails"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "fatigue",
+          "text": "yorgunluk var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "abnormal_menstruation",
+          "text": "abnormal menstruation (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "diarrhoea",
+          "text": "ishal var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  },
+  {
+    "id": "mixed_079",
+    "positive": [
+      "mild_fever",
+      "muscle_pain",
+      "internal_itching"
+    ],
+    "is_synthetic": true,
+    "ground_truth_diagnosis": null,
+    "purpose": "İki profil belirtisi + başka kaynaktan bir dikkat dağıtıcı; hasta örneği değildir.",
+    "result": {
+      "unknown_input": [],
+      "unanswered_are_absent": false,
+      "clinical_probability": false,
+      "questions": [
+        {
+          "symptom": "chills",
+          "text": "chills (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "headache",
+          "text": "baş ağrısı var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        },
+        {
+          "symptom": "swelled_lymph_nodes",
+          "text": "swelled lymph nodes (kaynak terimi) var mı?",
+          "answers": [
+            "var",
+            "yok",
+            "bilmiyorum"
+          ]
+        }
+      ],
+      "status": "low_compatibility",
+      "candidates": [],
+      "message": "Bilinen profillerle yeterli uyum bulunamadı. Ek bilgi ve gerekirse sağlık değerlendirmesi gerekir."
+    }
+  }
+]

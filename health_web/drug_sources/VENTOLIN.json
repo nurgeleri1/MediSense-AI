@@ -1,0 +1,34 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 3,
+  "data": [
+    {
+      "name": "VENTOLIN 2,5 MG/2,5 ML NEBÜLİZASYON ÇÖZELTİSİ",
+      "element": "SALBUTAMOL SÜLFAT",
+      "firmName": "GLAXOSMITHKLINE İLAÇLARI SAN. VE TİC. AŞ.",
+      "confirmationDateKub": "08/10/2026",
+      "confirmationDateKt": "08/10/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKBVENTOLN25MGNEBL_9e829fcd-95ad-4711-b5d4-791ebeecec57.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKTVENTOLN25MGNEBL_eca76489-3a40-4f24-8840-322c2669df48.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VENTOLIN 100 MCG BASINÇLI INHALASYON SUSPANSIYONU",
+      "element": "SALBUTAMOL",
+      "firmName": "GLAXOSMITHKLINE ILAÇLARI SAN. VE TIC. A.Ş.",
+      "confirmationDateKub": "03/07/2025",
+      "confirmationDateKt": "03/07/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKBVENTOLN100NH_03_07_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKTVENTOLN100NH_03_07_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VENTOLIN 2 MG/5 ML şURUP",
+      "element": "SALBUTAMOL",
+      "firmName": "GlaxoSmithKline İlaçları Sanayi ve Ticaret A.Ş.",
+      "confirmationDateKub": "18/05/2023",
+      "confirmationDateKt": "18/05/2023",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ventolinkubtemiz_d2333d15-2a14-49c5-8300-11b5cdd862ea.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ventolinkttemiz_a7f45d47-085c-4ac8-adfb-bc744c8d124e.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

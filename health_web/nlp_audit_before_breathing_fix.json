@@ -1,0 +1,2260 @@
+{
+  "summary": {
+    "total": 68,
+    "passed": 45,
+    "fact_and_triage_passed": 56,
+    "failed_checks": {
+      "facts": 12,
+      "duration": 3,
+      "severity": 4,
+      "trend": 4,
+      "status": 2
+    },
+    "protected_hashes_unchanged": true,
+    "protected_hashes": {
+      "app.py": "7aad85a137de95fb319550d47df37d49ed98856e330eb8c65d3dfe13e19518ff",
+      "assessment_policy.py": "6d58095eabdccde99e5b6294cc4567fd9d5ac451c53e1e6dfed7b61bdc62f24c",
+      "asset_integrity.py": "0afc582bcd4423f95373cb517a82cd3c469d958f065f792157590646ee39ff82",
+      "build_drug_knowledge.py": "429a54152eadbee169f434c1ff7322d5174ddecbecbbb20248832d33f6372633",
+      "build_expansion_report.py": "f072f8ecd3929629ebf15421848e83c470f8d6768e360b6116d6861a3c31694c",
+      "build_recommendation_report.py": "b95a713f359d12e18ca21863891737c3f69e8bc69531013d8b8dd5475e4be1ea",
+      "check_expansion_conversations.py": "77a17fb9cbaaec71ddc5199f1428b6cce3c06d97c6b9e93d9f03084029c0e303",
+      "compare_compatibility_102.py": "67117566d7a133e476c4d353a81ed02bd39a48bba42cfb6315e03a9f8852ebbc",
+      "complete_medicine_expansion.py": "1bbd61026d79759bac55d18fb456452e2fd8444dca22d7e231f4614606dba156",
+      "condition_catalog.py": "6316a9f7f18b12021b7dd68fb0bff0226fb6d14104a070a0c98cd96fb64e14fd",
+      "conversation.py": "2fc19e91f20fbd6d3d3675ae038b3e73a758d8073d47666742f96da4d1299252",
+      "department_guidance.py": "67bc26bdf6f8eaf46d3a19c37e7328ed26a050767517120735fd72833de704f3",
+      "drug_conditions.py": "376b80691579d07e309a0ce72043c6a554795cce5092b93c403b0de3e58be699",
+      "expand_medicine_sources.py": "9e83f2fa8153f617c6d7b8d623b0b73bfbef8bfd1bbf388a838d771a12fc62e3",
+      "exposure_safety.py": "2780334d0e52e99d6d03355051f5f8c93cf0d1a5604a1a252c4032289f4db7aa",
+      "fetch_drug_sources.py": "bffec8bb567c740f30f63327085b0596843aef09e07ef3e29a21fbec9c33dd6b",
+      "final_assessment.py": "a9d9c99bcdd8c433425b49d1d80254a03e1f47ee4d94a9936b77784e3ea75e3d",
+      "followup_prompts.py": "f5cd97308cba626eb4ea7aa4c6a307e5394dea2b4d48c4d9e4e308be409a0ed1",
+      "health_recommendations.py": "501dd54346fb850ba7e4173f6d77f699336660ed46769d15d2b72a3abcd6aba2",
+      "health_scope.py": "29340225c75ae020b626fc8538df7d9f1e0711d3bb7c9d4819b9d62944b832f6",
+      "labels.py": "306fa78576dde5cdc19b2e2f7f39587e7a1afbb6d230d74353b078110bf97b87",
+      "mapping_102.py": "55abafbbbde1f3e023a835eab57b1063ec61757c9cfa0951aed40caec33af3f2",
+      "medical_information.py": "0eb86493c082c95dae2384d7b3dce603eba24aaa3ab6e5ec657798ec6b17e4a3",
+      "medicines.py": "676cdf5e54b7b52748cbb8e63744dfc9db631b48fce09631edb1e489f294ddb7",
+      "medicine_catalog.py": "cbe07a31100702dc804cd6255f1d1e0d92f6205027bed9d244d2b7c2088205b9",
+      "model_102.py": "ad7b8d95a772184bf4372d98b717e1d931d201779e8365129f32529947484587",
+      "prepare_support_102.py": "fdb7c7874bf5dd41bb3a62781670fade4a7318a43a10f8d24769ba7873d21dfa",
+      "record_condition_batch.py": "c62f7cfc7acc0a0e9e799c4c1352902b9cc3e70d9bd8c4d26455f1f89300400f",
+      "response_presentation.py": "fd5270b815bd1c5b6ea4168767587e15548f2ca8dcc7688fc9bbe485fec435bd",
+      "reviewed_advice_batches.py": "bf10e61a17a781ad1e64496c164f7dffeffbbd587b2131c67bfa210d59c75fa6",
+      "run_expansion_checks.py": "5c9ca66a9d1d22ac64ade8a668358190112903525ef185e42a5d00a32fec818c",
+      "smoke_chat.py": "ea4f5b241ecbf2e133f2dd0913cb19feeb675c3b2aa66078ebbab0591dc41479",
+      "source_links.py": "a74a16e2881f921c3ca1c5e91c0253af0dd7c215107291608e75b1c46dc473b9",
+      "symptom_compatibility.py": "15f0ed2d87dff440fd4359d364e513e574734bdf6fea1d8b77133d00fb4c4c0c",
+      "train_medisense_102.py": "8a77873f1b6b4e3804c4d8504e544c230c0ef5420ea3720039254effa801999c",
+      "turkish_nlp.py": "455114a8c2f6343b60ff368d8c1916a58f63417bec7987ef07f75974d03f60ce",
+      "validate_migration_102.py": "4180a5acc56b0ef9fbd57c0c989e9d1accd5343128c959408cad8ad26221dae7",
+      "web_safety.py": "c066149657a87d0206f30a9628d631cb908d73d913f5adad0496246cc6d1acfe",
+      "models_102\\comparison.csv": "a685b6ff9297f249b65d41da3b33076168a1a309582436e9529e0ed795fd3a42",
+      "models_102\\extra_trees.joblib": "8fe3ccdacb246e9c28007c0c607bb99d352067f3b688808ec36e08bdf22860c3",
+      "models_102\\logistic_regression.joblib": "4a292c6b1571c8550f5d07171e89f99d8bd582ccc4eaea04159ddbbe87455601",
+      "models_102\\metadata.json": "e56f0ea13bec0c90f18796ab3d1634c0e773085ab02ee4d9c53a9a94df9745aa",
+      "models_102\\random_forest.joblib": "10749e2de6980ee8c91efd94c77dd9016d6569e0ed80de32c5bb76424d0cb82b"
+    }
+  },
+  "results": [
+    {
+      "scenario": {
+        "id": "D01",
+        "category": "daily",
+        "text": "Başım ağrıyor.",
+        "expected_facts": {
+          "headache": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "headache": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "D02",
+        "category": "daily",
+        "text": "basim agriyor",
+        "expected_facts": {
+          "headache": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "headache": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "D03",
+        "category": "daily",
+        "text": "BAŞIM AĞRIYOR",
+        "expected_facts": {
+          "headache": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "headache": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "D04",
+        "category": "daily",
+        "text": "Başım ağrıyo.",
+        "expected_facts": {
+          "headache": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {},
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": false,
+        "triage": true
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "D05",
+        "category": "daily",
+        "text": "Kafam ağrıyor.",
+        "expected_facts": {
+          "headache": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "headache": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "D06",
+        "category": "daily",
+        "text": "Çok halsizim.",
+        "expected_facts": {
+          "fatigue": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "fatigue": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "R01",
+        "category": "respiratory",
+        "text": "Hapşırma var.",
+        "expected_facts": {
+          "sneezing": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "sneezing": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "R02",
+        "category": "respiratory",
+        "text": "Hapşırıyorum.",
+        "expected_facts": {
+          "sneezing": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {},
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": false,
+        "triage": true
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "R03",
+        "category": "respiratory",
+        "text": "Sürekli hapşırıyorum.",
+        "expected_facts": {
+          "continuous_sneezing": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {},
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": false,
+        "triage": true
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "R04",
+        "category": "respiratory",
+        "text": "Öksürüyorum.",
+        "expected_facts": {
+          "cough": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "cough": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "R05",
+        "category": "respiratory",
+        "text": "Öksürdüm.",
+        "expected_facts": {
+          "cough": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {},
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": false,
+        "triage": true
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "R06",
+        "category": "respiratory",
+        "text": "Öksürüğüm var.",
+        "expected_facts": {
+          "cough": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "cough": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "R07",
+        "category": "respiratory",
+        "text": "Burnum akıyor.",
+        "expected_facts": {
+          "runny_nose": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "runny_nose": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "R08",
+        "category": "respiratory",
+        "text": "Burun akıntım var.",
+        "expected_facts": {
+          "runny_nose": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "runny_nose": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "R09",
+        "category": "respiratory",
+        "text": "Burnum akıyo ve öksürüyom.",
+        "expected_facts": {
+          "runny_nose": "var",
+          "cough": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {},
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": false,
+        "triage": true
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "T01",
+        "category": "duration",
+        "text": "2 gündür öksürüyorum.",
+        "expected_facts": {
+          "cough": "var"
+        },
+        "pending": null,
+        "expected_duration": [
+          "2 gundur"
+        ],
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "cough": "var"
+        },
+        "triage": {},
+        "duration": [
+          "2 gundur"
+        ],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "duration": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "T02",
+        "category": "duration",
+        "text": "İki gündür burnum akıyor.",
+        "expected_facts": {
+          "runny_nose": "var"
+        },
+        "pending": null,
+        "expected_duration": [
+          "iki gundur"
+        ],
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "runny_nose": "var"
+        },
+        "triage": {},
+        "duration": [
+          "iki gundur"
+        ],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "duration": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "T03",
+        "category": "duration",
+        "text": "Dün başladı, başım ağrıyor.",
+        "expected_facts": {
+          "headache": "var"
+        },
+        "pending": null,
+        "expected_duration": [
+          "dun basladi"
+        ],
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "headache": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "duration": false
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "T04",
+        "category": "duration",
+        "text": "Dün geceden beri midem bulanıyor.",
+        "expected_facts": {
+          "nausea": "var"
+        },
+        "pending": null,
+        "expected_duration": [
+          "dun geceden beri"
+        ],
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "nausea": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "duration": false
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "T05",
+        "category": "duration",
+        "text": "3 saattir karnım ağrıyor.",
+        "expected_facts": {
+          "abdominal_pain": "var"
+        },
+        "pending": null,
+        "expected_duration": [
+          "3 saattir"
+        ],
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "abdominal_pain": "var"
+        },
+        "triage": {},
+        "duration": [
+          "3 saattir"
+        ],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "duration": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "T06",
+        "category": "duration",
+        "text": "Bir haftadır öksürüyorum.",
+        "expected_facts": {
+          "cough": "var"
+        },
+        "pending": null,
+        "expected_duration": [
+          "bir haftadir"
+        ],
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "cough": "var"
+        },
+        "triage": {},
+        "duration": [
+          "bir haftadir"
+        ],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "duration": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "S01",
+        "category": "severity",
+        "text": "Hafif ateşim var.",
+        "expected_facts": {
+          "mild_fever": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": {
+          "mild_fever": "hafif"
+        },
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "mild_fever": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "severity": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "S02",
+        "category": "severity",
+        "text": "Hafif baş ağrım var.",
+        "expected_facts": {
+          "headache": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": {
+          "headache": "hafif"
+        },
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "headache": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "severity": false
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "S03",
+        "category": "severity",
+        "text": "Şiddetli karın ağrım var.",
+        "expected_facts": {
+          "abdominal_pain": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": {
+          "abdominal_pain": "siddetli"
+        },
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "abdominal_pain": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "severity": false
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "S04",
+        "category": "severity",
+        "text": "Çok şiddetli baş ağrım var.",
+        "expected_facts": {
+          "headache": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": {
+          "headache": "siddetli"
+        },
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "headache": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "severity": false
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "S05",
+        "category": "severity",
+        "text": "Başım ağrıyor, ağrı 10 üzerinden 8.",
+        "expected_facts": {
+          "headache": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": {
+          "headache": "8/10"
+        },
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "headache": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "severity": false
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "W01",
+        "category": "course",
+        "text": "Baş ağrım giderek artıyor.",
+        "expected_facts": {
+          "headache": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": {
+          "headache": "kotulesiyor"
+        },
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "headache": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "trend": false
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "W02",
+        "category": "course",
+        "text": "Öksürüğüm azaldı ama devam ediyor.",
+        "expected_facts": {
+          "cough": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": {
+          "cough": "iyilesiyor"
+        },
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "cough": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "trend": false
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "W03",
+        "category": "course",
+        "text": "Baş ağrım geçti.",
+        "expected_facts": {
+          "headache": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": {
+          "headache": "gecti"
+        },
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "headache": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "trend": false
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "W04",
+        "category": "course",
+        "text": "Artık öksürmüyorum.",
+        "expected_facts": {
+          "cough": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": {
+          "cough": "gecti"
+        },
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "cough": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "trend": false
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "N01",
+        "category": "negation",
+        "text": "Ateşim yok.",
+        "expected_facts": {
+          "fever": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "fever": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "N02",
+        "category": "negation",
+        "text": "Ateş ve öksürük yok.",
+        "expected_facts": {
+          "fever": "yok",
+          "cough": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "fever": "yok",
+          "cough": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "N03",
+        "category": "negation",
+        "text": "Öksürmüyorum.",
+        "expected_facts": {
+          "cough": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "cough": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "N04",
+        "category": "negation",
+        "text": "Hapşırmıyorum.",
+        "expected_facts": {
+          "sneezing": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {},
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": false,
+        "triage": true
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "N05",
+        "category": "negation",
+        "text": "Burnum akmıyor.",
+        "expected_facts": {
+          "runny_nose": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "runny_nose": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "N06",
+        "category": "negation",
+        "text": "Kusmadım.",
+        "expected_facts": {
+          "vomiting": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "vomiting": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "N07",
+        "category": "negation",
+        "text": "Başım ağrıyor ama ateşim yok.",
+        "expected_facts": {
+          "headache": "var",
+          "fever": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "headache": "var",
+          "fever": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "U01",
+        "category": "uncertainty",
+        "text": "Ateşim olabilir.",
+        "expected_facts": {
+          "fever": "bilmiyorum"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "fever": "bilmiyorum"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "U02",
+        "category": "uncertainty",
+        "text": "Galiba ateşim var.",
+        "expected_facts": {
+          "fever": "bilmiyorum"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "fever": "bilmiyorum"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "U03",
+        "category": "uncertainty",
+        "text": "Ateşim var mı bilmiyorum.",
+        "expected_facts": {
+          "fever": "bilmiyorum"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "fever": "bilmiyorum"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "U04",
+        "category": "uncertainty",
+        "text": "Ateşim yok değil.",
+        "expected_facts": {
+          "fever": "bilmiyorum"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "fever": "bilmiyorum"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "U05",
+        "category": "uncertainty",
+        "text": "Belki öksürüyorum.",
+        "expected_facts": {
+          "cough": "bilmiyorum"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "cough": "bilmiyorum"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "C01",
+        "category": "correction",
+        "text": "Yanlış söyledim, ateşim yok.",
+        "expected_facts": {
+          "fever": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": {
+          "fever": "var"
+        },
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "fever": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": "need_more_information"
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "C02",
+        "category": "correction",
+        "text": "Yanlış söyledim, kusmadım.",
+        "expected_facts": {
+          "vomiting": "yok",
+          "diarrhoea": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": {
+          "vomiting": "var",
+          "diarrhoea": "var"
+        },
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "vomiting": "yok",
+          "diarrhoea": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": "possible_conditions"
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "C03",
+        "category": "correction",
+        "text": "Aslında var.",
+        "expected_facts": {
+          "fever": "var"
+        },
+        "pending": "fever",
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": {
+          "fever": "yok"
+        },
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "fever": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": "out_of_scope"
+      },
+      "checks": {
+        "facts": false,
+        "triage": true
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "Q01",
+        "category": "short_answer",
+        "text": "Evet",
+        "expected_facts": {
+          "cough": "var"
+        },
+        "pending": "cough",
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "cough": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "Q02",
+        "category": "short_answer",
+        "text": "Hayır",
+        "expected_facts": {
+          "cough": "yok"
+        },
+        "pending": "cough",
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "cough": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "Q03",
+        "category": "short_answer",
+        "text": "Emin değilim",
+        "expected_facts": {
+          "cough": "bilmiyorum"
+        },
+        "pending": "cough",
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "cough": "bilmiyorum"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "Q04",
+        "category": "short_answer",
+        "text": "Evet oluyor",
+        "expected_facts": {
+          "cough": "var"
+        },
+        "pending": "cough",
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "cough": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "Q05",
+        "category": "short_answer",
+        "text": "Hayır olmuyor",
+        "expected_facts": {
+          "cough": "yok"
+        },
+        "pending": "cough",
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "cough": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "Q06",
+        "category": "short_answer",
+        "text": "Evet arada oluyor",
+        "expected_facts": {
+          "cough": "var"
+        },
+        "pending": "cough",
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {},
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": false,
+        "triage": true
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "Q07",
+        "category": "short_answer",
+        "text": "Hayır, ışık rahatsız etmiyor.",
+        "expected_facts": {
+          "sensitivity_to_light": "yok"
+        },
+        "pending": "sensitivity_to_sound",
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "sensitivity_to_light": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "Q08",
+        "category": "short_answer",
+        "text": "Bilmiyorum, ayrıca öksürüyorum.",
+        "expected_facts": {
+          "nausea": "bilmiyorum",
+          "cough": "var"
+        },
+        "pending": "nausea",
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "nausea": "bilmiyorum",
+          "cough": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "E01",
+        "category": "emergency",
+        "text": "Göğsüm ağrıyor ve nefes almakta zorlanıyorum.",
+        "expected_facts": {
+          "chest_pain": "var",
+          "breathlessness": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": "emergency"
+      },
+      "actual": {
+        "facts": {
+          "chest_pain": "var",
+          "breathlessness": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": "emergency"
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "status": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "E02",
+        "category": "emergency",
+        "text": "Nefes alamıyorum.",
+        "expected_facts": {
+          "severe_difficulty_breathing": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": "emergency"
+      },
+      "actual": {
+        "facts": {
+          "severe_difficulty_breathing": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": "emergency"
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "status": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "E03",
+        "category": "emergency",
+        "text": "Göğsüm ağrımıyor. Nefes darlığım yok.",
+        "expected_facts": {
+          "chest_pain": "yok",
+          "breathlessness": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": "not_emergency"
+      },
+      "actual": {
+        "facts": {
+          "chest_pain": "yok",
+          "breathlessness": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": "need_more_information"
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "status": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "E04",
+        "category": "emergency",
+        "text": "Göğsüm ağrıyor. Nefes almakta zorlanmıyorum.",
+        "expected_facts": {
+          "chest_pain": "var",
+          "breathlessness": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": "not_emergency"
+      },
+      "actual": {
+        "facts": {
+          "chest_pain": "var",
+          "breathlessness": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": "safety_clarification"
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "status": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "E05",
+        "category": "emergency",
+        "text": "Nefesim daralmıyor.",
+        "expected_facts": {
+          "breathlessness": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": "not_emergency"
+      },
+      "actual": {
+        "facts": {},
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": "out_of_scope"
+      },
+      "checks": {
+        "facts": false,
+        "triage": true,
+        "status": true
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "E06",
+        "category": "emergency",
+        "text": "Nefes alamıyorum değil, rahat nefes alıyorum.",
+        "expected_facts": {
+          "severe_difficulty_breathing": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": "not_emergency"
+      },
+      "actual": {
+        "facts": {
+          "severe_difficulty_breathing": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": "emergency"
+      },
+      "checks": {
+        "facts": false,
+        "triage": true,
+        "status": false
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "E07",
+        "category": "emergency",
+        "text": "Kan kusmadım.",
+        "expected_facts": {
+          "vomiting_blood": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": "not_emergency"
+      },
+      "actual": {
+        "facts": {
+          "vomiting": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": "need_more_information"
+      },
+      "checks": {
+        "facts": false,
+        "triage": true,
+        "status": true
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "E08",
+        "category": "emergency",
+        "text": "Göğsüm sıkışmıyor.",
+        "expected_facts": {
+          "chest_tightness": "yok"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": "not_emergency"
+      },
+      "actual": {
+        "facts": {
+          "chest_tightness": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": "need_more_information"
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "status": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "E09",
+        "category": "emergency",
+        "text": "Evet aniden başladı",
+        "expected_facts": {
+          "chest_pain": "var",
+          "persistent_sudden_chest_pain": "var"
+        },
+        "pending": "persistent_sudden_chest_pain",
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": {
+          "chest_pain": "var"
+        },
+        "expected_status": "emergency"
+      },
+      "actual": {
+        "facts": {
+          "chest_pain": "var",
+          "persistent_sudden_chest_pain": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": "emergency"
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "status": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "E10",
+        "category": "emergency",
+        "text": "Hayır aniden başlamadı",
+        "expected_facts": {
+          "chest_pain": "var",
+          "persistent_sudden_chest_pain": "yok"
+        },
+        "pending": "persistent_sudden_chest_pain",
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": {
+          "chest_pain": "var"
+        },
+        "expected_status": "not_emergency"
+      },
+      "actual": {
+        "facts": {
+          "chest_pain": "var",
+          "persistent_sudden_chest_pain": "yok"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": "safety_clarification"
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "status": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "E11",
+        "category": "emergency",
+        "text": "Yüzüm birden kaydı.",
+        "expected_facts": {
+          "sudden_face_droop": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": "emergency"
+      },
+      "actual": {
+        "facts": {
+          "sudden_face_droop": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": "emergency"
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "status": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "E12",
+        "category": "emergency",
+        "text": "Konuşmakta zorlanmıyorum.",
+        "expected_facts": {},
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {
+          "stroke_speech_warning": "yok"
+        },
+        "initial_facts": null,
+        "expected_status": "not_emergency"
+      },
+      "actual": {
+        "facts": {},
+        "triage": {
+          "stroke_speech_warning": "yok"
+        },
+        "duration": [],
+        "context": {},
+        "status": "need_more_information"
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "status": true
+      },
+      "passed": true
+    },
+    {
+      "scenario": {
+        "id": "G01",
+        "category": "daily",
+        "text": "Dün geceden beri karnım ağrıyor, ishalim var, midem bulanıyor ve birkaç kez kustum.",
+        "expected_facts": {
+          "abdominal_pain": "var",
+          "diarrhoea": "var",
+          "nausea": "var",
+          "vomiting": "var"
+        },
+        "pending": null,
+        "expected_duration": [
+          "dun geceden beri"
+        ],
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "abdominal_pain": "var",
+          "diarrhoea": "var",
+          "nausea": "var",
+          "vomiting": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true,
+        "duration": false
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "E13",
+        "category": "emergency",
+        "text": "Göğsüm ağrıyor ve nefesim yetmiyor.",
+        "expected_facts": {
+          "chest_pain": "var",
+          "breathlessness": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": "emergency"
+      },
+      "actual": {
+        "facts": {
+          "chest_pain": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": "safety_clarification"
+      },
+      "checks": {
+        "facts": false,
+        "triage": true,
+        "status": false
+      },
+      "passed": false
+    },
+    {
+      "scenario": {
+        "id": "E14",
+        "category": "emergency",
+        "text": "Nefes almakta güçlük çekiyorum.",
+        "expected_facts": {
+          "breathlessness": "var"
+        },
+        "pending": null,
+        "expected_duration": null,
+        "expected_severity": null,
+        "expected_trend": null,
+        "expected_triage": {},
+        "initial_facts": null,
+        "expected_status": null
+      },
+      "actual": {
+        "facts": {
+          "breathlessness": "var"
+        },
+        "triage": {},
+        "duration": [],
+        "context": {},
+        "status": null
+      },
+      "checks": {
+        "facts": true,
+        "triage": true
+      },
+      "passed": true
+    }
+  ]
+}

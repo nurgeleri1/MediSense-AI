@@ -1,0 +1,96 @@
+{
+  "passed": true,
+  "turns": [
+    {
+      "observations": [
+        {
+          "id": "fatigue",
+          "label": "Yorgunluk",
+          "value": "var"
+        },
+        {
+          "id": "fever",
+          "label": "Ateş",
+          "value": "var"
+        },
+        {
+          "id": "sore_throat",
+          "label": "Boğaz ağrısı",
+          "value": "var"
+        }
+      ],
+      "active_question": "muscle_pain",
+      "status": "possible_conditions"
+    },
+    {
+      "observations": [
+        {
+          "id": "fatigue",
+          "label": "Yorgunluk",
+          "value": "var"
+        },
+        {
+          "id": "fever",
+          "label": "Ateş",
+          "value": "var"
+        },
+        {
+          "id": "muscle_pain",
+          "label": "Kas ağrısı",
+          "value": "var"
+        },
+        {
+          "id": "sore_throat",
+          "label": "Boğaz ağrısı",
+          "value": "var"
+        }
+      ],
+      "active_question": null,
+      "status": "possible_conditions"
+    },
+    {
+      "observations": [
+        {
+          "id": "fatigue",
+          "label": "Yorgunluk",
+          "value": "var"
+        },
+        {
+          "id": "fever",
+          "label": "Ateş",
+          "value": "var"
+        },
+        {
+          "id": "muscle_pain",
+          "label": "Kas ağrısı",
+          "value": "var"
+        },
+        {
+          "id": "sore_throat",
+          "label": "Boğaz ağrısı",
+          "value": "var"
+        }
+      ],
+      "active_question": null,
+      "status": "out_of_scope"
+    }
+  ],
+  "events": [
+    {
+      "status": 200,
+      "session_hash": "80d4e81ffe6437d2e3a48aa8fe7d23a6f541f9ae3653e76dfa5bc12016816da7",
+      "csrf_present": true
+    },
+    {
+      "status": 200,
+      "session_hash": "80d4e81ffe6437d2e3a48aa8fe7d23a6f541f9ae3653e76dfa5bc12016816da7",
+      "csrf_present": true
+    },
+    {
+      "status": 200,
+      "session_hash": "80d4e81ffe6437d2e3a48aa8fe7d23a6f541f9ae3653e76dfa5bc12016816da7",
+      "csrf_present": true
+    }
+  ],
+  "browser": "chrome.exe"
+}

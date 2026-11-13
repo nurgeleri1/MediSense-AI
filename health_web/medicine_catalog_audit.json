@@ -1,0 +1,394 @@
+{
+  "source_file": "data/medicines.csv",
+  "source_sha256": "2a4c20e3790231803348daea1bbd20f9286ed6954a2b2a2e494fc4d8460a0ccc",
+  "checked_on": "2026-10-26",
+  "row_count": 35,
+  "brands_with_reviewed_products": 33,
+  "brands_without_reviewed_products": 2,
+  "records": [
+    {
+      "csv_row": 2,
+      "brand": "Parol",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "parol_7",
+        "parol_2"
+      ],
+      "verified_csv_product_id": "parol_7",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 3,
+      "brand": "Minoset",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "minoset_0"
+      ],
+      "verified_csv_product_id": "minoset_0",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 4,
+      "brand": "Calpol",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "calpol_1"
+      ],
+      "verified_csv_product_id": "calpol_1",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 5,
+      "brand": "Vermidon",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "vermidon_20261026_genveon"
+      ],
+      "verified_csv_product_id": "vermidon_20261026_genveon",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 6,
+      "brand": "Majezik",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "majez_0",
+        "majez_1"
+      ],
+      "verified_csv_product_id": "majez_0",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 7,
+      "brand": "Arveles",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "arveles_2"
+      ],
+      "verified_csv_product_id": "arveles_2",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 8,
+      "brand": "Dolorex",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "dolorex_0"
+      ],
+      "verified_csv_product_id": "dolorex_0",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 9,
+      "brand": "Voltaren",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "voltaren_0"
+      ],
+      "verified_csv_product_id": "voltaren_0",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 10,
+      "brand": "Apranax",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "apranax_1"
+      ],
+      "verified_csv_product_id": "apranax_1",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 11,
+      "brand": "Nurofen",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "nurofen_0"
+      ],
+      "verified_csv_product_id": "nurofen_0",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 12,
+      "brand": "Brufen",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "brufen_1"
+      ],
+      "verified_csv_product_id": "brufen_1",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 13,
+      "brand": "Aspirin",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "aspirin_1"
+      ],
+      "verified_csv_product_id": "aspirin_1",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 14,
+      "brand": "Coraspin",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "coraspin_1"
+      ],
+      "verified_csv_product_id": "coraspin_1",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 15,
+      "brand": "Augmentin",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "augment_1",
+        "augment_2"
+      ],
+      "verified_csv_product_id": "augment_1",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 16,
+      "brand": "Klamoks",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "klamoks_2"
+      ],
+      "verified_csv_product_id": "klamoks_2",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 17,
+      "brand": "Amoklavin",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "amoklavin_2"
+      ],
+      "verified_csv_product_id": "amoklavin_2",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 18,
+      "brand": "Zinnat",
+      "csv_verification_status": "TASLAK_URUN_KT_DOGRULANMADI",
+      "reviewed_product_ids": [],
+      "verified_csv_product_id": null,
+      "decision": "no_reviewed_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 19,
+      "brand": "Cipro",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "cipro_6"
+      ],
+      "verified_csv_product_id": "cipro_6",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 20,
+      "brand": "Flagyl",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "flagyl_1"
+      ],
+      "verified_csv_product_id": "flagyl_1",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 21,
+      "brand": "Monodoks",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "monodoks_0"
+      ],
+      "verified_csv_product_id": "monodoks_0",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 22,
+      "brand": "Nexium",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "nexium_1"
+      ],
+      "verified_csv_product_id": "nexium_1",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 23,
+      "brand": "Lansor",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "lansor_1"
+      ],
+      "verified_csv_product_id": "lansor_1",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 24,
+      "brand": "Pantpas",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "pantpas_1"
+      ],
+      "verified_csv_product_id": "pantpas_1",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 25,
+      "brand": "Gaviscon",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "gaviscon_1"
+      ],
+      "verified_csv_product_id": "gaviscon_1",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 26,
+      "brand": "Rennie",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "rennie_0"
+      ],
+      "verified_csv_product_id": "rennie_0",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 27,
+      "brand": "Zyrtec",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "zyrtec_1"
+      ],
+      "verified_csv_product_id": "zyrtec_1",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 28,
+      "brand": "Aerius",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "aerius_1"
+      ],
+      "verified_csv_product_id": "aerius_1",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 29,
+      "brand": "Xyzal",
+      "csv_verification_status": "TASLAK_URUN_KT_DOGRULANMADI",
+      "reviewed_product_ids": [],
+      "verified_csv_product_id": null,
+      "decision": "no_reviewed_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 30,
+      "brand": "Telfast",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "telfast_0"
+      ],
+      "verified_csv_product_id": "telfast_0",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 31,
+      "brand": "Ventolin",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "ventolin_1"
+      ],
+      "verified_csv_product_id": "ventolin_1",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 32,
+      "brand": "Pulmicort",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "pulmicort_1"
+      ],
+      "verified_csv_product_id": "pulmicort_1",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 33,
+      "brand": "Singulair",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "singulair_2"
+      ],
+      "verified_csv_product_id": "singulair_2",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 34,
+      "brand": "Glifor",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "glifor_4"
+      ],
+      "verified_csv_product_id": "glifor_4",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 35,
+      "brand": "Beloc",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "beloc_0"
+      ],
+      "verified_csv_product_id": "beloc_0",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    },
+    {
+      "csv_row": 36,
+      "brand": "Norvasc",
+      "csv_verification_status": "URUN_KT_KUB_DOGRULANDI",
+      "reviewed_product_ids": [
+        "norvasc_4"
+      ],
+      "verified_csv_product_id": "norvasc_4",
+      "decision": "ask_for_exact_product",
+      "clinical_fields_imported": false
+    }
+  ]
+}

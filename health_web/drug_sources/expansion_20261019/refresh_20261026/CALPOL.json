@@ -1,0 +1,25 @@
+{
+  "draw": 1,
+  "recordsTotal": 15832,
+  "recordsFiltered": 2,
+  "data": [
+    {
+      "name": "CALPOL 6 PLUS 250 MG/5 ML SüSPANSIYON",
+      "element": "PARASETAMOL",
+      "firmName": "GLAXOSMITHKLINE ILAÇLARI SAN. VE TIC. A.Ş.",
+      "confirmationDateKub": "25/09/2024",
+      "confirmationDateKt": "25/09/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/kubtemiz_cab238a0-c167-47c0-967c-0fc2a1fc287a.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/kttemiz_7da318bd-561d-4054-8285-f8d59bc3c49e.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "CALPOL  120MG/5ML SÜSPANSİYON",
+      "element": "PARASETAMOL",
+      "firmName": "GLAXOSMITHKLINE ILAÇLARI SAN. VE TIC. A.Ş.",
+      "confirmationDateKub": "25/09/2024",
+      "confirmationDateKt": "25/09/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/kubtemiz_65075bb4-040b-48e0-86f1-932205ce52d2.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/kttemiz_94c2e549-fcd0-43b3-a044-7b236c233893.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

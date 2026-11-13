@@ -1,0 +1,683 @@
+{
+  "version": 1,
+  "checked_on": "2026-10-19",
+  "sources": {
+    "eye": {
+      "id": "advice_eye",
+      "title": "NHS · Konjonktivit: bakım ve yardım alma",
+      "url": "https://www.nhs.uk/conditions/conjunctivitis/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "How to treat conjunctivitis yourself",
+        "Stop infectious conjunctivitis from spreading",
+        "Urgent advice"
+      ]
+    },
+    "dizzy": {
+      "id": "advice_dizzy",
+      "title": "NHS · Baş dönmesinde öz bakım",
+      "url": "https://www.nhs.uk/symptoms/dizziness/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "How you can treat dizziness yourself",
+        "See a GP if"
+      ]
+    },
+    "urinary": {
+      "id": "advice_urinary",
+      "title": "NHS · İdrar yolu yakınmalarında bakım",
+      "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "Things you can do yourself",
+        "Urgent advice"
+      ]
+    },
+    "skin": {
+      "id": "advice_skin",
+      "title": "NHS · Cilt kaşıntısı",
+      "url": "https://www.nhs.uk/symptoms/itchy-skin/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "How to treat itchy skin yourself",
+        "See a GP if"
+      ]
+    },
+    "back": {
+      "id": "advice_back",
+      "title": "NHS · Bel ve sırt ağrısı",
+      "url": "https://www.nhs.uk/conditions/back-pain/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "How to ease back pain yourself",
+        "Immediate action required"
+      ]
+    },
+    "reflux": {
+      "id": "advice_reflux",
+      "title": "NHS · Reflü yakınmalarında bakım",
+      "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "How you can ease heartburn",
+        "See a GP if"
+      ]
+    },
+    "dental": {
+      "id": "advice_dental",
+      "title": "NHS · Diş apsesi",
+      "url": "https://www.nhs.uk/conditions/dental-abscess/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "How to ease pain",
+        "Urgent advice",
+        "Immediate action required"
+      ]
+    },
+    "mental": {
+      "id": "advice_mental",
+      "title": "NHS · Kaygı için destek",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "Things you can try",
+        "When and where to get medical help"
+      ]
+    },
+    "palpitation": {
+      "id": "advice_palpitation",
+      "title": "NHS · Çarpıntı",
+      "url": "https://www.nhs.uk/symptoms/heart-palpitations/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "See a GP if",
+        "Immediate action required"
+      ]
+    },
+    "dry_eye": {
+      "id": "advice_dry_eye",
+      "title": "NHS · Göz kuruluğu",
+      "url": "https://www.nhs.uk/symptoms/dry-eyes/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "How to treat dry eyes yourself",
+        "Urgent advice"
+      ]
+    },
+    "lid": {
+      "id": "advice_lid",
+      "title": "NHS · Göz kapağı bakımı",
+      "url": "https://www.nhs.uk/conditions/blepharitis/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "Things you can do",
+        "Urgent advice"
+      ]
+    },
+    "ear": {
+      "id": "advice_ear",
+      "title": "NHS · Kulak yakınmaları",
+      "url": "https://www.nhs.uk/conditions/ear-infections/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "Things you can do",
+        "See a GP if"
+      ]
+    },
+    "vaginal": {
+      "id": "advice_vaginal",
+      "title": "NHS · Vajinal yakınmalarda bakım",
+      "url": "https://www.nhs.uk/conditions/vaginitis/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "Things you can do",
+        "See a GP if"
+      ]
+    },
+    "vulvar": {
+      "id": "advice_vulvar",
+      "title": "NHS · Dış genital bölge ağrısı",
+      "url": "https://www.nhs.uk/conditions/vulvodynia/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "Things you can do",
+        "See a GP if"
+      ]
+    },
+    "prostate": {
+      "id": "advice_prostate",
+      "title": "NHS · Prostat ve idrar yakınmaları",
+      "url": "https://www.nhs.uk/conditions/enlarged-prostate/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "See a GP if",
+        "Things you can do"
+      ]
+    },
+    "gastritis": {
+      "id": "advice_gastritis",
+      "title": "NHS · Gastrit: yardım alma",
+      "url": "https://www.nhs.uk/conditions/gastritis/",
+      "checked_on": "2026-10-19",
+      "sections": [
+        "When and where to get medical help"
+      ]
+    }
+  },
+  "rules": [
+    {
+      "id": "eye_cool",
+      "category": "care",
+      "any": [
+        "redness_of_eyes",
+        "itchy_eyes",
+        "watery_eyes"
+      ],
+      "text": "Göz yakınmalarını hafifletmek için kapalı gözlerinize birkaç dakika temiz, serin bir bez koyabilirsiniz.",
+      "source": "eye",
+      "conditions": [
+        "conjunctivitis",
+        "conjunctivitis due to allergy",
+        "conjunctivitis due to virus"
+      ],
+      "block_if": [
+        "eye_pain",
+        "pain_in_eye",
+        "visual_disturbances",
+        "blurred_vision",
+        "diminished_vision",
+        "sensitivity_to_light"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "eye_avoid",
+      "category": "avoid",
+      "any": [
+        "redness_of_eyes",
+        "itchy_eyes",
+        "watery_eyes"
+      ],
+      "text": "Gözlerinizi ovuşturmayın; kontakt lens kullanıyorsanız gözleriniz düzelene kadar takmayın. Havlu paylaşmayın.",
+      "source": "eye",
+      "conditions": [
+        "conjunctivitis",
+        "conjunctivitis due to allergy",
+        "conjunctivitis due to virus"
+      ],
+      "block_if": [
+        "eye_pain",
+        "pain_in_eye",
+        "visual_disturbances",
+        "blurred_vision",
+        "diminished_vision",
+        "sensitivity_to_light"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "eye_help",
+      "category": "doctor",
+      "any": [
+        "redness_of_eyes",
+        "itchy_eyes",
+        "watery_eyes"
+      ],
+      "text": "Gözde ağrı, ışığa hassasiyet veya görme değişikliği olursa gecikmeden değerlendirme alın; yakınmalar yedi günde geçmezse doktora başvurun.",
+      "source": "eye",
+      "conditions": [
+        "conjunctivitis",
+        "conjunctivitis due to allergy",
+        "conjunctivitis due to virus"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "dizzy_rest",
+      "category": "care",
+      "any": [
+        "dizziness",
+        "vertigo"
+      ],
+      "text": "Başınız dönerken uzanın; geçince yavaşça kalkın ve hareketlerinizi yavaşlatın.",
+      "source": "dizzy",
+      "conditions": [],
+      "verification_status": "verified"
+    },
+    {
+      "id": "dizzy_avoid",
+      "category": "avoid",
+      "any": [
+        "dizziness",
+        "vertigo"
+      ],
+      "text": "Baş dönmesi sürerken araç kullanmayın, yüksek yerlere çıkmayın ve tehlikeli makinelerle çalışmayın.",
+      "source": "dizzy",
+      "conditions": [],
+      "verification_status": "verified"
+    },
+    {
+      "id": "dizzy_help",
+      "category": "doctor",
+      "any": [
+        "dizziness",
+        "vertigo"
+      ],
+      "text": "Baş dönmesi geçmiyorsa veya tekrarlıyorsa doktora başvurun. Bayılma, işitme ya da görme değişikliği eşlik ederse değerlendirmeyi geciktirmeyin.",
+      "source": "dizzy",
+      "conditions": [],
+      "verification_status": "verified"
+    },
+    {
+      "id": "urinary_avoid",
+      "category": "avoid",
+      "any": [
+        "burning_micturition",
+        "painful_urination",
+        "frequent_urination"
+      ],
+      "text": "İdrar yakınmaları varken mesaneyi tahriş edebilen kahve, alkol ve meyve sularından kaçının.",
+      "source": "urinary",
+      "conditions": [
+        "urinary tract infection",
+        "cystitis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "urinary_fluids",
+      "category": "care",
+      "any": [
+        "burning_micturition",
+        "painful_urination",
+        "frequent_urination"
+      ],
+      "oral": true,
+      "text": "Dinlenin; rahatça yutabiliyorsanız ve sıvı kısıtlamanız yoksa yeterli su almaya özen gösterin. Bu, enfeksiyon tedavisinin yerine geçmez.",
+      "source": "urinary",
+      "conditions": [
+        "urinary tract infection",
+        "cystitis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "urinary_help",
+      "category": "doctor",
+      "any": [
+        "burning_micturition",
+        "painful_urination",
+        "frequent_urination"
+      ],
+      "text": "İdrarda yanmanın nedenini değerlendirmek için sağlık uzmanına danışın. Ateş, titreme, yan veya bel ağrısı, kanlı idrar ya da gebelik varsa gecikmeden başvurun; bunların olmadığını varsaymıyorum.",
+      "source": "urinary",
+      "conditions": [
+        "urinary tract infection",
+        "cystitis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "skin_cool",
+      "category": "care",
+      "any": [
+        "itching"
+      ],
+      "text": "Cildiniz kaşınıyorsa serin, nemli bir bezle rahatlatmayı deneyin; kaşımak yerine hafifçe dokunun.",
+      "source": "skin",
+      "conditions": [],
+      "verification_status": "verified"
+    },
+    {
+      "id": "skin_avoid",
+      "category": "avoid",
+      "any": [
+        "itching"
+      ],
+      "text": "Parfümlü sabun ve bakım ürünlerinden, uzun ve sıcak duşlardan kaçının.",
+      "source": "skin",
+      "conditions": [],
+      "verification_status": "verified"
+    },
+    {
+      "id": "skin_help",
+      "category": "doctor",
+      "any": [
+        "itching"
+      ],
+      "text": "Kaşıntı şiddetliyse, yaygınsa, tekrarlıyorsa veya gebelikte başladıysa sağlık uzmanına danışın.",
+      "source": "skin",
+      "conditions": [],
+      "verification_status": "verified"
+    },
+    {
+      "id": "back_active",
+      "category": "care",
+      "any": [
+        "lower_back_pain",
+        "back_pain"
+      ],
+      "text": "Bel veya sırt ağrısı kas-iskelet kaynaklıysa, ağrıyı artırmayan günlük hareketleri sürdürmek ve uzun süre yatakta kalmamak yardımcı olabilir.",
+      "source": "back",
+      "conditions": [
+        "chronic back pain",
+        "herniated disk",
+        "sciatica",
+        "degenerative disc disease"
+      ],
+      "verification_status": "verified",
+      "require_candidates": true,
+      "block_if": [
+        "fever",
+        "recent_injury",
+        "retention_of_urine",
+        "burning_micturition",
+        "painful_urination",
+        "weakness_of_one_body_side"
+      ]
+    },
+    {
+      "id": "back_help",
+      "category": "doctor",
+      "any": [
+        "lower_back_pain",
+        "back_pain"
+      ],
+      "text": "Ağrı günlük işlerinizi engelliyorsa veya birkaç haftada düzelmiyorsa doktora başvurun. Ani şiddetli ağrı ya da ateş eşlik ederse beklemeyin.",
+      "source": "back",
+      "conditions": [],
+      "verification_status": "verified"
+    },
+    {
+      "id": "back_alarm",
+      "category": "warnings",
+      "any": [
+        "lower_back_pain",
+        "back_pain"
+      ],
+      "text": "Bel ağrısına iki bacakta güçsüzlük, genital bölgede his kaybı veya yeni idrar-dışkı kontrol sorunu eklenirse 112’yi arayın.",
+      "source": "back",
+      "conditions": [],
+      "verification_status": "verified"
+    },
+    {
+      "id": "reflux_meals",
+      "category": "care",
+      "any": [
+        "heartburn"
+      ],
+      "text": "Mide yanması veya reflü benzeri yakınmalarda daha küçük öğünler deneyin; yatmadan önceki üç-dört saatte yemek yemeyin.",
+      "source": "reflux",
+      "conditions": [
+        "gastroesophageal reflux disease (gerd)",
+        "hiatal hernia"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "reflux_avoid",
+      "category": "avoid",
+      "any": [
+        "heartburn"
+      ],
+      "text": "Yakınmanızı artırdığını bildiğiniz yiyecek ve içeceklerden kaçının; reçeteli ilacınızı kendi kendinize bırakmayın.",
+      "source": "reflux",
+      "conditions": [
+        "gastroesophageal reflux disease (gerd)",
+        "hiatal hernia"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "reflux_help",
+      "category": "doctor",
+      "any": [
+        "heartburn"
+      ],
+      "text": "Mide yanması çoğu gün oluyorsa, yiyecekler boğazınıza takılıyorsa veya açıklanamayan kilo kaybınız varsa doktora başvurun.",
+      "source": "reflux",
+      "conditions": [
+        "gastroesophageal reflux disease (gerd)",
+        "hiatal hernia"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "dental_soft",
+      "category": "care",
+      "any": [
+        "toothache",
+        "gum_pain"
+      ],
+      "text": "Diş hekimini beklerken yumuşak gıdalar tercih edin; çok sıcak veya soğuk yiyeceklerden kaçının. Bu, diş tedavisinin yerine geçmez.",
+      "source": "dental",
+      "conditions": [
+        "tooth abscess"
+      ],
+      "verification_status": "verified",
+      "oral": true,
+      "require_candidates": true
+    },
+    {
+      "id": "dental_help",
+      "category": "doctor",
+      "any": [
+        "toothache",
+        "gum_pain"
+      ],
+      "text": "Diş apsesi olasılığı varsa gecikmeden diş hekimine başvurun; kendiliğinden geçmesini beklemeyin.",
+      "source": "dental",
+      "conditions": [
+        "tooth abscess"
+      ],
+      "verification_status": "verified",
+      "require_candidates": true
+    },
+    {
+      "id": "mental_support",
+      "category": "care",
+      "any": [
+        "anxiety"
+      ],
+      "text": "Kaygı yaşıyorsanız duygularınızı güvendiğiniz biriyle veya bir sağlık uzmanıyla paylaşmak yardımcı olabilir.",
+      "source": "mental",
+      "conditions": [
+        "anxiety",
+        "panic disorder"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "mental_help",
+      "category": "doctor",
+      "any": [
+        "anxiety"
+      ],
+      "text": "Kaygıyla baş etmekte zorlanıyorsanız veya kendi denedikleriniz yardımcı olmuyorsa bir sağlık uzmanından destek alın.",
+      "source": "mental",
+      "conditions": [
+        "anxiety",
+        "panic disorder"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "palpitation_help",
+      "category": "doctor",
+      "any": [
+        "palpitations"
+      ],
+      "text": "Çarpıntı tekrarlıyorsa, sıklaşıyorsa veya birkaç dakikadan uzun sürüyorsa doktor değerlendirmesi alın.",
+      "source": "palpitation",
+      "conditions": [],
+      "verification_status": "verified"
+    },
+    {
+      "id": "palpitation_alarm",
+      "category": "warnings",
+      "any": [
+        "palpitations"
+      ],
+      "text": "Çarpıntıyla birlikte göğüs ağrısı, nefes darlığı veya bayılma olursa 112’yi arayın; bunları yalnızca kaygıya bağlamayın.",
+      "source": "palpitation",
+      "conditions": [],
+      "verification_status": "verified"
+    },
+    {
+      "id": "dry_eye_break",
+      "category": "care",
+      "any": [
+        "dry_eyes"
+      ],
+      "text": "Göz kuruluğu hissediyorsanız ekran kullanırken gözlerinizi dinlendirmek için ara verin; kuru, tozlu ve dumanlı ortamlarda uzun kalmayın.",
+      "source": "dry_eye",
+      "conditions": [
+        "dry eye of unknown cause"
+      ],
+      "verification_status": "verified",
+      "block_if": [
+        "eye_pain",
+        "pain_in_eye",
+        "visual_disturbances",
+        "blurred_vision",
+        "diminished_vision",
+        "sensitivity_to_light"
+      ]
+    },
+    {
+      "id": "lid_avoid",
+      "category": "avoid",
+      "any": [
+        "eyelash_crusts"
+      ],
+      "text": "Kirpik diplerinde kabuklanma ve göz kapağı yakınmaları varken göz makyajı ve kontakt lens kullanmayın; düzelmiyorsa göz hekimine danışın.",
+      "source": "lid",
+      "conditions": [
+        "blepharitis"
+      ],
+      "verification_status": "verified",
+      "block_if": [
+        "eye_pain",
+        "pain_in_eye",
+        "visual_disturbances",
+        "blurred_vision",
+        "diminished_vision",
+        "sensitivity_to_light"
+      ]
+    },
+    {
+      "id": "ear_avoid",
+      "category": "avoid",
+      "any": [
+        "ear_pain"
+      ],
+      "text": "Kulağınızın içine parmağınızı veya kulak çubuğu sokmayın. Kulak yakınmaları varken su ve şampuan kaçırmamaya çalışın.",
+      "source": "ear",
+      "conditions": [
+        "acute otitis media",
+        "otitis media",
+        "otitis externa (swimmer's ear)"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "ear_help",
+      "category": "doctor",
+      "any": [
+        "ear_pain"
+      ],
+      "text": "Kulak ağrısı üç günde düzelmezse değerlendirme alın; kulak çevresinde şişlik, akıntı veya yeni işitme kaybında gecikmeyin.",
+      "source": "ear",
+      "conditions": [
+        "acute otitis media",
+        "otitis media",
+        "otitis externa (swimmer's ear)"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "vaginal_avoid",
+      "category": "avoid",
+      "any": [
+        "vaginal_itching",
+        "vaginal_discharge",
+        "vaginal_dryness"
+      ],
+      "text": "Vajinal yakınmalar varken vajina içine yıkama yapmayın; parfümlü genital ürünlerden kaçının.",
+      "source": "vaginal",
+      "conditions": [
+        "vaginitis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "vaginal_help",
+      "category": "doctor",
+      "any": [
+        "vaginal_itching",
+        "vaginal_discharge",
+        "vaginal_dryness"
+      ],
+      "text": "Yakınma ilk kez oluyorsa, akıntı size göre alışılmadıksa veya yakınmalar düzelmiyorsa doktora danışın. Ateş veya alt karın ağrısı eşlik ederse başvuruyu geciktirmeyin.",
+      "source": "vaginal",
+      "conditions": [
+        "vaginitis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "vulvar_care",
+      "category": "care",
+      "any": [
+        "vulvar_pain"
+      ],
+      "text": "Dış genital bölgede ağrı varsa bol, pamuklu iç çamaşırı tercih etmek ve uzun süre aynı pozisyonda oturmamak rahatlatabilir; bu, ağrının nedenini belirlemez.",
+      "source": "vulvar",
+      "conditions": [
+        "vulvodynia"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "vulvar_help",
+      "category": "doctor",
+      "any": [
+        "vulvar_pain"
+      ],
+      "text": "Dış genital bölge ağrısı geçmiyor veya tekrarlıyorsa doktor değerlendirmesi alın.",
+      "source": "vulvar",
+      "conditions": [
+        "vulvodynia"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "prostate_help",
+      "category": "doctor",
+      "any": [
+        "weak_urine_stream",
+        "urinary_hesitancy"
+      ],
+      "text": "İdrara başlamakta zorlanma veya zayıf akım için doktora danışın; bunu otomatik olarak prostat büyümesine bağlamayın. İdrar yapamıyorsanız acil yardım alın.",
+      "source": "prostate",
+      "conditions": [
+        "benign prostatic hyperplasia (bph)"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "gastritis_help",
+      "category": "doctor",
+      "any": [
+        "stomach_pain",
+        "indigestion"
+      ],
+      "text": "Mide ağrısı veya hazımsızlık bir haftayı geçerse, kötüleşirse ya da tekrarlarsa doktora başvurun. Sürekli kusma, yutma sorunu veya açıklanamayan kilo kaybında gecikmeyin.",
+      "source": "gastritis",
+      "conditions": [
+        "gastritis"
+      ],
+      "verification_status": "verified"
+    }
+  ]
+}

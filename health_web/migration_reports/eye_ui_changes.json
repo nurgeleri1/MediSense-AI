@@ -1,0 +1,14 @@
+{
+  "health_web/static/app.js": {
+    "before_sha256": "8245912319ce77de4cf306912fb17735a2e5b0cfcfed3113c3cd0d452e9888b0",
+    "sha256": "0bd5e7619487617b669793c83ab9b3a6e932a52b83fcf745b01f024fba8f50dd",
+    "bytes": 6194,
+    "reason": "Requested eye-chat fix: separate readable source links; existing page layout preserved."
+  },
+  "health_web/static/style.css": {
+    "before_sha256": "25383ab2d74247e266949f8309190a3a4096478c38cccf5270126894c7f79613",
+    "sha256": "7d77a5faab2b1b663dffa65f17055da3c57870e3334c477c7c8eea574cffd595",
+    "bytes": 13131,
+    "reason": "Requested eye-chat fix: separate readable source links; existing page layout preserved."
+  }
+}

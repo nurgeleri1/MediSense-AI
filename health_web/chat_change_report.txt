@@ -1,0 +1,94 @@
+MEDISENSE AI — SOHBET VE KAYNAKLI BİLGİLENDİRME GÜNCELLEMESİ
+Tarih: 17 Ekim 2026
+
+YAPILANLAR
+Mevcut tasarımın HTML ve CSS dosyaları değiştirilmedi. Görsel yeniden tasarım
+yapılmadı. JavaScript'te yalnız anlatım içindeki adayların kartlarda ikinci kez
+gösterilmemesi ve kaynak bağlantılarının sunulması geliştirildi.
+
+Türkçe ifade eşleme; "Başım da ağrıyor", "boğazım ağrıyor", "yutkunmakta
+zorlanıyorum", "yutkunurken boğazım acıyor" ve ilgili olumsuz çekimleri kapsar.
+Yutma güçlüğü ile yutarken ağrı veya tamamen yutamama birleştirilmez. Tıbbi
+bilgi soruları yeni pozitif belirtiler sayılmaz. Soru eklenen ayrı cümle,
+önceki açık belirti bildirimini ortadan kaldırmaz.
+
+Değerlendirme mevcut suggest() ve model_name="logistic_regression" ile yapılır.
+Her turda yalnız birikmiş belirti durumları gönderilir. Süre ve ayrı güvenlik
+bağlamı eğitim özelliğine çevrilmez. Modeller ve eğitim verileri değiştirilmedi.
+
+Model çıktısı anlamlı biçimde değiştiğinde en fazla üç durumun kaynaklı kısa
+açıklaması sohbet metninde yer alır. Anlamlı değişiklik; durum kodu, adayların
+sırası/kimliği, eşleşen belirtiler veya açık çelişen belirtilerin değişmesidir.
+Modelin olasılık skorları gösterilmez. Aynı sonuç tekrar oluşunca hastalık
+listesi tekrarlanmaz. Kaynakla kontrol edilmiş açıklama eksikse bu açıkça söylenir.
+
+"Ne yapmalıyım?" mevcut olumlu belirtilere ve varsa model adaylarına uygun bakım
+ve başvuru bilgisini getirir. "Bu hastalık nedir?" tek aday varsa onu açıklar;
+birden çok aday varsa hangisinin kastedildiğini sorar. Kullanıcı durumun adını
+yazabilir. "Başka ne olabilir?" yeni bir hastalık uydurmaz. Bir turda en fazla
+tek ilgili soru vardır; bilgi sorusuna ilgisiz bir belirti sorusu eklenmez.
+
+KAYNAK POLİTİKASI
+Eski CSV'de 41 legacy_unverified ve 39 source_checked_needs_clinical_review
+kaydı vardı. Model profillerinin 80'inde de clinical_verified=False bulundu.
+Bu içerikler doğrulanmış tıbbi öneri olarak kullanılmadı.
+
+medical_information.json: 19 NHS/MedlinePlus kaynak sayfası, 15 durum açıklaması,
+belirtiye göre bakım ve doktora başvuru kuralları. Kontrol tarihi, URL, başlık
+ve kontrol edilen bölümler kayıtlıdır. İçerik kısa Türkçe özetlerden oluşur;
+hekim onayı veya kişiye özel tedavi anlamına gelmez. Kaynak sayfası kontrolü,
+uygulamanın klinik doğruluğunun onaylanması değildir.
+
+15 durum dışındaki 65 durumun kontrol edilmiş açıklaması eksiktir; tam liste
+medical_information_audit.json içindedir. Eksik açıklamalar eğitim verisinden
+veya uydurma tıbbi metinden doldurulmaz. Belirtiye uygun kaynaklı genel bakım
+bilgisi, yeterli hastalık eşleşmesi olmadığında da verilebilir; bu tanı değildir.
+İlaç adı/dozu veya tedavi reçetesi üretilmez. Kaynaklar mesajda bağlantı olarak
+sunulur; çalışma anında kullanıcı mesajları bu sitelere gönderilmez.
+
+GÜVENLİK
+Mevcut emergency ve safety_clarification önceliklidir; bakım/ilaç anlatımı ile
+yer değiştirmez. Tamamen yutamama için ek, kaynaklı web güvenlik bağlamı vardır:
+112 yönlendirmesi model dosyası olmasa da çalışır. Bu bağlam modelin sözlüğüne
+eklenmez. Yutma güçlüğü veya belirsizlik varken önce tek güvenlik sorusu sorulur;
+"bilmiyorum" yanıtı yok sayılmaz ve aynı soru otomatik tekrarlanmaz. Ağızdan
+yiyecek/sıvı önerileri yutma sorunu varken engellenir. Kullanıcının açıkça
+bildirdiği sıvı kısıtlaması da modelden ayrı tutulup sıvı önerilerini engeller.
+Bu sınırlı akış tüm acil durumları yakalayan bir klinik triyaj sistemi değildir.
+
+ÖNCEKİ UYUM SORUNUNUN BULGULARI
+Sabit iki tur sınırı yoktu. Modelde açık negatif profil belirtileri 0.18'er puan
+azaltır ve uyum için en az 0.65 gerekir. Aynı iki olumlu belirti korunurken iki
+uyumlu profil bulgusuna "yok" demek 1.00 puanı 0.64'e indirebilir. Bu mekanizma
+silver_like_dusting + small_dents_in_nails ve skin_rash + skin_peeling negatifleri
+ile gerçek modelde doğrulandı. Düşük uyum konuşmayı bitirmez, sağlık durumunun
+önemsiz olduğunu göstermez. Yeni bilgi veya düzeltmeyle değerlendirme yenilenir.
+Eski API'de selected alanını göndermeyen yanıt isteklerinin önceki pozitif
+seçimleri silmesi önceki sürümde düzeltilmişti; regresyon testi korunuyor.
+
+TEST VE SINIRLAR
+test_app.py: eski API, oturum, CSRF, gerçek model bağlantısı.
+test_chat.py: çok tur, düzeltme, belirsizlik, tekrar soru sormama, güvenlik.
+test_information.py: günlük ifadeler, kaynak bütünlüğü, anlatım, bakım soruları,
+tekrar sonuç göstermeme, eksik kaynak, yutma/sıvı kısıtlaması ve güvenlik önceliği.
+Güncel çalıştırma çıktısı test_results.txt içindedir.
+smoke_chat.py gerçek yerel HTTP sunucusunda altı örnek sohbet ve 23 kullanıcı
+mesajını çalıştırır; sunucu testten sonra kapatılır. Örnekler gerçek hasta kaydı
+değildir. Sonuçlar example_conversations.json içindedir.
+
+Dil anlama yerel, kurallı bir eşleyicidir; genel amaçlı bir büyük dil modeli
+eklenmedi. Her Türkçe ifade veya karmaşık olumsuzluk anlaşılmaz. Klinik geçerlilik
+iddiası yoktur. Tarayıcı görsel testi yapılmadı; mevcut tasarım korunmuştur.
+
+DEĞİŞEN / EKLENEN DOSYALAR (TAMAMI health_web/ ALTINDA)
+conversation.py, turkish_nlp.py, static/app.js, test_chat.py, smoke_chat.py,
+README.md, test_results.txt, example_conversations.json;
+yeni: medical_information.py, medical_information.json, test_information.py,
+medical_information_audit.json ve bu rapor.
+
+ÇALIŞTIRMA
+python health_web/app.py
+http://127.0.0.1:5000
+Önceden çalışan Flask süreci kapatılıp yeniden başlatılmalı. Gerekirse tarayıcı
+Ctrl+F5 ile yenilenmeli. Kaynak JSON dosyasındaki değişiklikler sunucu yeniden
+başlatıldıktan sonra yüklenir. Yeni paket kurulumu veya model eğitimi yapılmadı.

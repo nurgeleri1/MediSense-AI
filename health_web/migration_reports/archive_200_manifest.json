@@ -1,0 +1,98 @@
+﻿[
+    {
+        "original":  "health_web/models_200/extra_trees.joblib",
+        "archived":  "health_web/archive/legacy_200/models_200/extra_trees.joblib",
+        "bytes":  154588218,
+        "sha256":  "ea30d5346959e561de55912c0fdfdb9e40682056fb8b6d11523271267f492d24"
+    },
+    {
+        "original":  "health_web/models_200/extra_trees_sinif_raporu.csv",
+        "archived":  "health_web/archive/legacy_200/models_200/extra_trees_sinif_raporu.csv",
+        "bytes":  15415,
+        "sha256":  "3248bb6068817cd43050a213163d4597459c5358863a0da3c1f97295c4cd1c94"
+    },
+    {
+        "original":  "health_web/models_200/logistic_regression.joblib",
+        "archived":  "health_web/archive/legacy_200/models_200/logistic_regression.joblib",
+        "bytes":  406022,
+        "sha256":  "b52efa865a42c34b59867bf3ddb58addb766817e91f0eb952eea13f3e01e312d"
+    },
+    {
+        "original":  "health_web/models_200/logistic_regression_sinif_raporu.csv",
+        "archived":  "health_web/archive/legacy_200/models_200/logistic_regression_sinif_raporu.csv",
+        "bytes":  15376,
+        "sha256":  "295a00d7b0a800089fb3e758d5d2c41d2b7a3f2c52fa6ada830974db3c7ec266"
+    },
+    {
+        "original":  "health_web/models_200/metadata.json",
+        "archived":  "health_web/archive/legacy_200/models_200/metadata.json",
+        "bytes":  12611,
+        "sha256":  "79c90b20228805873ee3c257cc1f0c872dabc2565e33928885c65236665d8823"
+    },
+    {
+        "original":  "health_web/models_200/model_karsilastirma.csv",
+        "archived":  "health_web/archive/legacy_200/models_200/model_karsilastirma.csv",
+        "bytes":  143,
+        "sha256":  "3b5fa8374179336dc796bd7108579d6ae66d04a002655420eea0ed5c9992e550"
+    },
+    {
+        "original":  "health_web/models_200/random_forest.joblib",
+        "archived":  "health_web/archive/legacy_200/models_200/random_forest.joblib",
+        "bytes":  114504948,
+        "sha256":  "c81683fb1383252d4e548920c98f7a52f4246dd64c026fa9b5d51053e1657713"
+    },
+    {
+        "original":  "health_web/models_200/random_forest_sinif_raporu.csv",
+        "archived":  "health_web/archive/legacy_200/models_200/random_forest_sinif_raporu.csv",
+        "bytes":  15255,
+        "sha256":  "f1a576f19e5c92d3b9be529583dfbc72fdf035ef4f514ac3360c70b4f89aeb05"
+    },
+    {
+        "original":  "health_web/models_200_experimental/comparison.csv",
+        "archived":  "health_web/archive/legacy_200/models_200_experimental/comparison.csv",
+        "bytes":  519,
+        "sha256":  "8b0d3ab66c693fa404a3dcf37a968284cb13f73654f506aea991d07fdda8435a"
+    },
+    {
+        "original":  "health_web/models_200_experimental/logistic_regression_experimental.joblib",
+        "archived":  "health_web/archive/legacy_200/models_200_experimental/logistic_regression_experimental.joblib",
+        "bytes":  405988,
+        "sha256":  "8bd05d94a7d41da00aa6acd5b6b7e9fdc539f0ded128e022ce29f8093c4fb19f"
+    },
+    {
+        "original":  "health_web/models_200_experimental/metadata.json",
+        "archived":  "health_web/archive/legacy_200/models_200_experimental/metadata.json",
+        "bytes":  12233,
+        "sha256":  "ad582799d0d7f56e1f2869f064c50f7c0b75f7d74fee092ecb87e77419bdbdf4"
+    },
+    {
+        "original":  "health_web/data/medisense_200_hastalik_egitim.csv",
+        "archived":  "health_web/archive/legacy_200/data/medisense_200_hastalik_egitim.csv",
+        "bytes":  65484964,
+        "sha256":  "c796f2373227a9d15bc9d1d39417466ce197c964570ca39e7b2fdafc77d9bcd1"
+    },
+    {
+        "original":  "health_web/train_medisense_200.py",
+        "archived":  "health_web/archive/legacy_200/train_medisense_200.py",
+        "bytes":  5366,
+        "sha256":  "35be0be1930b870f3154de56904a97307b82d444e86eaaf648ca4dffb179ad05"
+    },
+    {
+        "original":  "health_web/train_medisense_200_experimental.py",
+        "archived":  "health_web/archive/legacy_200/train_medisense_200_experimental.py",
+        "bytes":  6704,
+        "sha256":  "a4882ab388a0d7bacf38ffe6b969b7e86c6accd5ef83269d3a10fc736f0aa6cb"
+    },
+    {
+        "original":  "health_web/analiz_medisense_200.py",
+        "archived":  "health_web/archive/legacy_200/analiz_medisense_200.py",
+        "bytes":  4084,
+        "sha256":  "2eafa4765df53161e572783ef8a27c4321be5621e5045012cae73997dbb8fa70"
+    },
+    {
+        "original":  "health_web/test_medisense_200.py",
+        "archived":  "health_web/archive/legacy_200/test_medisense_200.py",
+        "bytes":  3316,
+        "sha256":  "500de9988b73cd814505e2309908175fe57d37ec77e6b9225140d670b1ca6cf9"
+    }
+]

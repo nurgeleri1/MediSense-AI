@@ -1,0 +1,43 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 4,
+  "data": [
+    {
+      "name": "NUROFEN 200 MG KAPLI TABLET",
+      "element": "IBUPROFEN",
+      "firmName": "Reckitt Benckiser Tem. Malz. San. ve Tic. A.Ş.",
+      "confirmationDateKub": "29/01/2019",
+      "confirmationDateKt": "31/12/2019",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/24fa0229-91f0-4558-9c82-6e861ad1e9ee.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/uygun-kt.pdf_329e8a41-773e-4168-8b2a-38901d6802bc.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "NUROFEN  PLUS  200MG/12,8MG  FİLM  KAPLI  TABLET",
+      "element": "İBUPROFEN - KODEİN FOSFAT",
+      "firmName": "RECKİTT BENCKİSER TEMİZLİK MALZEMELERİ SAN. TİC. A.Ş.",
+      "confirmationDateKub": "18/10/2019",
+      "confirmationDateKt": "18/10/2019",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/yayın nurofen kub.pdf_9bc4698e-7768-47ed-b6d9-03fc93ff9b65.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/yayın nurofen kt.pdf_986fa13f-f62e-4ebe-a7f8-3b6693d5dc6f.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "NUROFEN COLD & FLU TABLET",
+      "element": "İBUPROFEN, PSÖDOEFEDRİN HİDROKLORÜR",
+      "firmName": "RECKİTT BENCKİSER TEM. MAL. SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "24/09/2018",
+      "confirmationDateKt": "24/09/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/JlTYCSyHxSpDV.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/wgxx5cAUxYttUM.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "NUROFEN 400 DRAJE",
+      "element": "İBUPROFEN",
+      "firmName": "RECKİTT BENCKİSER TEMİZLİK MALZEMELERİ SAN. TİC. A.Ş.\t",
+      "confirmationDateKub": "04/04/2014",
+      "confirmationDateKt": "04/04/2014",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/e4e397a383348.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/43e9a15c84009.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+test_conflicting_non_emergency_input (test_assistant.AssistantTests.test_conflicting_non_emergency_input) ... ok
+test_emergency_cannot_be_suppressed_by_conflicting_answer (test_assistant.AssistantTests.test_emergency_cannot_be_suppressed_by_conflicting_answer) ... ok
+test_every_single_source_symptom_abstains (test_assistant.AssistantTests.test_every_single_source_symptom_abstains) ... ok
+test_explicit_negative_changes_only_reported_evidence (test_assistant.AssistantTests.test_explicit_negative_changes_only_reported_evidence) ... ok
+test_generated_data_and_source_hashes (test_assistant.AssistantTests.test_generated_data_and_source_hashes) ... ok
+test_missing_and_uncertain_are_not_negative (test_assistant.AssistantTests.test_missing_and_uncertain_are_not_negative) ... ok
+test_panic_label_never_bypasses_safety (test_assistant.AssistantTests.test_panic_label_never_bypasses_safety) ... ok
+test_safety_answers_allow_progress (test_assistant.AssistantTests.test_safety_answers_allow_progress) ... ok
+test_safety_without_model_artifacts (test_assistant.AssistantTests.test_safety_without_model_artifacts) ... ok
+test_saved_scenario_results_and_recommendation (test_assistant.AssistantTests.test_saved_scenario_results_and_recommendation) ... ok
+test_synonyms_are_not_silently_merged (test_assistant.AssistantTests.test_synonyms_are_not_silently_merged) ... ok
+test_turkish_safety_aliases (test_assistant.AssistantTests.test_turkish_safety_aliases) ... ok
+test_unknown_token_is_never_ignored_as_known (test_assistant.AssistantTests.test_unknown_token_is_never_ignored_as_known) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 12.362s
+
+OK

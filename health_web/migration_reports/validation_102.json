@@ -1,0 +1,34 @@
+{
+  "unit_tests": 436,
+  "failures": 0,
+  "errors": 0,
+  "http": {
+    "scenarios": 6,
+    "user_turns": 21
+  },
+  "integrity": {
+    "protected_files": 75,
+    "archived_files": 16,
+    "total_verified_files": 79,
+    "all_hashes_match": true,
+    "reviewed_ui_changes": [
+      "health_web/static/app.js",
+      "health_web/static/style.css"
+    ],
+    "reviewed_medicine_changes": [
+      "health_web/drug_knowledge.json",
+      "health_web/data/medicines.csv"
+    ],
+    "unchanged_from_original": 75
+  },
+  "model": "LogisticRegression",
+  "classes": 102,
+  "features": 263,
+  "cache": {
+    "hits": 141,
+    "misses": 1,
+    "maxsize": 1,
+    "currsize": 1
+  },
+  "training_performed": false
+}

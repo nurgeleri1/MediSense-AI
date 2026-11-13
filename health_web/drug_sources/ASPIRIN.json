@@ -1,0 +1,43 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 4,
+  "data": [
+    {
+      "name": "ASPİRİN PLUS C 400 MG/240 MG EFERVESAN TABLET",
+      "element": "ASETİLSALİSİLİK ASİT, ASKORBİK ASİT",
+      "firmName": "BAYER TÜRK KİMYA SAN. LTD. ŞTİ",
+      "confirmationDateKub": "24/08/2026",
+      "confirmationDateKt": "24/08/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/ek2kubtemizaspirin_25_08_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/ek4kttemizaspirin_25_08_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ASPİRİN 500 MG TABLET",
+      "element": "ASETİLSALİSİLİK ASİT",
+      "firmName": "BAYER TÜRK KİMYA SAN. LTD. ŞTİ.",
+      "confirmationDateKub": "27/11/2025",
+      "confirmationDateKt": "27/11/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/onaylkb_01_12_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/onaylkt_01_12_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ASPİRİN 100 MG TABLET",
+      "element": "ASETILSALISILIK ASIT",
+      "firmName": "BAYER TÜRK KİMYA SAN. LTD. ŞTİ.",
+      "confirmationDateKub": "15/05/2025",
+      "confirmationDateKt": "15/05/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/1_16_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/2_16_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ASPİRİN  COMPLEX  500  MG/30  MG  ORAL  SüSPANSIYON  İÇİN  GRANÜL  İÇEREN  SAŞE",
+      "element": "ASETILSALISILIK ASIT, PSÖDOEFEDRIN HIDROKLORÜR",
+      "firmName": "BAYER TÜRK KİMYA SAN. LTD. ŞTİ.",
+      "confirmationDateKub": "15/11/2024",
+      "confirmationDateKt": "15/11/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/ek4kubtemiz_657a3ade-2d93-4ffd-b392-d0c4e7b7b4f2.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/ek2kttemiz_915bfd66-a085-433b-88f5-2ec00ff88976.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

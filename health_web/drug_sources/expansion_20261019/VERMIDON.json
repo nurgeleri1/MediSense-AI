@@ -1,0 +1,34 @@
+{
+  "draw": 1,
+  "recordsTotal": 15824,
+  "recordsFiltered": 3,
+  "data": [
+    {
+      "name": "VERMIDON  PLUS  250/150/50  MG  TABLET",
+      "element": "PARASETAMOL + PROPIFENAZON + KAFEIN",
+      "firmName": "SANDOZ İLAÇ SANAYİ VE TİC.A.Ş.",
+      "confirmationDateKub": "09/10/2026",
+      "confirmationDateKt": "09/10/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/VERMDONPLUSKBTEMZ_7d6eafdc-4d0b-4833-b054-ce3998de3297.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/VERMDONPLUSKTTEMZ_fbf0f438-3d14-42b2-82f7-29b985808267.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VERMİDON-K TABLET",
+      "element": "PARASETAMOL, KODEİN, KAFEİN",
+      "firmName": "SANDOZ",
+      "confirmationDateKub": "08/01/2021",
+      "confirmationDateKt": "08/01/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/TTCKOnaylKBVERMDONKTB_430890ab-ea37-46fe-a4eb-8faf3bc4bad7.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/TTCKOnaylKTVERMDONKTB_70cda978-8728-4944-be4a-8650884c2e2a.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "VERMIDON 500/30 MG TABLET",
+      "element": "PARASETAMOL + KAFEIN",
+      "firmName": "SANDOZ İLAÇ SANAYİ VE TİCARET A.Ş.",
+      "confirmationDateKub": "07/02/2019",
+      "confirmationDateKt": "07/02/2019",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/VERMİDON 500-30 mg Tablet-KÜB.pdf_d6cdd487-4729-4879-ac94-ca5e820969e5.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/VERMİDON 500-30 mg Tablet-kt-Gebze1.pdf_093503a5-78d2-4439-8e4a-e3e5df4765ec.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

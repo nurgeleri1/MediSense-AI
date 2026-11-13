@@ -1,0 +1,25 @@
+VERI KALITESI RAPORU
+Orijinal kayit: 4920
+Ayni satir tekrar sayisi: 4616
+Belirti sirasi goz ardi edilince ek tekrar: 0
+Temizlenmis kayit: 304
+Hastalik sayisi: 41
+Belirti sayisi: 131
+Farkli hastaliklara atanmis ayni belirti kumeleri: 0
+
+Agirlik dosyasinda eksik belirtiler:
+ - foul_smell_of_urine
+
+Egitim verisinde bulunmayan agirlik kayitlari:
+ - foul_smell_ofurine
+ - prognosis
+
+descriptions dosyasinda eksik hastalik adlari:
+ - Dimorphic hemmorhoids(piles)
+descriptions dosyasinda egitimde olmayan hastalik adlari:
+ - Dimorphic hemorrhoids(piles)
+
+precautions dosyasinda eksik hastalik adlari:
+precautions dosyasinda egitimde olmayan hastalik adlari:
+descriptions bos icerik hucresi: 0
+precautions bos icerik hucresi: 2

@@ -1,0 +1,34 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 3,
+  "data": [
+    {
+      "name": "ARVELES 50 MG/2 ML IM/IV ENJEKSİYONLUK ÇÖZELTİ",
+      "element": "DEKSKETOPROFEN TROMETAMOL",
+      "firmName": "MENARINI İLAÇ SANAYİ VE TİCARET A.Ş.",
+      "confirmationDateKub": "06/03/2026",
+      "confirmationDateKt": "06/03/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/UYGUNKBARVELESIMIV_09_03_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/UYGUNKTARVELESIMIV_09_03_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ARVELES 25 MG FİLM KAPLI TABLET (ÜRETİM YERİ: HUMANİS)",
+      "element": "DEKSKETOPROFEN TROMETAMOL",
+      "firmName": "MENARİNİ İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "24/02/2026",
+      "confirmationDateKt": "24/02/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/UYGUNKBARVELESTABLET2_24_02_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/UYGUNKTARVELESTABLETHUMANS_24_02_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ARVELES 25 MG FİLM KAPLI TABLET (ÜRETİM YERİ: MENARİNİ)",
+      "element": "DEKSKETOPROFEN TROMETAMOL",
+      "firmName": "MENARINI İLAÇ SANAYİ VE TİCARET A.Ş.",
+      "confirmationDateKub": "24/02/2026",
+      "confirmationDateKt": "24/02/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/UYGUNKBARVELESTABLET_24_02_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/UYGUNKTARVELESTABLETMENARINI_24_02_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

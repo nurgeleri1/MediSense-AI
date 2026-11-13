@@ -1,0 +1,113 @@
+{
+  "automatic": "Yalnız biçim temizliği; tıbbi eşanlamlılık birleştirilmedi.",
+  "turkish_exact_input_aliases": {
+    "bas_agrisi": "headache",
+    "baş_ağrısı": "headache",
+    "oksuruk": "cough",
+    "öksürük": "cough",
+    "ates": "fever",
+    "ateş": "fever",
+    "burun_akintisi": "runny_nose",
+    "burun_akıntısı": "runny_nose",
+    "karin_agrisi": "abdominal_pain",
+    "karın_ağrısı": "abdominal_pain",
+    "carpinti": "palpitations",
+    "çarpıntı": "palpitations",
+    "gogus_agrisi": "chest_pain",
+    "göğüs_ağrısı": "chest_pain",
+    "nefes_darligi": "breathlessness",
+    "nefes_darlığı": "breathlessness",
+    "ciddi_nefes_darlığı": "severe_difficulty_breathing",
+    "ciddi_nefes_darligi": "severe_difficulty_breathing",
+    "ani_tek_taraflı_güçsüzlük": "sudden_one_sided_weakness",
+    "ani_konuşma_güçlüğü": "sudden_speech_difficulty",
+    "aniden_yüzde_kayma": "sudden_face_droop"
+  },
+  "unmerged_ambiguous_groups": [
+    [
+      "fever",
+      "high_fever",
+      "mild_fever"
+    ],
+    [
+      "shortness_of_breath",
+      "breathlessness"
+    ],
+    [
+      "muscle_ache",
+      "muscle_pain"
+    ],
+    [
+      "sneezing",
+      "continuous_sneezing"
+    ],
+    [
+      "watery_eyes",
+      "watering_from_eyes",
+      "eye_tearing"
+    ],
+    [
+      "red_eye",
+      "redness_of_eyes"
+    ],
+    [
+      "blister",
+      "blisters"
+    ],
+    [
+      "pallor",
+      "pale_skin"
+    ],
+    [
+      "loss_of_smell",
+      "reduced_smell"
+    ],
+    [
+      "swollen_lymph_nodes",
+      "swollen_neck_glands",
+      "swelled_lymph_nodes"
+    ],
+    [
+      "blurred_vision",
+      "blurred_and_distorted_vision"
+    ],
+    [
+      "stomach_pain",
+      "abdominal_pain",
+      "belly_pain"
+    ],
+    [
+      "bloating",
+      "distention_of_abdomen",
+      "swelling_of_stomach"
+    ],
+    [
+      "phlegm",
+      "sputum"
+    ],
+    [
+      "vertigo",
+      "dizziness",
+      "spinning_movements"
+    ],
+    [
+      "fast_heart_rate",
+      "palpitations"
+    ]
+  ],
+  "excluded_from_model_but_preserved_in_provenance": {
+    "extra_marital_contacts": "Klinik belirti değil; bağlamı belirsiz/stigmatize edici kaynak terimi.",
+    "family_history": "Belirsiz hastalığa ait aile öyküsü; belirti değil.",
+    "history_of_alcohol_consumption": "Öykü/risk bağlamı; belirti değil.",
+    "receiving_blood_transfusion": "Öykü/risk bağlamı; belirti değil.",
+    "receiving_unsterile_injections": "Öykü/risk bağlamı; belirti değil.",
+    "acute_liver_failure": "Tanısal durum adı; kullanıcı belirtisi değil.",
+    "irregular_sugar_level": "Ölçüm/yorum gerektirir; serbest kullanıcı belirtisi değil."
+  },
+  "notes": [
+    "Panic attack/Panic disorder ayrı tutuldu; kalıcı bozukluk ile atağı belirtilerden ayırmak mümkün olmayabilir.",
+    "CSV review_status kaynağın iddiasıdır; bu işlem klinik onay vermez.",
+    "scurring, spotting_urination, toxic_look_(typhos) gibi belirsiz kaynak terimleri sessiz düzeltilmedi.",
+    "Çevirisi gözden geçirilmemiş terimler çıktı sorularında kaynak terimi olarak gösterilir."
+  ]
+}

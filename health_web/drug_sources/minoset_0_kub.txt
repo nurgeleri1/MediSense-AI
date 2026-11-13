@@ -1,0 +1,557 @@
+1/13 
+KISA ÜRÜN BİLGİSİ 
+ 
+1. BEŞERİ TIBBİ ÜRÜNÜN ADI 
+MİNOSET® 500 mg tablet 
+ 
+2. KALİTATİF VE KANTİTATİF BİLEŞİM 
+Etkin madde:   500 mg parasetamol 
+Yardımcı madde:  20 mg sodyum karboksimetil nişasta (primojel) 
+ 
+Yardımcı maddelerin tam listesi için 6.1’e bakınız. 
+ 
+3. FARMASÖTİK FORM 
+Tablet 
+Beyaz ile hemen hemen beyaz arası renkte, silindirik, iki düzlemli tabletler.  
+ 
+4. KLİNİK ÖZELLİKLER 
+4.1. Terapötik endikasyonlar 
+Hafif ve orta şiddetteki ağrı ve ateşin semptomatik tedavisinde endikedir. 
+ 
+4.2. Pozoloji ve uygulama şekli 
+Pozoloji / uygulama sıklığı ve süresi: 
+MİNOSET, hekim önerisi olmadan, 3 ardışık günden daha fazla kullanılmamalıdır.  
+ 
+4-6 saatte bir, 1 tablet alınmalıdır. Yetişkinlerde günde maksimum 8 tablet aşılmamalıdır.  
+ 
+Alkol alan kişilerde hepatoksisite riski nedeniyle, günlük alınan parasetamol dozunun 2000 
+mg’ı aşmaması gerekir.  
+ 
+Ağrı süresi 5 günü aşar ya da ateş 3 günden fazla sürerse ya da artarsa ve /veya başka belirtiler 
+ortaya çıkarsa hastaların MİNOSET kullanmaya son vermesi ve bir doktora danışması önerilir.  
+ 
+Uygulama şekli: 
+Tabletler bol su ile yutulmalıdır. 
+ 
+Özel popülasyonlara ilişkin ek bilgiler: 
+Böbrek/Karaciğer yetmezliği: 
+MİNOSET, şiddetli böbrek ve karaciğer yetmezliği olan kişilerde kullanılmamalıdır.  
+ 
+Pediyatrik popülasyon: 
+Doktor önerisi olmaksızın 12 yaşın altındaki çocuklara verilmemelidir.  
+ 
+6 saatte bir 10 -15 mg/kg/doz (30 kg üstü çocuklarda bir defada maksimum 500 mg), günlük 
+maksimum doz 60 mg/kg (30 kg üstü çocuklarda günlük maksimum 2 gram) olarak önerilir. 
+Minimum doz aralığı 4 saat olmalı ve günde 4 defadan fazla verilmemelidir. 
+
+2/13 
+Geriyatrik popülasyon: 
+Sağlıklı, hareketli geriyatrik hastalarda özel doz ayarlaması yapmaya gerek yoktur. Ancak, 
+zayıf ve hareketsiz yaşlılarda doz ve dozlama sıklığı azaltılmalıdır. 
+ 
+4.3. Kontrendikasyonlar 
+MİNOSET, 
+− Parasetamole ya da ilacın bileşiminde bulunan diğer bileşenlerden herhangi birisine 
+karşı aşırı duyarlılığı olanlarda,  
+− Şiddetli karaciğer yetmezliği olanlarda (Child-Pugh kategorisi >9),  
+− Şiddetli böbrek yetmezliği olanlarda, 
+− Parasetamol içeren başka ilaç kullananlarda, 
+kontrendikedir. 
+ 
+4.4. Özel kullanım uyarıları ve önlemleri 
+Hepatotoksisite riskinden ötürü, parasetamol, tavsiye edilenden daha yüksek dozlarda ya da 
+daha uzun süreli alınmamalıdır. Uzun süre kullanımı, hepatik siroz gibi ciddi karaciğer 
+kusurlarına yol açabilir. Akut veya kronik aşırı doz, ciddi hepatoksisiteye ve bazen de ölümcül 
+sonuçlara neden olabilir (bkz. Bölüm 4.9 Doz aşımı ve tedavisi). 
+ 
+Hepatopati hastaları veya viral hepatit gibi karaciğer fonksiyonu olan kişiler, bu ilacı 
+kullanmadan önce dikkatli şekilde değerlendirilmelidir. Önceden mevcut hepatik hastalığı 
+bulunan hastalar için, yüksek dozda veya uzun süreli tedaviler esnasında periyodik aralıklarla 
+karaciğer fonksiyon tetkikleri yapmak gerekebilir. 
+ 
+Hafif veya orta şiddette karaciğer yetmezliği (Child -Pugh kategorisi <9) olan hastalar 
+parasetamolü dikkatli kullanmalıdırlar. 
+ 
+Sepsis gibi glutatyon eksikliği olan hastalarda, parasetamol kullanımı metabolik asidoz riskini  
+arttırabilir.   
+Ciddi bir enfeksiyonunuz varsa bu metabolik asidoz riskini arttırabilir.   
+Metabolik asidoz belirtileri şunlardır:  
+• Derin, hızlı, ve zorlanarak nefes alıp vermek  
+• Mide bulantısı ve kusma  
+• İştahsızlık   
+ 
+Şiddetli böbrek yetmezliği ve sepsis gibi ciddi hastalığı olan hastalarda veya uzun süre 
+terapötik dozda parasetamol veya parasetamol ve flukloksasilin kombinasyonu ile tedavi edilen 
+malnütrisyonlu ya da glutatyon eksikliğinin diğer kaynaklarına (örn. kron ik alkolizm) bağlı 
+hastalarda piroglutamik asidoz nedeniyle yüksek anyon açıklığına sahip metabolik asidoz 
+(HAGMA) vakaları bildirilmiştir. Piroglutamik asidoza bağlı HAGMA şüphesi varsa, 
+parasetamolün derhal kesilmesi ve yakın takip yapılması tavsiye edil ir. İdrar 5 -oksoprolin 
+ölçümü, birden fazla risk faktörü olan hastalarda HAGMA’nın altında yatan nedenin 
+piroglutamik asidoz olduğunu belirlemek için yararlı olabilir.  
+
+3/13 
+Terapötik dozlarda parasetamol uygulaması esnasında serum alanin aminotransferaz (ALT) 
+seviyelerinde bir yükselme meydana gelebilir.  
+ 
+Orta düzeyde alkol ile ve eşzamanlı parasetamol alınması, karaciğer toksisite riskinde bir artışa 
+yol açabilir. Alkolik karaciğer hastalarında dikkatli kullanılmalıdır. Alkol alan kişilerde 
+hepatotoksisite riski nedeniyle günlük alınan parasetamol dozunun 2000 mg’ı aşmaması 
+gerekir. 
+ 
+Parasetamol  içeren  diğer  ilaçların  MİNOSET  ile  eşzamanlı  kullanımından  kaçınılmalıdır. 
+Parasetamol içeren başka ilaçlarla birlikte kullanımı doz aşımına neden olabilir. Parasetamol 
+doz aşımı sonuçları karaciğer nakli ya da ölüme kadar varabilen karaciğer yetmezliğine yol 
+açabilir. Parasetamol içeren ve ağrı kesici, ateş düşürücü, grip ve nezle semptomlarını giderici 
+ya da uykuya yardımcı ilaçlar ile birlikte kullanılması önerilmez. 
+ 
+Anemisi olanlarda, akciğer hastalarında, karaciğer ve böbrek fonksiyon bozukluğu olan 
+hastalarda doktor kontrolü altında dikkatli kullanılmalıdır. Böbrek yetmezliği (kreatinin 
+klerensi < 10 mL/dakika) halinde, doktorun parasetamol kullanımının yarar/ risk oranını 
+dikkatle değerlendirmesi gerekir. Bu gibi hastalarda doz ayarlaması yapılmalı ve hasta 
+kesintisiz izlenmelidir. 
+ 
+Genelde, özellikle diğer analjeziklerle kombinasyon halinde kesintisiz parasetamol 
+kullanılması, kalıcı böbrek hasarına ve böbrek yetmezliği riskine (analjezik nefropatisi) neden 
+olabilir. 
+ 
+Uzun süreli ve yüksek dozlarda parasetamol kullanımı karaciğer ve böbrek hasarına neden 
+olabilir. 
+ 
+Hepatik oksidatif stresi artıran ve hepatik glutatyon rezervini azaltan, terapötik dozlarda 
+parasetamolle eşzamanlı ilaç kullanımı, alkolizm, sepsis veya diabetes mellitus gibi çeşitli 
+durumlar, hastada hepatik toksisite riskinde artışa yol açabilir.  
+ 
+Glutatyon seviyesi azalmış, anoreksik, düşük vücut kütle indeksi olan ya da beslenme 
+yetersizliği olan kişilerde karaciğer fonksiyon bozukluğu/ hasarı tespit edilmiştir. Bu durumlar 
+mevcutsa dikkatli kullanılmalıdır. 
+ 
+Ciddi deri reaksiyonları çok nadir olarak görülmüştür. Deride kızarıklık, deride kaşıntı (raş), 
+kabarma veya deride döküntü görülmesi durumunda, parasetamol tedavisi durdurulmalıdır 
+(bkz. Bölüm 4.8). 
+ 
+Gilbert sendromu olan hastaların parasetamol kullanması, sarılık gibi klinik semptomlara ve 
+daha belirgin hiperbilirubinemiye neden olabilir. Bundan dolayı, bu hastalar parasetamolü 
+dikkatli kullanmalıdırlar. 
+ 
+Parasetamol içeren diğer ilaçların MİNOSET ile eşzamanlı kullanımından kaçınılmalıdır. 
+
+4/13 
+Ağrı süresi 5 günü aşar ya da ateş 3 günden fazla sürerse ya da artarsa ve /veya başka belirtiler 
+ortaya çıkarsa hastaların MİNOSET kullanmaya son vermesi ve bir doktora danışması önerilir.  
+ 
+Geriyatrik hastalarda özel doz ayarlaması yapmaya gerek yoktur. 
+Herediter glukoz -6-fosfat-dehidrogenaz hastalığı olanlar, parasetamol kullanmadan önce  
+doktora danışmalıdır (hemolitik anemi riski nedeniyle). 
+ 
+Akut yüksek dozda ciddi karaciğer toksisitesine neden olur. Erişkinlerde kronik günlük 
+dozlarda karaciğer hasarına neden olabilir. 
+ 
+Parasetamolü ilk kullananlarda veya daha önce kullanım hikayesi olanlarda kullanımın ilk 
+dozunda veya tekrarlayan dozlarında deride kızarıklık, döküntü veya bir deri reaksiyonu 
+oluşabilmektedir. Bu durumda, doktor ile irtibata geçilerek ilacın kullanımının bırakılması ve 
+alternatif bir tedaviye geçilmesi gerekmektedir. Parasetamol ile deri reaksiyonu gözlenen kişi 
+bir daha bu ilacı veya parasetamol içeren başka bir ilacı kullanmamalıdır. Bu durum, ciddi ve 
+ölümle sonuçlanabilen Steven Johnson Sendromu (SJS) , toksik epidermal nekroliz (TEN) ve 
+akut generalize ekzantematöz püstüloz (AGEP) dahil cilt reaksiyonlarına neden olabilmektedir.  
+ 
+Sodyum içeriği 
+Bu tıbbi ürün her tablette 1 mmol’den (23 mg) daha az sodyum içerir, yani aslında “sodyum 
+içermez”. 
+ 
+4.5. Diğer tıbbi ürünler ile etkileşim ve diğer etkileşim şekilleri 
+Propantelin gibi, gastrik boşalmada gecikmeye yol açan ilaçlar veya mide boşalmasını 
+yavaşlatan etkenler, parasetamolün daha yavaş absorbe edilmesine ve dolayısıyla, 
+parasetamolün etki başlangıcında bir gecikmeye neden olabilirler. 
+ 
+Metoklopramid gibi, gastrik boşalmanın hızlanmasına yol açan ilaçlar veya mide boşalmasını 
+hızlandıran etkenler, parasetamolün daha hızlı absorbe edilmesine ve dolayısıyla, 
+parasetamolün etki başlangıcında bir hızlanmaya neden olabilirler. 
+ 
+Bazı hipnotikler ve antiepileptik ilaçlar (glutetimid, fenobarbital, fenitoin, karbamazepin, vb.) 
+veya rifampisin gibi, karaciğerde hepatik mikrozomal enzim indüksiyonuna sebep olan 
+ilaçların, tek başına kullanıldığında zararsız olan parasetamol dozlarıyla  bile eşzamanlı 
+kullanılması, karaciğer hasarına yol açabilir. Aşırı alkol tüketimi halinde, terapötik dozlarda 
+olsa bile parasetamol alınması da karaciğer hasarına neden olabilir. 
+ 
+Parasetamolün kloramfenikol ile kombinasyon halinde kullanılması, kloramfenikolün 
+yarılanma ömrünü uzatabilir ve dolayısıyla, bu ilacın toksisite riskini artırabilir.  
+ 
+Parasetamol (veya metabolitleri), K vitamini -bağımlı koagülasyon faktörü sentezinde rol 
+oynayan enzimler ile olumsuz yönde ile etkileşebilir. Parasetamol ile varfarin veya kumarin 
+türevleri arasındaki etkileşimler, Uluslararası normalleştirilmiş (Internati onal Normalized 
+Ratio, INR) değerde bir artışa ve kanama riskinde bir artışa neden olabilir. Bundan dolayı, oral 
+
+5/13 
+antikoagulan kullanan hastalar, parasetamolü tıbbi denetim ve kontrol olmadan uzun süreli 
+kullanmamalıdır. 
+ 
+5-hidroksitriptamin serotonin tip 3 reseptör antagonistleri olan tropisetron ve granisetron, 
+farmakodinamik etkileşim yoluyla, parasetamolün analjezik etkisini tamamen inhibe 
+edebilirler. 
+ 
+Parasetamol ve azidotimidin (AZT – zidovudin)’in eşzamanlı kullanılması, akyuvar hücresi 
+sayısında azalmaya (nötropeni) yönelik eğilimini artırır. Bundan ötürü, tıbbi tavsiye olmadıkça, 
+parasetamol AZT ile birlikte alınmamalıdır. 
+ 
+Birden fazla ağrı kesiciyle kombinasyon tedavisinden kaçınılması önerilmektedir. Bunun 
+hastaya ekstra bir fayda sağladığını gösteren çok az kanıt vardır ve genelde istenmeyen 
+etkilerde artışa sebebiyet vermektedir. 
+ 
+Parasetamol emilim hızı  metoklopramid  ya  da  domperidon  ile artabilir  ve  kolestiramin  ile  
+azalabilir. 
+ 
+St. John’s Wort (Hypericum perforatum –sarı kantaron) parasetamolün kan düzeylerini 
+azaltabilir.  
+ 
+Parasetamol, flukloksasilin ile eş zamanlı kullanıldığında dikkatli olunmalıdır, çünkü eş 
+zamanlı kullanımın, özellikle risk faktörleri olan hastalarda, piroglutamik asidoz nedeniyle 
+yüksek anyon açıklığına sahip metabolik asidozla ilişkili olduğu gösteril miştir (bkz. Bölüm 
+4.4). 
+ 
+Besinler ile birlikte alındığında parasetamolün absorbsiyon hızı azalabilir. 
+ 
+Laboratuvar sonuçları ile etkileşim 
+Parasetamol kullanımı, (fosfotungstik asit yöntemi ile) urisemi determinasyonunu ve (glukoz-
+oksidaz-peroksidaz yöntemi ile) glisemi determinasyonunu etkileyebilir. 
+ 
+Özel popülasyonlara ilişkin ek bilgiler 
+Etkileşim çalışması yapılmamıştır.  
+ 
+Pediyatrik popülasyon 
+Etkileşim çalışması yapılmamıştır.  
+ 
+4.6. Gebelik ve laktasyon 
+Genel tavsiye 
+Gebelik kategorisi B’dir. 
+ 
+Çocuk doğurma potansiyeli bulunan kadınlar/Doğum kontrolü (Kontrasepsiyon) 
+MİNOSET’in kontrasepsiyon yöntemleri üzerine etkisi ya da MİNOSET kullanırken ilave bir 
+
+6/13 
+kontrasepsiyon uygulanması gerektiğine dair herhangi bir veri bulunmamaktadır.  
+Yine de çocuk doğurma potansiyeli bulunan kadınlara verilirken tedbirli olunmalıdır. 
+ 
+Gebelik dönemi 
+Çok sayıda gebelikte maruz kalma olgularına ilişkin veriler, parasetamolün gebelik üzerinde 
+ya da fetüsün/yeni doğan çocuğun sağlığı üzerinde istenmeyen etkileri olduğunu 
+göstermemektedir. Bugüne kadar herhangi önemli bir epidemolojik veri elde edilmemiştir.  
+Gebe kadınlara verilirken tedbirli olunmalıdır.  
+ 
+MİNOSET’in gebelikte kullanım güvenliliği belirlenmemiştir. Parasetamol plasentayı geçer  
+ve  fötal  dolaşımda  maternal  dolaşımdakine  benzer  düzeylere  ulaşır.  Bununla  beraber, 
+parasetamol  terapötik  dozlarının  kısa  süreli  olarak  anne  tarafından  alınmasının  insanda 
+teratojenik etkilerle ilişkili olmadığına dair epidemiyolojik kanıtlar vardır. 
+ 
+Ancak, gebelik döneminde parasetamolün uzun bir süreyle, yüksek dozlarda ya da başka 
+ilaçlarla kombinasyon halinde kullanılması, bu tür durumlarda güvenli olup olmadığı teyit 
+edilmediğinden, tavsiye edilmemektedir.  
+ 
+Laktasyon dönemi 
+Parasetamol, anne sütüne az miktarda geçmektedir.  Bu zamana dek herhangi bir istenmeyen 
+etkisi gözlemlenmemiş olmasına rağmen, emzirme döneminde sadece doktor tavsiyesiyle 
+kullanılmalıdır. 
+ 
+Üreme yeteneği/ Fertilite 
+Hayvanlarda yapılan kronik toksisite araştırmalarında parasetamolün testiküler atrofiye neden  
+olduğu ve spermatogenezi inhibe ettiği bildirilmiştir.  
+ 
+Siklooksijenaz/prostaglandin sentezini inhibe eden ilaçların, tedavinin kesilmesiyle geri 
+dönüşümlü olan yumurtlamayı etkileyerek kadın doğurganlığının bozulmasına neden 
+olabileceğine dair sınırlı kanıt vardır. Parasetamolün prostaglandin sentezini engellediğine 
+inanıldığından, bu kanıtlanmamış olmasına rağmen doğurganlığı bozabilmesi mümkündür. 
+ 
+4.7. Araç ve makine kullanımı üzerindeki etkiler 
+Bazı hastalarda parasetamol kullanımına bağlı olarak baş dönmesi veya somnolans görülebilir. 
+Parasetamol kullanan hastaların uyanık kalmalarını gerektiren faaliyetler esnasında dikkatli 
+olmaları gerekmektedir.  
+ 
+4.8. İstenmeyen etkiler 
+Sıklık sınıflandırması aşağıdaki gibidir: 
+Çok yaygın (≥1/10); yaygın (≥1/100 ila <1/10); yaygın olmayan (≥1/1.000 ila <1/100); seyrek 
+(≥1/10.000 ila <1/1 .000); çok seyrek (<1/10 .000), bilinmiyor (eldeki verilerden hareketle 
+tahmin edilemiyor). 
+ 
+
+7/13 
+Kan ve lenf sistemi hastalıkları: 
+Seyrek: Çok miktarda alındığında anemi, methemoglobinemi, uzun süreli kullanımda 
+hemolitik anemiye bağlı trombositopeni, trombositopenik purpura, lökopeni, nötropeni ve 
+pansitopeni gibi kan sayımı değişiklikleri 
+Bu yan etkiler parasetamol ile neden-sonuç ilişkisi içinde değildir. 
+Çok seyrek: Trombositopeni, agranulositoz 
+ 
+Bağışıklık sistemi hastalıkları: 
+Seyrek: Alerjik reaksiyonlar, anafilaksi 
+Çok seyrek: Lyell sendromu 
+Bilinmiyor: Bronkospazm, pozitif alerji testi, immün trombositopeni 
+ 
+Metabolizma ve beslenme hastalıkları  
+Bilinmiyor: Yüksek anyon açıklığına sahip metabolik asidoz 
+Parasetamol kullanan risk faktörleri olan hastalarda piroglutamik asidoz nedeniyle yüksek 
+anyon açıklığına sahip metabolik asidoz vakaları gözlenmiştir (bkz. bölüm 4.4). Bu hastalarda 
+düşük glutatyon düzeyinin bir sonucu olarak piroglutamik asidoz meydana gelebilir. 
+ 
+Sinir sistemi hastalıkları: 
+Yaygın: Baş ağrısı, baş dönmesi, somnolans, parestezi 
+Bilinmiyor: Santral sinir sistemi stimülasyonu, ensefalopati, insomni, tremor 
+ 
+Solunum, göğüs hastalıkları ve mediastinal hastalıklar: 
+Yaygın: Üst solunum yolu enfeksiyon belirtileri 
+Seyrek: Analjezik astım sendromu da dahil astım  
+Çok seyrek: Aspirin ve diğer non-steroid antienflamatuar ilaçlara karşı duyarlılığı olan 
+hastalarda bronkospazm 
+ 
+Gastrointestinal hastalıklar: 
+Yaygın: Bulantı, kusma, dispepsi, flatulans, karın ağrısı, konstipasyon 
+Yaygın olmayan: Gastrointestinal kanama 
+Seyrek: İshal 
+ 
+Hepato-bilier hastalıklar: 
+Seyrek: Çok miktarda alındığında hepatik bozukluk 
+Çok seyrek: Hepatik disfonksiyon 
+ 
+Deri ve deri altı doku hastalıkları: 
+Seyrek: Deri döküntüsü, kaşıntı, ürtiker, alerjik ödem ve anjiyoödem, akut generalize 
+eksantematöz püstülozis, fiks ilaç erüpsiyonu, eritema multiform, Stevens -Johnson sendromu 
+ve toksik epidermal nekroliz (fatal sonuçlar dahil).  
+ 
+Böbrek ve idrar yolu hastalıkları: 
+Yaygın olmayan: Parasetamolün terapötik dozlarını takiben nefrotoksik etkileri yaygın 
+
+8/13 
+değildir. Uzun süreli uygulamada papiler nekroz bildirilmiştir. 
+ 
+Şüpheli advers reaksiyonların raporlanması  
+Ruhsatlandırma sonrası şüpheli ilaç advers reaksiyonlarının raporlanması büyük önem 
+taşımaktadır. Raporlama yapılması, ilacın yarar/risk dengesinin sürekli olarak izlenmesine 
+olanak sağlar. Sağlık mesleği mensuplarının herhangi bir şüpheli advers reaksiyon u Türkiye 
+Farmakovijilans Merkezi (TÜFAM)’ne bildirmeleri gerekmektedir. (www.titck.gov.tr; e -
+posta: tufam@titck.gov.tr; tel: 0 800 314 00 08; faks: 0 312 218 35 99) 
+ 
+4.9. Doz aşımı ve tedavisi 
+Yetişkinlerde 10 gramdan fazla kullanılması halinde toksisite olasılığı vardır. Dahası, aşırı 
+dozun zararı sirotik olmayan alkolik karaciğer hastalığı olanlarda daha büyüktür. Çocuklarda 
+aşırı dozu takiben karaciğer hasarı göreceli olarak daha seyrektir. K araciğer hücre hasarı ile 
+birlikte parasetamol aşırı dozajında normal erişkinlerde 2 saat civarında olan parasetamol 
+yarılanma ömrü genellikle 4 saate veya daha uzun sürelere uzar. 14C -aminopirinden sonra 
+14CO2 atılımında azalma bildirilmiştir. Bu plazma parasetamol konsantrasyonu veya 
+yarılanma ömrü veya konvansiyonel karaciğer fonksiyon testi ölçümlerine nazaran 
+parasetamol aşırı dozajı ile karaciğer hücre hasarı arasındaki ilişkiyi daha iyi gösterir. 
+Parasetamole bağlı fulminant karaciğer yetmezliğini takiben gelişen akut tübüler nekrozdan 
+dolayı böbrek yetmezliği oluşabilir. Bununla beraber, bunun insidansı başka nedenlerden 
+dolayı fulminant karaciğer yetmezliği olan hastalarla karşılaştırıldığında bu grup ha stalarda 
+daha sık değildir. Seyrek olarak, ilaç aldıktan 2 -10 gün sonra, sadece minimal karaciğer 
+toksisitesine karşın renal tübüler nekroz oluşabilir. Aşırı dozda parasetamol almış bir hastada 
+kronik alkol alımının akut pankreatit gelişmesine katkıda bulu nduğu bildirilmiştir. Akut aşırı 
+doza ilaveten, parasetamolün günlük aşırı miktarlarda alımından sonra karaciğer hasarı ve 
+nefrotoksik etkiler bildirilmiştir. 
+ 
+Semptom ve belirtiler: 
+Parasetamol doz aşımı sonuçları karaciğer nakli ya da ölüme kadar varabilen karaciğer 
+yetmezliğine yol açabilir. Hepatik disfonksiyon ve karaciğer toksisitesi ile birlikte çoğu zaman 
+akut pankreatit de gözlenmiştir. Solgunluk, anoreksi, bulantı ve kusma pa rasetamol aşırı 
+dozajının sık görülen erken semptomlarıdır. Hepatik nekroz parasetamol aşırı dozajının, dozla 
+ilişkili komplikasyonudur. Hepatik enzimler yükselebilir ve protrombin zamanı 12 ila 48 saat 
+içinde uzar, fakat klinik semptomlar ilacın alımını t akiben 1 ila 6 gün içinde belirgin 
+olmayabilir. 
+ 
+Tedavi: 
+Erken dönemde belirgin semptom olmamasına karşın hasta hemen hastaneye gönderilmelidir. 
+Semptomlar bulantı ve kusma ile sınırlı olabilir ve doz aşımı şiddetini ya da organ hasarı riskini 
+yansıtmayabilir. Hastayı gecikmiş hepatoksisiteye karşı korumak için parasetamol aşırı dozajı 
+hemen tedavi edilmelidir. Bunun için, absorbsiyonu azaltmayı (gastrik lavaj veya aktif kömür) 
+takiben intravenöz N -asetilsistein veya oral metionin vermek gerekir. Eğer hasta kusuyorsa 
+veya aktif kömür ile konjugasyon yapılmışsa metionin kullanılmamalıdır. Doruk plazma 
+parasetamol konsantrasyonları aşırı dozu takiben 4 saate kadar gecikebilir. Bu n edenle, 
+
+9/13 
+hepatoksisite riskini belirlemek için plazma parasetamol düzeyleri ilaç alımından en az 4 saat 
+sonrasına kadar ölçülmelidir. Ek tedavi (ilave oral metionin veya intravenöz N -asetilsistein) 
+kan parasetamol içeriği ve ilaç alımından beri geçen süre ışığı alt ında değerlendirilmelidir. 
+Hepatik enzim indükleyici ilaçlar alan hastalarda, uzun süredir alkol bağımlısı olanlarda veya 
+kronik olarak beslenme eksikliği olanlarda N -asetilsistein ile tedavi eşiğinin %30 -50 
+düşürülmesi önerilir, çünkü bu hastalar paraseta molün toksik etkilerine karşı daha duyarlı 
+olabilirler. Parasetamol aşırı dozajını takiben gelişebilecek fulminant karaciğer yetmezliği 
+tedavisi uzmanlık gerektirir. 
+ 
+5. FARMAKOLOJİK ÖZELLİKLER 
+5.1.      Farmakodinamik özellikler 
+Farmakoterapötik grup: Diğer analjezik – Antipiretik 
+ATC kodu: N02BE01 
+ 
+Etki mekanizması 
+Para-aminofenol türevi olan parasetamol, analjezik ve antipiretik özelliklere ve zayıf anti -
+inflamatuvar aktiviteye sahiptir.  
+ 
+Analjezik etki mekanizması tam olarak belirlenmemiştir. Parasetamol, ağırlıklı olarak merkezi 
+sinir sistemindeki (MSS) prostaglandin sentezini inhibe ederek ve daha az bir ölçüde, periferik 
+bir aksiyon yoluyla ağrı impuls oluşumunu bloke eder. Periferik et ki ayrıca, prostaglandin 
+sentezinin inhibe edilmesinden veya ağrı reseptörlerini mekanik veya kimyasal stimülasyona 
+duyarlı hale getiren diğer maddelerin sentezinin veya eylemlerinin inhibisyonundan da 
+kaynaklanabilir.  
+ 
+Parasetamol muhtemelen deride kan akışının artması, terleme ve ısı kaybıyla sonuçlanan 
+periferik vazodilatasyon oluşturmak için hipotalamik ısı düzenleyici merkezde merkezi olarak 
+hareket ederek antipirezi üretir. Merkezi etki, hipotalamusta prostaglandin sentezinin 
+inhibisyonunu içerebilir.  
+ 
+5.2 Farmakokinetik özellikler 
+Genel özellikler 
+Emilim: 
+Parasetamolün absorpsiyonu başlıca ince barsaklardan pasif difüzyon ile olur. Gastrik boşalma, 
+oral uygulanan parasetamol absorpsiyonu için hız sınırlayıcı bir basamaktır. Doruk plazma 
+parasetamol konsantrasyonu formülasyona bağlı olarak genellikle oral uy gulamadan sonra 30 
+ila 90 dakika arasında meydana gelir. Parasetamol değişken bir oranda ilk geçiş 
+metabolizmasına uğradığı için oral uygulamadan sonra sistemik dolaşımda tam olarak 
+bulunmaz. Erişkinlerdeki oral biyoyararlanımının uygulanan parasetamol mik tarına bağlı 
+olduğu görülmektedir. Oral biyoyararlanım 500 mg’lık dozdan sonra %63 iken, 1 veya 2 g 
+(tablet formu) dozundan sonra yaklaşık %90’a yükselir. 
+ 
+Dağılım: 
+Parasetamol vücut sıvılarına eşit miktarda dağılır. Tahmini dağılım hacmi 0,95 L/kg’dir. 
+
+10/13 
+Çocuklarda dağılım kinetiği (Vd/ F) erişkinlerdekine benzerdir.  
+Terapötik dozları takiben parasetamol plazma proteinlerine önemli oranda bağlanmaz. 
+ 
+Biyotransformasyon: 
+Terapötik dozlardan sonra parasetamolün plazma yarılanma ömrü 1,5-2,5 saat arasındadır. 
+Parasetamol başlıca karaciğerde metabolize olur ve insanda çok sayıda metabolitleri 
+tanımlanmıştır. İdrarla atılan majör metaboliti glukuronid ve sülfat konjugatıdır. 
+ 
+Uygulanan parasetamolün %10’u, minör bir yolakla, sitokrom P -450 karma fonksiyonlu 
+oksidaz sistemi (başlıca CYP2E1 ve CYP3A4) ile reaktif bir metabolit olan asetamidokinona 
+dönüşür. Bu metabolit, indirgenmiş glutatyonla hızlıca konjüge olur ve sistein ve merkaptürik 
+asit konjugatları olarak atılır. Yüksek miktarda parasetamol kullanıldığında hepatik glutatyon 
+azalabilir ve hepatosit içinde asetamidokinon aşırı birikimine neden olur. Biriken bu 
+asetamidokinon yaşamsal hepatoselüler makromoleküllere kovalan o larak bağlanır ve doz 
+aşımı durumunda görülebilen hepatik nekroza yol açar.  
+ 
+Eliminasyon: 
+1000 mg i.v’lik tez dozu takiben parasetamolün total vücut klerensi yaklaşık 5 mL/dk/kg’dır.  
+Parasetamolün renal klerensi idrar akış hızına bağlıdır, fakat pH’ya bağlı değildir. Sağlıklı 
+bireylerde terapötik dozun yaklaşık %85-95’i 24 saat içinde idrarla atılır. İlacın sadece yaklaşık 
+%4’ten azı serbest ana madde formunda atılır.  
+ 
+Doğrusallık ve Doğrusal Olmayan Durum: 
+Reaktif parasetamol metabolitlerinin karaciğer hücre proteinlerine bağlanması, hepatoselüler 
+hasara sebep olur. Terapötik dozlarda, bu metabolitler, glutatyon tarafından bağlanır ve non -
+toksik konjugatlar oluştururlar. Ancak masif doz aşımı halinde, karaci ğerin (glutatyon 
+oluşumunu kolaylaştıran ve teşvik eden) SH -donörleri deposu tükenir; ilacın toksik 
+metabolitleri karaciğerde birikir ve karaciğer hücre nekrozu gelişir ve bu da , karaciğer 
+fonksiyonunda bozulmaya ve giderek hepatik komaya kadar ilerler. 
+ 
+Pozolojiye uygun kullanıldığında farmakokinetiği doğrusaldır. 
+ 
+Hastalardaki karakteristik özellikler 
+Renal yetmezlikte farmakokinetik:  2-8 saatler arasında ortalama plazma yarılanma ömrü 
+normal ve böbrek yetmezliği olan hastalarda aynıdır, fakat 8 -24 saatler arasında böbrek 
+yetmezliğinde eliminasyon hızı azalır. Kronik renal yetmezlikte glukuronid ve sülfat 
+konjugatlarında belirgin birik me olur. Ana bileşiğin kısıtlı rejenerasyonuyla kronik böbrek 
+yetmezliği olan hastalarda biriken parasetamol konjugatlarında bir miktar ekstra eliminasyon 
+oluşabilir. Kronik böbrek yetmezliğinde parasetamol doz aralıklarını  uzatmak tavsiye edilir. 
+Hemodiyalizde parasetamol plazma düzeyleri azalabileceğinden terapötik kan düzeylerini 
+korumak için ilave parasetamol dozları gerekebilir. 
+ 
+Hepatik yetmezlikte farmakokinetik:  Hafif karaciğer hastalığı olan hastalardaki ortalama 
+plazma yarılanma ömrü normal bireylerdekine benzerdir, fakat ciddi karaciğer yetmezliğinde 
+
+11/13 
+önemli derecede uzar (yaklaşık %75). Bununla beraber, yarılanma ömrünün uzamasının klinik 
+önemi açık değildir; çünkü karaciğer hastalığı olan hastalarda ilaç birikmesi ve hepatoksisite 
+olduğu kanıtlanmamış ve glutatyon konjugasyonu azalmamıştır. Kronik sta bil karaciğer 
+hastalığı olan 20 hastaya 13 gün günde 4 g parasetamol verilmesi karaciğer fonksiyonunda 
+bozulmaya yol açmamıştır. Hafif karaciğer hastalığında önerilen dozlarda alındığında 
+parasetamolün zararlı olduğu kanıtlanmamıştır. Bununla beraber, şidd etli karaciğer 
+hastalığında, plazma parasetamol yarılanma ömrü önemli derecede uzamıştır.  
+ 
+Yaşlılarda farmakokinetik:  Genç ve yaşlı sağlıklı denekler arasında farmakokinetik 
+parametrelerde gözlenen farklılıkların klinik olarak önemli olduğu düşünülmemektedir. 
+Bununla beraber serum parasetamol yarılanma ömrünün belirgin derecede arttığını (yaklaşık 
+%84) ve parasetamol kle rensinin zayıf, hareketsiz ve yaşlı hastalarda sağlıklı genç kişilere 
+nazaran azaldığını (yaklaşık %47) düşündüren kanıtlar vardır.  
+ 
+Çocuklarda farmakokinetik:  Çalışmalar 0 -2 gün arasındaki yeni doğanlarda ve 3 -10 yaş 
+arasındaki çocuklarda parasetamol major metabolitinin parasetamol sülfat olduğunu 
+göstermiştir. Yetişkinlerdeki ve 12 yaş ve üzeri çocuklardaki veriler, major metabolitin 
+glukoronid konjugatı olduğ unu göstermiştir. Bununla beraber, parasetamolün genel 
+eliminasyon hızında veya idrara geçen toplam ilaç miktarında yaşa ilişkin önemli farklılıklar 
+yoktur. 
+ 
+5.3. Klinik öncesi güvenlilik verileri 
+Akut Toksisite:  
+Parasetamolün, yetişkin sıçanlara ve kobaylara oral yoldan verildikten sonra hafif toksik 
+olduğu saptanmıştır. Farelerde ve yenidoğan sıçanlarda önemli oranda daha fazla toksik 
+olmasının sebebi ise, muhtemelen, farelerde maddenin farklı bir metabolizmasını n bulunması 
+ve yenidoğan sıçanlarda hepatik enzim sisteminin olgunlaşmamış olmasıdır. 
+ 
+Köpeklere ve kedilere daha yüksek dozlarda verildiğinde kusmaya sebep olmuştur; bundan 
+dolayı, bu hayvan cinslerinde bir oral LD50 tespit etmek olanaksız olmuştur. 
+ 
+Kronik Toksisite: 
+Toksik dozların verilmesinden sonra, deney hayvanlarında, daha yavaş bir kilo artışı, diürez, 
+asidüri ve dehidratasyon ve ayrıca, enfeksiyonlara duyarlılık artışı gibi etkiler gözlenmiştir. 
+Otopsi sırasında, abdominal organlarda kan akımı artışı, intestina l mukoza iritasyonu 
+gözlemlenmiştir.  
+ 
+Mutajenik ve Tümörojenik Potansiyeli: 
+Sıçanlarda, hepatotoksik doz seviyelerinde potansiyel bir genotoksisite gözlemlenmiş ve bu 
+bulgu, doğrudan bir DNA hasarı olarak değil, hepatotoksisite/miyelotoksisitenin dolaylı bir 
+sonucu olarak izah edilmiştir. Dolayısıyla, bir eşik doz olduğu varsayılabilir. 
+ 
+Diyeti 6.000 ppm’e kadar olan erkek sıçanlarda yapılan 2 yıllık bir çalışmada parasetamolün 
+karsinojenik aktivitesine işaret eden herhangi bir bulgu bildirilmemiştir. Mononükleer hücre 
+
+12/13 
+lösemisi insidansının artmasından dolayı dişi sıçanlarda bazı karsinojenik aktivite bulguları söz 
+konusudur. Diyeti 6.000 ppm kadar olan farelerde yapılan 2 yıllık bir çalışmada ise 
+parasetamolün karsinojenik aktivitesini gösteren herhangi bir bulgu elde edilmemiştir. 
+ 
+Üreme Toksisitesi: 
+İnsanlarda kapsamlı kullanımdan sonra embriyotoksik veya teratojenik riskte bir artış 
+gözlemlenmemiştir. Parasetamol hamilelik dönemlerinde de sıklıkla alınmakta olup gerek 
+hamileliğin seyri gerekse doğmamış çocuk üzerinde herhangi bir olumsuz etki görülmemiştir. 
+ 
+Hayvanlarda yapılan kronik toksisite araştırmalarında parasetamolün testiküler atrofiye neden 
+olduğu ve spermatogenezi inhibe ettiği bildirilmiştir.  
+ 
+6. FARMASÖTİK ÖZELLİKLER 
+6.1. Yardımcı maddelerin listesi 
+Mikrokristalin selüloz 
+Povidon K 90 
+Sodyum karboksimetil nişasta 
+Magnezyum stearat 
+ 
+6.2.  Geçimsizlikler 
+Geçerli değildir.  
+ 
+6.3. Raf ömrü 
+60 ay 
+ 
+6.4. Saklamaya yönelik özel tedbirler 
+25ºC altındaki oda sıcaklığında saklanmalıdır. 
+ 
+6.5. Ambalajın niteliği ve içeriği 
+20 tablet içeren blister ambalajlarda. 
+ 
+6.6. Beşeri tıbbi üründen arta kalan maddelerin imhası ve diğer özel önlemler 
+Kullanılmamış olan ürünler ya da atık materyaller “Tıbbi Atıkların Kontrolü Yönetmeliği” ve 
+“Ambalaj Atıklarının Kontrolü Yönetmelikleri”ne uygun olarak imha edilmelidir. 
+ 
+7. RUHSAT SAHİBİ 
+Bayer Türk Kimya San. Ltd. Şti.  
+Ümraniye-İstanbul 
+Tel: 0 216 528 36 00  
+ 
+8. RUHSAT NUMARASI 
+208/89 
+ 
+ 
+
+13/13 
+9. İLK RUHSAT TARİHİ / RUHSAT YENİLEME TARİHİ 
+İlk ruhsatlandırma tarihi: 03.10.2006 
+Son yenileme tarihi: 29.04.2015 
+  
+10. KÜB’ÜN YENİLENME TARİHİ 
+ 

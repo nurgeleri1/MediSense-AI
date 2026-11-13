@@ -1,0 +1,943 @@
+{
+  "checked_on": "2026-10-19",
+  "inventory_reviewed": 102,
+  "counts": {
+    "existing_nhs_care": 3,
+    "new_conditional_or_symptom_care": 21,
+    "no_verified_disease_specific_care": 71,
+    "referral_only": 7
+  },
+  "conditions": [
+    {
+      "disease": "acne",
+      "display_name": "Akne",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "actinic keratosis",
+      "display_name": "Aktinik keratoz",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Cilt görüntüsü veya metinden kanser tanısı konmaz."
+    },
+    {
+      "disease": "acute bronchiolitis",
+      "display_name": "Akut bronşiolit",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Yaş bilinmeden erişkine özgü hastalık gibi sunulmaz."
+    },
+    {
+      "disease": "acute bronchitis",
+      "display_name": "Akut bronşit",
+      "status": "referral_only",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "acute otitis media",
+      "display_name": "Akut orta kulak iltihabı",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "ear_avoid",
+        "ear_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/ear-infections/"
+      ],
+      "note": "Akutluk ve orta kulak yerleşimi yalnız belirtilerle doğrulanmaz."
+    },
+    {
+      "disease": "acute sinusitis",
+      "display_name": "Akut sinüzit",
+      "status": "existing_nhs_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Akut sınıf için uzun süreli yakınmaların varlığı ayrıca değerlendirilir."
+    },
+    {
+      "disease": "allergy",
+      "display_name": "Alerji",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Genel sınıftır; belirli bir alerjen veya alerji alt türü varsayılmaz."
+    },
+    {
+      "disease": "anxiety",
+      "display_name": "Kaygı bozukluğu",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "mental_support",
+        "mental_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic/"
+      ],
+      "note": "Genel model etiketi yaygın kaygı bozukluğu olarak yeniden adlandırılmaz."
+    },
+    {
+      "disease": "asthma",
+      "display_name": "Astım",
+      "status": "referral_only",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "benign prostatic hyperplasia (bph)",
+      "display_name": "İyi huylu prostat büyümesi",
+      "status": "referral_only",
+      "rule_ids": [
+        "prostate_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/enlarged-prostate/"
+      ],
+      "note": "Belirtiler prostat büyümesini kanıtlamaz; cinsiyet veya anatomi tahmin edilmez."
+    },
+    {
+      "disease": "blepharitis",
+      "display_name": "Göz kapağı iltihabı",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "lid_avoid"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/blepharitis/"
+      ],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "bursitis",
+      "display_name": "Bursit",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Ateşli ve şiddetli şiş eklem yalnız bursite bağlanmaz."
+    },
+    {
+      "disease": "carpal tunnel syndrome",
+      "display_name": "Karpal tünel sendromu",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "chalazion",
+      "display_name": "Şalazyon",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Arpacıkla yalnız sohbet üzerinden kesin ayırt edilmez."
+    },
+    {
+      "disease": "cholecystitis",
+      "display_name": "Safra kesesi iltihabı",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Kaynak akut kolesistiti açıklar; modelin genel etiketinden kronik alt tür çıkarılmaz."
+    },
+    {
+      "disease": "chronic back pain",
+      "display_name": "Kronik sırt ağrısı",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "back_active"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/back-pain/"
+      ],
+      "note": "Süre belirtilmeden kronik kabul edilmez ve belirli bir yapısal neden atanmaz."
+    },
+    {
+      "disease": "chronic constipation",
+      "display_name": "Kronik kabızlık",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tek kabızlık mesajından kronik olduğu varsayılmaz."
+    },
+    {
+      "disease": "chronic obstructive pulmonary disease (copd)",
+      "display_name": "KOAH",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tek akut öksürükten KOAH sonucu çıkarılmaz; tanı için solunum testleri gerekir."
+    },
+    {
+      "disease": "chronic otitis media",
+      "display_name": "Kronik orta kulak iltihabı",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Süre ve tekrarlama bilinmeden kronik olduğu varsayılmaz."
+    },
+    {
+      "disease": "chronic sinusitis",
+      "display_name": "Kronik sinüzit",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Akut ve kronik sınıflar süre bilgisi olmadan eşitlenmez."
+    },
+    {
+      "disease": "common cold",
+      "display_name": "Soğuk algınlığı",
+      "status": "referral_only",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "conjunctivitis",
+      "display_name": "Konjonktivit",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "eye_cool",
+        "eye_avoid",
+        "eye_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/conjunctivitis/"
+      ],
+      "note": "Belirtiler nedeni tek başına ayırmaz."
+    },
+    {
+      "disease": "conjunctivitis due to allergy",
+      "display_name": "Alerjik konjonktivit",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "eye_cool",
+        "eye_avoid",
+        "eye_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/conjunctivitis/"
+      ],
+      "note": "Alerjik alt tür açıkça kaynakta anılır; genel konjonktivit bulguları kesin alt tür tanısı değildir."
+    },
+    {
+      "disease": "conjunctivitis due to virus",
+      "display_name": "Viral konjonktivit",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "eye_cool",
+        "eye_avoid",
+        "eye_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/conjunctivitis/"
+      ],
+      "note": "Sulu akıntı viral nedeni kesin doğrulamaz; alerjik ve diğer nedenlerle örtüşür."
+    },
+    {
+      "disease": "contact dermatitis",
+      "display_name": "Temas dermatiti",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "cystitis",
+      "display_name": "Sistit",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "urinary_avoid",
+        "urinary_fluids",
+        "urinary_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      ],
+      "note": "Mesane ile üst idrar yolu enfeksiyonu yalnız belirtilerle kesin ayrılmaz."
+    },
+    {
+      "disease": "degenerative disc disease",
+      "display_name": "Dejeneratif disk hastalığı",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "back_active"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/back-pain/"
+      ],
+      "note": "Görüntüleme bulgusu sohbetle doğrulanmaz."
+    },
+    {
+      "disease": "dental caries",
+      "display_name": "Diş çürüğü",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Diş hekimi incelemesi gerekir."
+    },
+    {
+      "disease": "depression",
+      "display_name": "Depresyon",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "diaper rash",
+      "display_name": "Pişik",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Kaynak bebeklerdeki pişiği açıklar; yaş ve yerleşim varsayılmaz."
+    },
+    {
+      "disease": "diverticulitis",
+      "display_name": "Divertikülit",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "diverticulosis",
+      "display_name": "Divertiküloz",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Belirtisiz durum semptomdan saptanmaz. Önceden saptanmış divertikül bağlamı sorulur; divertikülit ile aynı sayılmaz."
+    },
+    {
+      "disease": "dry eye of unknown cause",
+      "display_name": "Nedeni belirlenmemiş göz kuruluğu",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "dry_eye_break"
+      ],
+      "sources": [
+        "https://www.nhs.uk/symptoms/dry-eyes/"
+      ],
+      "note": "Neden bilinmiyorsa belirli bir hastalık veya ekran kullanımı neden olarak atanmaz."
+    },
+    {
+      "disease": "ear wax impaction",
+      "display_name": "Kulak kiri tıkanıklığı",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "eczema",
+      "display_name": "Egzama",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Kaynak atopik egzama örneğidir; diğer dermatitler aynı kabul edilmez."
+    },
+    {
+      "disease": "esophagitis",
+      "display_name": "Yemek borusu iltihabı",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Yutamama ve acil göğüs bulguları önce değerlendirilir."
+    },
+    {
+      "disease": "eustachian tube dysfunction (ear disorder)",
+      "display_name": "Östaki tüpü işlev bozukluğu",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "fibromyalgia",
+      "display_name": "Fibromiyalji",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tek bölgedeki ağrı yaygın ağrı olarak varsayılmaz."
+    },
+    {
+      "disease": "flu",
+      "display_name": "Grip",
+      "status": "existing_nhs_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "fungal infection of the hair",
+      "display_name": "Saç mantarı enfeksiyonu",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Saçlı deri ve sakal alt türleri kendiliğinden aynı tanı olarak seçilmez."
+    },
+    {
+      "disease": "fungal infection of the skin",
+      "display_name": "Deri mantarı enfeksiyonu",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Kaynak dermatofit enfeksiyonlarını açıklar; tüm mantar etkenleri eşitlenmez."
+    },
+    {
+      "disease": "gallstone",
+      "display_name": "Safra taşı",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Belirtisiz taşlar bu sohbetle saptanamaz."
+    },
+    {
+      "disease": "ganglion cyst",
+      "display_name": "Ganglion kisti",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Her el bileği kitlesi ganglion değildir."
+    },
+    {
+      "disease": "gastritis",
+      "display_name": "Gastrit",
+      "status": "referral_only",
+      "rule_ids": [
+        "gastritis_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/gastritis/"
+      ],
+      "note": "Sadece bulantıdan gastrit sonucu çıkarılmaz."
+    },
+    {
+      "disease": "gastroesophageal reflux disease (gerd)",
+      "display_name": "Gastroözofageal reflü",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "reflux_meals",
+        "reflux_avoid",
+        "reflux_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+      ],
+      "note": "Göğüs yakınmalarında acil güvenlik akışı reflüden önce değerlendirilir."
+    },
+    {
+      "disease": "gout",
+      "display_name": "Gut",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Ateşli sıcak eklem enfeksiyon açısından da değerlendirilmelidir."
+    },
+    {
+      "disease": "gum disease",
+      "display_name": "Diş eti hastalığı",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "hemorrhoids",
+      "display_name": "Hemoroid",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Kanama otomatik olarak hemoroide bağlanmaz."
+    },
+    {
+      "disease": "herniated disk",
+      "display_name": "Disk fıtığı",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "back_active"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/back-pain/"
+      ],
+      "note": "İdrar yapamama ve bel ağrısı gibi acil birleşimler önceliklidir."
+    },
+    {
+      "disease": "hiatal hernia",
+      "display_name": "Mide fıtığı",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "reflux_meals",
+        "reflux_avoid",
+        "reflux_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+      ],
+      "note": "Reflü belirtileri fıtığı kesin göstermez."
+    },
+    {
+      "disease": "hypoglycemia",
+      "display_name": "Kan şekeri düşüklüğü",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "impetigo",
+      "display_name": "İmpetigo",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "infectious gastroenteritis",
+      "display_name": "Enfeksiyöz gastroenterit",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Kaynak viral alt türü açıklar; bütün enfeksiyon etkenleri aynı sayılmaz."
+    },
+    {
+      "disease": "ingrown toe nail",
+      "display_name": "Tırnak batması",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "inguinal hernia",
+      "display_name": "Kasık fıtığı",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Yeni, ağrılı veya kötüleşen kitle sağlık değerlendirmesi gerektirir."
+    },
+    {
+      "disease": "iron deficiency anemia",
+      "display_name": "Demir eksikliği anemisi",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "irritable bowel syndrome",
+      "display_name": "İrritabl bağırsak sendromu",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Kanama veya belirgin kilo kaybı IBS olarak geçiştirilmez."
+    },
+    {
+      "disease": "itching of unknown cause",
+      "display_name": "Nedeni belirlenmemiş kaşıntı",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Bu sınıf nedenin bilinmediğini ifade eder; alerji ya da enfeksiyon olarak yeniden adlandırılmaz."
+    },
+    {
+      "disease": "kidney stone",
+      "display_name": "Böbrek taşı",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "labyrinthitis",
+      "display_name": "İç kulak iltihabı (labirentit)",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "laryngitis",
+      "display_name": "Larenjit",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Ateş yalnız çocuklara ilişkin kaynak bölümünde yer alır; genel erişkin belirtisi olarak eklenmedi."
+    },
+    {
+      "disease": "lipoma",
+      "display_name": "Lipom",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Her cilt altı kitle lipom sayılmaz."
+    },
+    {
+      "disease": "migraine",
+      "display_name": "Migren",
+      "status": "existing_nhs_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Ani nörolojik bulgular migrene bağlanmaz; acil akış önceliklidir."
+    },
+    {
+      "disease": "molluscum contagiosum",
+      "display_name": "Molluskum kontagiozum",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "muscle spasm",
+      "display_name": "Kas spazmı",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "neuralgia",
+      "display_name": "Nevralji",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Genel sınıf trigeminal nevraljiyle kendiliğinden eşitlenmez."
+    },
+    {
+      "disease": "noninfectious gastroenteritis",
+      "display_name": "Enfeksiyon dışı gastroenterit",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Ateşin yokluğu enfeksiyon dışı neden kanıtı sayılmaz. İlaç veya kimyasal maruziyetinde güvenlik akışı önceliklidir."
+    },
+    {
+      "disease": "onychomycosis",
+      "display_name": "Tırnak mantarı",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "oral thrush (yeast infection)",
+      "display_name": "Ağızda pamukçuk",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "osteoarthritis",
+      "display_name": "Osteoartrit",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "otitis externa (swimmer's ear)",
+      "display_name": "Dış kulak iltihabı",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "ear_avoid",
+        "ear_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/ear-infections/"
+      ],
+      "note": "Belirtiler tek başına dış ve orta kulağı kesin ayıramaz."
+    },
+    {
+      "disease": "otitis media",
+      "display_name": "Orta kulak iltihabı",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "ear_avoid",
+        "ear_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/ear-infections/"
+      ],
+      "note": "Genel sınıftır; akut veya kronik alt tür otomatik seçilmez."
+    },
+    {
+      "disease": "panic disorder",
+      "display_name": "Panik bozukluğu",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "mental_support",
+        "mental_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic/"
+      ],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "peripheral nerve disorder",
+      "display_name": "Periferik sinir bozukluğu",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Genel model sınıfından tek bir sinir, neden veya nöropati alt türü seçilmez."
+    },
+    {
+      "disease": "pneumonia",
+      "display_name": "Zatürre",
+      "status": "referral_only",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "prostatitis",
+      "display_name": "Prostatit",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Prostat anatomisi kullanıcı adına varsayılmaz."
+    },
+    {
+      "disease": "psoriasis",
+      "display_name": "Sedef hastalığı",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "pyelonephritis",
+      "display_name": "Böbrek enfeksiyonu (piyelonefrit)",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Belirtiler muayene ve idrar incelemesinin yerine geçmez."
+    },
+    {
+      "disease": "rheumatoid arthritis",
+      "display_name": "Romatoid artrit",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Belirtiler romatoid artrit tanısını doğrulamaz."
+    },
+    {
+      "disease": "rosacea",
+      "display_name": "Rozasea",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "sciatica",
+      "display_name": "Siyatik",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "back_active"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/back-pain/"
+      ],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "seasonal allergies (hay fever)",
+      "display_name": "Mevsimsel alerji (saman nezlesi)",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "sebaceous cyst",
+      "display_name": "Sebase kist",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Kaynak epidermoid ve pilar kist için bu adın kullanılabildiğini belirtir; histolojik alt tür seçilmez."
+    },
+    {
+      "disease": "seborrheic dermatitis",
+      "display_name": "Seboreik dermatit",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "seborrheic keratosis",
+      "display_name": "Seboreik keratoz",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Fotoğrafsız veya muayenesiz iyi huylu olduğu kesin söylenmez."
+    },
+    {
+      "disease": "sinus bradycardia",
+      "display_name": "Sinüs bradikardisi",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Çarpıntı hızlı kalp atımıyla ya da ölçülmüş yavaş ritimle otomatik eşitlenmez; ritim değerlendirmesi gerekir."
+    },
+    {
+      "disease": "spinal stenosis",
+      "display_name": "Omurga kanalında daralma",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Kanal daralması metinle doğrulanmaz."
+    },
+    {
+      "disease": "spondylosis",
+      "display_name": "Spondiloz",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Kaynak boyun alt türünü açıklar; model etiketinden omurga seviyesi kesin atanmaz."
+    },
+    {
+      "disease": "sprain or strain",
+      "display_name": "Burkulma veya zorlanma",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Kırık ya da ciddi yaralanma bu sohbetle dışlanmaz."
+    },
+    {
+      "disease": "strep throat",
+      "display_name": "Streptokokal boğaz enfeksiyonu",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "stye",
+      "display_name": "Arpacık",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "tendinitis",
+      "display_name": "Tendinit",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Ağrının yeri ve muayene olmadan belirli tendon tanısı konmaz."
+    },
+    {
+      "disease": "tension headache",
+      "display_name": "Gerilim tipi baş ağrısı",
+      "status": "referral_only",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Tanı varsayılmadan yalnız bildirilen belirtilere uygun kurallar seçilir."
+    },
+    {
+      "disease": "tooth abscess",
+      "display_name": "Diş apsesi",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "dental_soft",
+        "dental_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/dental-abscess/"
+      ],
+      "note": "Nefes alma veya yutma güçlüğü gibi acil bulgular ayrıca önceliklendirilir."
+    },
+    {
+      "disease": "tooth disorder",
+      "display_name": "Diş hastalığı",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Genel sınıftan belirli bir diş hastalığı sonucu çıkarılmaz."
+    },
+    {
+      "disease": "urinary tract infection",
+      "display_name": "İdrar yolu enfeksiyonu",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "urinary_avoid",
+        "urinary_fluids",
+        "urinary_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+      ],
+      "note": "Genel sınıftan enfeksiyon bölgesi veya etkeni kesin seçilmez."
+    },
+    {
+      "disease": "urinary tract obstruction",
+      "display_name": "İdrar yolu tıkanıklığı",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Kaynak idrar retansiyonunu açıklar; her retansiyon tıkanıklık değildir ve neden muayenesiz seçilmez."
+    },
+    {
+      "disease": "vaginal yeast infection",
+      "display_name": "Vajinal mantar enfeksiyonu",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Diğer vajinit nedenleri değerlendirilmelidir."
+    },
+    {
+      "disease": "vaginitis",
+      "display_name": "Vajinit",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "vaginal_avoid",
+        "vaginal_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/vaginitis/"
+      ],
+      "note": "Neden veya etken yalnız belirtilerden seçilmez."
+    },
+    {
+      "disease": "varicocele of the testicles",
+      "display_name": "Varikosel",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Ani şiddetli testis ağrısı bu kayda dayanarak açıklanamaz."
+    },
+    {
+      "disease": "viral exanthem",
+      "display_name": "Viral döküntü",
+      "status": "no_verified_disease_specific_care",
+      "rule_ids": [],
+      "sources": [],
+      "note": "Her döküntü viral kabul edilmez."
+    },
+    {
+      "disease": "vulvodynia",
+      "display_name": "Vulvodini",
+      "status": "new_conditional_or_symptom_care",
+      "rule_ids": [
+        "vulvar_care",
+        "vulvar_help"
+      ],
+      "sources": [
+        "https://www.nhs.uk/conditions/vulvodynia/"
+      ],
+      "note": "Süre ve nedenin bilinmemesi otomatik kabul edilmez."
+    }
+  ],
+  "meaning": "Inventory review and advice scope, not clinical validation or 102 self-care protocols"
+}

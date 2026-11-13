@@ -1,0 +1,43 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 4,
+  "data": [
+    {
+      "name": "AERIUS 0,5 MG/ML ŞURUP",
+      "element": "DESLORATADİN",
+      "firmName": "ORGANON TURKEY İLAÇLARI LİMİTED ŞİRKETİ",
+      "confirmationDateKub": "28/08/2026",
+      "confirmationDateKt": "28/08/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/Ek1311temizkub_1e749b94-ba96-4f5c-bbd1-db3af130e4fb.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/Ek1312temizkt_14ce0352-9df5-4845-932b-877efc1840c2.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "AERİUS 5 MG FİLM KAPLI TABLET",
+      "element": "DESLORATADİN",
+      "firmName": "ORGANON TURKEY İLAÇLARI LİMİTED ŞİRKETİ",
+      "confirmationDateKub": "07/02/2023",
+      "confirmationDateKt": "07/02/2023",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/uygunkbaeriustb_e98c73c8-77ad-4f1a-984a-6e145b0291ec.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/uygunktaeriustb_ae9c13f0-bb2f-4001-aa9c-789c35826cc9.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "AERIUS REDITABS 5 MG AĞIZDA DAĞILAN TABLET",
+      "element": "DESLORATADIN",
+      "firmName": "",
+      "confirmationDateKub": "20/04/2009",
+      "confirmationDateKt": "20/04/2009",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/c437aace97225.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/8040040e24406.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "AERIUS REDITABS 2.5 MG AĞIZDA DAĞILAN TABLET",
+      "element": "DESLORATADIN",
+      "firmName": "",
+      "confirmationDateKub": "20/04/2009",
+      "confirmationDateKt": "20/04/2009",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/6695d19434488.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/8a20087880736.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

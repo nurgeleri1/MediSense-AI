@@ -1,0 +1,702 @@
+{
+  "parol_7": {
+    "name": "Parol 500 mg tablet",
+    "brand": "Parol",
+    "form": "tablet",
+    "ingredients": [
+      [
+        "parasetamol",
+        "Parasetamol",
+        "500 mg/tablet"
+      ]
+    ],
+    "purpose": "Ağrı kesici ve ateş düşürücüdür; hafif ve orta şiddette ağrı ile ateş belirtilerinin giderilmesinde kullanılır.",
+    "effects": "Yaygın olarak bulantı, kusma, karın ağrısı, hazımsızlık, baş dönmesi ve uyku hali bildirilmiştir.",
+    "warnings": "Başka parasetamol içeren ürünlerle birlikte kullanım doz aşımına ve karaciğer hasarına yol açabilir. Şiddetli karaciğer veya böbrek yetmezliğinde kullanılmaz. Alkol karaciğer hasarı riskini artırabilir."
+  },
+  "parol_2": {
+    "name": "Parol Plus 250 mg/150 mg/50 mg tablet",
+    "brand": "Parol",
+    "form": "tablet",
+    "ingredients": [
+      [
+        "parasetamol",
+        "Parasetamol",
+        "250 mg/tablet"
+      ],
+      [
+        "propifenazon",
+        "Propifenazon",
+        "150 mg/tablet"
+      ],
+      [
+        "kafein",
+        "Kafein",
+        "50 mg/tablet"
+      ]
+    ],
+    "purpose": "Yetişkinlerde hafif ve orta şiddette ağrı ve ateşin belirtilerini gidermek için kullanılan, kafein de içeren birleşik bir üründür.",
+    "effects": "Yaygın olarak bulantı ve kusma gibi sindirim sistemi sorunları bildirilmiştir.",
+    "warnings": "Standart Parol ile aynı içerikte değildir. Başka parasetamol içeren ürünlerle birlikte kullanılmaz. Kan hastalıkları ve ciddi karaciğer veya böbrek sorunları önemli engellerdir; gebelik ve emzirme için sağlık uzmanına danışılmalıdır."
+  },
+  "majez_0": {
+    "name": "Majezik 100 mg film kaplı tablet",
+    "brand": "Majezik",
+    "form": "film kaplı tablet",
+    "ingredients": [
+      [
+        "flurbiprofen",
+        "Flurbiprofen",
+        "100 mg/tablet"
+      ]
+    ],
+    "purpose": "Steroid olmayan iltihap giderici bir ağrı kesicidir (NSAİİ). Eklem hastalıkları, akut kas ve iskelet ağrıları, akut gut artriti ve adet ağrısında kullanılır.",
+    "effects": "Yaygın olarak bulantı, karın ağrısı, hazımsızlık, ishal veya kabızlık, baş ağrısı ve baş dönmesi bildirilmiştir.",
+    "warnings": "Mide-bağırsak ülseri ve kanaması ile kalp-damar riskleri vardır. NSAİİ alerjisinde, aktif kanamada ve gebeliğin geç döneminde kullanılmaz. Benzer ağrı kesicilerle birlikte kullanılmaz."
+  },
+  "majez_1": {
+    "name": "Majezik Duo 100 mg/8 mg film kaplı tablet",
+    "brand": "Majezik",
+    "form": "film kaplı tablet",
+    "ingredients": [
+      [
+        "flurbiprofen",
+        "Flurbiprofen",
+        "100 mg/tablet"
+      ],
+      [
+        "tiyokolsikosid",
+        "Tiyokolşikosid",
+        "8 mg/tablet"
+      ]
+    ],
+    "purpose": "İltihap giderici ağrı kesici ve kas gevşetici içeren birleşik üründür; ağrılı kas spazmları ve bazı kas-iskelet sistemi rahatsızlıklarında kullanılır.",
+    "effects": "KT'de karın ağrısı, bulantı, kusma ve ishal hafif yan etkiler arasında listelenir; bu listede sıklık belirtilmediğinden bunlara 'yaygın' denemez.",
+    "warnings": "Standart Majezik ile aynı içerikte değildir. Gebelikte ve emzirirken kullanılmaz. Mide-bağırsak kanaması ve ciddi alerji riski vardır; sersemlik veya uyku hali olursa araç kullanılmamalıdır."
+  },
+  "augment_1": {
+    "name": "Augmentin 500 mg/125 mg film kaplı tablet",
+    "brand": "Augmentin",
+    "form": "film kaplı tablet",
+    "ingredients": [
+      [
+        "amoksisilin",
+        "Amoksisilin",
+        "500 mg/tablet"
+      ],
+      [
+        "klavulanik_asit",
+        "Klavulanik asit",
+        "125 mg/tablet"
+      ]
+    ],
+    "purpose": "Duyarlı bakterilerin neden olduğu belirli solunum yolu, idrar yolu, deri-yumuşak doku ve diş enfeksiyonlarında kullanılan bir antibiyotiktir.",
+    "effects": "Yetişkinlerde ishal çok yaygındır. Bulantı, kusma ve mukozalarda mantar enfeksiyonu yaygın yan etkilerdir.",
+    "warnings": "Penisilin alerjisinde veya daha önce amoksisilin/klavulanat ile ilişkili sarılık ya da karaciğer bozukluğu yaşandıysa kullanılmaz. Şiddetli veya kanlı ishalde tıbbi değerlendirme gerekir. Antibiyotik seçimini hekim yapar."
+  },
+  "augment_2": {
+    "name": "Augmentin 875 mg/125 mg film kaplı tablet",
+    "brand": "Augmentin",
+    "form": "film kaplı tablet",
+    "ingredients": [
+      [
+        "amoksisilin",
+        "Amoksisilin",
+        "875 mg/tablet"
+      ],
+      [
+        "klavulanik_asit",
+        "Klavulanik asit",
+        "125 mg/tablet"
+      ]
+    ],
+    "purpose": "Duyarlı bakterilerin neden olduğu belirli solunum yolu, idrar yolu, deri-yumuşak doku ve diş enfeksiyonlarında kullanılan bir antibiyotiktir.",
+    "effects": "Yetişkinlerde ishal çok yaygındır. Bulantı, kusma ve mukozalarda mantar enfeksiyonu yaygın yan etkilerdir.",
+    "warnings": "Penisilin alerjisinde veya daha önce amoksisilin/klavulanat ile ilişkili sarılık ya da karaciğer bozukluğu yaşandıysa kullanılmaz. Diğer Augmentin güç ve formlarıyla aynı ürün sayılmaz. Antibiyotik seçimini hekim yapar."
+  },
+  "arveles_2": {
+    "name": "Arveles 25 mg film kaplı tablet",
+    "brand": "Arveles",
+    "form": "film kaplı tablet",
+    "ingredients": [
+      [
+        "deksketoprofen",
+        "Deksketoprofen (trometamol olarak)",
+        "25 mg/tablet"
+      ]
+    ],
+    "purpose": "İltihap giderici bir ağrı kesicidir (NSAİİ); bazı eklem hastalıklarında, akut kas-iskelet ağrıları, ameliyat sonrası ağrı ve adet ağrısında kullanılır.",
+    "effects": "Yaygın olarak bulantı veya kusma, üst karın ağrısı, ishal ve hazımsızlık bildirilmiştir.",
+    "warnings": "NSAİİ alerjisi, aktif veya tekrarlayan mide-bağırsak ülseri ve kanaması önemli engellerdir. Böbrek, karaciğer, kalp hastalığı veya gebelik varsa uygunluğu hekim değerlendirmelidir."
+  },
+  "apranax_1": {
+    "name": "Apranax Fort 550 mg film kaplı tablet",
+    "brand": "Apranax",
+    "form": "film kaplı tablet",
+    "ingredients": [
+      [
+        "naproksen",
+        "Naproksen sodyum",
+        "550 mg/tablet"
+      ]
+    ],
+    "purpose": "İltihap giderici ağrı kesicidir (NSAİİ); romatizmal eklem hastalıkları, akut kas-iskelet ağrıları ve adet sancılarında kullanılır.",
+    "effects": "Yaygın olarak mide ağrısı veya yanması, bulantı, kusma, ishal, kabızlık, hazımsızlık, baş ağrısı ve baş dönmesi bildirilmiştir.",
+    "warnings": "Mide-bağırsak ülseri ve kanaması ile kalp-damar riskleri vardır. NSAİİ alerjisinde kullanılmaz; böbrek, karaciğer, kalp hastalığı ve gebelikte hekim değerlendirmesi gerekir."
+  },
+  "dolven_2": {
+    "name": "Dolven 600 mg film kaplı tablet",
+    "brand": "Dolven",
+    "form": "film kaplı tablet",
+    "ingredients": [
+      [
+        "ibuprofen",
+        "İbuprofen",
+        "600 mg/tablet"
+      ]
+    ],
+    "purpose": "İltihap giderici ağrı kesicidir (NSAİİ); romatizmal hastalıklar, akut kas-iskelet ağrısı, ameliyat sonrası ağrı ve adet ağrısında kullanılır.",
+    "effects": "Yaygın olarak mide ağrısı, bulantı, hazımsızlık, ishal veya kabızlık, baş ağrısı ve yorgunluk bildirilmiştir.",
+    "warnings": "Mide-bağırsak kanaması ve ülser ile kalp-damar riskleri vardır. NSAİİ alerjisi, ciddi böbrek veya kalp hastalığı ve gebelik için hekim değerlendirmesi gerekir. Siyah dışkı veya kan kusma acil değerlendirilmelidir."
+  },
+  "dolven_0": {
+    "name": "Dolven 100 mg/5 ml pediatrik şurup",
+    "brand": "Dolven",
+    "form": "pediatrik şurup",
+    "ingredients": [
+      [
+        "ibuprofen",
+        "İbuprofen",
+        "100 mg/5 ml"
+      ]
+    ],
+    "purpose": "Çocuklarda ateşin ve hafif-orta şiddette ağrının belirtilerini gidermek ve bazı çocukluk çağı eklem hastalıklarında kullanılmak üzere ruhsatlandırılmış ibuprofen içeren üründür.",
+    "effects": "Yaygın olarak mide ağrısı, hazımsızlık, bulantı, kusma, ishal veya kabızlık ve baş ağrısı bildirilmiştir.",
+    "warnings": "Çocuğun yaşı, kilosu ve sıvı kaybı durumu önemlidir; bu sohbet çocuk dozu hesaplamaz. NSAİİ alerjisi ve önceki mide-bağırsak kanaması önemli engellerdir. Tablet formuyla aynı ürün değildir."
+  },
+  "nurofen_0": {
+    "name": "Nurofen 200 mg kaplı tablet",
+    "brand": "Nurofen",
+    "form": "kaplı tablet",
+    "ingredients": [
+      [
+        "ibuprofen",
+        "İbuprofen",
+        "200 mg/tablet"
+      ]
+    ],
+    "purpose": "İltihap giderici ağrı kesicidir (NSAİİ); bazı romatizmal hastalıklarda, akut kas-iskelet ve ameliyat sonrası ağrıda ve adet ağrısında kullanılır.",
+    "effects": "KT'de bulantı, kusma, karın rahatsızlığı, ishal, kabızlık ve gaz hafif yan etkiler arasında listelenir; bu listeye 'yaygın' sıklığı atanmamıştır.",
+    "warnings": "Mide-bağırsak kanaması ve ülser ile kalp-damar riskleri vardır. NSAİİ alerjisi, ciddi organ hastalığı veya gebelik varsa hekim değerlendirmesi gerekir. Cold & Flu ve Plus aynı içerikte değildir."
+  },
+  "minoset_0": {
+    "name": "Minoset 500 mg tablet",
+    "brand": "Minoset",
+    "form": "tablet",
+    "ingredients": [
+      [
+        "parasetamol",
+        "Parasetamol",
+        "500 mg/tablet"
+      ]
+    ],
+    "purpose": "Hafif ve orta şiddette ağrı ve ateşin belirtilerini gidermek için kullanılan ağrı kesici ve ateş düşürücüdür.",
+    "effects": "Yaygın olarak bulantı, kusma, karın ağrısı, hazımsızlık, baş dönmesi ve uyku hali bildirilmiştir.",
+    "warnings": "Başka parasetamol içeren ilaçlarla birlikte kullanılmaz; doz aşımı karaciğere zarar verebilir. Şiddetli karaciğer veya böbrek yetmezliğinde kullanılmaz. Alkol ve diğer ilaçlar için eczacıya danışılmalıdır."
+  },
+  "aspirin_1": {
+    "name": "Aspirin 500 mg tablet",
+    "brand": "Aspirin",
+    "form": "tablet",
+    "ingredients": [
+      [
+        "asetilsalisilik_asit",
+        "Asetilsalisilik asit",
+        "500 mg/tablet"
+      ]
+    ],
+    "purpose": "Hafif ve orta şiddette ağrı ve ateşte kullanılan ağrı kesici, ateş düşürücü ve iltihap giderici bir üründür.",
+    "effects": "Yaygın olarak mide yanması, bulantı, kusma, mide ve karın ağrısı bildirilmiştir.",
+    "warnings": "Kanama ve mide-bağırsak ülseri riski vardır. Salisilat alerjisinde ve bazı kanama bozukluklarında kullanılmaz. Çocuk veya ergenlerde, özellikle ateşli hastalık sırasında, hekim değerlendirmesi gerekir; farklı güçteki kalp ilaçlarının yerine geçmez."
+  },
+  "coraspin_1": {
+    "name": "Coraspin 100 mg enterik kaplı tablet",
+    "brand": "Coraspin",
+    "form": "enterik kaplı tablet",
+    "ingredients": [
+      [
+        "asetilsalisilik_asit",
+        "Asetilsalisilik asit",
+        "100 mg/tablet"
+      ]
+    ],
+    "purpose": "Trombositlerin kümelenmesini azaltır; belirli kalp ve damar hastalıklarında pıhtı oluşumuna karşı hekim tarafından planlanan tedavinin parçasıdır.",
+    "effects": "Yaygın olarak mide yanması, bulantı, kusma, karın ağrısı, ishal ve sindirim kanalından küçük kan kayıpları bildirilmiştir.",
+    "warnings": "Kanama riskini artırabilir. Aktif mide ülseri, kanama eğilimi veya salisilat alerjisinde kullanılmaz. Kalp-damar korunması amacıyla kendi kendinize başlamayın veya tedavinizi değiştirmeyin."
+  },
+  "voltaren_0": {
+    "name": "Voltaren 50 mg enterik kaplı tablet",
+    "brand": "Voltaren",
+    "form": "enterik kaplı tablet",
+    "ingredients": [
+      [
+        "diklofenak",
+        "Diklofenak sodyum",
+        "50 mg/tablet"
+      ]
+    ],
+    "purpose": "İltihap giderici ağrı kesicidir (NSAİİ); belirli eklem hastalıkları, akut kas-iskelet ağrısı, ameliyat sonrası ağrı ve adet ağrısında kullanılır.",
+    "effects": "Yaygın olarak baş ağrısı, sersemlik veya baş dönmesi, bulantı, kusma, ishal, hazımsızlık ve karın ağrısı bildirilmiştir.",
+    "warnings": "Mide-bağırsak kanaması, ülser ve kalp-damar riskleri vardır. NSAİİ alerjisi ve belirli kalp-damar hastalıkları önemli engellerdir. Jel ve tablet aynı ürün sayılmaz."
+  },
+  "buscopan_0": {
+    "name": "Buscopan 10 mg kaplı tablet",
+    "brand": "Buscopan",
+    "form": "kaplı tablet",
+    "ingredients": [
+      [
+        "hiyosin_butilbromur",
+        "Hiyosin-N-butilbromür",
+        "10 mg/tablet"
+      ]
+    ],
+    "purpose": "Mide, bağırsak, safra yolları ve idrar yolları gibi organların düz kas spazmlarını gidermek için kullanılan spazm çözücüdür.",
+    "effects": "KT'de ağız kuruluğu, kalp atışında hızlanma ve deri reaksiyonları 'yaygın olmayan' olarak listelenir; yaygın yan etki gibi sunulmaz.",
+    "warnings": "Dar açılı glokom, bağırsak tıkanıklığı ve miyastenia gravis gibi durumlarda kullanılmaz. Şiddetli veya nedeni açıklanamayan ve süren karın ağrısını bu ürünle bastırmaya çalışmadan doktora başvurun."
+  },
+  "rennie_0": {
+    "name": "Rennie 680 mg/80 mg çiğneme tableti",
+    "brand": "Rennie",
+    "form": "çiğneme tableti",
+    "ingredients": [
+      [
+        "kalsiyum_karbonat",
+        "Kalsiyum karbonat",
+        "680 mg/tablet"
+      ],
+      [
+        "magnezyum_karbonat",
+        "Magnezyum karbonat",
+        "80 mg/tablet"
+      ]
+    ],
+    "purpose": "Mide asidini nötralize eden antasittir; mide yanması, ağza acı-ekşi su gelmesi ve asitle ilişkili hazımsızlık belirtilerinde kullanılır.",
+    "effects": "KT'de bulantı, kusma, ishal ve kabızlık gibi etkilerin sıklığı 'bilinmiyor' olarak belirtilir; bunlara yaygın denemez.",
+    "warnings": "Ağır böbrek yetmezliği, yüksek kan kalsiyumu ve bazı böbrek taşı durumlarında kullanılmaz. Uzun süreli kontrolsüz kullanım mineral dengesini bozabilir; diğer ilaçların emilimini etkileyebilir."
+  },
+  "gaviscon_1": {
+    "name": "Gaviscon 500 mg/267 mg/160 mg/10 ml oral süspansiyon",
+    "brand": "Gaviscon",
+    "form": "oral süspansiyon",
+    "ingredients": [
+      [
+        "sodyum_aljinat",
+        "Sodyum aljinat",
+        "500 mg/10 ml"
+      ],
+      [
+        "sodyum_bikarbonat",
+        "Sodyum bikarbonat",
+        "267 mg/10 ml"
+      ],
+      [
+        "kalsiyum_karbonat",
+        "Kalsiyum karbonat",
+        "160 mg/10 ml"
+      ]
+    ],
+    "purpose": "Reflüye bağlı mide yanması, hazımsızlık ve mideden ağza asit gelmesi gibi belirtileri gidermek için kullanılır.",
+    "effects": "Bu KT'de doğrulanmış bir yaygın yan etki listesi yoktur. Alerjik reaksiyonlar bildirilir; bunlar yaygın olarak sınıflandırılmaz.",
+    "warnings": "Sodyum veya kalsiyum kısıtlaması, böbrek veya kalp hastalığı varsa danışılmalıdır. Diğer ilaçların emilimini etkileyebilir. Yedi gün içinde düzelmeyen şikayetlerde doktor değerlendirmesi gerekir."
+  },
+  "nexium_1": {
+    "name": "Nexium 20 mg enterik kaplı pellet tablet",
+    "brand": "Nexium",
+    "form": "enterik kaplı pellet tablet",
+    "ingredients": [
+      [
+        "esomeprazol",
+        "Esomeprazol (magnezyum trihidrat olarak)",
+        "20 mg/tablet"
+      ]
+    ],
+    "purpose": "Mide asidi üretimini azaltan proton pompası inhibitörüdür; reflü ve bazı ülser hastalıklarının tedavisinde kullanılır.",
+    "effects": "Yaygın olarak baş ağrısı, karın ağrısı, ishal, kabızlık, gaz, bulantı veya kusma ve midede iyi huylu polipler bildirilmiştir.",
+    "warnings": "Açıklanamayan kilo kaybı, yutma güçlüğü, kanlı kusma veya siyah dışkı varsa değerlendirme gerekir. Uzun süreli kullanım ve diğer ilaçlarla birlikte kullanım hekim tarafından gözden geçirilmelidir."
+  },
+  "panto_34": {
+    "name": "Panto 40 mg enterik kaplı tablet",
+    "brand": "Panto",
+    "form": "enterik kaplı tablet",
+    "ingredients": [
+      [
+        "pantoprazol",
+        "Pantoprazol (sodyum seskihidrat olarak)",
+        "40 mg/tablet"
+      ]
+    ],
+    "purpose": "Mide asidi üretimini azaltan proton pompası inhibitörüdür; reflü özofajit ve bazı mide-onikiparmak bağırsağı ülserlerinin tedavisinde kullanılır.",
+    "effects": "Midede iyi huylu polipler yaygın olarak listelenir. Baş ağrısı, ishal, bulantı ve karın ağrısı bu KT'de 'yaygın olmayan' grubundadır.",
+    "warnings": "Açıklanamayan kilo kaybı, tekrarlayan kusma, kanlı kusma, yutma güçlüğü veya siyah dışkı varsa doktora başvurulmalıdır. Uzun süreli kullanım ve karaciğer hastalığı takip gerektirir."
+  },
+  "lansor_1": {
+    "name": "Lansor 30 mg mikropellet kapsül",
+    "brand": "Lansor",
+    "form": "mikropellet kapsül",
+    "ingredients": [
+      [
+        "lansoprazol",
+        "Lansoprazol",
+        "30 mg/kapsül"
+      ]
+    ],
+    "purpose": "Mide asidi üretimini azaltan proton pompası inhibitörüdür; reflü özofajit ve mide-onikiparmak bağırsağı ülserlerinin tedavisi ve önlenmesinde kullanılır.",
+    "effects": "Yaygın olarak baş ağrısı, baş dönmesi, bulantı, ishal, karın ağrısı, kabızlık, gaz ve midede iyi huylu polipler bildirilmiştir.",
+    "warnings": "Ciddi karaciğer hastalığı, sürekli ishal veya yeni ve açıklanamayan mide yakınmaları varsa danışılmalıdır. Uzun süreli kullanım hekim tarafından gözden geçirilmelidir."
+  },
+  "zyrtec_1": {
+    "name": "Zyrtec 10 mg film kaplı tablet",
+    "brand": "Zyrtec",
+    "form": "film kaplı tablet",
+    "ingredients": [
+      [
+        "setirizin",
+        "Setirizin dihidroklorür",
+        "10 mg/tablet"
+      ]
+    ],
+    "purpose": "Alerjik nezlenin burun ve göz belirtileri ile kurdeşen tedavisinde kullanılan antihistaminiktir.",
+    "effects": "Yaygın olarak uyuklama, sersemlik, baş ağrısı, bulantı, ağız kuruluğu ve halsizlik bildirilmiştir.",
+    "warnings": "Diyaliz gerektiren ağır böbrek yetmezliğinde kullanılmaz; diğer böbrek sorunlarında hekim değerlendirmesi gerekir. Uyku hali varsa araç kullanılmamalıdır; alkol ve diğer ilaçlar konusunda danışılmalıdır."
+  },
+  "aerius_1": {
+    "name": "Aerius 5 mg film kaplı tablet",
+    "brand": "Aerius",
+    "form": "film kaplı tablet",
+    "ingredients": [
+      [
+        "desloratadin",
+        "Desloratadin",
+        "5 mg/tablet"
+      ]
+    ],
+    "purpose": "Alerjik nezlede hapşırık, burun ve göz yakınmaları ile kurdeşene bağlı kaşıntı ve kabarıklıkları azaltan antihistaminiktir.",
+    "effects": "Yaygın olarak yorgunluk, ağız kuruluğu ve baş ağrısı bildirilmiştir.",
+    "warnings": "Desloratadin veya loratadin alerjisinde kullanılmaz. Böbrek sorunu veya nöbet öyküsü varsa danışılmalıdır. Gebelik ve emzirme için sağlık uzmanı değerlendirmesi gerekir."
+  },
+  "claritine_0": {
+    "name": "Claritine 10 mg tablet",
+    "brand": "Claritine",
+    "form": "tablet",
+    "ingredients": [
+      [
+        "loratadin",
+        "Loratadin",
+        "10 mg/tablet"
+      ]
+    ],
+    "purpose": "Alerjik nezle ve kronik nedeni bilinmeyen kurdeşene bağlı belirtileri azaltan antihistaminiktir.",
+    "effects": "KT, çalışmalarda en sık bildirilen etkileri uyku hali, baş ağrısı, iştah artışı, gastrit ve uykusuzluk olarak verir; bu ifade tümüne sayısal 'yaygın' sıklığı atamaz.",
+    "warnings": "Loratadin veya ürün içeriğine alerjide kullanılmaz. Ciddi karaciğer hastalığı varsa danışılmalıdır. Uyku hali gelişirse araç kullanmayın; gebelik ve emzirme için sağlık uzmanına danışın."
+  },
+  "ventolin_1": {
+    "name": "Ventolin 100 mcg basınçlı inhalasyon süspansiyonu",
+    "brand": "Ventolin",
+    "form": "basınçlı inhalasyon süspansiyonu",
+    "ingredients": [
+      [
+        "salbutamol",
+        "Salbutamol (sülfat olarak)",
+        "100 mcg/püskürtme"
+      ]
+    ],
+    "purpose": "Hava yollarını hızla genişleten rahatlatıcıdır; astımda bronş daralmasını ve KOAH belirtilerini gidermede kullanılır. Kontrol edici astım tedavisinin yerine geçmez.",
+    "effects": "Yaygın olarak titreme, baş ağrısı ve kalp atımında hızlanma bildirilmiştir.",
+    "warnings": "Rahatlatıcı ihtiyacının artması veya etkinin azalması hastalığın kötüleşmesini gösterebilir; tıbbi değerlendirme gerekir. İnhaler, şurup ve nebül aynı ürün sayılmaz. Ciddi solunum güçlüğünde sohbeti beklemeyin."
+  },
+  "euthyrox_2": {
+    "name": "Euthyrox 50 mcg tablet",
+    "brand": "Euthyrox",
+    "form": "tablet",
+    "ingredients": [
+      [
+        "levotiroksin",
+        "Levotiroksin sodyum",
+        "50 mcg/tablet"
+      ]
+    ],
+    "purpose": "Sentetik tiroid hormonudur; tiroid hormon eksikliğinin yerine konması ve bazı başka tiroid hastalıklarında hekim tarafından planlanan tedavide kullanılır.",
+    "effects": "KT'de çarpıntı, titreme, terleme, uykusuzluk ve ishal gibi etkiler sıklığı bilinmeyen olarak listelenir; özellikle fazla hormon etkisiyle görülebilir. Yaygın sıklıkta oldukları söylenemez.",
+    "warnings": "Tedavi edilmeyen tiroid hormonu fazlalığı, böbreküstü bezi yetersizliği ve bazı akut kalp hastalıklarında kullanılmaz. Kan testleriyle takip gerekir; zayıflama amacıyla kullanılmaz. Diğer ilaçlar emilimini etkileyebilir."
+  },
+  "beloc_0": {
+    "name": "Beloc ZOK 50 mg kontrollü salımlı film kaplı tablet",
+    "brand": "Beloc",
+    "form": "kontrollü salımlı film kaplı tablet",
+    "ingredients": [
+      [
+        "metoprolol",
+        "Metoprolol süksinat (50 mg metoprolol tartarata eşdeğer)",
+        "47,5 mg/tablet"
+      ]
+    ],
+    "purpose": "Kalpte stres hormonlarının etkisini azaltan beta blokördür; yüksek tansiyon, belirli ritim sorunları, kalp yetmezliği ve bazı başka kalp hastalıkları ile migrenin koruyucu tedavisinde kullanılır.",
+    "effects": "Yorgunluk çok yaygındır. Baş dönmesi, baş ağrısı, nabızda yavaşlama, el-ayaklarda soğukluk ve sindirim yakınmaları yaygın olarak bildirilmiştir.",
+    "warnings": "Çok yavaş nabız, belirli kalp iletim bozuklukları ve bazı kalp yetmezliği durumlarında kullanılmaz. Doktora danışmadan aniden kesilmesi tehlikeli olabilir. ZOK ve diğer Beloc formları aynı ürün sayılmaz."
+  },
+  "cipralex_0": {
+    "name": "Cipralex 10 mg film kaplı tablet",
+    "brand": "Cipralex",
+    "form": "film kaplı tablet",
+    "ingredients": [
+      [
+        "essitalopram",
+        "Essitalopram (oksalat olarak)",
+        "10 mg/tablet"
+      ]
+    ],
+    "purpose": "Serotonin geri alımını etkileyen antidepresandır (SSRI); depresyon ve belirli kaygı bozuklukları ile obsesif kompulsif bozuklukta kullanılır.",
+    "effects": "Bulantı ve baş ağrısı çok yaygındır. Uyku değişiklikleri, ağız kuruluğu, terleme, ishal veya kabızlık ve cinsel işlev sorunları yaygın olarak bildirilmiştir.",
+    "warnings": "Bazı MAO inhibitörleri ve kalp ritmini etkileyen ilaçlarla birlikte kullanılmaz. Kendine zarar verme düşüncesi veya belirgin ruhsal kötüleşme acil değerlendirme gerektirir. Doktor önerisi olmadan başlanmamalı, doz değiştirilmemeli veya aniden kesilmemelidir."
+  },
+  "calpol_1": {
+    "name": "Calpol 120 mg/5 ml süspansiyon",
+    "brand": "Calpol",
+    "form": "süspansiyon",
+    "ingredients": [
+      [
+        "parasetamol",
+        "Parasetamol",
+        "120 mg/5 ml"
+      ]
+    ],
+    "purpose": "Çocuklarda hafif ve orta şiddette ağrı ve ateş belirtilerini gidermek için kullanılan parasetamol içerir.",
+    "effects": "Yaygın bildirilen etkiler arasında baş ağrısı, baş dönmesi, uyku hali, bulantı, kusma, ishal ve karın ağrısı bulunur.",
+    "warnings": "Başka parasetamol içeren ürünlerle birleştirilmesi karaciğer hasarına yol açabilir. Şiddetli karaciğer veya böbrek yetmezliğinde kullanılmaz. Çocuğun yaşına ve kilosuna uygun ürün seçimini ve kullanımını doktor veya eczacı değerlendirmelidir."
+  },
+  "vermidon_20261026_genveon": {
+    "name": "Vermidon 500 mg/30 mg tablet",
+    "brand": "Vermidon",
+    "form": "tablet",
+    "ingredients": [
+      [
+        "parasetamol",
+        "Parasetamol",
+        "500 mg/tablet"
+      ],
+      [
+        "kafein",
+        "Kafein",
+        "30 mg/tablet"
+      ]
+    ],
+    "purpose": "Hafif ve orta şiddette baş ağrısı, migren ağrısı, adet ağrısı ve kas-iskelet ağrısı gibi ağrılar ile ateşi gidermek için kullanılır. Bu kayıt Genveon üretim yerinin KT/KÜB belgelerine dayanır.",
+    "effects": "Yaygın olarak baş ağrısı, baş dönmesi, uyku hali, bulantı, kusma, hazımsızlık, karın ağrısı ve kabızlık bildirilmiştir. Çarpıntı ve uykusuzluğun sıklığı bilinmiyor.",
+    "warnings": "Başka parasetamol içeren ürünlerle birlikte kullanım karaciğer hasarı riski taşır. Şiddetli karaciğer veya böbrek yetmezliği, hipertansiyon ve kalp ritim bozukluğunda kullanılmaz. Antidepresanlar, sakinleştiriciler ve diğer ilaçlarla ilgili kısıtlamalar için doktor veya eczacı değerlendirmesi gerekir."
+  },
+  "dolorex_0": {
+    "name": "Dolorex 50 mg kaplı tablet",
+    "brand": "Dolorex",
+    "form": "kaplı tablet",
+    "ingredients": [
+      [
+        "diklofenak",
+        "Diklofenak potasyum",
+        "50 mg/tablet"
+      ]
+    ],
+    "purpose": "Steroid olmayan iltihap giderici bir ağrı kesicidir. Kas-iskelet ağrıları, ameliyat veya travma sonrası ağrı, diş ağrısı, adet ağrısı ve belirli iltihaplı eklem hastalıklarında kullanılır.",
+    "effects": "Yaygın olarak baş ağrısı, baş dönmesi, bulantı, kusma, ishal, hazımsızlık, karın ağrısı, gaz ve döküntü bildirilmiştir.",
+    "warnings": "Ülser ve mide-bağırsak kanaması ile kalp-damar olayları riski vardır. Aktif veya tekrarlayan ülser, belirli kalp-damar hastalıkları ve gebeliğin son döneminde kullanılmaz. Başka NSAİİ ağrı kesicilerle birleştirilmeden önce sağlık uzmanına danışılmalıdır."
+  },
+  "brufen_1": {
+    "name": "Brufen 400 mg film tablet",
+    "brand": "Brufen",
+    "form": "film tablet",
+    "ingredients": [
+      [
+        "ibuprofen",
+        "İbuprofen",
+        "400 mg/tablet"
+      ]
+    ],
+    "purpose": "Steroid olmayan iltihap giderici bir ağrı kesicidir. Hafif-orta şiddette ağrı, adet ağrısı, akut kas-iskelet ağrıları ve belirli iltihaplı eklem hastalıklarında kullanılır.",
+    "effects": "Yaygın olarak baş ağrısı, baş dönmesi, mide ağrısı, hazımsızlık, ishal, bulantı, kusma, gaz, kabızlık, döküntü ve yorgunluk bildirilmiştir.",
+    "warnings": "Mide-bağırsak kanaması, ülser ve kalp-damar olayları gibi ciddi riskleri vardır. Ülser veya kanama öyküsü, ciddi böbrek, karaciğer veya kalp yetmezliği ve NSAİİ alerjisinde uygun olmayabilir. Kanlı kusma veya siyah dışkıda acil tıbbi değerlendirme gerekir."
+  },
+  "klamoks_2": {
+    "name": "Klamoks 500 mg/125 mg film tablet",
+    "brand": "Klamoks",
+    "form": "film tablet",
+    "ingredients": [
+      [
+        "amoksisilin",
+        "Amoksisilin",
+        "500 mg/tablet"
+      ],
+      [
+        "klavulanik_asit",
+        "Klavulanik asit",
+        "125 mg/tablet"
+      ]
+    ],
+    "purpose": "Duyarlı bakterilerin neden olduğu belirli sinüs, orta kulak, solunum yolu, idrar yolu, deri ve diş enfeksiyonlarında kullanılan bir antibiyotiktir. Soğuk algınlığı gibi viral enfeksiyonları tedavi etmez.",
+    "effects": "Erişkinlerde ishal çok yaygın; bulantı, kusma ve ağız veya genital bölgede mantar enfeksiyonu yaygın bildirilmiştir.",
+    "warnings": "Penisilin alerjisinde ve daha önce amoksisilin/klavulanik aside bağlı sarılık veya karaciğer bozukluğu geliştiyse kullanılmaz. Nefes darlığı ve yüz-boğaz şişmesinde acil yardım, şiddetli veya kanlı ishalde hızlı tıbbi değerlendirme gerekir. Antibiyotik seçimi hekim tarafından yapılır."
+  },
+  "amoklavin_2": {
+    "name": "Amoklavin 875 mg/125 mg film tablet",
+    "brand": "Amoklavin",
+    "form": "film tablet",
+    "ingredients": [
+      [
+        "amoksisilin",
+        "Amoksisilin",
+        "875 mg/tablet"
+      ],
+      [
+        "klavulanik_asit",
+        "Klavulanik asit",
+        "125 mg/tablet"
+      ]
+    ],
+    "purpose": "Duyarlı bakterilerin neden olduğu belirli solunum yolu, idrar yolu, deri, diş ve diğer bakteriyel enfeksiyonlarda kullanılan bir antibiyotiktir. Viral soğuk algınlığını tedavi etmez.",
+    "effects": "Erişkinlerde ishal çok yaygın; bulantı, kusma ve ağız veya genital bölgede mantar enfeksiyonu yaygın bildirilmiştir.",
+    "warnings": "Penisilin alerjisinde ve daha önce amoksisilin/klavulanik aside bağlı sarılık veya karaciğer bozukluğu geliştiyse kullanılmaz. Ciddi alerjik belirtilerde acil yardım, şiddetli veya kanlı ishalde tıbbi değerlendirme gerekir. Farklı güçteki antibiyotik ürünleri birbirinin yerine varsayılmamalıdır."
+  },
+  "cipro_6": {
+    "name": "Cipro 500 mg film kaplı tablet",
+    "brand": "Cipro",
+    "form": "film kaplı tablet",
+    "ingredients": [
+      [
+        "siprofloksasin",
+        "Siprofloksasin",
+        "500 mg/tablet"
+      ]
+    ],
+    "purpose": "Florokinolon grubu bir antibiyotiktir; duyarlı bakterilerin neden olduğu belirli enfeksiyonlarda kullanılır. Ciddi yan etki riskleri nedeniyle bazı enfeksiyonlarda ancak alternatifler uygun değilse hekim tarafından değerlendirilir. Viral enfeksiyonlara etkili değildir.",
+    "effects": "Yaygın olarak bulantı ve ishal bildirilmiştir. Çocuklarda eklem ağrısı ve eklemlerde iltihaplanma da yaygın bildirilen etkiler arasındadır.",
+    "warnings": "Tendon iltihabı veya yırtılması, sinir hasarı ve merkezi sinir sistemi etkileri dahil uzun süren, engelleyici ve geri dönüşsüz olabilen ciddi yan etkiler oluşabilir. Tizanidin ile birlikte kullanılmaz. Kinolon alerjisinde kullanılmaz; tendon ağrısı, uyuşma veya yeni sinir sistemi belirtilerinde derhal sağlık uzmanına başvurulmalıdır."
+  },
+  "flagyl_1": {
+    "name": "Flagyl 500 mg film kaplı tablet",
+    "brand": "Flagyl",
+    "form": "film kaplı tablet",
+    "ingredients": [
+      [
+        "metronidazol",
+        "Metronidazol",
+        "500 mg/tablet"
+      ]
+    ],
+    "purpose": "Belirli parazitlerin ve oksijensiz ortamda çoğalan duyarlı bakterilerin neden olduğu enfeksiyonlarda kullanılır. Amip, giardia, trikomonas ve belirli anaerobik bakteriyel enfeksiyonlar kullanım alanları arasındadır.",
+    "effects": "Mide ağrısı, bulantı, kusma ve ishal bildirilmiştir; bu etkilerin sıklığı bilinmiyor. Doğrulanmış yaygın yan etki sınıflaması bu özette sunulmuyor.",
+    "warnings": "İmidazol alerjisinde ve gebeliğin ilk üç ayında kullanılmaz. Alkol ve bazı ilaçlarla önemli etkileşimleri vardır; birlikte kullanım sağlık uzmanıyla kontrol edilmelidir. Yeni uyuşma, nöbet, ciddi döküntü veya sarılıkta hızlı tıbbi değerlendirme gerekir."
+  },
+  "monodoks_0": {
+    "name": "Monodoks 100 mg kapsül",
+    "brand": "Monodoks",
+    "form": "kapsül",
+    "ingredients": [
+      [
+        "doksisiklin",
+        "Doksisiklin",
+        "100 mg/kapsül"
+      ]
+    ],
+    "purpose": "Tetrasiklin grubu bir antibiyotiktir; duyarlı bakterilerin neden olduğu belirli solunum yolu, ürogenital sistem ve diğer enfeksiyonlarda kullanılır. Antibiyotik seçimini hekim yapar.",
+    "effects": "Bulantı, kusma, ishal ve karın ağrısı bildirilmiştir; bu etkilerin sıklığı bilinmiyor. Yemek borusu iltihabı ve ülseri seyrek bildirilmiştir.",
+    "warnings": "Gebelikte, emzirirken ve ciddi karaciğer yetmezliğinde kullanılmaz. Çocuklarda yaşa ve endikasyona özgü önemli kısıtlamaları vardır. Güneşe hassasiyet ve yemek borusunda tahriş yapabilir. Diğer ilaçlar ve mineral içeren ürünlerle birlikte kullanım eczacı veya doktor tarafından kontrol edilmelidir."
+  },
+  "pantpas_1": {
+    "name": "Pantpas 40 mg enterik kaplı tablet",
+    "brand": "Pantpas",
+    "form": "enterik kaplı tablet",
+    "ingredients": [
+      [
+        "pantoprazol",
+        "Pantoprazol",
+        "40 mg/tablet"
+      ]
+    ],
+    "purpose": "Mide asidini azaltan proton pompası inhibitörüdür. Reflü hastalığı, mide ve onikiparmak bağırsağı ülseri ve bazı aşırı asit salgılanması durumlarında kullanılır. Helicobacter pylori tedavisinde uygun antibiyotiklerle birlikte hekim tarafından değerlendirilir.",
+    "effects": "Baş ağrısı, baş dönmesi, ishal, bulantı, kusma ve karın rahatsızlığı bildirilmiştir. Bu özette sıklık sınıflaması verilmemiştir.",
+    "warnings": "Pantoprazol veya benzimidazol alerjisinde kullanılmaz. Ağır karaciğer hastalığında ve uzun süreli kullanımda izlem gerekir. Açıklanamayan kilo kaybı, yutma güçlüğü, kanlı kusma veya siyah dışkı gibi belirtiler ilaçla geçiştirilmemeli, tıbben değerlendirilmelidir."
+  },
+  "telfast_0": {
+    "name": "Telfast 120 mg film tablet",
+    "brand": "Telfast",
+    "form": "film tablet",
+    "ingredients": [
+      [
+        "feksofenadin",
+        "Feksofenadin hidroklorür",
+        "120 mg/tablet"
+      ]
+    ],
+    "purpose": "Mevsimsel alerjik nezlede hapşırma, burun akıntısı, burun-damak-boğaz kaşıntısı, göz sulanması ve kızarıklığı gibi belirtilerin giderilmesinde kullanılan antihistaminiktir.",
+    "effects": "Baş ağrısı, uyuşukluk, baş dönmesi ve bulantı bildirilmiştir. Kaynak belgedeki sıklık etiketleri ve yüzdeleri tutarsız olduğundan bu özette yaygınlık sınıfı verilmemiştir.",
+    "warnings": "Bileşenlerine alerjide kullanılmaz. Yüz veya boğazda şişme ve nefes darlığı gibi ciddi alerjik belirtilerde acil tıbbi yardım gerekir. Alüminyum veya magnezyum içeren antasitler ve diğer ilaçlarla birlikte kullanım eczacı veya doktorla kontrol edilmelidir."
+  },
+  "pulmicort_1": {
+    "name": "Pulmicort Turbuhaler 200 mikrogram/doz inhalasyon tozu",
+    "brand": "Pulmicort",
+    "form": "inhalasyon için toz",
+    "ingredients": [
+      [
+        "budesonid",
+        "Budesonid",
+        "200 mikrogram/doz"
+      ]
+    ],
+    "purpose": "Astımın düzenli kontrolünde solunum yollarındaki iltihabı azaltmak için kullanılan inhale kortikosteroiddir. Akut astım atağını hızla gidermek için kullanılan kurtarıcı ilaç değildir.",
+    "effects": "Ağız-boğazda mantar enfeksiyonu, öksürük, ses boğuklaşması ve boğaz tahrişi yaygın bildirilmiştir. KOAH hastalarında zatürre de yaygın bildirilmiştir.",
+    "warnings": "Kullanımdan sonra ağzın suyla çalkalanması ağızda mantar riskini azaltabilir. Tüberküloz ve solunum yolu enfeksiyonlarında özel değerlendirme gerekir. Nefes almanın kötüleşmesi veya rahatlatıcı inhalere daha sık ihtiyaç olması hızlı tıbbi değerlendirme gerektirir. Doz değişimini doktor değerlendirmelidir."
+  },
+  "singulair_2": {
+    "name": "Singulair 10 mg film kaplı tablet",
+    "brand": "Singulair",
+    "form": "film kaplı tablet",
+    "ingredients": [
+      [
+        "montelukast",
+        "Montelukast",
+        "10 mg/tablet"
+      ]
+    ],
+    "purpose": "Bu ürün 15 yaş ve üzerindekilerde persistan astımın kontrolünde ve mevsimsel veya yıl boyu süren alerjik nezle belirtilerinin giderilmesinde kullanılır. Akut astım atağını tedavi etmek için kullanılmaz.",
+    "effects": "Klinik çalışmalarda baş ağrısı ve karın ağrısı yaygın bildirilmiştir.",
+    "warnings": "Diğer astım ilaçlarının yerine kendiliğinden geçirilmemelidir. Davranış ve ruh hali değişiklikleri, depresyon ve intihar eğilimi dahil nöropsikiyatrik etkiler bildirilmiştir; bu tür değişikliklerde doktorla derhal iletişime geçilmelidir. Astımın kötüleşmesi tıbbi değerlendirme gerektirir."
+  },
+  "glifor_4": {
+    "name": "Glifor 1000 mg film tablet",
+    "brand": "Glifor",
+    "form": "film tablet",
+    "ingredients": [
+      [
+        "metformin",
+        "Metformin hidroklorür",
+        "1000 mg/tablet"
+      ]
+    ],
+    "purpose": "Diyet ve egzersizin tek başına yeterli olmadığı tip 2 diyabette kan şekeri kontrolü için kullanılır. Bu kayıt yalnız metformin içeren standart film tablete aittir; Plus veya SR ürünleri kapsamaz.",
+    "effects": "Bulantı, kusma, ishal, karın ağrısı ve iştah kaybı çok yaygın bildirilmiştir. Tat bozukluğu, baş dönmesi ve baş ağrısı yaygın bildirilen etkiler arasındadır.",
+    "warnings": "Şiddetli böbrek yetmezliği, metabolik asidoz ve belirli ciddi akut hastalıklarda kullanılmaz. Çok seyrek fakat ciddi laktik asidoz riski vardır. Susuz kalma, ciddi enfeksiyon, kontrastlı inceleme ve ameliyat öncesinde sağlık uzmanı değerlendirmesi gerekir. Alkol riski artırabilir."
+  },
+  "norvasc_4": {
+    "name": "Norvasc 5 mg tablet",
+    "brand": "Norvasc",
+    "form": "tablet",
+    "ingredients": [
+      [
+        "amlodipin",
+        "Amlodipin",
+        "5 mg/tablet"
+      ]
+    ],
+    "purpose": "Yüksek tansiyon ve belirli anjina türlerinin tedavisinde kullanılan kalsiyum kanal blokeridir. Bu kayıt yalnız amlodipin içeren ürüne aittir; Norvasc Duo farklı içeriklidir.",
+    "effects": "Yaygın olarak uyku hali, baş dönmesi, baş ağrısı, çarpıntı, yüzde kızarma, bulantı, karın ağrısı ve ayak bileği şişmesi bildirilmiştir.",
+    "warnings": "Şiddetli tansiyon düşüklüğü, şok ve belirli ciddi kalp hastalıklarında kullanılmaz. Hipertansif kriz veya yeni başlayan göğüs ağrısı için kendi kendine kullanılacak bir acil tedavi değildir. Diğer tansiyon ilaçları ve kalp hastalıkları doktor tarafından değerlendirilmelidir."
+  }
+}

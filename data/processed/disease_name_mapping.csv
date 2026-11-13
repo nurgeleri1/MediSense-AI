@@ -1,0 +1,506 @@
+﻿source_file,csv_line,original_name,canonical_name
+data/dataset.csv,72,Diabetes ,Diabetes
+data/dataset.csv,73,Diabetes ,Diabetes
+data/dataset.csv,74,Diabetes ,Diabetes
+data/dataset.csv,75,Diabetes ,Diabetes
+data/dataset.csv,76,Diabetes ,Diabetes
+data/dataset.csv,77,Diabetes ,Diabetes
+data/dataset.csv,78,Diabetes ,Diabetes
+data/dataset.csv,79,Diabetes ,Diabetes
+data/dataset.csv,80,Diabetes ,Diabetes
+data/dataset.csv,81,Diabetes ,Diabetes
+data/dataset.csv,102,Hypertension ,Hypertension
+data/dataset.csv,103,Hypertension ,Hypertension
+data/dataset.csv,104,Hypertension ,Hypertension
+data/dataset.csv,105,Hypertension ,Hypertension
+data/dataset.csv,106,Hypertension ,Hypertension
+data/dataset.csv,107,Hypertension ,Hypertension
+data/dataset.csv,108,Hypertension ,Hypertension
+data/dataset.csv,109,Hypertension ,Hypertension
+data/dataset.csv,110,Hypertension ,Hypertension
+data/dataset.csv,111,Hypertension ,Hypertension
+data/dataset.csv,282,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,283,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,284,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,285,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,286,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,287,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,288,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,289,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,290,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,291,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,362,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,363,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,364,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,365,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,366,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,367,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,368,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,369,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,370,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,371,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,482,Diabetes ,Diabetes
+data/dataset.csv,483,Diabetes ,Diabetes
+data/dataset.csv,484,Diabetes ,Diabetes
+data/dataset.csv,485,Diabetes ,Diabetes
+data/dataset.csv,486,Diabetes ,Diabetes
+data/dataset.csv,487,Diabetes ,Diabetes
+data/dataset.csv,488,Diabetes ,Diabetes
+data/dataset.csv,489,Diabetes ,Diabetes
+data/dataset.csv,490,Diabetes ,Diabetes
+data/dataset.csv,491,Diabetes ,Diabetes
+data/dataset.csv,512,Hypertension ,Hypertension
+data/dataset.csv,513,Hypertension ,Hypertension
+data/dataset.csv,514,Hypertension ,Hypertension
+data/dataset.csv,515,Hypertension ,Hypertension
+data/dataset.csv,516,Hypertension ,Hypertension
+data/dataset.csv,517,Hypertension ,Hypertension
+data/dataset.csv,518,Hypertension ,Hypertension
+data/dataset.csv,519,Hypertension ,Hypertension
+data/dataset.csv,520,Hypertension ,Hypertension
+data/dataset.csv,521,Hypertension ,Hypertension
+data/dataset.csv,692,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,693,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,694,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,695,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,696,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,697,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,698,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,699,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,700,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,701,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,772,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,773,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,774,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,775,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,776,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,777,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,778,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,779,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,780,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,781,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,892,Diabetes ,Diabetes
+data/dataset.csv,893,Diabetes ,Diabetes
+data/dataset.csv,894,Diabetes ,Diabetes
+data/dataset.csv,895,Diabetes ,Diabetes
+data/dataset.csv,896,Diabetes ,Diabetes
+data/dataset.csv,897,Diabetes ,Diabetes
+data/dataset.csv,898,Diabetes ,Diabetes
+data/dataset.csv,899,Diabetes ,Diabetes
+data/dataset.csv,900,Diabetes ,Diabetes
+data/dataset.csv,901,Diabetes ,Diabetes
+data/dataset.csv,922,Hypertension ,Hypertension
+data/dataset.csv,923,Hypertension ,Hypertension
+data/dataset.csv,924,Hypertension ,Hypertension
+data/dataset.csv,925,Hypertension ,Hypertension
+data/dataset.csv,926,Hypertension ,Hypertension
+data/dataset.csv,927,Hypertension ,Hypertension
+data/dataset.csv,928,Hypertension ,Hypertension
+data/dataset.csv,929,Hypertension ,Hypertension
+data/dataset.csv,930,Hypertension ,Hypertension
+data/dataset.csv,931,Hypertension ,Hypertension
+data/dataset.csv,1102,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1103,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1104,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1105,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1106,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1107,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1108,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1109,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1110,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1111,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1182,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1183,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1184,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1185,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1186,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1187,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1188,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1189,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1190,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1191,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1302,Diabetes ,Diabetes
+data/dataset.csv,1303,Diabetes ,Diabetes
+data/dataset.csv,1304,Diabetes ,Diabetes
+data/dataset.csv,1305,Diabetes ,Diabetes
+data/dataset.csv,1306,Diabetes ,Diabetes
+data/dataset.csv,1307,Diabetes ,Diabetes
+data/dataset.csv,1308,Diabetes ,Diabetes
+data/dataset.csv,1309,Diabetes ,Diabetes
+data/dataset.csv,1310,Diabetes ,Diabetes
+data/dataset.csv,1311,Diabetes ,Diabetes
+data/dataset.csv,1332,Hypertension ,Hypertension
+data/dataset.csv,1333,Hypertension ,Hypertension
+data/dataset.csv,1334,Hypertension ,Hypertension
+data/dataset.csv,1335,Hypertension ,Hypertension
+data/dataset.csv,1336,Hypertension ,Hypertension
+data/dataset.csv,1337,Hypertension ,Hypertension
+data/dataset.csv,1338,Hypertension ,Hypertension
+data/dataset.csv,1339,Hypertension ,Hypertension
+data/dataset.csv,1340,Hypertension ,Hypertension
+data/dataset.csv,1341,Hypertension ,Hypertension
+data/dataset.csv,1512,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1513,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1514,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1515,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1516,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1517,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1518,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1519,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1520,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1521,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1592,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1593,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1594,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1595,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1596,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1597,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1598,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1599,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1600,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1601,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,1712,Diabetes ,Diabetes
+data/dataset.csv,1713,Diabetes ,Diabetes
+data/dataset.csv,1714,Diabetes ,Diabetes
+data/dataset.csv,1715,Diabetes ,Diabetes
+data/dataset.csv,1716,Diabetes ,Diabetes
+data/dataset.csv,1717,Diabetes ,Diabetes
+data/dataset.csv,1718,Diabetes ,Diabetes
+data/dataset.csv,1719,Diabetes ,Diabetes
+data/dataset.csv,1720,Diabetes ,Diabetes
+data/dataset.csv,1721,Diabetes ,Diabetes
+data/dataset.csv,1742,Hypertension ,Hypertension
+data/dataset.csv,1743,Hypertension ,Hypertension
+data/dataset.csv,1744,Hypertension ,Hypertension
+data/dataset.csv,1745,Hypertension ,Hypertension
+data/dataset.csv,1746,Hypertension ,Hypertension
+data/dataset.csv,1747,Hypertension ,Hypertension
+data/dataset.csv,1748,Hypertension ,Hypertension
+data/dataset.csv,1749,Hypertension ,Hypertension
+data/dataset.csv,1750,Hypertension ,Hypertension
+data/dataset.csv,1751,Hypertension ,Hypertension
+data/dataset.csv,1922,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1923,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1924,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1925,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1926,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1927,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1928,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1929,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1930,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,1931,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2002,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2003,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2004,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2005,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2006,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2007,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2008,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2009,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2010,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2011,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2122,Diabetes ,Diabetes
+data/dataset.csv,2123,Diabetes ,Diabetes
+data/dataset.csv,2124,Diabetes ,Diabetes
+data/dataset.csv,2125,Diabetes ,Diabetes
+data/dataset.csv,2126,Diabetes ,Diabetes
+data/dataset.csv,2127,Diabetes ,Diabetes
+data/dataset.csv,2128,Diabetes ,Diabetes
+data/dataset.csv,2129,Diabetes ,Diabetes
+data/dataset.csv,2130,Diabetes ,Diabetes
+data/dataset.csv,2131,Diabetes ,Diabetes
+data/dataset.csv,2152,Hypertension ,Hypertension
+data/dataset.csv,2153,Hypertension ,Hypertension
+data/dataset.csv,2154,Hypertension ,Hypertension
+data/dataset.csv,2155,Hypertension ,Hypertension
+data/dataset.csv,2156,Hypertension ,Hypertension
+data/dataset.csv,2157,Hypertension ,Hypertension
+data/dataset.csv,2158,Hypertension ,Hypertension
+data/dataset.csv,2159,Hypertension ,Hypertension
+data/dataset.csv,2160,Hypertension ,Hypertension
+data/dataset.csv,2161,Hypertension ,Hypertension
+data/dataset.csv,2332,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2333,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2334,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2335,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2336,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2337,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2338,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2339,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2340,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2341,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2412,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2413,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2414,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2415,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2416,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2417,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2418,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2419,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2420,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2421,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2469,Diabetes ,Diabetes
+data/dataset.csv,2472,Hypertension ,Hypertension
+data/dataset.csv,2490,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2498,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2510,Diabetes ,Diabetes
+data/dataset.csv,2513,Hypertension ,Hypertension
+data/dataset.csv,2531,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2539,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2551,Diabetes ,Diabetes
+data/dataset.csv,2554,Hypertension ,Hypertension
+data/dataset.csv,2572,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2580,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2592,Diabetes ,Diabetes
+data/dataset.csv,2595,Hypertension ,Hypertension
+data/dataset.csv,2613,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2621,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2633,Diabetes ,Diabetes
+data/dataset.csv,2636,Hypertension ,Hypertension
+data/dataset.csv,2654,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2662,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2674,Diabetes ,Diabetes
+data/dataset.csv,2677,Hypertension ,Hypertension
+data/dataset.csv,2695,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2703,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2715,Diabetes ,Diabetes
+data/dataset.csv,2718,Hypertension ,Hypertension
+data/dataset.csv,2736,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2744,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2756,Diabetes ,Diabetes
+data/dataset.csv,2759,Hypertension ,Hypertension
+data/dataset.csv,2777,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2785,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2797,Diabetes ,Diabetes
+data/dataset.csv,2800,Hypertension ,Hypertension
+data/dataset.csv,2818,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2826,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2838,Diabetes ,Diabetes
+data/dataset.csv,2841,Hypertension ,Hypertension
+data/dataset.csv,2859,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2867,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2879,Diabetes ,Diabetes
+data/dataset.csv,2882,Hypertension ,Hypertension
+data/dataset.csv,2900,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2908,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2920,Diabetes ,Diabetes
+data/dataset.csv,2923,Hypertension ,Hypertension
+data/dataset.csv,2941,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2949,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,2961,Diabetes ,Diabetes
+data/dataset.csv,2964,Hypertension ,Hypertension
+data/dataset.csv,2982,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,2990,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3002,Diabetes ,Diabetes
+data/dataset.csv,3005,Hypertension ,Hypertension
+data/dataset.csv,3023,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3031,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3043,Diabetes ,Diabetes
+data/dataset.csv,3046,Hypertension ,Hypertension
+data/dataset.csv,3064,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3072,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3084,Diabetes ,Diabetes
+data/dataset.csv,3087,Hypertension ,Hypertension
+data/dataset.csv,3105,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3113,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3125,Diabetes ,Diabetes
+data/dataset.csv,3128,Hypertension ,Hypertension
+data/dataset.csv,3146,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3154,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3166,Diabetes ,Diabetes
+data/dataset.csv,3169,Hypertension ,Hypertension
+data/dataset.csv,3187,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3195,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3207,Diabetes ,Diabetes
+data/dataset.csv,3210,Hypertension ,Hypertension
+data/dataset.csv,3228,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3236,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3248,Diabetes ,Diabetes
+data/dataset.csv,3251,Hypertension ,Hypertension
+data/dataset.csv,3269,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3277,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3289,Diabetes ,Diabetes
+data/dataset.csv,3292,Hypertension ,Hypertension
+data/dataset.csv,3310,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3318,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3330,Diabetes ,Diabetes
+data/dataset.csv,3333,Hypertension ,Hypertension
+data/dataset.csv,3351,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3359,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3371,Diabetes ,Diabetes
+data/dataset.csv,3374,Hypertension ,Hypertension
+data/dataset.csv,3392,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3400,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3412,Diabetes ,Diabetes
+data/dataset.csv,3415,Hypertension ,Hypertension
+data/dataset.csv,3433,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3441,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3453,Diabetes ,Diabetes
+data/dataset.csv,3456,Hypertension ,Hypertension
+data/dataset.csv,3474,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3482,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3494,Diabetes ,Diabetes
+data/dataset.csv,3497,Hypertension ,Hypertension
+data/dataset.csv,3515,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3523,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3535,Diabetes ,Diabetes
+data/dataset.csv,3538,Hypertension ,Hypertension
+data/dataset.csv,3556,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3564,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3576,Diabetes ,Diabetes
+data/dataset.csv,3579,Hypertension ,Hypertension
+data/dataset.csv,3597,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3605,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3617,Diabetes ,Diabetes
+data/dataset.csv,3620,Hypertension ,Hypertension
+data/dataset.csv,3638,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3646,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3658,Diabetes ,Diabetes
+data/dataset.csv,3661,Hypertension ,Hypertension
+data/dataset.csv,3679,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3687,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3699,Diabetes ,Diabetes
+data/dataset.csv,3702,Hypertension ,Hypertension
+data/dataset.csv,3720,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3728,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3740,Diabetes ,Diabetes
+data/dataset.csv,3743,Hypertension ,Hypertension
+data/dataset.csv,3761,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3769,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3781,Diabetes ,Diabetes
+data/dataset.csv,3784,Hypertension ,Hypertension
+data/dataset.csv,3802,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3810,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3822,Diabetes ,Diabetes
+data/dataset.csv,3825,Hypertension ,Hypertension
+data/dataset.csv,3843,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3851,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3863,Diabetes ,Diabetes
+data/dataset.csv,3866,Hypertension ,Hypertension
+data/dataset.csv,3884,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3892,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3904,Diabetes ,Diabetes
+data/dataset.csv,3907,Hypertension ,Hypertension
+data/dataset.csv,3925,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3933,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3945,Diabetes ,Diabetes
+data/dataset.csv,3948,Hypertension ,Hypertension
+data/dataset.csv,3966,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,3974,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,3986,Diabetes ,Diabetes
+data/dataset.csv,3989,Hypertension ,Hypertension
+data/dataset.csv,4007,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4015,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4027,Diabetes ,Diabetes
+data/dataset.csv,4030,Hypertension ,Hypertension
+data/dataset.csv,4048,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4056,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4068,Diabetes ,Diabetes
+data/dataset.csv,4071,Hypertension ,Hypertension
+data/dataset.csv,4089,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4097,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4109,Diabetes ,Diabetes
+data/dataset.csv,4112,Hypertension ,Hypertension
+data/dataset.csv,4130,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4138,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4150,Diabetes ,Diabetes
+data/dataset.csv,4153,Hypertension ,Hypertension
+data/dataset.csv,4171,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4179,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4191,Diabetes ,Diabetes
+data/dataset.csv,4194,Hypertension ,Hypertension
+data/dataset.csv,4212,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4220,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4232,Diabetes ,Diabetes
+data/dataset.csv,4235,Hypertension ,Hypertension
+data/dataset.csv,4253,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4261,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4273,Diabetes ,Diabetes
+data/dataset.csv,4276,Hypertension ,Hypertension
+data/dataset.csv,4294,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4302,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4314,Diabetes ,Diabetes
+data/dataset.csv,4317,Hypertension ,Hypertension
+data/dataset.csv,4335,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4343,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4355,Diabetes ,Diabetes
+data/dataset.csv,4358,Hypertension ,Hypertension
+data/dataset.csv,4376,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4384,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4396,Diabetes ,Diabetes
+data/dataset.csv,4399,Hypertension ,Hypertension
+data/dataset.csv,4417,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4425,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4437,Diabetes ,Diabetes
+data/dataset.csv,4440,Hypertension ,Hypertension
+data/dataset.csv,4458,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4466,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4478,Diabetes ,Diabetes
+data/dataset.csv,4481,Hypertension ,Hypertension
+data/dataset.csv,4499,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4507,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4519,Diabetes ,Diabetes
+data/dataset.csv,4522,Hypertension ,Hypertension
+data/dataset.csv,4540,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4548,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4560,Diabetes ,Diabetes
+data/dataset.csv,4563,Hypertension ,Hypertension
+data/dataset.csv,4581,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4589,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4601,Diabetes ,Diabetes
+data/dataset.csv,4604,Hypertension ,Hypertension
+data/dataset.csv,4622,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4630,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4642,Diabetes ,Diabetes
+data/dataset.csv,4645,Hypertension ,Hypertension
+data/dataset.csv,4663,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4671,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4683,Diabetes ,Diabetes
+data/dataset.csv,4686,Hypertension ,Hypertension
+data/dataset.csv,4704,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4712,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4724,Diabetes ,Diabetes
+data/dataset.csv,4727,Hypertension ,Hypertension
+data/dataset.csv,4745,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4753,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4765,Diabetes ,Diabetes
+data/dataset.csv,4768,Hypertension ,Hypertension
+data/dataset.csv,4786,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4794,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4806,Diabetes ,Diabetes
+data/dataset.csv,4809,Hypertension ,Hypertension
+data/dataset.csv,4827,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4835,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4847,Diabetes ,Diabetes
+data/dataset.csv,4850,Hypertension ,Hypertension
+data/dataset.csv,4868,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4876,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/dataset.csv,4888,Diabetes ,Diabetes
+data/dataset.csv,4891,Hypertension ,Hypertension
+data/dataset.csv,4909,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/dataset.csv,4917,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/processed/cleaned_dataset.csv,218,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/processed/cleaned_dataset.csv,219,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/processed/cleaned_dataset.csv,220,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/processed/cleaned_dataset.csv,221,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/processed/cleaned_dataset.csv,222,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/processed/cleaned_dataset.csv,223,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/cleaned_dataset.csv,218,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/cleaned_dataset.csv,219,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/cleaned_dataset.csv,220,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/cleaned_dataset.csv,221,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/cleaned_dataset.csv,222,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/cleaned_dataset.csv,223,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/cleaned_dataset.csv,276,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/cleaned_dataset.csv,277,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/cleaned_dataset.csv,278,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/cleaned_dataset.csv,279,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/cleaned_dataset.csv,280,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/cleaned_dataset.csv,281,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/cleaned_dataset.csv,282,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/symptom_Description.csv,11,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/symptom_precaution.csv,11,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo
+data/symptom_precaution.csv,14,Diabetes ,Diabetes
+data/symptom_precaution.csv,16,Hypertension ,Hypertension
+data/symptom_precaution.csv,18,Dimorphic hemmorhoids(piles),Dimorphic hemorrhoids(piles)
+data/processed/disease_knowledge_merged.csv,11,(vertigo) Paroymsal  Positional Vertigo,(vertigo) Paroymsal Positional Vertigo

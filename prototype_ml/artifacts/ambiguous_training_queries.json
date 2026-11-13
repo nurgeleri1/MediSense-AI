@@ -1,0 +1,1038 @@
+[
+  {
+    "positive": [
+      "abdominal_pain",
+      "bloating",
+      "diarrhoea"
+    ],
+    "compatible_labels": [
+      "Irritable bowel syndrome",
+      "Lactose intolerance"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "bloating",
+      "diarrhoea",
+      "nausea"
+    ],
+    "compatible_labels": [
+      "Irritable bowel syndrome",
+      "Lactose intolerance"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "bloating",
+      "nausea"
+    ],
+    "compatible_labels": [
+      "Irritable bowel syndrome",
+      "Lactose intolerance"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "dark_urine",
+      "high_fever",
+      "vomiting"
+    ],
+    "compatible_labels": [
+      "Hepatitis E",
+      "Jaundice"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "dark_urine",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Hepatitis D",
+      "Hepatitis E"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "diarrhoea",
+      "nausea"
+    ],
+    "compatible_labels": [
+      "Foodborne illness",
+      "Irritable bowel syndrome",
+      "Lactose intolerance"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "fatigue",
+      "itching"
+    ],
+    "compatible_labels": [
+      "Hepatitis B",
+      "Jaundice"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "fatigue",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Hepatitis B",
+      "Jaundice"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "high_fever",
+      "nausea"
+    ],
+    "compatible_labels": [
+      "Hepatitis E",
+      "Typhoid"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "itching",
+      "vomiting",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Jaundice"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "itching",
+      "yellowing_of_eyes"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Hepatitis B"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "itching",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Jaundice"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "loss_of_appetite",
+      "nausea",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Hepatitis D"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "loss_of_appetite",
+      "vomiting"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Peptic ulcer diseae"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "nausea",
+      "vomiting"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Foodborne illness"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "vomiting",
+      "yellowing_of_eyes"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "hepatitis A"
+    ]
+  },
+  {
+    "positive": [
+      "abdominal_pain",
+      "vomiting",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Alcoholic hepatitis",
+      "Chronic cholestasis",
+      "Jaundice"
+    ]
+  },
+  {
+    "positive": [
+      "bloating",
+      "diarrhoea",
+      "nausea"
+    ],
+    "compatible_labels": [
+      "Irritable bowel syndrome",
+      "Lactose intolerance"
+    ]
+  },
+  {
+    "positive": [
+      "breathlessness",
+      "chest_pain",
+      "sweating"
+    ],
+    "compatible_labels": [
+      "Heart attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "dizziness",
+      "nausea"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "dizziness",
+      "nausea",
+      "palpitations"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "dizziness",
+      "nausea",
+      "palpitations",
+      "sweating"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "dizziness",
+      "nausea",
+      "palpitations",
+      "sweating",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "dizziness",
+      "nausea",
+      "palpitations",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "dizziness",
+      "nausea",
+      "sweating"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "dizziness",
+      "nausea",
+      "sweating",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "dizziness",
+      "nausea",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "dizziness",
+      "palpitations"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "dizziness",
+      "palpitations",
+      "sweating"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "dizziness",
+      "palpitations",
+      "sweating",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "dizziness",
+      "palpitations",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "dizziness",
+      "sweating"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "dizziness",
+      "sweating",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "dizziness",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "nausea",
+      "palpitations"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "nausea",
+      "palpitations",
+      "sweating"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "nausea",
+      "palpitations",
+      "sweating",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "nausea",
+      "palpitations",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "nausea",
+      "sweating"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "nausea",
+      "sweating",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "nausea",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "palpitations",
+      "sweating"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "palpitations",
+      "sweating",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "palpitations",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chest_pain",
+      "sweating",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "chills",
+      "diarrhoea",
+      "headache"
+    ],
+    "compatible_labels": [
+      "Malaria",
+      "Typhoid"
+    ]
+  },
+  {
+    "positive": [
+      "chills",
+      "high_fever",
+      "nausea"
+    ],
+    "compatible_labels": [
+      "Malaria",
+      "Typhoid"
+    ]
+  },
+  {
+    "positive": [
+      "cough",
+      "fatigue",
+      "fever"
+    ],
+    "compatible_labels": [
+      "COVID-19",
+      "Influenza"
+    ]
+  },
+  {
+    "positive": [
+      "cough",
+      "fatigue",
+      "fever",
+      "sore_throat"
+    ],
+    "compatible_labels": [
+      "COVID-19",
+      "Influenza"
+    ]
+  },
+  {
+    "positive": [
+      "cough",
+      "fatigue",
+      "sore_throat"
+    ],
+    "compatible_labels": [
+      "COVID-19",
+      "Influenza"
+    ]
+  },
+  {
+    "positive": [
+      "cough",
+      "fever",
+      "sore_throat"
+    ],
+    "compatible_labels": [
+      "Acute bronchitis",
+      "COVID-19",
+      "Influenza"
+    ]
+  },
+  {
+    "positive": [
+      "dark_urine",
+      "fatigue",
+      "loss_of_appetite"
+    ],
+    "compatible_labels": [
+      "Hepatitis B",
+      "Hepatitis D"
+    ]
+  },
+  {
+    "positive": [
+      "dehydration",
+      "diarrhoea",
+      "vomiting"
+    ],
+    "compatible_labels": [
+      "Foodborne illness",
+      "Gastroenteritis"
+    ]
+  },
+  {
+    "positive": [
+      "dizziness",
+      "nausea",
+      "palpitations"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "dizziness",
+      "nausea",
+      "palpitations",
+      "sweating"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "dizziness",
+      "nausea",
+      "palpitations",
+      "sweating",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "dizziness",
+      "nausea",
+      "palpitations",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "dizziness",
+      "nausea",
+      "sweating"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "dizziness",
+      "nausea",
+      "sweating",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "dizziness",
+      "nausea",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "dizziness",
+      "palpitations",
+      "sweating",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "dizziness",
+      "palpitations",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "dry_skin",
+      "itching",
+      "skin_rash"
+    ],
+    "compatible_labels": [
+      "Atopic dermatitis",
+      "Contact dermatitis"
+    ]
+  },
+  {
+    "positive": [
+      "ear_discharge",
+      "ear_pain",
+      "hearing_difficulty"
+    ],
+    "compatible_labels": [
+      "Otitis externa",
+      "Otitis media"
+    ]
+  },
+  {
+    "positive": [
+      "fatigue",
+      "fever",
+      "sore_throat"
+    ],
+    "compatible_labels": [
+      "COVID-19",
+      "Influenza"
+    ]
+  },
+  {
+    "positive": [
+      "fatigue",
+      "joint_pain",
+      "nausea"
+    ],
+    "compatible_labels": [
+      "Dengue",
+      "Hepatitis D"
+    ]
+  },
+  {
+    "positive": [
+      "fatigue",
+      "loss_of_appetite",
+      "nausea",
+      "yellowing_of_eyes"
+    ],
+    "compatible_labels": [
+      "Hepatitis C",
+      "Hepatitis D"
+    ]
+  },
+  {
+    "positive": [
+      "fatigue",
+      "loss_of_appetite",
+      "yellowing_of_eyes",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Hepatitis C",
+      "Hepatitis D"
+    ]
+  },
+  {
+    "positive": [
+      "fatigue",
+      "malaise",
+      "swelled_lymph_nodes"
+    ],
+    "compatible_labels": [
+      "Chicken pox",
+      "Common Cold"
+    ]
+  },
+  {
+    "positive": [
+      "fatigue",
+      "yellowing_of_eyes",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Hepatitis C",
+      "Hepatitis D"
+    ]
+  },
+  {
+    "positive": [
+      "fever",
+      "headache",
+      "sore_throat"
+    ],
+    "compatible_labels": [
+      "Influenza",
+      "Tonsillitis"
+    ]
+  },
+  {
+    "positive": [
+      "headache",
+      "nausea",
+      "vomiting"
+    ],
+    "compatible_labels": [
+      "(vertigo) Paroymsal Positional Vertigo",
+      "Malaria"
+    ]
+  },
+  {
+    "positive": [
+      "itching",
+      "vomiting",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Jaundice"
+    ]
+  },
+  {
+    "positive": [
+      "joint_pain",
+      "vomiting",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Hepatitis D",
+      "Hepatitis E"
+    ]
+  },
+  {
+    "positive": [
+      "loss_of_appetite",
+      "nausea",
+      "vomiting",
+      "yellowing_of_eyes"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Hepatitis D"
+    ]
+  },
+  {
+    "positive": [
+      "loss_of_appetite",
+      "nausea",
+      "vomiting",
+      "yellowing_of_eyes",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Hepatitis D"
+    ]
+  },
+  {
+    "positive": [
+      "loss_of_appetite",
+      "nausea",
+      "yellowing_of_eyes"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Hepatitis C"
+    ]
+  },
+  {
+    "positive": [
+      "loss_of_appetite",
+      "nausea",
+      "yellowing_of_eyes",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Hepatitis C"
+    ]
+  },
+  {
+    "positive": [
+      "loss_of_appetite",
+      "nausea",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Hepatitis C",
+      "Hepatitis D"
+    ]
+  },
+  {
+    "positive": [
+      "loss_of_appetite",
+      "vomiting",
+      "yellowing_of_eyes"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Hepatitis E"
+    ]
+  },
+  {
+    "positive": [
+      "loss_of_appetite",
+      "vomiting",
+      "yellowing_of_eyes",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Hepatitis D"
+    ]
+  },
+  {
+    "positive": [
+      "loss_of_appetite",
+      "vomiting",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Hepatitis D"
+    ]
+  },
+  {
+    "positive": [
+      "loss_of_appetite",
+      "yellowing_of_eyes",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Hepatitis C"
+    ]
+  },
+  {
+    "positive": [
+      "nausea",
+      "palpitations",
+      "sweating"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "nausea",
+      "palpitations",
+      "sweating",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "nausea",
+      "palpitations",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "nausea",
+      "sweating",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "nausea",
+      "yellowing_of_eyes",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "Hepatitis C"
+    ]
+  },
+  {
+    "positive": [
+      "palpitations",
+      "sweating",
+      "trembling"
+    ],
+    "compatible_labels": [
+      "Panic attack",
+      "Panic disorder"
+    ]
+  },
+  {
+    "positive": [
+      "vomiting",
+      "yellowing_of_eyes",
+      "yellowish_skin"
+    ],
+    "compatible_labels": [
+      "Chronic cholestasis",
+      "hepatitis A"
+    ]
+  }
+]

@@ -1,0 +1,301 @@
+[
+  {
+    "answer": "Evet",
+    "events": [
+      {
+        "status": 200,
+        "session_hash": "4e8e9231660be395008535c0530e49c9509587c17a999ed9c9a50ebcbbbe4265",
+        "csrf_present": true
+      },
+      {
+        "status": 200,
+        "session_hash": "4e8e9231660be395008535c0530e49c9509587c17a999ed9c9a50ebcbbbe4265",
+        "csrf_present": true
+      },
+      {
+        "status": 200,
+        "session_hash": "4e8e9231660be395008535c0530e49c9509587c17a999ed9c9a50ebcbbbe4265",
+        "csrf_present": true
+      }
+    ],
+    "observations": [
+      {
+        "id": "fatigue",
+        "label": "Yorgunluk",
+        "value": "var"
+      },
+      {
+        "id": "fever",
+        "label": "Ateş",
+        "value": "var"
+      },
+      {
+        "id": "muscle_pain",
+        "label": "Kas ağrısı",
+        "value": "var"
+      },
+      {
+        "id": "sore_throat",
+        "label": "Boğaz ağrısı",
+        "value": "var"
+      }
+    ]
+  },
+  {
+    "answer": "Hayır",
+    "events": [
+      {
+        "status": 200,
+        "session_hash": "4af8e2633a63c64c3c8b889c65b794d49ff4f24fdce8c4d78c71863dfc65a653",
+        "csrf_present": true
+      },
+      {
+        "status": 200,
+        "session_hash": "4af8e2633a63c64c3c8b889c65b794d49ff4f24fdce8c4d78c71863dfc65a653",
+        "csrf_present": true
+      },
+      {
+        "status": 200,
+        "session_hash": "4af8e2633a63c64c3c8b889c65b794d49ff4f24fdce8c4d78c71863dfc65a653",
+        "csrf_present": true
+      }
+    ],
+    "observations": [
+      {
+        "id": "fatigue",
+        "label": "Yorgunluk",
+        "value": "var"
+      },
+      {
+        "id": "fever",
+        "label": "Ateş",
+        "value": "var"
+      },
+      {
+        "id": "muscle_pain",
+        "label": "Kas ağrısı",
+        "value": "yok"
+      },
+      {
+        "id": "sore_throat",
+        "label": "Boğaz ağrısı",
+        "value": "var"
+      }
+    ]
+  },
+  {
+    "answer": "Emin değilim",
+    "events": [
+      {
+        "status": 200,
+        "session_hash": "366220fdee9b8f529b3fe6830642b6d8cfa0b57319089dbb2b5a6e2731e7be99",
+        "csrf_present": true
+      },
+      {
+        "status": 200,
+        "session_hash": "366220fdee9b8f529b3fe6830642b6d8cfa0b57319089dbb2b5a6e2731e7be99",
+        "csrf_present": true
+      },
+      {
+        "status": 200,
+        "session_hash": "366220fdee9b8f529b3fe6830642b6d8cfa0b57319089dbb2b5a6e2731e7be99",
+        "csrf_present": true
+      }
+    ],
+    "observations": [
+      {
+        "id": "fatigue",
+        "label": "Yorgunluk",
+        "value": "var"
+      },
+      {
+        "id": "fever",
+        "label": "Ateş",
+        "value": "var"
+      },
+      {
+        "id": "muscle_pain",
+        "label": "Kas ağrısı",
+        "value": "bilmiyorum"
+      },
+      {
+        "id": "sore_throat",
+        "label": "Boğaz ağrısı",
+        "value": "var"
+      }
+    ]
+  },
+  {
+    "answer": "Evet, kaslarım ağrıyor",
+    "events": [
+      {
+        "status": 200,
+        "session_hash": "92f97acdbb0dc28d3fb7d94602849bf83cbb56693d9922d024aab1cab6428536",
+        "csrf_present": true
+      },
+      {
+        "status": 200,
+        "session_hash": "92f97acdbb0dc28d3fb7d94602849bf83cbb56693d9922d024aab1cab6428536",
+        "csrf_present": true
+      },
+      {
+        "status": 200,
+        "session_hash": "92f97acdbb0dc28d3fb7d94602849bf83cbb56693d9922d024aab1cab6428536",
+        "csrf_present": true
+      }
+    ],
+    "observations": [
+      {
+        "id": "fatigue",
+        "label": "Yorgunluk",
+        "value": "var"
+      },
+      {
+        "id": "fever",
+        "label": "Ateş",
+        "value": "var"
+      },
+      {
+        "id": "muscle_pain",
+        "label": "Kas ağrısı",
+        "value": "var"
+      },
+      {
+        "id": "sore_throat",
+        "label": "Boğaz ağrısı",
+        "value": "var"
+      }
+    ]
+  },
+  {
+    "answer": "Hayır, kas ağrım yok",
+    "events": [
+      {
+        "status": 200,
+        "session_hash": "9811a42a3c8508f81b5cdbcf88b3cbeecfc0fe82cd05319154f920e89fdfcbcf",
+        "csrf_present": true
+      },
+      {
+        "status": 200,
+        "session_hash": "9811a42a3c8508f81b5cdbcf88b3cbeecfc0fe82cd05319154f920e89fdfcbcf",
+        "csrf_present": true
+      },
+      {
+        "status": 200,
+        "session_hash": "9811a42a3c8508f81b5cdbcf88b3cbeecfc0fe82cd05319154f920e89fdfcbcf",
+        "csrf_present": true
+      }
+    ],
+    "observations": [
+      {
+        "id": "fatigue",
+        "label": "Yorgunluk",
+        "value": "var"
+      },
+      {
+        "id": "fever",
+        "label": "Ateş",
+        "value": "var"
+      },
+      {
+        "id": "muscle_pain",
+        "label": "Kas ağrısı",
+        "value": "yok"
+      },
+      {
+        "id": "sore_throat",
+        "label": "Boğaz ağrısı",
+        "value": "var"
+      }
+    ]
+  },
+  {
+    "answer": "Kaslarım ağrıyor ve başım da dönüyor",
+    "events": [
+      {
+        "status": 200,
+        "session_hash": "d3e7e43794a99cb68be10ae04cca5fde8bc9941875c60a7682d9780c810b984e",
+        "csrf_present": true
+      },
+      {
+        "status": 200,
+        "session_hash": "d3e7e43794a99cb68be10ae04cca5fde8bc9941875c60a7682d9780c810b984e",
+        "csrf_present": true
+      },
+      {
+        "status": 200,
+        "session_hash": "d3e7e43794a99cb68be10ae04cca5fde8bc9941875c60a7682d9780c810b984e",
+        "csrf_present": true
+      }
+    ],
+    "observations": [
+      {
+        "id": "dizziness",
+        "label": "Baş dönmesi",
+        "value": "var"
+      },
+      {
+        "id": "fatigue",
+        "label": "Yorgunluk",
+        "value": "var"
+      },
+      {
+        "id": "fever",
+        "label": "Ateş",
+        "value": "var"
+      },
+      {
+        "id": "muscle_pain",
+        "label": "Kas ağrısı",
+        "value": "var"
+      },
+      {
+        "id": "sore_throat",
+        "label": "Boğaz ağrısı",
+        "value": "var"
+      }
+    ]
+  },
+  {
+    "answer": "evet kaslarımda ağrı var",
+    "events": [
+      {
+        "status": 200,
+        "session_hash": "a79680357b7c2c44284fcbebb0609354ba027a51e8004895ef29e44ee9e37665",
+        "csrf_present": true
+      },
+      {
+        "status": 200,
+        "session_hash": "a79680357b7c2c44284fcbebb0609354ba027a51e8004895ef29e44ee9e37665",
+        "csrf_present": true
+      },
+      {
+        "status": 200,
+        "session_hash": "a79680357b7c2c44284fcbebb0609354ba027a51e8004895ef29e44ee9e37665",
+        "csrf_present": true
+      }
+    ],
+    "observations": [
+      {
+        "id": "fatigue",
+        "label": "Yorgunluk",
+        "value": "var"
+      },
+      {
+        "id": "fever",
+        "label": "Ateş",
+        "value": "var"
+      },
+      {
+        "id": "muscle_pain",
+        "label": "Kas ağrısı",
+        "value": "var"
+      },
+      {
+        "id": "sore_throat",
+        "label": "Boğaz ağrısı",
+        "value": "var"
+      }
+    ]
+  }
+]

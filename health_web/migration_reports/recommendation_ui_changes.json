@@ -1,0 +1,8 @@
+{
+  "health_web/static/app.js": {
+    "previous_sha256": "0bd5e7619487617b669793c83ab9b3a6e932a52b83fcf745b01f024fba8f50dd",
+    "sha256": "01cb3e10fb2361890a8619452b1e3839b3753f0d1e00102b5c1e538c92d73f37",
+    "bytes": 6786,
+    "reason": "User-approved advice sections, source readability and followup heading; CSS and page template unchanged."
+  }
+}

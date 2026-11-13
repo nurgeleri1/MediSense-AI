@@ -1,0 +1,6 @@
+{
+  "model": "logistic_regression",
+  "reason": "Davranış testleri geçti; profil probunda RF’ye göre 5 puandan fazla geride değil. Daha küçük ve basit model prototip için tercih edildi.",
+  "selection_rule": "Önce tüm davranış testleri; LR top3 profil uyumu RF’den en fazla 0.05 gerideyse LR.",
+  "not_clinical_selection": true
+}

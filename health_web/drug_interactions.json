@@ -1,0 +1,43 @@
+{
+  "general_warnings": [
+    {
+      "source_product":"parol_7",
+      "source_kind":"KUB",
+      "section":"4.5 · Diğer tıbbi ürünler ile etkileşim",
+      "text":"Parol 500 mg tabletin KÜB belgesinde birden fazla ağrı kesiciyi birlikte kullanmaktan kaçınılması öneriliyor; yan etkiler artabilir. Bu genel uyarı, belirli bir ilaç çiftine özgü etkileşim bulgusu değildir.",
+      "evidence_terms":["Birden fazla ağrı kesiciyle kombinasyon tedavisinden kaçınılması", "istenmeyen etkilerde artışa"]
+    }
+  ],
+  "rules": [
+    {
+      "id":"paracetamol_duplicate", "left":["parol_7","parol_2","minoset_0"], "right":["parol_7","parol_2","minoset_0"],
+      "text":"Bu ürünlerin ikisi de parasetamol içerir. Birlikte kullanım aynı etken maddenin tekrarlanmasına, doz aşımına ve karaciğer hasarına yol açabilir; birlikte kullanmayın, doktor veya eczacınıza danışın.",
+      "source_product":"parol_7", "section":"KT 2 · Diğer parasetamol içeren ürünler", "evidence_terms":["Parasetamol içeren başka", "doz aşımına"]
+    },
+    {
+      "id":"flurbiprofen_other_nsaid", "left":["majez_0","majez_1"], "right":["majez_0","majez_1","arveles_2","apranax_1","dolven_0","dolven_2","nurofen_0","voltaren_0","aspirin_1"],
+      "text":"Bu ürünler benzer iltihap giderici ağrı kesiciler içerir (NSAİİ). Majezik kullanma talimatı benzer ağrı kesicilerle birlikte kullanılmamasını belirtir; mide-bağırsak kanaması gibi riskler nedeniyle doktor veya eczacınıza danışın.",
+      "source_product":"majez_0", "section":"KT 2 · Benzer ağrı kesiciler", "evidence_terms":["Diğer benzeri ağrı kesiciler ile birlikte kullanmayınız"]
+    },
+    {
+      "id":"escitalopram_bleeding", "left":["cipralex_0"], "right":["majez_0","majez_1","arveles_2","apranax_1","dolven_0","dolven_2","nurofen_0","voltaren_0","aspirin_1","coraspin_1"],
+      "text":"Essitalopramın asetilsalisilik asit veya NSAİİ türü ağrı kesicilerle birlikte kullanımı kanama eğilimini artırabilir. Birlikte kullanımın uygunluğunu doktor veya eczacınız değerlendirmelidir; tedavinizi kendiniz değiştirmeyin.",
+      "source_product":"cipralex_0", "section":"KT 2 · Diğer ilaçlar ile birlikte kullanımı", "evidence_terms":["Asetilsalisilik asit", "kanama eğilimini"]
+    },
+    {
+      "id":"thyroxine_rennie", "left":["euthyrox_2"], "right":["rennie_0"],
+      "text":"Rennie, levotiroksin içeren ilaçlarla etkileşebilir. Resmi talimatta birlikte alınmaması ve aralık bırakılması belirtilir; kişisel kullanım saatlerini doktor veya eczacınızla düzenleyin.",
+      "source_product":"rennie_0", "section":"KT 2 · Levotiroksin ile birlikte kullanım", "evidence_terms":["Levotiroksin", "en az 2 saat"]
+    },
+    {
+      "id":"thyroxine_gaviscon", "left":["euthyrox_2"], "right":["gaviscon_1"],
+      "text":"Bu Gaviscon formu levotiroksinin emilimini bozabilir. Resmi talimatta birlikte alınmaması ve aralık bırakılması belirtilir; kişisel kullanım saatlerini doktor veya eczacınızla düzenleyin.",
+      "source_product":"gaviscon_1", "section":"KT 2 · Levotiroksin ile birlikte kullanım", "evidence_terms":["Levotroksin", "emilimi"]
+    },
+    {
+      "id":"metoprolol_gaviscon", "left":["beloc_0"], "right":["gaviscon_1"],
+      "text":"Bu Gaviscon formunun kullanma talimatında metoprolol ile kullanım arasında aralık bırakılması gerektiği belirtilir. Kullanım saatlerinizi doktor veya eczacınızla düzenleyin.",
+      "source_product":"gaviscon_1", "section":"KT 2 · Diğer ilaçlar ile birlikte kullanımı", "evidence_terms":["metoprolol", "ara verilmelidir"]
+    }
+  ]
+}

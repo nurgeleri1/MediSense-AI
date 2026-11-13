@@ -1,0 +1,8 @@
+{
+  "health_web/static/app.js": {
+    "previous_sha256": "421a8b8fdb7629cd84b06dd33ec94c8933536c17846b7ae0cc85f468bcded7c0",
+    "sha256": "8513ff3a40dc3cad55c7334a06ff314dffdbe7b536ee31e87e0f47f4b0e75fb6",
+    "bytes": 7347,
+    "reason": "User-requested hidden empty question rationale; no CSS or template change."
+  }
+}

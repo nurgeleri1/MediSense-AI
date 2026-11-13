@@ -1,0 +1,2776 @@
+{
+  "purpose": "Software finalization regression, not clinical validation",
+  "turns": [
+    {
+      "input": "Boğazım ağrıyor, ateşim var, kendimi çok halsiz hissediyorum.",
+      "message": {
+        "candidates": [
+          {
+            "compatibility_status": "supported",
+            "disease": "flu",
+            "display_name": "Grip",
+            "explanation": "Grip, aniden başlayabilen ateş, kas ağrısı, öksürük ve belirgin yorgunlukla seyreden viral bir enfeksiyondur.",
+            "matched_symptoms": [
+              "Yorgunluk",
+              "Ateş",
+              "Boğaz ağrısı"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_flu",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Flu",
+                "url": "https://www.nhs.uk/conditions/flu/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          },
+          {
+            "compatibility_status": "supported",
+            "disease": "common cold",
+            "display_name": "Soğuk algınlığı",
+            "explanation": "Soğuk algınlığı çoğunlukla burun ve boğazı etkiler; burun akıntısı, hapşırma, boğaz ağrısı ve öksürük görülebilir.",
+            "matched_symptoms": [
+              "Yorgunluk",
+              "Ateş",
+              "Boğaz ağrısı"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_common_cold",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Common cold",
+                "url": "https://www.nhs.uk/conditions/common-cold/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          },
+          {
+            "compatibility_status": "supported",
+            "disease": "strep throat",
+            "display_name": "Streptokokal boğaz enfeksiyonu",
+            "explanation": "Streptokokal boğaz enfeksiyonu boğaz ve bademciklerde bakteriyel enfeksiyondur. Ateş, yutarken ağrı ve şiş bademcikler görülebilir; doğrulama için sağlık değerlendirmesi ve test gerekebilir.",
+            "matched_symptoms": [
+              "Ateş",
+              "Boğaz ağrısı"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_strep_throat",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "CDC · About Strep Throat",
+                "url": "https://www.cdc.gov/group-a-strep/about/strep-throat.html",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          }
+        ],
+        "clinical_probability": false,
+        "followup_count": 1,
+        "is_diagnosis": false,
+        "max_followup_questions": 5,
+        "model_backend": "models_102",
+        "narrative_candidates": true,
+        "presentation": {
+          "lead_condition": null,
+          "mode": "initial"
+        },
+        "questions": [
+          {
+            "id": "muscle_pain",
+            "reason": "Bu soru Grip için kaynakta belirtilen bir bilgiyi netleştirir; tek başına tanı koydurmaz.",
+            "related_conditions": [
+              "Grip"
+            ],
+            "text": "Kaslarınızda ağrı var mı?"
+          }
+        ],
+        "recommendations": {
+          "avoid": [],
+          "care": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_resp_rest",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_resp_fluids",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_throat_smoke",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                }
+              ],
+              "text": "Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun."
+            }
+          ],
+          "doctor": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_doctor_1",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                }
+              ],
+              "text": "Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın."
+            },
+            {
+              "checked_on": "2026-10-18",
+              "id": "nhs_condition_Influenza",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "fatigue",
+                "fever",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-18",
+                  "id": "flu",
+                  "sections": [
+                    "Symptoms",
+                    "How to treat flu yourself",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Grip",
+                  "url": "https://www.nhs.uk/conditions/flu/"
+                }
+              ],
+              "text": "Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_condition_Common Cold",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "fatigue",
+                "fever",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun."
+            }
+          ],
+          "missing_care": false,
+          "sources": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "cough",
+              "sections": [
+                "Self care",
+                "When to get help"
+              ],
+              "title": "NHS · Öksürük",
+              "url": "https://www.nhs.uk/symptoms/cough/"
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "throat",
+              "sections": [
+                "Self care",
+                "See a GP if",
+                "Immediate action required"
+              ],
+              "title": "NHS · Boğaz ağrısı",
+              "url": "https://www.nhs.uk/symptoms/sore-throat/"
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "cold",
+              "sections": [
+                "Symptoms",
+                "How you can treat a cold yourself",
+                "See a GP if"
+              ],
+              "title": "NHS · Soğuk algınlığı",
+              "url": "https://www.nhs.uk/conditions/common-cold/"
+            },
+            {
+              "checked_on": "2026-10-18",
+              "id": "flu",
+              "sections": [
+                "Symptoms",
+                "How to treat flu yourself",
+                "When to get help"
+              ],
+              "title": "NHS · Grip",
+              "url": "https://www.nhs.uk/conditions/flu/"
+            }
+          ],
+          "warnings": []
+        },
+        "result_updated": true,
+        "role": "assistant",
+        "safety_pending": false,
+        "sections": [
+          {
+            "block": "Size Önerilerim\nNeler yapabilirsiniz?\n• Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın.\n• Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin.\n• Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun.",
+            "text": "Neler yapabilirsiniz?\n• Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın.\n• Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin.\n• Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun.",
+            "title": "Size Önerilerim"
+          },
+          {
+            "block": "Ne Zaman Doktora Başvurmalısınız?\nNe zaman doktora başvurmalı?\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n• Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın.\n• Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun.",
+            "text": "Ne zaman doktora başvurmalı?\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n• Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın.\n• Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun.",
+            "title": "Ne Zaman Doktora Başvurmalısınız?"
+          }
+        ],
+        "sources": [
+          {
+            "checked_on": "2026-10-18",
+            "id": "flu",
+            "sections": [
+              "Symptoms",
+              "How to treat flu yourself",
+              "When to get help"
+            ],
+            "title": "NHS · Grip",
+            "url": "https://www.nhs.uk/conditions/flu/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "cold",
+            "sections": [
+              "Symptoms",
+              "How you can treat a cold yourself",
+              "See a GP if"
+            ],
+            "title": "NHS · Soğuk algınlığı",
+            "url": "https://www.nhs.uk/conditions/common-cold/"
+          },
+          {
+            "checked_on": "2026-10-18",
+            "id": "condition102_strep_throat",
+            "sections": [
+              "Overview and symptom statements reviewed"
+            ],
+            "title": "CDC · About Strep Throat",
+            "url": "https://www.cdc.gov/group-a-strep/about/strep-throat.html",
+            "verification": "Content opened and reviewed; not clinician approval"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "cough",
+            "sections": [
+              "Self care",
+              "When to get help"
+            ],
+            "title": "NHS · Öksürük",
+            "url": "https://www.nhs.uk/symptoms/cough/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "throat",
+            "sections": [
+              "Self care",
+              "See a GP if",
+              "Immediate action required"
+            ],
+            "title": "NHS · Boğaz ağrısı",
+            "url": "https://www.nhs.uk/symptoms/sore-throat/"
+          }
+        ],
+        "status": "possible_conditions",
+        "text": "Boğaz ağrısı, Ateş, Yorgunluk yaşadığınızı anladım.\n\nOlası Hastalıklar\nBildirilen belirtilerle değerlendirilen en fazla üç aday aşağıda. Bunlar kesin tanı veya klinik hastalık olasılığı değildir:\n\nGrip: Grip, aniden başlayabilen ateş, kas ağrısı, öksürük ve belirgin yorgunlukla seyreden viral bir enfeksiyondur. Kaynaklarda ilişkili bildirilen belirtiler: Yorgunluk, Ateş, Boğaz ağrısı.\n\nSoğuk algınlığı: Soğuk algınlığı çoğunlukla burun ve boğazı etkiler; burun akıntısı, hapşırma, boğaz ağrısı ve öksürük görülebilir. Kaynaklarda ilişkili bildirilen belirtiler: Yorgunluk, Ateş, Boğaz ağrısı.\n\nStreptokokal boğaz enfeksiyonu: Streptokokal boğaz enfeksiyonu boğaz ve bademciklerde bakteriyel enfeksiyondur. Ateş, yutarken ağrı ve şiş bademcikler görülebilir; doğrulama için sağlık değerlendirmesi ve test gerekebilir. Kaynaklarda ilişkili bildirilen belirtiler: Ateş, Boğaz ağrısı.\n\nSize Önerilerim\nNeler yapabilirsiniz?\n• Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın.\n• Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin.\n• Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun.\n\nNe Zaman Doktora Başvurmalısınız?\nNe zaman doktora başvurmalı?\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n• Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın.\n• Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun.\n\nKaslarınızda ağrı var mı?"
+      },
+      "observations": [
+        {
+          "id": "fatigue",
+          "label": "Yorgunluk",
+          "value": "var"
+        },
+        {
+          "id": "fever",
+          "label": "Ateş",
+          "value": "var"
+        },
+        {
+          "id": "sore_throat",
+          "label": "Boğaz ağrısı",
+          "value": "var"
+        }
+      ],
+      "active_question": "muscle_pain",
+      "followup_count": 1
+    },
+    {
+      "input": "Evet",
+      "message": {
+        "candidates": [
+          {
+            "compatibility_status": "supported",
+            "disease": "flu",
+            "display_name": "Grip",
+            "explanation": "Grip, aniden başlayabilen ateş, kas ağrısı, öksürük ve belirgin yorgunlukla seyreden viral bir enfeksiyondur.",
+            "matched_symptoms": [
+              "Yorgunluk",
+              "Ateş",
+              "Kas ağrısı",
+              "Boğaz ağrısı"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_flu",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Flu",
+                "url": "https://www.nhs.uk/conditions/flu/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          },
+          {
+            "compatibility_status": "supported",
+            "disease": "common cold",
+            "display_name": "Soğuk algınlığı",
+            "explanation": "Soğuk algınlığı çoğunlukla burun ve boğazı etkiler; burun akıntısı, hapşırma, boğaz ağrısı ve öksürük görülebilir.",
+            "matched_symptoms": [
+              "Yorgunluk",
+              "Ateş",
+              "Boğaz ağrısı"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_common_cold",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Common cold",
+                "url": "https://www.nhs.uk/conditions/common-cold/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          },
+          {
+            "compatibility_status": "supported",
+            "disease": "strep throat",
+            "display_name": "Streptokokal boğaz enfeksiyonu",
+            "explanation": "Streptokokal boğaz enfeksiyonu boğaz ve bademciklerde bakteriyel enfeksiyondur. Ateş, yutarken ağrı ve şiş bademcikler görülebilir; doğrulama için sağlık değerlendirmesi ve test gerekebilir.",
+            "matched_symptoms": [
+              "Ateş",
+              "Boğaz ağrısı"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_strep_throat",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "CDC · About Strep Throat",
+                "url": "https://www.cdc.gov/group-a-strep/about/strep-throat.html",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          }
+        ],
+        "clinical_probability": false,
+        "followup_count": 2,
+        "is_diagnosis": false,
+        "max_followup_questions": 5,
+        "model_backend": "models_102",
+        "narrative_candidates": true,
+        "presentation": {
+          "basis": "strict_source_evidence_inclusion",
+          "clinical_probability": false,
+          "lead_condition": "flu",
+          "mode": "followup"
+        },
+        "questions": [
+          {
+            "id": "cough",
+            "reason": "Bu soru Grip, Soğuk algınlığı için kaynakta belirtilen bir bilgiyi netleştirir; tek başına tanı koydurmaz.",
+            "related_conditions": [
+              "Grip",
+              "Soğuk algınlığı"
+            ],
+            "text": "Öksürüyor musunuz?"
+          }
+        ],
+        "recommendations": {
+          "avoid": [],
+          "care": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_resp_rest",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_resp_fluids",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_throat_smoke",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                }
+              ],
+              "text": "Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun."
+            }
+          ],
+          "doctor": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_doctor_1",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                }
+              ],
+              "text": "Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın."
+            },
+            {
+              "checked_on": "2026-10-18",
+              "id": "nhs_condition_Influenza",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "fatigue",
+                "fever",
+                "muscle_pain",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-18",
+                  "id": "flu",
+                  "sections": [
+                    "Symptoms",
+                    "How to treat flu yourself",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Grip",
+                  "url": "https://www.nhs.uk/conditions/flu/"
+                }
+              ],
+              "text": "Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_condition_Common Cold",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "fatigue",
+                "fever",
+                "muscle_pain",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun."
+            }
+          ],
+          "missing_care": false,
+          "sources": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "cough",
+              "sections": [
+                "Self care",
+                "When to get help"
+              ],
+              "title": "NHS · Öksürük",
+              "url": "https://www.nhs.uk/symptoms/cough/"
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "throat",
+              "sections": [
+                "Self care",
+                "See a GP if",
+                "Immediate action required"
+              ],
+              "title": "NHS · Boğaz ağrısı",
+              "url": "https://www.nhs.uk/symptoms/sore-throat/"
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "cold",
+              "sections": [
+                "Symptoms",
+                "How you can treat a cold yourself",
+                "See a GP if"
+              ],
+              "title": "NHS · Soğuk algınlığı",
+              "url": "https://www.nhs.uk/conditions/common-cold/"
+            },
+            {
+              "checked_on": "2026-10-18",
+              "id": "flu",
+              "sections": [
+                "Symptoms",
+                "How to treat flu yourself",
+                "When to get help"
+              ],
+              "title": "NHS · Grip",
+              "url": "https://www.nhs.uk/conditions/flu/"
+            }
+          ],
+          "warnings": []
+        },
+        "result_updated": true,
+        "role": "assistant",
+        "safety_pending": false,
+        "sections": [],
+        "sources": [
+          {
+            "checked_on": "2026-10-18",
+            "id": "flu",
+            "sections": [
+              "Symptoms",
+              "How to treat flu yourself",
+              "When to get help"
+            ],
+            "title": "NHS · Grip",
+            "url": "https://www.nhs.uk/conditions/flu/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "cold",
+            "sections": [
+              "Symptoms",
+              "How you can treat a cold yourself",
+              "See a GP if"
+            ],
+            "title": "NHS · Soğuk algınlığı",
+            "url": "https://www.nhs.uk/conditions/common-cold/"
+          },
+          {
+            "checked_on": "2026-10-18",
+            "id": "condition102_strep_throat",
+            "sections": [
+              "Overview and symptom statements reviewed"
+            ],
+            "title": "CDC · About Strep Throat",
+            "url": "https://www.cdc.gov/group-a-strep/about/strep-throat.html",
+            "verification": "Content opened and reviewed; not clinician approval"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "cough",
+            "sections": [
+              "Self care",
+              "When to get help"
+            ],
+            "title": "NHS · Öksürük",
+            "url": "https://www.nhs.uk/symptoms/cough/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "throat",
+            "sections": [
+              "Self care",
+              "See a GP if",
+              "Immediate action required"
+            ],
+            "title": "NHS · Boğaz ağrısı",
+            "url": "https://www.nhs.uk/symptoms/sore-throat/"
+          }
+        ],
+        "status": "possible_conditions",
+        "text": "Kas ağrısı yaşadığınızı anladım.\n\nŞu ana kadar verdiğiniz bilgilere göre belirtileriniz en çok Grip ile örtüşüyor. Ancak bu kesin tanı değildir. İlişkili bildirilen belirtiler: Yorgunluk, Ateş, Kas ağrısı, Boğaz ağrısı.\n\nÖksürüyor musunuz?"
+      },
+      "observations": [
+        {
+          "id": "fatigue",
+          "label": "Yorgunluk",
+          "value": "var"
+        },
+        {
+          "id": "fever",
+          "label": "Ateş",
+          "value": "var"
+        },
+        {
+          "id": "muscle_pain",
+          "label": "Kas ağrısı",
+          "value": "var"
+        },
+        {
+          "id": "sore_throat",
+          "label": "Boğaz ağrısı",
+          "value": "var"
+        }
+      ],
+      "active_question": "cough",
+      "followup_count": 2
+    },
+    {
+      "input": "Evet",
+      "message": {
+        "candidates": [
+          {
+            "compatibility_status": "supported",
+            "disease": "flu",
+            "display_name": "Grip",
+            "explanation": "Grip, aniden başlayabilen ateş, kas ağrısı, öksürük ve belirgin yorgunlukla seyreden viral bir enfeksiyondur.",
+            "matched_symptoms": [
+              "Öksürük",
+              "Yorgunluk",
+              "Ateş",
+              "Kas ağrısı",
+              "Boğaz ağrısı"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_flu",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Flu",
+                "url": "https://www.nhs.uk/conditions/flu/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          },
+          {
+            "compatibility_status": "supported",
+            "disease": "common cold",
+            "display_name": "Soğuk algınlığı",
+            "explanation": "Soğuk algınlığı çoğunlukla burun ve boğazı etkiler; burun akıntısı, hapşırma, boğaz ağrısı ve öksürük görülebilir.",
+            "matched_symptoms": [
+              "Öksürük",
+              "Yorgunluk",
+              "Ateş",
+              "Boğaz ağrısı"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_common_cold",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Common cold",
+                "url": "https://www.nhs.uk/conditions/common-cold/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          },
+          {
+            "compatibility_status": "supported",
+            "disease": "pneumonia",
+            "display_name": "Zatürre",
+            "explanation": "Zatürre, genellikle enfeksiyon nedeniyle akciğerlerde oluşan iltihaplanmadır. Öksürük, ateş ve solunum yakınmaları yapabilir; yalnız belirtilerle doğrulanamaz.",
+            "matched_symptoms": [
+              "Öksürük",
+              "Ateş"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_pneumonia",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Pneumonia",
+                "url": "https://www.nhs.uk/conditions/pneumonia/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          }
+        ],
+        "clinical_probability": false,
+        "followup_count": 3,
+        "is_diagnosis": false,
+        "max_followup_questions": 5,
+        "model_backend": "models_102",
+        "narrative_candidates": true,
+        "presentation": {
+          "basis": "strict_source_evidence_inclusion",
+          "clinical_probability": false,
+          "lead_condition": "flu",
+          "mode": "followup"
+        },
+        "questions": [
+          {
+            "id": "blocked_nose",
+            "reason": "Bu soru Soğuk algınlığı için kaynakta belirtilen bir bilgiyi netleştirir; tek başına tanı koydurmaz.",
+            "related_conditions": [
+              "Soğuk algınlığı"
+            ],
+            "text": "Burun tıkanıklığı var mı?"
+          }
+        ],
+        "recommendations": {
+          "avoid": [],
+          "care": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_resp_rest",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "cough",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_resp_fluids",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "cough",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_throat_smoke",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                }
+              ],
+              "text": "Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun."
+            }
+          ],
+          "doctor": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_doctor_0",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "cough"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                }
+              ],
+              "text": "Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_doctor_1",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                }
+              ],
+              "text": "Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın."
+            },
+            {
+              "checked_on": "2026-10-18",
+              "id": "nhs_condition_Influenza",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "cough",
+                "fatigue",
+                "fever",
+                "muscle_pain",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-18",
+                  "id": "flu",
+                  "sections": [
+                    "Symptoms",
+                    "How to treat flu yourself",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Grip",
+                  "url": "https://www.nhs.uk/conditions/flu/"
+                }
+              ],
+              "text": "Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_condition_Common Cold",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "cough",
+                "fatigue",
+                "fever",
+                "muscle_pain",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_condition_Pneumonia",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "cough",
+                "fatigue",
+                "fever",
+                "muscle_pain",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "pneumonia",
+                  "sections": [
+                    "Definition",
+                    "Urgent advice",
+                    "Things you can do"
+                  ],
+                  "title": "NHS · Zatürre",
+                  "url": "https://www.nhs.uk/conditions/pneumonia/"
+                }
+              ],
+              "text": "Zatürre olasılığı muayene gerektirir. Özellikle nefes darlığı, nefes alırken göğüs ağrısı veya belirgin kötüleşme varsa gecikmeden sağlık değerlendirmesi alın; evde bakım bunun yerine geçmez."
+            }
+          ],
+          "missing_care": false,
+          "sources": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "cough",
+              "sections": [
+                "Self care",
+                "When to get help"
+              ],
+              "title": "NHS · Öksürük",
+              "url": "https://www.nhs.uk/symptoms/cough/"
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "throat",
+              "sections": [
+                "Self care",
+                "See a GP if",
+                "Immediate action required"
+              ],
+              "title": "NHS · Boğaz ağrısı",
+              "url": "https://www.nhs.uk/symptoms/sore-throat/"
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "cold",
+              "sections": [
+                "Symptoms",
+                "How you can treat a cold yourself",
+                "See a GP if"
+              ],
+              "title": "NHS · Soğuk algınlığı",
+              "url": "https://www.nhs.uk/conditions/common-cold/"
+            },
+            {
+              "checked_on": "2026-10-18",
+              "id": "flu",
+              "sections": [
+                "Symptoms",
+                "How to treat flu yourself",
+                "When to get help"
+              ],
+              "title": "NHS · Grip",
+              "url": "https://www.nhs.uk/conditions/flu/"
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "pneumonia",
+              "sections": [
+                "Definition",
+                "Urgent advice",
+                "Things you can do"
+              ],
+              "title": "NHS · Zatürre",
+              "url": "https://www.nhs.uk/conditions/pneumonia/"
+            }
+          ],
+          "warnings": []
+        },
+        "result_updated": true,
+        "role": "assistant",
+        "safety_pending": false,
+        "sections": [
+          {
+            "block": "Ne Zaman Doktora Başvurmalısınız?\nNe zaman doktora başvurmalı?\n• Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın.\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n• Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın.\n• Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun.\n• Zatürre olasılığı muayene gerektirir. Özellikle nefes darlığı, nefes alırken göğüs ağrısı veya belirgin kötüleşme varsa gecikmeden sağlık değerlendirmesi alın; evde bakım bunun yerine geçmez.",
+            "text": "Ne zaman doktora başvurmalı?\n• Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın.\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n• Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın.\n• Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun.\n• Zatürre olasılığı muayene gerektirir. Özellikle nefes darlığı, nefes alırken göğüs ağrısı veya belirgin kötüleşme varsa gecikmeden sağlık değerlendirmesi alın; evde bakım bunun yerine geçmez.",
+            "title": "Ne Zaman Doktora Başvurmalısınız?"
+          }
+        ],
+        "sources": [
+          {
+            "checked_on": "2026-10-18",
+            "id": "flu",
+            "sections": [
+              "Symptoms",
+              "How to treat flu yourself",
+              "When to get help"
+            ],
+            "title": "NHS · Grip",
+            "url": "https://www.nhs.uk/conditions/flu/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "cold",
+            "sections": [
+              "Symptoms",
+              "How you can treat a cold yourself",
+              "See a GP if"
+            ],
+            "title": "NHS · Soğuk algınlığı",
+            "url": "https://www.nhs.uk/conditions/common-cold/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "pneumonia",
+            "sections": [
+              "Definition",
+              "Urgent advice",
+              "Things you can do"
+            ],
+            "title": "NHS · Zatürre",
+            "url": "https://www.nhs.uk/conditions/pneumonia/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "cough",
+            "sections": [
+              "Self care",
+              "When to get help"
+            ],
+            "title": "NHS · Öksürük",
+            "url": "https://www.nhs.uk/symptoms/cough/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "throat",
+            "sections": [
+              "Self care",
+              "See a GP if",
+              "Immediate action required"
+            ],
+            "title": "NHS · Boğaz ağrısı",
+            "url": "https://www.nhs.uk/symptoms/sore-throat/"
+          }
+        ],
+        "status": "possible_conditions",
+        "text": "Öksürük yaşadığınızı anladım.\n\nŞu ana kadar verdiğiniz bilgilere göre belirtileriniz en çok Grip ile örtüşüyor. Ancak bu kesin tanı değildir. İlişkili bildirilen belirtiler: Öksürük, Yorgunluk, Ateş, Kas ağrısı, Boğaz ağrısı.\n\nNe Zaman Doktora Başvurmalısınız?\nNe zaman doktora başvurmalı?\n• Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın.\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n• Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın.\n• Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun.\n• Zatürre olasılığı muayene gerektirir. Özellikle nefes darlığı, nefes alırken göğüs ağrısı veya belirgin kötüleşme varsa gecikmeden sağlık değerlendirmesi alın; evde bakım bunun yerine geçmez.\n\nBurun tıkanıklığı var mı?"
+      },
+      "observations": [
+        {
+          "id": "cough",
+          "label": "Öksürük",
+          "value": "var"
+        },
+        {
+          "id": "fatigue",
+          "label": "Yorgunluk",
+          "value": "var"
+        },
+        {
+          "id": "fever",
+          "label": "Ateş",
+          "value": "var"
+        },
+        {
+          "id": "muscle_pain",
+          "label": "Kas ağrısı",
+          "value": "var"
+        },
+        {
+          "id": "sore_throat",
+          "label": "Boğaz ağrısı",
+          "value": "var"
+        }
+      ],
+      "active_question": "blocked_nose",
+      "followup_count": 3
+    },
+    {
+      "input": "Evet",
+      "message": {
+        "candidates": [
+          {
+            "compatibility_status": "supported",
+            "disease": "common cold",
+            "display_name": "Soğuk algınlığı",
+            "explanation": "Soğuk algınlığı çoğunlukla burun ve boğazı etkiler; burun akıntısı, hapşırma, boğaz ağrısı ve öksürük görülebilir.",
+            "matched_symptoms": [
+              "Burun tıkanıklığı",
+              "Öksürük",
+              "Yorgunluk",
+              "Ateş",
+              "Boğaz ağrısı"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_common_cold",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Common cold",
+                "url": "https://www.nhs.uk/conditions/common-cold/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          },
+          {
+            "compatibility_status": "supported",
+            "disease": "flu",
+            "display_name": "Grip",
+            "explanation": "Grip, aniden başlayabilen ateş, kas ağrısı, öksürük ve belirgin yorgunlukla seyreden viral bir enfeksiyondur.",
+            "matched_symptoms": [
+              "Öksürük",
+              "Yorgunluk",
+              "Ateş",
+              "Kas ağrısı",
+              "Boğaz ağrısı"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_flu",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Flu",
+                "url": "https://www.nhs.uk/conditions/flu/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          },
+          {
+            "compatibility_status": "supported",
+            "disease": "pneumonia",
+            "display_name": "Zatürre",
+            "explanation": "Zatürre, genellikle enfeksiyon nedeniyle akciğerlerde oluşan iltihaplanmadır. Öksürük, ateş ve solunum yakınmaları yapabilir; yalnız belirtilerle doğrulanamaz.",
+            "matched_symptoms": [
+              "Öksürük",
+              "Ateş"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_pneumonia",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Pneumonia",
+                "url": "https://www.nhs.uk/conditions/pneumonia/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          }
+        ],
+        "clinical_probability": false,
+        "followup_count": 4,
+        "is_diagnosis": false,
+        "max_followup_questions": 5,
+        "model_backend": "models_102",
+        "narrative_candidates": true,
+        "presentation": {
+          "basis": "strict_source_evidence_inclusion",
+          "clinical_probability": false,
+          "lead_condition": null,
+          "mode": "followup"
+        },
+        "questions": [
+          {
+            "id": "sneezing",
+            "reason": "Bu soru Soğuk algınlığı için kaynakta belirtilen bir bilgiyi netleştirir; tek başına tanı koydurmaz.",
+            "related_conditions": [
+              "Soğuk algınlığı"
+            ],
+            "text": "Hapşırma var mı?"
+          }
+        ],
+        "recommendations": {
+          "avoid": [],
+          "care": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_resp_rest",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "cough",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_resp_fluids",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "cough",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_throat_smoke",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                }
+              ],
+              "text": "Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun."
+            }
+          ],
+          "doctor": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_doctor_0",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "cough"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                }
+              ],
+              "text": "Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_doctor_1",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                }
+              ],
+              "text": "Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_condition_Common Cold",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "blocked_nose",
+                "cough",
+                "fatigue",
+                "fever",
+                "muscle_pain",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun."
+            },
+            {
+              "checked_on": "2026-10-18",
+              "id": "nhs_condition_Influenza",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "blocked_nose",
+                "cough",
+                "fatigue",
+                "fever",
+                "muscle_pain",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-18",
+                  "id": "flu",
+                  "sections": [
+                    "Symptoms",
+                    "How to treat flu yourself",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Grip",
+                  "url": "https://www.nhs.uk/conditions/flu/"
+                }
+              ],
+              "text": "Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_condition_Pneumonia",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "blocked_nose",
+                "cough",
+                "fatigue",
+                "fever",
+                "muscle_pain",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "pneumonia",
+                  "sections": [
+                    "Definition",
+                    "Urgent advice",
+                    "Things you can do"
+                  ],
+                  "title": "NHS · Zatürre",
+                  "url": "https://www.nhs.uk/conditions/pneumonia/"
+                }
+              ],
+              "text": "Zatürre olasılığı muayene gerektirir. Özellikle nefes darlığı, nefes alırken göğüs ağrısı veya belirgin kötüleşme varsa gecikmeden sağlık değerlendirmesi alın; evde bakım bunun yerine geçmez."
+            }
+          ],
+          "missing_care": false,
+          "sources": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "cough",
+              "sections": [
+                "Self care",
+                "When to get help"
+              ],
+              "title": "NHS · Öksürük",
+              "url": "https://www.nhs.uk/symptoms/cough/"
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "throat",
+              "sections": [
+                "Self care",
+                "See a GP if",
+                "Immediate action required"
+              ],
+              "title": "NHS · Boğaz ağrısı",
+              "url": "https://www.nhs.uk/symptoms/sore-throat/"
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "cold",
+              "sections": [
+                "Symptoms",
+                "How you can treat a cold yourself",
+                "See a GP if"
+              ],
+              "title": "NHS · Soğuk algınlığı",
+              "url": "https://www.nhs.uk/conditions/common-cold/"
+            },
+            {
+              "checked_on": "2026-10-18",
+              "id": "flu",
+              "sections": [
+                "Symptoms",
+                "How to treat flu yourself",
+                "When to get help"
+              ],
+              "title": "NHS · Grip",
+              "url": "https://www.nhs.uk/conditions/flu/"
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "pneumonia",
+              "sections": [
+                "Definition",
+                "Urgent advice",
+                "Things you can do"
+              ],
+              "title": "NHS · Zatürre",
+              "url": "https://www.nhs.uk/conditions/pneumonia/"
+            }
+          ],
+          "warnings": []
+        },
+        "result_updated": true,
+        "role": "assistant",
+        "safety_pending": false,
+        "sections": [],
+        "sources": [
+          {
+            "checked_on": "2026-10-17",
+            "id": "cold",
+            "sections": [
+              "Symptoms",
+              "How you can treat a cold yourself",
+              "See a GP if"
+            ],
+            "title": "NHS · Soğuk algınlığı",
+            "url": "https://www.nhs.uk/conditions/common-cold/"
+          },
+          {
+            "checked_on": "2026-10-18",
+            "id": "flu",
+            "sections": [
+              "Symptoms",
+              "How to treat flu yourself",
+              "When to get help"
+            ],
+            "title": "NHS · Grip",
+            "url": "https://www.nhs.uk/conditions/flu/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "pneumonia",
+            "sections": [
+              "Definition",
+              "Urgent advice",
+              "Things you can do"
+            ],
+            "title": "NHS · Zatürre",
+            "url": "https://www.nhs.uk/conditions/pneumonia/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "cough",
+            "sections": [
+              "Self care",
+              "When to get help"
+            ],
+            "title": "NHS · Öksürük",
+            "url": "https://www.nhs.uk/symptoms/cough/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "throat",
+            "sections": [
+              "Self care",
+              "See a GP if",
+              "Immediate action required"
+            ],
+            "title": "NHS · Boğaz ağrısı",
+            "url": "https://www.nhs.uk/symptoms/sore-throat/"
+          }
+        ],
+        "status": "possible_conditions",
+        "text": "Burun tıkanıklığı yaşadığınızı anladım.\n\nBelirtileriniz birkaç farklı durumla ilişkili olabilir, biraz daha bilgiye ihtiyacım var.\n\nHapşırma var mı?"
+      },
+      "observations": [
+        {
+          "id": "blocked_nose",
+          "label": "Burun tıkanıklığı",
+          "value": "var"
+        },
+        {
+          "id": "cough",
+          "label": "Öksürük",
+          "value": "var"
+        },
+        {
+          "id": "fatigue",
+          "label": "Yorgunluk",
+          "value": "var"
+        },
+        {
+          "id": "fever",
+          "label": "Ateş",
+          "value": "var"
+        },
+        {
+          "id": "muscle_pain",
+          "label": "Kas ağrısı",
+          "value": "var"
+        },
+        {
+          "id": "sore_throat",
+          "label": "Boğaz ağrısı",
+          "value": "var"
+        }
+      ],
+      "active_question": "sneezing",
+      "followup_count": 4
+    },
+    {
+      "input": "Evet",
+      "message": {
+        "candidates": [
+          {
+            "compatibility_status": "supported",
+            "disease": "common cold",
+            "display_name": "Soğuk algınlığı",
+            "explanation": "Soğuk algınlığı çoğunlukla burun ve boğazı etkiler; burun akıntısı, hapşırma, boğaz ağrısı ve öksürük görülebilir.",
+            "matched_symptoms": [
+              "Burun tıkanıklığı",
+              "Öksürük",
+              "Yorgunluk",
+              "Ateş",
+              "Hapşırma",
+              "Boğaz ağrısı"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_common_cold",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Common cold",
+                "url": "https://www.nhs.uk/conditions/common-cold/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          },
+          {
+            "compatibility_status": "supported",
+            "disease": "flu",
+            "display_name": "Grip",
+            "explanation": "Grip, aniden başlayabilen ateş, kas ağrısı, öksürük ve belirgin yorgunlukla seyreden viral bir enfeksiyondur.",
+            "matched_symptoms": [
+              "Öksürük",
+              "Yorgunluk",
+              "Ateş",
+              "Kas ağrısı",
+              "Boğaz ağrısı"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_flu",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Flu",
+                "url": "https://www.nhs.uk/conditions/flu/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          },
+          {
+            "compatibility_status": "supported",
+            "disease": "seasonal allergies (hay fever)",
+            "display_name": "Mevsimsel alerji (saman nezlesi)",
+            "explanation": "Saman nezlesi polenle ilişkili alerjik bir durumdur. Hapşırma, burun akıntısı veya tıkanıklığı ve gözlerde kaşıntı, kızarıklık, sulanma görülebilir.",
+            "matched_symptoms": [
+              "Burun tıkanıklığı",
+              "Öksürük",
+              "Hapşırma"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_seasonal_allergies_hay_fever",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Hay fever",
+                "url": "https://www.nhs.uk/conditions/hay-fever/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          }
+        ],
+        "clinical_probability": false,
+        "followup_count": 5,
+        "is_diagnosis": false,
+        "max_followup_questions": 5,
+        "model_backend": "models_102",
+        "narrative_candidates": true,
+        "presentation": {
+          "basis": "strict_source_evidence_inclusion",
+          "clinical_probability": false,
+          "lead_condition": null,
+          "mode": "followup"
+        },
+        "questions": [
+          {
+            "id": "hoarse_voice",
+            "reason": "Bu soru Soğuk algınlığı için kaynakta belirtilen bir bilgiyi netleştirir; tek başına tanı koydurmaz.",
+            "related_conditions": [
+              "Soğuk algınlığı"
+            ],
+            "text": "Ses kısıklığı var mı?"
+          }
+        ],
+        "recommendations": {
+          "avoid": [],
+          "care": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_resp_rest",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "cough",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_resp_fluids",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "cough",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_throat_smoke",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                }
+              ],
+              "text": "Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun."
+            }
+          ],
+          "doctor": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_doctor_0",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "cough"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                }
+              ],
+              "text": "Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_doctor_1",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                }
+              ],
+              "text": "Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_condition_Common Cold",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "blocked_nose",
+                "cough",
+                "fatigue",
+                "fever",
+                "muscle_pain",
+                "sneezing",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun."
+            },
+            {
+              "checked_on": "2026-10-18",
+              "id": "nhs_condition_Influenza",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "blocked_nose",
+                "cough",
+                "fatigue",
+                "fever",
+                "muscle_pain",
+                "sneezing",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-18",
+                  "id": "flu",
+                  "sections": [
+                    "Symptoms",
+                    "How to treat flu yourself",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Grip",
+                  "url": "https://www.nhs.uk/conditions/flu/"
+                }
+              ],
+              "text": "Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın."
+            }
+          ],
+          "missing_care": false,
+          "sources": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "cough",
+              "sections": [
+                "Self care",
+                "When to get help"
+              ],
+              "title": "NHS · Öksürük",
+              "url": "https://www.nhs.uk/symptoms/cough/"
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "throat",
+              "sections": [
+                "Self care",
+                "See a GP if",
+                "Immediate action required"
+              ],
+              "title": "NHS · Boğaz ağrısı",
+              "url": "https://www.nhs.uk/symptoms/sore-throat/"
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "cold",
+              "sections": [
+                "Symptoms",
+                "How you can treat a cold yourself",
+                "See a GP if"
+              ],
+              "title": "NHS · Soğuk algınlığı",
+              "url": "https://www.nhs.uk/conditions/common-cold/"
+            },
+            {
+              "checked_on": "2026-10-18",
+              "id": "flu",
+              "sections": [
+                "Symptoms",
+                "How to treat flu yourself",
+                "When to get help"
+              ],
+              "title": "NHS · Grip",
+              "url": "https://www.nhs.uk/conditions/flu/"
+            }
+          ],
+          "warnings": []
+        },
+        "result_updated": true,
+        "role": "assistant",
+        "safety_pending": false,
+        "sections": [
+          {
+            "block": "Ne Zaman Doktora Başvurmalısınız?\nNe zaman doktora başvurmalı?\n• Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın.\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n• Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun.\n• Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın.",
+            "text": "Ne zaman doktora başvurmalı?\n• Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın.\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n• Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun.\n• Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın.",
+            "title": "Ne Zaman Doktora Başvurmalısınız?"
+          }
+        ],
+        "sources": [
+          {
+            "checked_on": "2026-10-17",
+            "id": "cold",
+            "sections": [
+              "Symptoms",
+              "How you can treat a cold yourself",
+              "See a GP if"
+            ],
+            "title": "NHS · Soğuk algınlığı",
+            "url": "https://www.nhs.uk/conditions/common-cold/"
+          },
+          {
+            "checked_on": "2026-10-18",
+            "id": "flu",
+            "sections": [
+              "Symptoms",
+              "How to treat flu yourself",
+              "When to get help"
+            ],
+            "title": "NHS · Grip",
+            "url": "https://www.nhs.uk/conditions/flu/"
+          },
+          {
+            "checked_on": "2026-10-18",
+            "id": "condition102_seasonal_allergies_hay_fever",
+            "sections": [
+              "Overview and symptom statements reviewed"
+            ],
+            "title": "NHS · Hay fever",
+            "url": "https://www.nhs.uk/conditions/hay-fever/",
+            "verification": "Content opened and reviewed; not clinician approval"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "cough",
+            "sections": [
+              "Self care",
+              "When to get help"
+            ],
+            "title": "NHS · Öksürük",
+            "url": "https://www.nhs.uk/symptoms/cough/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "throat",
+            "sections": [
+              "Self care",
+              "See a GP if",
+              "Immediate action required"
+            ],
+            "title": "NHS · Boğaz ağrısı",
+            "url": "https://www.nhs.uk/symptoms/sore-throat/"
+          }
+        ],
+        "status": "possible_conditions",
+        "text": "Hapşırma yaşadığınızı anladım.\n\nBelirtileriniz birkaç farklı durumla ilişkili olabilir, biraz daha bilgiye ihtiyacım var.\n\nNe Zaman Doktora Başvurmalısınız?\nNe zaman doktora başvurmalı?\n• Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın.\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n• Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun.\n• Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın.\n\nSes kısıklığı var mı?"
+      },
+      "observations": [
+        {
+          "id": "blocked_nose",
+          "label": "Burun tıkanıklığı",
+          "value": "var"
+        },
+        {
+          "id": "cough",
+          "label": "Öksürük",
+          "value": "var"
+        },
+        {
+          "id": "fatigue",
+          "label": "Yorgunluk",
+          "value": "var"
+        },
+        {
+          "id": "fever",
+          "label": "Ateş",
+          "value": "var"
+        },
+        {
+          "id": "muscle_pain",
+          "label": "Kas ağrısı",
+          "value": "var"
+        },
+        {
+          "id": "sneezing",
+          "label": "Hapşırma",
+          "value": "var"
+        },
+        {
+          "id": "sore_throat",
+          "label": "Boğaz ağrısı",
+          "value": "var"
+        }
+      ],
+      "active_question": "hoarse_voice",
+      "followup_count": 5
+    },
+    {
+      "input": "Evet",
+      "message": {
+        "assessment_complete": true,
+        "candidates": [
+          {
+            "compatibility_status": "supported",
+            "disease": "common cold",
+            "display_name": "Soğuk algınlığı",
+            "explanation": "Soğuk algınlığı çoğunlukla burun ve boğazı etkiler; burun akıntısı, hapşırma, boğaz ağrısı ve öksürük görülebilir.",
+            "matched_symptoms": [
+              "Burun tıkanıklığı",
+              "Öksürük",
+              "Yorgunluk",
+              "Ateş",
+              "Ses kısıklığı",
+              "Hapşırma",
+              "Boğaz ağrısı"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_common_cold",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Common cold",
+                "url": "https://www.nhs.uk/conditions/common-cold/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          },
+          {
+            "compatibility_status": "supported",
+            "disease": "flu",
+            "display_name": "Grip",
+            "explanation": "Grip, aniden başlayabilen ateş, kas ağrısı, öksürük ve belirgin yorgunlukla seyreden viral bir enfeksiyondur.",
+            "matched_symptoms": [
+              "Öksürük",
+              "Yorgunluk",
+              "Ateş",
+              "Kas ağrısı",
+              "Boğaz ağrısı"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_flu",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Flu",
+                "url": "https://www.nhs.uk/conditions/flu/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          },
+          {
+            "compatibility_status": "supported",
+            "disease": "laryngitis",
+            "display_name": "Larenjit",
+            "explanation": "Larenjit ses kutusu veya ses tellerinde tahriş ve şişmedir. Ses kısıklığı, ses kaybı, boğaz ağrısı ve tahriş edici öksürük görülebilir.",
+            "matched_symptoms": [
+              "Öksürük",
+              "Ses kısıklığı",
+              "Boğaz ağrısı"
+            ],
+            "sources": [
+              {
+                "checked_on": "2026-10-18",
+                "id": "condition102_laryngitis",
+                "sections": [
+                  "Overview and symptom statements reviewed"
+                ],
+                "title": "NHS · Laryngitis",
+                "url": "https://www.nhs.uk/conditions/laryngitis/",
+                "verification": "Content opened and reviewed; not clinician approval"
+              }
+            ]
+          }
+        ],
+        "clinical_probability": false,
+        "completion_reason": "question_limit",
+        "followup_count": 5,
+        "is_diagnosis": false,
+        "max_followup_questions": 5,
+        "model_backend": "models_102",
+        "narrative_candidates": true,
+        "presentation": {
+          "lead_condition": null,
+          "mode": "final"
+        },
+        "questions": [],
+        "recommendations": {
+          "avoid": [],
+          "care": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_resp_rest",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "cough",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_resp_fluids",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "cough",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                },
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_throat_smoke",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                }
+              ],
+              "text": "Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun."
+            }
+          ],
+          "doctor": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_doctor_0",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "cough"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cough",
+                  "sections": [
+                    "Self care",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Öksürük",
+                  "url": "https://www.nhs.uk/symptoms/cough/"
+                }
+              ],
+              "text": "Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_doctor_1",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "throat",
+                  "sections": [
+                    "Self care",
+                    "See a GP if",
+                    "Immediate action required"
+                  ],
+                  "title": "NHS · Boğaz ağrısı",
+                  "url": "https://www.nhs.uk/symptoms/sore-throat/"
+                }
+              ],
+              "text": "Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın."
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "nhs_condition_Common Cold",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "blocked_nose",
+                "cough",
+                "fatigue",
+                "fever",
+                "hoarse_voice",
+                "muscle_pain",
+                "sneezing",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-17",
+                  "id": "cold",
+                  "sections": [
+                    "Symptoms",
+                    "How you can treat a cold yourself",
+                    "See a GP if"
+                  ],
+                  "title": "NHS · Soğuk algınlığı",
+                  "url": "https://www.nhs.uk/conditions/common-cold/"
+                }
+              ],
+              "text": "Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun."
+            },
+            {
+              "checked_on": "2026-10-18",
+              "id": "nhs_condition_Influenza",
+              "is_treatment": false,
+              "matched_symptoms": [
+                "blocked_nose",
+                "cough",
+                "fatigue",
+                "fever",
+                "hoarse_voice",
+                "muscle_pain",
+                "sneezing",
+                "sore_throat"
+              ],
+              "sources": [
+                {
+                  "checked_on": "2026-10-18",
+                  "id": "flu",
+                  "sections": [
+                    "Symptoms",
+                    "How to treat flu yourself",
+                    "When to get help"
+                  ],
+                  "title": "NHS · Grip",
+                  "url": "https://www.nhs.uk/conditions/flu/"
+                }
+              ],
+              "text": "Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın."
+            }
+          ],
+          "missing_care": false,
+          "sources": [
+            {
+              "checked_on": "2026-10-17",
+              "id": "cough",
+              "sections": [
+                "Self care",
+                "When to get help"
+              ],
+              "title": "NHS · Öksürük",
+              "url": "https://www.nhs.uk/symptoms/cough/"
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "throat",
+              "sections": [
+                "Self care",
+                "See a GP if",
+                "Immediate action required"
+              ],
+              "title": "NHS · Boğaz ağrısı",
+              "url": "https://www.nhs.uk/symptoms/sore-throat/"
+            },
+            {
+              "checked_on": "2026-10-17",
+              "id": "cold",
+              "sections": [
+                "Symptoms",
+                "How you can treat a cold yourself",
+                "See a GP if"
+              ],
+              "title": "NHS · Soğuk algınlığı",
+              "url": "https://www.nhs.uk/conditions/common-cold/"
+            },
+            {
+              "checked_on": "2026-10-18",
+              "id": "flu",
+              "sections": [
+                "Symptoms",
+                "How to treat flu yourself",
+                "When to get help"
+              ],
+              "title": "NHS · Grip",
+              "url": "https://www.nhs.uk/conditions/flu/"
+            }
+          ],
+          "warnings": []
+        },
+        "result_updated": true,
+        "role": "assistant",
+        "safety_pending": false,
+        "sections": [
+          {
+            "block": "Size Önerilerim\n• Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın.\n• Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin.\n• Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun.",
+            "text": "• Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın.\n• Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin.\n• Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun.",
+            "title": "Size Önerilerim"
+          },
+          {
+            "block": "Ne Zaman Doktora Başvurmalısınız?\n• Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın.\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n• Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun.\n• Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın.",
+            "text": "• Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın.\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n• Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun.\n• Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın.",
+            "title": "Ne Zaman Doktora Başvurmalısınız?"
+          }
+        ],
+        "sources": [
+          {
+            "checked_on": "2026-10-18",
+            "id": "condition102_common_cold",
+            "sections": [
+              "Overview and symptom statements reviewed"
+            ],
+            "title": "NHS · Common cold",
+            "url": "https://www.nhs.uk/conditions/common-cold/",
+            "verification": "Content opened and reviewed; not clinician approval"
+          },
+          {
+            "checked_on": "2026-10-18",
+            "id": "condition102_flu",
+            "sections": [
+              "Overview and symptom statements reviewed"
+            ],
+            "title": "NHS · Flu",
+            "url": "https://www.nhs.uk/conditions/flu/",
+            "verification": "Content opened and reviewed; not clinician approval"
+          },
+          {
+            "checked_on": "2026-10-18",
+            "id": "condition102_laryngitis",
+            "sections": [
+              "Overview and symptom statements reviewed"
+            ],
+            "title": "NHS · Laryngitis",
+            "url": "https://www.nhs.uk/conditions/laryngitis/",
+            "verification": "Content opened and reviewed; not clinician approval"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "cough",
+            "sections": [
+              "Self care",
+              "When to get help"
+            ],
+            "title": "NHS · Öksürük",
+            "url": "https://www.nhs.uk/symptoms/cough/"
+          },
+          {
+            "checked_on": "2026-10-17",
+            "id": "throat",
+            "sections": [
+              "Self care",
+              "See a GP if",
+              "Immediate action required"
+            ],
+            "title": "NHS · Boğaz ağrısı",
+            "url": "https://www.nhs.uk/symptoms/sore-throat/"
+          }
+        ],
+        "status": "possible_conditions",
+        "text": "Değerlendirme tamamlandı. Bu görüşme kesin tanı koymaz.\n\nBildirdiğiniz belirtiler: Boğaz ağrısı, Ateş, Yorgunluk, Kas ağrısı, Öksürük, Burun tıkanıklığı, Hapşırma, Ses kısıklığı.\n\nSoğuk algınlığı, Grip, Larenjit arasında mevcut kaynaklı belirti bilgisiyle güvenilir bir ayrım yapamıyorum. Bu durumların hiçbiri kesin tanı değildir; soru sınırına ulaştığımız için tek bir hastalık seçmeyeceğim.\n\nOlumsuz ve belirsiz yanıtlarınız korunuyor; bildirmediğiniz belirtiler yok sayılmadı.\n\nSize Önerilerim\n• Dinlenmeye zaman ayırın. Öksürük veya boğaz yakınmaları varken kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın.\n• Rahatça yutabiliyorsanız ve size sıvı kısıtlaması önerilmediyse su içmeyi ihmal etmeyin.\n• Boğazınızı tahriş edebilecek sigara dumanından ve dumanlı ortamlardan uzak durun.\n\nNe Zaman Doktora Başvurmalısınız?\n• Öksürük üç haftadan uzun sürerse, hızla kötüleşirse veya kanlı balgam, göğüs ağrısı ya da solunum güçlüğü eşlik ederse sağlık değerlendirmesi alın.\n• Boğaz ağrısı bir haftada düzelmezse, çok yüksek ateş ya da sıvı kaybı bulguları varsa sağlık değerlendirmesi alın.\n• Soğuk algınlığı belirtileri kötüleşirse, on günde düzelmezse veya yüksek ateş üç günden uzun sürerse doktora başvurun.\n• Grip benzeri belirtiler yedi günde düzelmiyorsa, çok kötü hissediyorsanız veya gebelik, bağışıklık baskılanması ya da kronik hastalık varsa sağlık değerlendirmesi alın.\n\nYeni bir belirti ekleyebilir veya önceki yanıtınızı düzeltebilirsiniz."
+      },
+      "observations": [
+        {
+          "id": "blocked_nose",
+          "label": "Burun tıkanıklığı",
+          "value": "var"
+        },
+        {
+          "id": "cough",
+          "label": "Öksürük",
+          "value": "var"
+        },
+        {
+          "id": "fatigue",
+          "label": "Yorgunluk",
+          "value": "var"
+        },
+        {
+          "id": "fever",
+          "label": "Ateş",
+          "value": "var"
+        },
+        {
+          "id": "hoarse_voice",
+          "label": "Ses kısıklığı",
+          "value": "var"
+        },
+        {
+          "id": "muscle_pain",
+          "label": "Kas ağrısı",
+          "value": "var"
+        },
+        {
+          "id": "sneezing",
+          "label": "Hapşırma",
+          "value": "var"
+        },
+        {
+          "id": "sore_throat",
+          "label": "Boğaz ağrısı",
+          "value": "var"
+        }
+      ],
+      "active_question": null,
+      "followup_count": 5
+    }
+  ]
+}

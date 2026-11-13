@@ -1,0 +1,1350 @@
+[
+  {
+    "id": "parol_7",
+    "registry": {
+      "name": "PAROL 500 MG TABLET",
+      "element": "PARASETAMOL",
+      "firmName": "ATABAY KİMYA SANAYİ VE TİC. A.Ş.",
+      "confirmationDateKub": "11/02/2020",
+      "confirmationDateKt": "11/02/2020",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/TİTCK Onaylı KÜB PAROL 500 MG TB.pdf_db56edeb-d5f3-43be-8604-4770b34cc62f.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/TİTCK Onaylı KT PAROL 500 MG TB.pdf_7ba04d1d-47e3-4e69-9fbc-440eff063819.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/TİTCK Onaylı KT PAROL 500 MG TB.pdf_7ba04d1d-47e3-4e69-9fbc-440eff063819.pdf",
+        "file": "parol_7_kt.pdf",
+        "sha256": "10cc700be3d980b513b5be570c1266b4dc0513e9e30a8ff3f20d4a460e0183d4",
+        "pages": 6,
+        "approval_date": "11/02/2020"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/TİTCK Onaylı KÜB PAROL 500 MG TB.pdf_db56edeb-d5f3-43be-8604-4770b34cc62f.pdf",
+        "file": "parol_7_kub.pdf",
+        "sha256": "11bd44b901095994bec73f28f103a4bbe8318d9002dc406ed4a663826b8d0576",
+        "pages": 10,
+        "approval_date": "11/02/2020"
+      }
+    ]
+  },
+  {
+    "id": "parol_2",
+    "registry": {
+      "name": "PAROL PLUS 250 MG/ 150  MG/ 50 MG TABLET",
+      "element": "PARASETAMOL, PROPIFENAZON, KAFEIN",
+      "firmName": "ATABAY KİMYA SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "04/09/2026",
+      "confirmationDateKt": "04/09/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKBPAROLPLUSTB_000c47f6-e368-4446-95d6-340cf8fbdfe4.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKTPAROLPLUSTB_18fbf98b-f02f-457d-814f-71f25acc5f4a.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKTPAROLPLUSTB_18fbf98b-f02f-457d-814f-71f25acc5f4a.pdf",
+        "file": "parol_2_kt.pdf",
+        "sha256": "25c0c451a437dd4e91f5e922e4e6e4a30407ece6768a64b16da94eda72554664",
+        "pages": 10,
+        "approval_date": "04/09/2026"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKBPAROLPLUSTB_000c47f6-e368-4446-95d6-340cf8fbdfe4.pdf",
+        "file": "parol_2_kub.pdf",
+        "sha256": "05f984d4d2b4c0047737e13e5f49adc38cb5269a32d32780b31f3bddf3b7553b",
+        "pages": 20,
+        "approval_date": "04/09/2026"
+      }
+    ]
+  },
+  {
+    "id": "majez_0",
+    "registry": {
+      "name": "MAJEZİK 100 MG FİLM KAPLI TABLET",
+      "element": "FLURBİPROFEN",
+      "firmName": "SANOVEL",
+      "confirmationDateKub": "09/05/2025",
+      "confirmationDateKt": "07/02/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKBMAJEZK100MG_12_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKTMAJEZK_10_02_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKTMAJEZK_10_02_2025.pdf",
+        "file": "majez_0_kt.pdf",
+        "sha256": "a55ca21822861487bf5a9656a0aa2bab19601462aa1805809a973a297d7352c4",
+        "pages": 8,
+        "approval_date": "07/02/2025"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKBMAJEZK100MG_12_05_2025.pdf",
+        "file": "majez_0_kub.pdf",
+        "sha256": "2684f10fafc112387cb86679b1df23c81a3c0b90d66a941aa52745e2e2acf7da",
+        "pages": 17,
+        "approval_date": "09/05/2025"
+      }
+    ]
+  },
+  {
+    "id": "majez_1",
+    "registry": {
+      "name": "MAJEZIK DUO 100 MG/8 MG FILM KAPLI TABLET",
+      "element": "FLURBIPROFEN/TIYOKOLŞIKOSID",
+      "firmName": "SANOVEL İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "06/06/2024",
+      "confirmationDateKt": "06/06/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/1311kubtemiz_15520fee-a3f0-4900-82f5-1a5b5269d75f.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/1312kttemiz_56285fef-786c-447c-84db-69ac59409fc4.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/1312kttemiz_56285fef-786c-447c-84db-69ac59409fc4.pdf",
+        "file": "majez_1_kt.pdf",
+        "sha256": "86ad90f89c1d8c7464b9ae1ba333668a7e35557c6fd9a2144fda14156bbce25d",
+        "pages": 6,
+        "approval_date": "06/06/2024"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/1311kubtemiz_15520fee-a3f0-4900-82f5-1a5b5269d75f.pdf",
+        "file": "majez_1_kub.pdf",
+        "sha256": "aafdc769f55512e83d6720fc2430a98762081625829334640ead123dc5a64875",
+        "pages": 16,
+        "approval_date": "06/06/2024"
+      }
+    ]
+  },
+  {
+    "id": "augment_1",
+    "registry": {
+      "name": "AUGMENTIN 500 MG/125 MG FILM KAPLI TABLET",
+      "element": "AMOKSISILIN, KLAVULANIK ASIT",
+      "firmName": "GLAXOSMİTHKLİNE İLAÇLARI SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "24/12/2024",
+      "confirmationDateKt": "24/12/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/TTCKOnaylKBAUGMENTN500_25_12_2024.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/TTCKOnaylKTAUGMENTN500_25_12_2024.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/TTCKOnaylKTAUGMENTN500_25_12_2024.pdf",
+        "file": "augment_1_kt.pdf",
+        "sha256": "ee07e66c2635693208dac1e0e26d929e712163c55544faeb45be75605d923ae2",
+        "pages": 9,
+        "approval_date": "24/12/2024"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/TTCKOnaylKBAUGMENTN500_25_12_2024.pdf",
+        "file": "augment_1_kub.pdf",
+        "sha256": "e709f59cc80ee307d0a41f76e9055d8875aee6dc1a81c6e0225ffb885a72385a",
+        "pages": 16,
+        "approval_date": "24/12/2024"
+      }
+    ]
+  },
+  {
+    "id": "augment_2",
+    "registry": {
+      "name": "AUGMENTIN 875 MG/125 MG FILM KAPLI TABLET",
+      "element": "AMOKSISILIN, KLAVULANIK ASIT",
+      "firmName": "GLAXOSMİTHKLİNE İLAÇLARI SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "24/12/2024",
+      "confirmationDateKt": "24/12/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/TTCKOnaylKBAUGMENTN875MG_25_12_2024.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/TTCKOnaylKTAUGMENTN825_25_12_2024.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/TTCKOnaylKTAUGMENTN825_25_12_2024.pdf",
+        "file": "augment_2_kt.pdf",
+        "sha256": "574cbef3dc6508ea8e13e14d699edc715fdeb25e6ac4f5cd75e259d796cd5108",
+        "pages": 9,
+        "approval_date": "24/12/2024"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/TTCKOnaylKBAUGMENTN875MG_25_12_2024.pdf",
+        "file": "augment_2_kub.pdf",
+        "sha256": "90e98f6cbb47c677e1801cfb568e5bde5f786f684f0b95cdf3ba0a367f18e541",
+        "pages": 16,
+        "approval_date": "24/12/2024"
+      }
+    ]
+  },
+  {
+    "id": "arveles_2",
+    "registry": {
+      "name": "ARVELES 25 MG FİLM KAPLI TABLET (ÜRETİM YERİ: MENARİNİ)",
+      "element": "DEKSKETOPROFEN TROMETAMOL",
+      "firmName": "MENARINI İLAÇ SANAYİ VE TİCARET A.Ş.",
+      "confirmationDateKub": "24/02/2026",
+      "confirmationDateKt": "24/02/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/UYGUNKBARVELESTABLET_24_02_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/UYGUNKTARVELESTABLETMENARINI_24_02_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/UYGUNKTARVELESTABLETMENARINI_24_02_2026.pdf",
+        "file": "arveles_2_kt.pdf",
+        "sha256": "e2ec215fec213a5cd30a464dd215a2613e06d591cdfd54648fb5ae2e53e04911",
+        "pages": 10,
+        "approval_date": "24/02/2026"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/UYGUNKBARVELESTABLET_24_02_2026.pdf",
+        "file": "arveles_2_kub.pdf",
+        "sha256": "983f8cab230e3bb050e95a09fe86bdbe142fa4b64831d9da712da861c984cda0",
+        "pages": 18,
+        "approval_date": "24/02/2026"
+      }
+    ]
+  },
+  {
+    "id": "apranax_1",
+    "registry": {
+      "name": "APRANAX FORT 550 MG FILM KAPLI TABLET",
+      "element": "NAPROKSEN SODYUM",
+      "firmName": "ABDİ İBRAHİM İLAÇ SANAYİ VE TİCARET A.Ş",
+      "confirmationDateKub": "22/12/2025",
+      "confirmationDateKt": "22/12/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/aprannaxkb_23_12_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/aprannaxkt_23_12_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/aprannaxkt_23_12_2025.pdf",
+        "file": "apranax_1_kt.pdf",
+        "sha256": "b8f6793c4c375a8df702f2554406280e3a7b9185f9e3ba2947b4c483a5e2338b",
+        "pages": 12,
+        "approval_date": "22/12/2025"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/aprannaxkb_23_12_2025.pdf",
+        "file": "apranax_1_kub.pdf",
+        "sha256": "121a5e63ec283d78ee3e9ab24b233361ed60c5bc5ded75698b423af73c86a5d6",
+        "pages": 17,
+        "approval_date": "22/12/2025"
+      }
+    ]
+  },
+  {
+    "id": "dolven_2",
+    "registry": {
+      "name": "DOLVEN 600 MG FİLM KAPLI TABLET",
+      "element": "İBUPROFEN",
+      "firmName": "OPELLA HEALTHCARE TÜKETİCİ SAĞLIĞI A.Ş",
+      "confirmationDateKub": "24/11/2021",
+      "confirmationDateKt": "24/11/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/yaynlanacakkbdolven600_8b5b2e21-a66c-4d44-a7c3-c2e6b4cb049f.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/yaynlanacakktdolven600_aea4019d-56d4-4ae6-a5d7-f48f0b327057.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/yaynlanacakktdolven600_aea4019d-56d4-4ae6-a5d7-f48f0b327057.pdf",
+        "file": "dolven_2_kt.pdf",
+        "sha256": "bcd7186a1329c23aea11843ce9e0a82693ba06baa54093d6a20b8cbafda70bd7",
+        "pages": 9,
+        "approval_date": "24/11/2021"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/yaynlanacakkbdolven600_8b5b2e21-a66c-4d44-a7c3-c2e6b4cb049f.pdf",
+        "file": "dolven_2_kub.pdf",
+        "sha256": "381f601aec5f2c802043fd669dc74054b433b35487ed14f4a9652098b57c6e4e",
+        "pages": 19,
+        "approval_date": "24/11/2021"
+      }
+    ]
+  },
+  {
+    "id": "dolven_0",
+    "registry": {
+      "name": "DOLVEN 100 MG/5ML PEDİATRIK ŞURUP",
+      "element": "İBUPROFEN",
+      "firmName": "OPELLA HEALTHCARE TÜKETİCİ SAĞLIĞI A.Ş",
+      "confirmationDateKub": "15/05/2026",
+      "confirmationDateKt": "15/05/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/DolvenKBONAY_18_05_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/DolvenKTONAY_18_05_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/DolvenKTONAY_18_05_2026.pdf",
+        "file": "dolven_0_kt.pdf",
+        "sha256": "a241d8e34b6bf361a6a61b93f6fb878a10daf35b58fbeceb3183ab52c6411298",
+        "pages": 12,
+        "approval_date": "15/05/2026"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/DolvenKBONAY_18_05_2026.pdf",
+        "file": "dolven_0_kub.pdf",
+        "sha256": "a1521d81e8762e2301bf2a9a61eedd1db366d6ab32dc9d9cf8af045056d0f49a",
+        "pages": 19,
+        "approval_date": "15/05/2026"
+      }
+    ]
+  },
+  {
+    "id": "nurofen_0",
+    "registry": {
+      "name": "NUROFEN 200 MG KAPLI TABLET",
+      "element": "IBUPROFEN",
+      "firmName": "Reckitt Benckiser Tem. Malz. San. ve Tic. A.Ş.",
+      "confirmationDateKub": "29/01/2019",
+      "confirmationDateKt": "31/12/2019",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/24fa0229-91f0-4558-9c82-6e861ad1e9ee.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/uygun-kt.pdf_329e8a41-773e-4168-8b2a-38901d6802bc.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/uygun-kt.pdf_329e8a41-773e-4168-8b2a-38901d6802bc.pdf",
+        "file": "nurofen_0_kt.pdf",
+        "sha256": "de2df181e3c3d501dfe328e7c1e7a58c5728e0a9c47e64f2f87d9dca34ede3ec",
+        "pages": 9,
+        "approval_date": "31/12/2019"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2019/kubKtAttachments/24fa0229-91f0-4558-9c82-6e861ad1e9ee.pdf",
+        "file": "nurofen_0_kub.pdf",
+        "sha256": "7da03d726c04cc6b0e53c222d4e9147a7405376359c28ab5a5aeebd1dda28c68",
+        "pages": 14,
+        "approval_date": "29/01/2019"
+      }
+    ]
+  },
+  {
+    "id": "minoset_0",
+    "registry": {
+      "name": "MINOSET 500 MG TABLET",
+      "element": "PARASETAMOL",
+      "firmName": "BAYER TÜRK KİMYA SAN. LTD. ŞTİ.",
+      "confirmationDateKub": "20/06/2026",
+      "confirmationDateKt": "20/06/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKBMNOSET500MGTB_22_06_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKTMNOOSET500MGTB_22_06_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKTMNOOSET500MGTB_22_06_2026.pdf",
+        "file": "minoset_0_kt.pdf",
+        "sha256": "2ed3138a0e1c42117b8471dc48e4a7bb06ca35f519b6bf6a3dbabf399d6d2dcd",
+        "pages": 10,
+        "approval_date": "20/06/2026"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/TTCKOnaylKBMNOSET500MGTB_22_06_2026.pdf",
+        "file": "minoset_0_kub.pdf",
+        "sha256": "8536026e044082eee0e77e6e060798cfbf9adef7f41a4a52d20bb4970e7d79bb",
+        "pages": 13,
+        "approval_date": "20/06/2026"
+      }
+    ]
+  },
+  {
+    "id": "aspirin_1",
+    "registry": {
+      "name": "ASPİRİN 500 MG TABLET",
+      "element": "ASETİLSALİSİLİK ASİT",
+      "firmName": "BAYER TÜRK KİMYA SAN. LTD. ŞTİ.",
+      "confirmationDateKub": "27/11/2025",
+      "confirmationDateKt": "27/11/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/onaylkb_01_12_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/onaylkt_01_12_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/onaylkt_01_12_2025.pdf",
+        "file": "aspirin_1_kt.pdf",
+        "sha256": "02ac48c2e9efb1926a7b7e886aada35db3b286906ec982861599f037109f2267",
+        "pages": 9,
+        "approval_date": "27/11/2025"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/onaylkb_01_12_2025.pdf",
+        "file": "aspirin_1_kub.pdf",
+        "sha256": "8e80afe1e5e0a477105f4fa232ac2b8a30ec212b0c224edafb85884fafbcbe7c",
+        "pages": 11,
+        "approval_date": "27/11/2025"
+      }
+    ]
+  },
+  {
+    "id": "coraspin_1",
+    "registry": {
+      "name": "CORASPIN 100 MG ENTERIK KAPLI TABLET",
+      "element": "ASETILSALISILIK ASIT",
+      "firmName": "BAYER TÜRK KİMYA SAN. LTD. ŞTİ.",
+      "confirmationDateKub": "29/08/2024",
+      "confirmationDateKt": "29/08/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/Coraspin100KB_8b4502da-ab23-4128-80df-7de6fe3985b1.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/Coraspin100KT_b106829a-e8be-473a-b4b3-92bef696ed36.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/Coraspin100KT_b106829a-e8be-473a-b4b3-92bef696ed36.pdf",
+        "file": "coraspin_1_kt.pdf",
+        "sha256": "f0c3d2ecd6c8bc2cd769e305cb43a0a362fd3fc937a4e6919dde0a572b7073eb",
+        "pages": 8,
+        "approval_date": "29/08/2024"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/Coraspin100KB_8b4502da-ab23-4128-80df-7de6fe3985b1.pdf",
+        "file": "coraspin_1_kub.pdf",
+        "sha256": "7470e5242e18c0cad0c24950016c5fe2a00f28f5acb0999cad64f784a6091f5b",
+        "pages": 13,
+        "approval_date": "29/08/2024"
+      }
+    ]
+  },
+  {
+    "id": "voltaren_0",
+    "registry": {
+      "name": "VOLTAREN 50 MG ENTERIK KAPLI TABLET",
+      "element": "DIKLOFENAK SODYUM",
+      "firmName": "NOVARTİS SAĞLIK GIDA VE TARIM ÜRÜNLERİ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "25/09/2026",
+      "confirmationDateKt": "25/09/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVoltaren50mgkubtemiz_5f1c9cd8-df6c-497d-92d8-494b7ffd4039.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVoltaren50mgkttemiz_b3da81c8-9ff9-43fc-8e47-9d640929fcb1.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVoltaren50mgkttemiz_b3da81c8-9ff9-43fc-8e47-9d640929fcb1.pdf",
+        "file": "voltaren_0_kt.pdf",
+        "sha256": "6ba3611739bf4d7708ad37bf3de0fda56af41e6cbd7ed0809d1c7018aa3a5b37",
+        "pages": 13,
+        "approval_date": "25/09/2026"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVoltaren50mgkubtemiz_5f1c9cd8-df6c-497d-92d8-494b7ffd4039.pdf",
+        "file": "voltaren_0_kub.pdf",
+        "sha256": "170582e8051a4cdcde1b57231d0ba4c409de1e63d23ed3f240461a5004610ecd",
+        "pages": 18,
+        "approval_date": "25/09/2026"
+      }
+    ]
+  },
+  {
+    "id": "buscopan_0",
+    "registry": {
+      "name": "BUSCOPAN 10 MG KAPLI TABLET",
+      "element": "HIYOSIN-N-BUTILBROMÜR",
+      "firmName": "OPELLA HEALTHCARE TÜKETİCİ SAĞLIĞI A.Ş",
+      "confirmationDateKub": "22/04/2025",
+      "confirmationDateKt": "22/04/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/ONAYLIKB_30_04_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/ONAYLIKT_30_04_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/ONAYLIKT_30_04_2025.pdf",
+        "file": "buscopan_0_kt.pdf",
+        "sha256": "e5015ab25c9a0230498752dcba2fcc0fcf8aeb54ef7950da7b176e34f470a8ac",
+        "pages": 6,
+        "approval_date": "22/04/2025"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/ONAYLIKB_30_04_2025.pdf",
+        "file": "buscopan_0_kub.pdf",
+        "sha256": "7398d46f44585b21935125195fc5c8d2c4f830d2a04094f936fbd4c2e7a13016",
+        "pages": 7,
+        "approval_date": "22/04/2025"
+      }
+    ]
+  },
+  {
+    "id": "rennie_0",
+    "registry": {
+      "name": "RENNİE 680 MG/80 MG ÇİĞNEME TABLETİ",
+      "element": "KALSIYUM KARBONAT+MAGNEZYUM KARBONAT",
+      "firmName": "BAYER TÜRK KİMYA SAN.LTD.ŞTİ.",
+      "confirmationDateKub": "06/05/2026",
+      "confirmationDateKt": "06/05/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/renniekb_08_05_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/renniekt_08_05_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/renniekt_08_05_2026.pdf",
+        "file": "rennie_0_kt.pdf",
+        "sha256": "f094865efd001ce7fa584cd7da77515451ffeea31a478a9ecdeb947a5c8c3f3c",
+        "pages": 8,
+        "approval_date": "06/05/2026"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/renniekb_08_05_2026.pdf",
+        "file": "rennie_0_kub.pdf",
+        "sha256": "1761afd459905edaca272e7435acd71ab48fab3ac59982c0d0152760efb23b54",
+        "pages": 8,
+        "approval_date": "06/05/2026"
+      }
+    ]
+  },
+  {
+    "id": "gaviscon_1",
+    "registry": {
+      "name": "GAVISCON 500 MG + 267 MG + 160 MG / 10 ML ORAL SÜSPANSİYON",
+      "element": "SODYUM ALJINAT, SODYUM BIKARBONAT, KALSIYUM KARBONAT",
+      "firmName": "RECKITT BENCKISER TEMIZLIK MALZEMESI SAN. VE TIC. A.Ş.",
+      "confirmationDateKub": "24/11/2021",
+      "confirmationDateKt": "24/11/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/yaynlanacakkbgaviscon500_e10e1d1c-355e-47f0-b392-943aac51f355.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/yaynlanacakktgaviscon500_03e4f465-b280-40e8-b7fd-cdf8ba3bdd70.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/yaynlanacakktgaviscon500_03e4f465-b280-40e8-b7fd-cdf8ba3bdd70.pdf",
+        "file": "gaviscon_1_kt.pdf",
+        "sha256": "fcf4896ee55132a0f2527b4c246104b0dac54a4d61e2d377d98b871df942bf8b",
+        "pages": 5,
+        "approval_date": "24/11/2021"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/yaynlanacakkbgaviscon500_e10e1d1c-355e-47f0-b392-943aac51f355.pdf",
+        "file": "gaviscon_1_kub.pdf",
+        "sha256": "fe7047a23b332b2cf2b529d515f460c5153a22740fbac7ac30e431c62a368b32",
+        "pages": 5,
+        "approval_date": "24/11/2021"
+      }
+    ]
+  },
+  {
+    "id": "nexium_1",
+    "registry": {
+      "name": "NEXİUM 20 MG ENTERIK KAPLI PELLET TABLET",
+      "element": "ESOMEPRAZOL MAGNEZYUM TRIHIDRAT",
+      "firmName": "ASTRAZENECA İLAÇ SAN. VE TİC. LTD. ŞTİ.",
+      "confirmationDateKub": "19/08/2022",
+      "confirmationDateKt": "19/08/2022",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/nexium20kubtemizkopya_d9a4c488-5b04-4c67-8450-8256d08bf403.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/nexium20kttemizkopya_7c59766f-b4b8-412c-b35e-86d4a16e6d51.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/nexium20kttemizkopya_7c59766f-b4b8-412c-b35e-86d4a16e6d51.pdf",
+        "file": "nexium_1_kt.pdf",
+        "sha256": "91126b053e92b402f08da7ea78c0cd411bcfcc8d1a7d8cbae00b58cb819bb400",
+        "pages": 11,
+        "approval_date": "19/08/2022"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/nexium20kubtemizkopya_d9a4c488-5b04-4c67-8450-8256d08bf403.pdf",
+        "file": "nexium_1_kub.pdf",
+        "sha256": "3ef26c4da48e2d466978b5e310dbca6e48610bac92584f1219a1c64fbb9c2b10",
+        "pages": 17,
+        "approval_date": "19/08/2022"
+      }
+    ]
+  },
+  {
+    "id": "panto_34",
+    "registry": {
+      "name": "PANTO 40 MG ENTERIK KAPLI TABLET",
+      "element": "PANTOPRAZOL",
+      "firmName": "SANDOZ İLAÇ SAN.VE TİC .A.Ş.",
+      "confirmationDateKub": "01/06/2020",
+      "confirmationDateKt": "01/06/2020",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KBPANTO_232d1308-7253-476e-9bec-dc17f8ccfb15.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KTPANTO_b33e23e1-d5ea-4c31-b6fe-3acdeede3556.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KTPANTO_b33e23e1-d5ea-4c31-b6fe-3acdeede3556.pdf",
+        "file": "panto_34_kt.pdf",
+        "sha256": "3bfca01452a29394785cccdca039ac6af2a28c8660e80ca1ffe62797764f6309",
+        "pages": 8,
+        "approval_date": "01/06/2020"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KBPANTO_232d1308-7253-476e-9bec-dc17f8ccfb15.pdf",
+        "file": "panto_34_kub.pdf",
+        "sha256": "840e7d4bd7007a152d02f1e070c36c6115c124cd859813c972eefa6818868953",
+        "pages": 15,
+        "approval_date": "01/06/2020"
+      }
+    ]
+  },
+  {
+    "id": "lansor_1",
+    "registry": {
+      "name": "LANSOR 30 MG MİKROPELLET KAPSÜL",
+      "element": "LANSOPRAZOL",
+      "firmName": "SANOVEL İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "24/01/2022",
+      "confirmationDateKt": "24/01/2022",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/TTCKOnaylKBLANSOR30MG_4f756b96-3fd9-4639-90ac-b26107ba89c8.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/TTCKOnaylKTLANSOR30MG_47faa2fd-0ca4-412a-a561-654be268a213.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/TTCKOnaylKTLANSOR30MG_47faa2fd-0ca4-412a-a561-654be268a213.pdf",
+        "file": "lansor_1_kt.pdf",
+        "sha256": "2bde2f3c9f8d9223d011ebb0dbab1a70120b23fd575507c093db3bf997d9d552",
+        "pages": 10,
+        "approval_date": "24/01/2022"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2022/kubKtAttachments/TTCKOnaylKBLANSOR30MG_4f756b96-3fd9-4639-90ac-b26107ba89c8.pdf",
+        "file": "lansor_1_kub.pdf",
+        "sha256": "8704ba0fd864dbec010b77faef5a732a14f663398cff7fc5797bab492e0fa386",
+        "pages": 15,
+        "approval_date": "24/01/2022"
+      }
+    ]
+  },
+  {
+    "id": "zyrtec_1",
+    "registry": {
+      "name": "ZYRTEC 10 MG FİLM KAPLI TABLET",
+      "element": "SETİRİZİN HCL",
+      "firmName": "UCB PHARMA A.Ş.",
+      "confirmationDateKub": "04/05/2023",
+      "confirmationDateKt": "04/05/2023",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ZYRTECTABLETKB_272ea4d6-570c-4066-be19-079cec472586.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ZYRTECTABLETKT_aabb6ce8-e022-4899-8da0-f888034594a1.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ZYRTECTABLETKT_aabb6ce8-e022-4899-8da0-f888034594a1.pdf",
+        "file": "zyrtec_1_kt.pdf",
+        "sha256": "18e0feebc9f3157ebfa5675d1677ce7a3b794194d1186a18a636a8f65832280a",
+        "pages": 7,
+        "approval_date": "04/05/2023"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ZYRTECTABLETKB_272ea4d6-570c-4066-be19-079cec472586.pdf",
+        "file": "zyrtec_1_kub.pdf",
+        "sha256": "463abefb6cfe2baeb236badd8eb0e6aaca555afb182e509a53147f17ccc002c6",
+        "pages": 11,
+        "approval_date": "04/05/2023"
+      }
+    ]
+  },
+  {
+    "id": "aerius_1",
+    "registry": {
+      "name": "AERİUS 5 MG FİLM KAPLI TABLET",
+      "element": "DESLORATADİN",
+      "firmName": "ORGANON TURKEY İLAÇLARI LİMİTED ŞİRKETİ",
+      "confirmationDateKub": "07/02/2023",
+      "confirmationDateKt": "07/02/2023",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/uygunkbaeriustb_e98c73c8-77ad-4f1a-984a-6e145b0291ec.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/uygunktaeriustb_ae9c13f0-bb2f-4001-aa9c-789c35826cc9.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/uygunktaeriustb_ae9c13f0-bb2f-4001-aa9c-789c35826cc9.pdf",
+        "file": "aerius_1_kt.pdf",
+        "sha256": "259af4e1f080c2fca7849e3c26dd7f382fc6c031158e198508f856754f1fb24e",
+        "pages": 6,
+        "approval_date": "07/02/2023"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/uygunkbaeriustb_e98c73c8-77ad-4f1a-984a-6e145b0291ec.pdf",
+        "file": "aerius_1_kub.pdf",
+        "sha256": "9aea0ed2bca56ccdc4415af2feb6144591942be1ba27baedb3e504165041a3b0",
+        "pages": 9,
+        "approval_date": "07/02/2023"
+      }
+    ]
+  },
+  {
+    "id": "claritine_0",
+    "registry": {
+      "name": "CLARITINE 10 MG TABLET",
+      "element": "LORATADIN",
+      "firmName": "MERCK SHARP DOHME ILAÇLARI LTD. ŞTI.",
+      "confirmationDateKub": "02/06/2021",
+      "confirmationDateKt": "02/06/2021",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/ClaritinetabletKB_db5210bf-3c68-4edb-8b64-8ea09c1f1537.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/ClaritinetabletKT_169032a3-a7a9-49f0-a4a5-ae34aa3740e6.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/ClaritinetabletKT_169032a3-a7a9-49f0-a4a5-ae34aa3740e6.pdf",
+        "file": "claritine_0_kt.pdf",
+        "sha256": "f317c41b0f4e54eaf32f3e179f81987a325cd3385d3434a00c090d00ebc7207a",
+        "pages": 7,
+        "approval_date": "02/06/2021"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2021/kubKtAttachments/ClaritinetabletKB_db5210bf-3c68-4edb-8b64-8ea09c1f1537.pdf",
+        "file": "claritine_0_kub.pdf",
+        "sha256": "094ff4df655946941f769c1ce6269c7833a456af9453eb596ebbbea3a400a2bb",
+        "pages": 9,
+        "approval_date": "02/06/2021"
+      }
+    ]
+  },
+  {
+    "id": "ventolin_1",
+    "registry": {
+      "name": "VENTOLIN 100 MCG BASINÇLI INHALASYON SUSPANSIYONU",
+      "element": "SALBUTAMOL",
+      "firmName": "GLAXOSMITHKLINE ILAÇLARI SAN. VE TIC. A.Ş.",
+      "confirmationDateKub": "03/07/2025",
+      "confirmationDateKt": "03/07/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKBVENTOLN100NH_03_07_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKTVENTOLN100NH_03_07_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKTVENTOLN100NH_03_07_2025.pdf",
+        "file": "ventolin_1_kt.pdf",
+        "sha256": "65f4017d9fbf4f5d1f0f1f473b704a406e90eb669c19783d0096829b7b71f85a",
+        "pages": 11,
+        "approval_date": "03/07/2025"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/TTCKOnaylKBVENTOLN100NH_03_07_2025.pdf",
+        "file": "ventolin_1_kub.pdf",
+        "sha256": "f1603b2992d5ffc7a8815f58dc3fb25c7106f278384ea084c8f3e773187a8584",
+        "pages": 11,
+        "approval_date": "03/07/2025"
+      }
+    ]
+  },
+  {
+    "id": "euthyrox_2",
+    "registry": {
+      "name": "EUTHYROX 50 MCG TABLET",
+      "element": "LEVOTIROKSIN SODYUM",
+      "firmName": "MERCK İLAÇ ECZA VE KİMYA TİC. A.Ş.",
+      "confirmationDateKub": "11/07/2023",
+      "confirmationDateKt": "11/07/2023",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/EUTHYROX50mcgtabletkub_dced05cc-de3c-40d2-b38a-1ac717bef4e0.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/EUTHYROX50mcgtabletkt_3ef4ab4b-1aad-4614-bf84-0e6477eb4a77.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/EUTHYROX50mcgtabletkt_3ef4ab4b-1aad-4614-bf84-0e6477eb4a77.pdf",
+        "file": "euthyrox_2_kt.pdf",
+        "sha256": "0ae3ab6ff254c87a74be24e13520d4a2b543d2d3057112a64eca1562308cf9fc",
+        "pages": 9,
+        "approval_date": "11/07/2023"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/EUTHYROX50mcgtabletkub_dced05cc-de3c-40d2-b38a-1ac717bef4e0.pdf",
+        "file": "euthyrox_2_kub.pdf",
+        "sha256": "924b6036cd6d2cd07b83c1419b6d86b4b33e750e1cb1a52db4d1a4dbeb67a460",
+        "pages": 11,
+        "approval_date": "11/07/2023"
+      }
+    ]
+  },
+  {
+    "id": "beloc_0",
+    "registry": {
+      "name": "BELOC ZOK 50 MG KONTROLLÜ SALIMLI FİLM KAPLI TABLET",
+      "element": "METOPROLOL SÜKSİNAT",
+      "firmName": "ASTRAZENECA İLAÇ SAN. VE TİC. LTD. ŞTİ.",
+      "confirmationDateKub": "26/11/2024",
+      "confirmationDateKt": "26/11/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/yaynlanacakbelok501311kub_02_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/yaynlanacakbeloc501312kt_02_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/yaynlanacakbeloc501312kt_02_05_2025.pdf",
+        "file": "beloc_0_kt.pdf",
+        "sha256": "ec9977dea6ec0be0276d34b784e81d2f052af7825aff4948098aaf4f8db7d973",
+        "pages": 7,
+        "approval_date": "26/11/2024"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/yaynlanacakbelok501311kub_02_05_2025.pdf",
+        "file": "beloc_0_kub.pdf",
+        "sha256": "0a1b7c8a8724e053a8de72ae8fb2f43a2cce7e9db713b9cb2cba8ba52fee3e1f",
+        "pages": 12,
+        "approval_date": "26/11/2024"
+      }
+    ]
+  },
+  {
+    "id": "cipralex_0",
+    "registry": {
+      "name": "CIPRALEX 10 MG FILM KAPLI TABLET",
+      "element": "ESSITALOPRAM",
+      "firmName": "LUNDBECK İLAÇ TİC. LTD. ŞTİ.",
+      "confirmationDateKub": "19/07/2024",
+      "confirmationDateKt": "19/07/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/10kub_8bdb22b3-3328-4af6-95a5-c79f26746f2c.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/10kt_0d9e728e-dbec-4968-a95d-485299dcc974.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-18",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/10kt_0d9e728e-dbec-4968-a95d-485299dcc974.pdf",
+        "file": "cipralex_0_kt.pdf",
+        "sha256": "8139d659a56239fa9831b3fb4881ced18467e7ec6bd493a3eea173caf0efdd8e",
+        "pages": 12,
+        "approval_date": "19/07/2024"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/10kub_8bdb22b3-3328-4af6-95a5-c79f26746f2c.pdf",
+        "file": "cipralex_0_kub.pdf",
+        "sha256": "0cda92af2e95e1f702e883c383c02998246058291d19fd4007ec0c22b621ca76",
+        "pages": 18,
+        "approval_date": "19/07/2024"
+      }
+    ]
+  },
+  {
+    "id": "calpol_1",
+    "registry": {
+      "name": "CALPOL  120MG/5ML SÜSPANSİYON",
+      "element": "PARASETAMOL",
+      "firmName": "GLAXOSMITHKLINE ILAÇLARI SAN. VE TIC. A.Ş.",
+      "confirmationDateKub": "25/09/2024",
+      "confirmationDateKt": "25/09/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/kubtemiz_65075bb4-040b-48e0-86f1-932205ce52d2.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/kttemiz_94c2e549-fcd0-43b3-a044-7b236c233893.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-26",
+    "index_file": "expansion_20261019/refresh_20261026/CALPOL.json",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/kttemiz_94c2e549-fcd0-43b3-a044-7b236c233893.pdf",
+        "file": "expansion_20261019/calpol_1_kt.pdf",
+        "sha256": "b455439a9ee231807883926a25f76e10ff2a52f160c5c42002396016bd5c9d73",
+        "pages": 8,
+        "approval_date": "25/09/2024"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/kubtemiz_65075bb4-040b-48e0-86f1-932205ce52d2.pdf",
+        "file": "expansion_20261019/calpol_1_kub.pdf",
+        "sha256": "da424fb9c4699ccca18fbf12fd97658a250adb5cb1840460702d10a1566f1009",
+        "pages": 12,
+        "approval_date": "25/09/2024"
+      }
+    ]
+  },
+  {
+    "id": "dolorex_0",
+    "registry": {
+      "name": "DOLOREX 50 MG KAPLI TABLET",
+      "element": "DİKLOFENAK POTASYUM",
+      "firmName": "ABDİ İBRAHİM İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "26/12/2025",
+      "confirmationDateKt": "26/12/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/ONAYLIKB_20_01_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/ONAYLIKT_20_01_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-26",
+    "index_file": "expansion_20261019/refresh_20261026/DOLOREX.json",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/ONAYLIKT_20_01_2026.pdf",
+        "file": "expansion_20261019/dolorex_0_kt.pdf",
+        "sha256": "eaf5cdb4ec7a9dd274280b232356e49f6d970b651bd58392c725f685c3573438",
+        "pages": 13,
+        "approval_date": "26/12/2025"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/ONAYLIKB_20_01_2026.pdf",
+        "file": "expansion_20261019/dolorex_0_kub.pdf",
+        "sha256": "49c91494d4ba229b1aa83169309201a921090f8826f549cf8f400d78b4604c97",
+        "pages": 19,
+        "approval_date": "26/12/2025"
+      }
+    ]
+  },
+  {
+    "id": "brufen_1",
+    "registry": {
+      "name": "BRUFEN 400 MG FILM KAPLI TABLET",
+      "element": "İBUPROFEN",
+      "firmName": "ABBOTT LABORATUARLARI İTHALAT İHRACAT VE TİCARET LİMİTED ŞİRKETİ",
+      "confirmationDateKub": "22/04/2025",
+      "confirmationDateKt": "22/04/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/400kub_05_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/400kt_05_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-26",
+    "index_file": "expansion_20261019/refresh_20261026/BRUFEN.json",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/400kt_05_05_2025.pdf",
+        "file": "expansion_20261019/brufen_1_kt.pdf",
+        "sha256": "2856f80661fc6e09833b210534f43b1539db2e2b25b1384cd9ef54f877998102",
+        "pages": 12,
+        "approval_date": "22/04/2025"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/400kub_05_05_2025.pdf",
+        "file": "expansion_20261019/brufen_1_kub.pdf",
+        "sha256": "ba748babfbea97838d1c324aa66b56fcb71a2e97b66f27f852226aaf02b5f6e4",
+        "pages": 21,
+        "approval_date": "22/04/2025"
+      }
+    ]
+  },
+  {
+    "id": "klamoks_2",
+    "registry": {
+      "name": "KLAMOKS 500 MG/125 MG FILM KAPLı TABLET",
+      "element": "AMOKSISILIN VE KLAVULANIK ASIT",
+      "firmName": "BİLİM İLAÇ SANAYİİ VE TİCARET ANONİM ŞİRKETİ",
+      "confirmationDateKub": "22/09/2026",
+      "confirmationDateKt": "22/09/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/KLAMOKSUYGUNKB_697571d8-7214-467f-87f5-55b380e507db.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/KLAMOKSUYGUNKT_6b4207fe-f13f-4c9d-87a8-0e11dbcc3b6a.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-26",
+    "index_file": "expansion_20261019/refresh_20261026/KLAMOKS.json",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/KLAMOKSUYGUNKT_6b4207fe-f13f-4c9d-87a8-0e11dbcc3b6a.pdf",
+        "file": "expansion_20261019/klamoks_2_kt.pdf",
+        "sha256": "877fe15050732f1915b40be6ed13e0b845b2bba59c18b882ef9c55dec74b1608",
+        "pages": 9,
+        "approval_date": "22/09/2026"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/KLAMOKSUYGUNKB_697571d8-7214-467f-87f5-55b380e507db.pdf",
+        "file": "expansion_20261019/klamoks_2_kub.pdf",
+        "sha256": "76a7bc21c336e1bf112c0bd36a4a2c0c1909d90eab7dfa67d9b7a7d28a4ae237",
+        "pages": 16,
+        "approval_date": "22/09/2026"
+      }
+    ]
+  },
+  {
+    "id": "amoklavin_2",
+    "registry": {
+      "name": "AMOKLAVİN 875 MG/ 125 MG FILM KAPLı TABLET",
+      "element": "AMOKSISILIN-KLAVULANIK ASIT",
+      "firmName": "DEVA HOLDING A.Ş.",
+      "confirmationDateKub": "22/04/2025",
+      "confirmationDateKt": "22/04/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/UYGUNKBAMOKLAVNBID1000_28_04_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/UYGUNKTAMOKLAVNBID1000_28_04_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-26",
+    "index_file": "expansion_20261019/refresh_20261026/AMOKLAVIN.json",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/UYGUNKTAMOKLAVNBID1000_28_04_2025.pdf",
+        "file": "expansion_20261019/amoklavin_2_kt.pdf",
+        "sha256": "0851900b72b0d7c8eeb6536d8023c73fb0f34969bb24f4832ef3efe28cc309b0",
+        "pages": 9,
+        "approval_date": "22/04/2025"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/UYGUNKBAMOKLAVNBID1000_28_04_2025.pdf",
+        "file": "expansion_20261019/amoklavin_2_kub.pdf",
+        "sha256": "a46c5f6cded87dac7e1b97a9b7203808b1e42269270d728bea8c9332e271f32b",
+        "pages": 17,
+        "approval_date": "22/04/2025"
+      }
+    ]
+  },
+  {
+    "id": "cipro_6",
+    "registry": {
+      "name": "CIPRO 500 MG FILM TABLET",
+      "element": "SIPROFLOKSASIN HIDROKLORüR",
+      "firmName": "BİOFARMA İLAÇ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "confirmationDateKub": "25/08/2023",
+      "confirmationDateKt": "25/08/2023",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/kubtemizcipro500_fd8c2b56-6c17-4c20-9bcb-ccb089dbb42b.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/kttemizcipro500_0291af2b-d834-451f-b726-596b2ca549ef.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-26",
+    "index_file": "expansion_20261019/refresh_20261026/CIPRO.json",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/kttemizcipro500_0291af2b-d834-451f-b726-596b2ca549ef.pdf",
+        "file": "expansion_20261019/cipro_6_kt.pdf",
+        "sha256": "8d398c740c41d946201e5470e9732081267957bdc62db5e74d55227a4f62024b",
+        "pages": 16,
+        "approval_date": "25/08/2023"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/kubtemizcipro500_fd8c2b56-6c17-4c20-9bcb-ccb089dbb42b.pdf",
+        "file": "expansion_20261019/cipro_6_kub.pdf",
+        "sha256": "0724a04a12455a66ddb30af4194b8caecb89c341709b57afbb5f22b7c4ebcfcf",
+        "pages": 30,
+        "approval_date": "25/08/2023"
+      }
+    ]
+  },
+  {
+    "id": "flagyl_1",
+    "registry": {
+      "name": "FLAGYL 500 MG FILM KAPLı TABLET",
+      "element": "METRONIDAZOL",
+      "firmName": "FİDİA PHARMA TURKEY İLAÇ SAN. VE TİC. A.Ş.",
+      "confirmationDateKub": "10/03/2026",
+      "confirmationDateKt": "10/03/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/flagy500ek2kub_15_04_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/flagy500ek3kt_15_04_2026.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-26",
+    "index_file": "expansion_20261019/refresh_20261026/FLAGYL.json",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/flagy500ek3kt_15_04_2026.pdf",
+        "file": "expansion_20261019/flagyl_1_kt.pdf",
+        "sha256": "64e3283fdb514259b87fe41e5626f5ef8c0c645a73722b592fdc12fbaa3b3ff6",
+        "pages": 9,
+        "approval_date": "10/03/2026"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/flagy500ek2kub_15_04_2026.pdf",
+        "file": "expansion_20261019/flagyl_1_kub.pdf",
+        "sha256": "ad82804fb2ba364d65f7de098d499362caf1e7e92458dc194c183191e4daa117",
+        "pages": 11,
+        "approval_date": "10/03/2026"
+      }
+    ]
+  },
+  {
+    "id": "monodoks_0",
+    "registry": {
+      "name": "MONODOKS 100 MG KAPSÜL",
+      "element": "DOKSİSİLİN",
+      "firmName": "DEVA HOLDİNG A.Ş.",
+      "confirmationDateKub": "07/11/2018",
+      "confirmationDateKt": "07/11/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/fJ6by4WWDn99v.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/yGhHPLLfCREuo5.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-26",
+    "index_file": "expansion_20261019/refresh_20261026/MONODOKS.json",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/kubKtAttachments/yGhHPLLfCREuo5.pdf",
+        "file": "expansion_20261019/monodoks_0_kt.pdf",
+        "sha256": "9689302c809e8a298ee99d3d2334f2c8db295ac0344730ec104d2a2b3453c6d7",
+        "pages": 7,
+        "approval_date": "07/11/2018"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/kubKtAttachments/fJ6by4WWDn99v.pdf",
+        "file": "expansion_20261019/monodoks_0_kub.pdf",
+        "sha256": "1d5b20cc743d92e973eb712cb1e34f91523ce68e1734b60a5db0bf112c1778f0",
+        "pages": 13,
+        "approval_date": "07/11/2018"
+      }
+    ]
+  },
+  {
+    "id": "pantpas_1",
+    "registry": {
+      "name": "PANTPAS 40 MG ENTERİK KAPLI TABLET",
+      "element": "PANTOPRAZOL SODYUM",
+      "firmName": "ACİNO TURKEY İLAÇ A.Ş.",
+      "confirmationDateKub": "30/10/2020",
+      "confirmationDateKt": "30/10/2020",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KUBPantpastablet_2ffae829-8bd3-4bd8-bfc5-4aaedf2de5ea.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KTPantpastablet_d224a33e-62ba-4090-86b8-226e104818a7.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-26",
+    "index_file": "expansion_20261019/refresh_20261026/PANTPAS.json",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KTPantpastablet_d224a33e-62ba-4090-86b8-226e104818a7.pdf",
+        "file": "expansion_20261019/pantpas_1_kt.pdf",
+        "sha256": "3e8cf22aa98bda8dcaf04f90f316ebc28cfb8d127b40c642cbbcde287e325c0a",
+        "pages": 8,
+        "approval_date": "30/10/2020"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2020/kubKtAttachments/KUBPantpastablet_2ffae829-8bd3-4bd8-bfc5-4aaedf2de5ea.pdf",
+        "file": "expansion_20261019/pantpas_1_kub.pdf",
+        "sha256": "569a87548785684ca45e4df9e2523b062dd7ae3327cf5ecab89e4aa2f4d5dbba",
+        "pages": 14,
+        "approval_date": "30/10/2020"
+      }
+    ]
+  },
+  {
+    "id": "telfast_0",
+    "registry": {
+      "name": "TELFAST 120 MG FILM TABLET",
+      "element": "Feksofenadin HCl",
+      "firmName": "",
+      "confirmationDateKub": "16/11/2011",
+      "confirmationDateKt": "16/11/2011",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/4c93e25b36952.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/5f22ca6537457.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-26",
+    "index_file": "expansion_20261019/refresh_20261026/TELFAST.json",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/kubKtAttachments/5f22ca6537457.pdf",
+        "file": "expansion_20261019/telfast_0_kt.pdf",
+        "sha256": "3f5cbcd42070e9ae3bc42950b72445856869c213f91f954d7c2b1f51e491bcac",
+        "pages": 4,
+        "approval_date": "16/11/2011"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/kubKtAttachments/4c93e25b36952.pdf",
+        "file": "expansion_20261019/telfast_0_kub.pdf",
+        "sha256": "a9a81bf42498ac7307f5f0e633081b838b11c9202ae85796f70fa3560561ffc0",
+        "pages": 5,
+        "approval_date": "16/11/2011"
+      }
+    ]
+  },
+  {
+    "id": "pulmicort_1",
+    "registry": {
+      "name": "PULMICORT TURBUHALER 200 MCG",
+      "element": "BUDESONID",
+      "firmName": "ASTRAZENECA İLAÇ SAN.VE TİC.LTD.ŞTİ.",
+      "confirmationDateKub": "05/06/2018",
+      "confirmationDateKt": "05/06/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/Rz3dw4TxNGS1D.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/Zi0pmNMhFXpGW9.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-26",
+    "index_file": "expansion_20261019/refresh_20261026/PULMICORT.json",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/kubKtAttachments/Zi0pmNMhFXpGW9.pdf",
+        "file": "expansion_20261019/pulmicort_1_kt.pdf",
+        "sha256": "e9fb2a37dc087fba599ca6821869933285bdbd9ee36e7d8e149c02ba7ff6a6e5",
+        "pages": 12,
+        "approval_date": "05/06/2018"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/kubKtAttachments/Rz3dw4TxNGS1D.pdf",
+        "file": "expansion_20261019/pulmicort_1_kub.pdf",
+        "sha256": "f22ab8c9c610e24228c1cac376eb5f14c6a9f3c199cb4ef8cc9e451162c1a4c3",
+        "pages": 14,
+        "approval_date": "05/06/2018"
+      }
+    ]
+  },
+  {
+    "id": "singulair_2",
+    "registry": {
+      "name": "SINGULAIR 10 MG FILM KAPLI TABLET",
+      "element": "MONTELUKAST SODYUM",
+      "firmName": "ORGANON TURKEY İLAÇLARI LTD. ŞTİ.",
+      "confirmationDateKub": "27/05/2025",
+      "confirmationDateKt": "27/05/2025",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/10mgkb_29_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/10mgkt_29_05_2025.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-26",
+    "index_file": "expansion_20261019/refresh_20261026/SINGULAIR.json",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/10mgkt_29_05_2025.pdf",
+        "file": "expansion_20261019/singulair_2_kt.pdf",
+        "sha256": "6ff381aa9145eca15372228f23437773a00294116f43ae58dd5a2a6865049ffa",
+        "pages": 7,
+        "approval_date": "27/05/2025"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2025/kubKtAttachments/10mgkb_29_05_2025.pdf",
+        "file": "expansion_20261019/singulair_2_kub.pdf",
+        "sha256": "4a0050767ea5c29c47710e886c02a049e4fa104b00b3ae0bbb2fc3c2af5f439a",
+        "pages": 11,
+        "approval_date": "27/05/2025"
+      }
+    ]
+  },
+  {
+    "id": "glifor_4",
+    "registry": {
+      "name": "GLİFOR 1000 MG FİLM TABLET",
+      "element": "METFORMİN HİDROKLORÜR",
+      "firmName": "BILIM ILAÇ SAN. VE TIC. A.Ş.",
+      "confirmationDateKub": "15/10/2018",
+      "confirmationDateKt": "15/10/2018",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/dJZO1IGfwwHJz.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/kubKtAttachments/LflbSKQYEZOIcS.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-26",
+    "index_file": "expansion_20261019/refresh_20261026/GLIFOR.json",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/kubKtAttachments/LflbSKQYEZOIcS.pdf",
+        "file": "expansion_20261019/glifor_4_kt.pdf",
+        "sha256": "e3361f1ff7c01826b927b01b3888fca86336b8a553124bb5f5359bb4d34a49de",
+        "pages": 11,
+        "approval_date": "15/10/2018"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/kubKtAttachments/dJZO1IGfwwHJz.pdf",
+        "file": "expansion_20261019/glifor_4_kub.pdf",
+        "sha256": "d542f7698eb267cc21672352fe8df14b94963b79c7a7d71d9e330e0c850018b8",
+        "pages": 13,
+        "approval_date": "15/10/2018"
+      }
+    ]
+  },
+  {
+    "id": "norvasc_4",
+    "registry": {
+      "name": "NORVASC 5 MG TABLET",
+      "element": "AMLODIPIN BESILAT",
+      "firmName": "VİATRİS İLAÇLARI LTD.ŞTİ.",
+      "confirmationDateKub": "06/08/2024",
+      "confirmationDateKt": "06/08/2024",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/NORVASC5KB_b26a49b7-e543-4308-a5db-761fa5a03af0.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/NORVASC5KT_55487c81-16a5-45e1-9cdc-c2964ede47ed.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-26",
+    "index_file": "expansion_20261019/refresh_20261026/NORVASC.json",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/NORVASC5KT_55487c81-16a5-45e1-9cdc-c2964ede47ed.pdf",
+        "file": "expansion_20261019/norvasc_4_kt.pdf",
+        "sha256": "b52bbbbc0f10ec1f79c07961a824d0f5fea05b87e65e09aac494f3401156e017",
+        "pages": 8,
+        "approval_date": "06/08/2024"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2024/kubKtAttachments/NORVASC5KB_b26a49b7-e543-4308-a5db-761fa5a03af0.pdf",
+        "file": "expansion_20261019/norvasc_4_kub.pdf",
+        "sha256": "5dfbf578aea1355df037047238618c743e63fc7923819ae8fb5065b517731bb9",
+        "pages": 15,
+        "approval_date": "06/08/2024"
+      }
+    ]
+  },
+  {
+    "id": "vermidon_20261026_genveon",
+    "registry": {
+      "name": "VERMIDON 500/30 MG TABLET (ÜRETIM YERI: GENVEON İLAç SAN. VE TIC. A.Ş.)",
+      "element": "PARASETAMOL + KAFEIN",
+      "firmName": "SANDOZ İLAÇ SANAYİ VE TİCARET A.Ş.",
+      "confirmationDateKub": "21/10/2026",
+      "confirmationDateKt": "21/10/2026",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVermidonKUBtemiz_fdd7bc4f-55f8-4aa5-851d-8a8c245dbb95.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVermidonKTgebze1temiz_ceeb7bbe-9137-4c4b-ae95-d605ea81119f.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    "checked_on": "2026-10-26",
+    "index_file": "expansion_20261019/refresh_20261026/VERMIDON.json",
+    "documents": [
+      {
+        "kind": "KT",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVermidonKTgebze1temiz_ceeb7bbe-9137-4c4b-ae95-d605ea81119f.pdf",
+        "file": "expansion_20261019/vermidon_20261026_genveon_kt.pdf",
+        "sha256": "32562dcbe9bec525e607483d14d64a4021e867fb99eaadb9b80c745cace8491f",
+        "pages": 9,
+        "approval_date": "21/10/2026"
+      },
+      {
+        "kind": "KUB",
+        "url": "https://titck.gov.tr/storage/Archive/2026/kubKtAttachments/EkVermidonKUBtemiz_fdd7bc4f-55f8-4aa5-851d-8a8c245dbb95.pdf",
+        "file": "expansion_20261019/vermidon_20261026_genveon_kub.pdf",
+        "sha256": "9e8dd9e2414d6508b6aecc270101efb34599036961f9a60008a7deaec37534f6",
+        "pages": 13,
+        "approval_date": "21/10/2026"
+      }
+    ]
+  }
+]

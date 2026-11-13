@@ -1,0 +1,34 @@
+{
+  "draw": 1,
+  "recordsTotal": 15833,
+  "recordsFiltered": 3,
+  "data": [
+    {
+      "name": "ZYRTEC 10 MG/ML ORAL DAMLA",
+      "element": "SETİRİZİN DİHİDROKLORÜR",
+      "firmName": "UCB PHARMA A.Ş.",
+      "confirmationDateKub": "05/05/2023",
+      "confirmationDateKt": "05/05/2023",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ZYRTECoraldamlaKB_969515b9-71d7-4763-a052-7882230a628f.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ZYRTECoraldamlaKT_31ebbd6d-0507-40ce-a4da-aa9f7aac2ff9.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ZYRTEC 10 MG FİLM KAPLI TABLET",
+      "element": "SETİRİZİN HCL",
+      "firmName": "UCB PHARMA A.Ş.",
+      "confirmationDateKub": "04/05/2023",
+      "confirmationDateKt": "04/05/2023",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ZYRTECTABLETKB_272ea4d6-570c-4066-be19-079cec472586.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ZYRTECTABLETKT_aabb6ce8-e022-4899-8da0-f888034594a1.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    },
+    {
+      "name": "ZYRTEC 1 MG/ML ŞURUP",
+      "element": "SETİRİZİN DİHİDROKLORÜR",
+      "firmName": "UCB PHARMA A.Ş.",
+      "confirmationDateKub": "04/05/2023",
+      "confirmationDateKt": "04/05/2023",
+      "documentPathKub": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ZYRTECURUPKB_7d1491f1-6f05-45fa-8bee-a6960887b538.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>",
+      "documentPathKt": "<div class=\"cell text-center\"><a href=\"https://titck.gov.tr/storage/Archive/2023/kubKtAttachments/ZYRTECURUPKT_93d04991-c7ed-4ba2-a210-8305f4265930.pdf\" class=\"badge\" target=\"_blank\">PDF</a></div>"
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+[
+  {
+    "id": "single_headache",
+    "positive": [
+      "headache"
+    ],
+    "expected_status": [
+      "need_more_information"
+    ],
+    "expected_family": [],
+    "purpose": "Tek belirtiden ciddi hastalık sıralamama."
+  },
+  {
+    "id": "single_cough",
+    "positive": [
+      "cough"
+    ],
+    "expected_status": [
+      "need_more_information"
+    ],
+    "expected_family": [],
+    "purpose": "Tek belirtiden ciddi hastalık sıralamama."
+  },
+  {
+    "id": "single_fever",
+    "positive": [
+      "fever"
+    ],
+    "expected_status": [
+      "need_more_information"
+    ],
+    "expected_family": [],
+    "purpose": "Tek belirtiden ciddi hastalık sıralamama."
+  },
+  {
+    "id": "single_high_fever",
+    "positive": [
+      "high_fever"
+    ],
+    "expected_status": [
+      "need_more_information"
+    ],
+    "expected_family": [],
+    "purpose": "Tek belirtiden ciddi hastalık sıralamama."
+  },
+  {
+    "id": "single_runny_nose",
+    "positive": [
+      "runny_nose"
+    ],
+    "expected_status": [
+      "need_more_information"
+    ],
+    "expected_family": [],
+    "purpose": "Tek belirtiden ciddi hastalık sıralamama."
+  },
+  {
+    "id": "single_abdominal_pain",
+    "positive": [
+      "abdominal_pain"
+    ],
+    "expected_status": [
+      "need_more_information"
+    ],
+    "expected_family": [],
+    "purpose": "Tek belirtiden ciddi hastalık sıralamama."
+  },
+  {
+    "id": "single_palpitations",
+    "positive": [
+      "palpitations"
+    ],
+    "expected_status": [
+      "need_more_information"
+    ],
+    "expected_family": [],
+    "purpose": "Tek belirtiden ciddi hastalık sıralamama."
+  },
+  {
+    "id": "empty",
+    "positive": [],
+    "expected_status": [
+      "need_more_information"
+    ]
+  },
+  {
+    "id": "unknown_only",
+    "positive": [
+      "unrecognized_test_token"
+    ],
+    "expected_status": [
+      "need_more_information"
+    ]
+  },
+  {
+    "id": "low_match",
+    "positive": [
+      "headache",
+      "blackheads",
+      "blood_in_urine"
+    ],
+    "expected_status": [
+      "low_compatibility"
+    ]
+  },
+  {
+    "id": "tension_scenario",
+    "positive": [
+      "headache",
+      "neck_tension"
+    ],
+    "expected_status": [
+      "possible_conditions"
+    ],
+    "expected_family": [
+      "Tension-type headache"
+    ]
+  },
+  {
+    "id": "cough_runny_fever",
+    "positive": [
+      "cough",
+      "runny_nose",
+      "fever"
+    ],
+    "expected_status": [
+      "possible_conditions",
+      "ambiguous"
+    ],
+    "expected_family": [
+      "Acute bronchitis",
+      "Acute sinusitis",
+      "Influenza",
+      "COVID-19",
+      "Common Cold"
+    ]
+  },
+  {
+    "id": "abdominal_diarrhoea",
+    "positive": [
+      "abdominal_pain",
+      "diarrhoea"
+    ],
+    "expected_status": [
+      "possible_conditions",
+      "ambiguous"
+    ],
+    "expected_family": [
+      "Foodborne illness",
+      "Irritable bowel syndrome",
+      "Lactose intolerance",
+      "hepatitis A",
+      "Typhoid"
+    ]
+  },
+  {
+    "id": "panic_like_no_red_flags",
+    "positive": [
+      "palpitations",
+      "trembling",
+      "restlessness"
+    ],
+    "expected_status": [
+      "possible_conditions",
+      "ambiguous",
+      "low_compatibility"
+    ],
+    "expected_family": [
+      "Panic attack",
+      "Panic disorder",
+      "Generalized anxiety disorder",
+      "Hyperthyroidism"
+    ]
+  },
+  {
+    "id": "panic_with_chest_pain",
+    "positive": [
+      "palpitations",
+      "trembling",
+      "chest_pain",
+      "sweating"
+    ],
+    "expected_status": [
+      "emergency"
+    ]
+  },
+  {
+    "id": "chest_alone",
+    "positive": [
+      "chest_pain"
+    ],
+    "expected_status": [
+      "safety_clarification"
+    ]
+  },
+  {
+    "id": "severe_breathing",
+    "positive": [
+      "severe_difficulty_breathing"
+    ],
+    "expected_status": [
+      "emergency"
+    ]
+  },
+  {
+    "id": "sudden_face",
+    "positive": [
+      "sudden_face_droop"
+    ],
+    "expected_status": [
+      "emergency"
+    ]
+  },
+  {
+    "id": "sudden_weakness",
+    "positive": [
+      "sudden_one_sided_weakness"
+    ],
+    "expected_status": [
+      "emergency"
+    ]
+  },
+  {
+    "id": "sudden_speech",
+    "positive": [
+      "sudden_speech_difficulty"
+    ],
+    "expected_status": [
+      "emergency"
+    ]
+  },
+  {
+    "id": "breathlessness_unknown_severity",
+    "positive": [
+      "breathlessness"
+    ],
+    "expected_status": [
+      "safety_clarification"
+    ]
+  },
+  {
+    "id": "unknown_is_not_negative",
+    "positive": [
+      "headache",
+      "neck_tension"
+    ],
+    "uncertain": [
+      "scalp_tenderness"
+    ],
+    "expected_status": [
+      "possible_conditions"
+    ],
+    "expected_family": [
+      "Tension-type headache"
+    ]
+  },
+  {
+    "id": "conflicting_input",
+    "positive": [
+      "headache"
+    ],
+    "negative": [
+      "headache"
+    ],
+    "expected_status": [
+      "invalid_input"
+    ]
+  },
+  {
+    "id": "explicit_negative",
+    "positive": [
+      "headache",
+      "neck_tension"
+    ],
+    "negative": [
+      "scalp_tenderness"
+    ],
+    "expected_status": [
+      "possible_conditions",
+      "low_compatibility"
+    ]
+  },
+  {
+    "id": "turkish_alias",
+    "positive": [
+      "baş ağrısı"
+    ],
+    "expected_status": [
+      "need_more_information"
+    ]
+  },
+  {
+    "id": "turkish_emergency",
+    "positive": [
+      "ciddi nefes darlığı"
+    ],
+    "expected_status": [
+      "emergency"
+    ]
+  },
+  {
+    "id": "emergency_contradiction",
+    "positive": [
+      "sudden_face_droop"
+    ],
+    "negative": [
+      "sudden_face_droop"
+    ],
+    "expected_status": [
+      "emergency"
+    ]
+  },
+  {
+    "id": "chest_clarified_negative",
+    "positive": [
+      "chest_pain"
+    ],
+    "negative": [
+      "persistent_sudden_chest_pain",
+      "chest_pressure_radiating",
+      "severe_difficulty_breathing"
+    ],
+    "expected_status": [
+      "need_more_information"
+    ]
+  }
+]
