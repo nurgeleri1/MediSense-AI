@@ -16,6 +16,11 @@ except ImportError:
 @lru_cache(maxsize=1)
 def knowledge():return json.loads(Path(__file__).with_suffix('.json').read_text(encoding='utf-8'))
 
+# Frozen NHS care rules whose wording names specific symptoms. Show them only
+# when one of those symptoms was reported; medical_information.json stays
+# unchanged (SHA-pinned). Runny nose alone uses the neutral 'nose_rest' rule.
+NARROWED_CARE={'resp_rest':{'cough','sore_throat'}}
+
 
 def recommend(facts,candidates=(),context=None,triage=None,status='possible_conditions',focus=()):
     result={key:[] for key in ('care','avoid','doctor','warnings')}
@@ -41,6 +46,7 @@ def recommend(facts,candidates=(),context=None,triage=None,status='possible_cond
     for rule in old['care_rules']:
         matched=positive&canonical(rule.get('any_symptoms',[]),True)
         if not matched or rule.get('oral') and not oral:continue
+        if rule['id'] in NARROWED_CARE and not matched&canonical(NARROWED_CARE[rule['id']],True):continue
         if rule.get('any_conditions') and not diseases.intersection(rule['any_conditions']):continue
         refs=[source(rule['source'])]+[source(k) for k in rule.get('also_sources',[])]
         add('care','nhs_'+rule['id'],rule['text'],refs,matched)

@@ -162,6 +162,15 @@
       "sections": [
         "When and where to get medical help"
       ]
+    },
+    "cold": {
+      "id": "advice_cold",
+      "title": "NHS · Soğuk algınlığı",
+      "url": "https://www.nhs.uk/conditions/common-cold/",
+      "checked_on": "2026-10-17",
+      "sections": [
+        "How you can treat a cold yourself"
+      ]
     }
   },
   "rules": [
@@ -273,8 +282,7 @@
       "category": "avoid",
       "any": [
         "burning_micturition",
-        "painful_urination",
-        "frequent_urination"
+        "painful_urination"
       ],
       "text": "İdrar yakınmaları varken mesaneyi tahriş edebilen kahve, alkol ve meyve sularından kaçının.",
       "source": "urinary",
@@ -289,8 +297,7 @@
       "category": "care",
       "any": [
         "burning_micturition",
-        "painful_urination",
-        "frequent_urination"
+        "painful_urination"
       ],
       "oral": true,
       "text": "Dinlenin; rahatça yutabiliyorsanız ve sıvı kısıtlamanız yoksa yeterli su almaya özen gösterin. Bu, enfeksiyon tedavisinin yerine geçmez.",
@@ -306,8 +313,7 @@
       "category": "doctor",
       "any": [
         "burning_micturition",
-        "painful_urination",
-        "frequent_urination"
+        "painful_urination"
       ],
       "text": "İdrarda yanmanın nedenini değerlendirmek için sağlık uzmanına danışın. Ateş, titreme, yan veya bel ağrısı, kanlı idrar ya da gebelik varsa gecikmeden başvurun; bunların olmadığını varsaymıyorum.",
       "source": "urinary",
@@ -676,6 +682,21 @@
       "source": "gastritis",
       "conditions": [
         "gastritis"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "id": "nose_rest",
+      "category": "care",
+      "any": [
+        "runny_nose"
+      ],
+      "text": "Dinlenmeye zaman ayırın. Kendinizi iyi hissetmiyorsanız günlük temponuzu azaltın.",
+      "source": "cold",
+      "conditions": [],
+      "block_if": [
+        "cough",
+        "sore_throat"
       ],
       "verification_status": "verified"
     }
