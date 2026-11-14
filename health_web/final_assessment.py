@@ -28,6 +28,18 @@ def finish(chat,raw,recommendations,base=None,reason='question_limit'):
         parts.append('Şu ana kadar verdiğiniz bilgilere göre belirtileriniz en çok '+leader.get('display_name',leader['disease'])+' ile örtüşüyor. Ancak bu kesin tanı değildir.')
     elif candidates:
         parts.append('Belirtiler birkaç farklı durumla uyumlu; tek bir durumu güvenle öne çıkaramıyorum.')
+        # Name the already selected source-supported candidates (max 3, existing
+        # order). No scores, no new candidates, no forced single leader.
+        named=[]
+        for candidate in candidates:
+            if candidate.get('compatibility')!='supported':continue
+            matched=[LABELS.get(s,s).replace('I','ı').replace('İ','i').lower()
+                     for s in candidate.get('matched_symptoms',[])]
+            name=candidate.get('display_name',candidate['disease'])
+            named.append(name+(' ('+', '.join(matched)+')' if matched else ''))
+        if named:
+            parts[-1]+=(' Bildirdiğiniz belirtilerle kaynaklı ilişkisi bulunan durumlar: '+', '.join(named)+'. '
+                        'Bu liste ve sıralama klinik hastalık olasılığı göstermez.')
     else:
         parts.append('Anlattıklarınızla tek bir durumu güvenle öne çıkaramıyorum. Bu, yakınmalarınızın önemsiz olduğu anlamına gelmez.')
     # Assessment first, then a compact record of relevant observations.
