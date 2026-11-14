@@ -46,7 +46,8 @@ def catalog():
             for s in sorted(tokens) if s not in AMBIGUOUS]
 
 
-def create_app(suggester=None):
+def create_app(suggester=None, store=None):
+    """store: optional db.ChatStore. None (default, used by tests) keeps chats in memory only."""
     app = Flask(__name__)
     app.config.update(SECRET_KEY=secrets.token_hex(32), MAX_CONTENT_LENGTH=24*1024,
                       SESSION_COOKIE_NAME='medisense_session', SESSION_COOKIE_HTTPONLY=True,
@@ -118,9 +119,18 @@ def create_app(suggester=None):
             with guard:
                 current=state()
                 updated=deepcopy(current['chat'])
+                start=len(updated['messages'])
                 message=respond(updated,text,suggester or suggest_102,existing_assistant().EMERGENCY)
                 current['chat']=updated
-                return jsonify(message=message,chat=snapshot(updated))
+                state_view=snapshot(updated)
+                if store is not None:
+                    # Chat history is optional; a database failure never breaks the chat.
+                    try:
+                        current.setdefault('db_id',store.new_session_id())
+                        store.save_turn(current['db_id'],updated,state_view,start)
+                    except Exception:
+                        app.logger.exception('Chat history could not be saved')
+                return jsonify(message=message,chat=state_view)
         except (OSError,ValueError,RuntimeError):
             app.logger.exception('Chat evaluation failed')
             return jsonify(error='Mesajınız değerlendirilemedi; önceki sohbet korunuyor. Tekrar deneyebilirsiniz. Acil durumda 112’yi arayın.'),503
@@ -217,8 +227,13 @@ def create_app(suggester=None):
     @app.delete('/api/session')
     def reset():
         with guard:
-            states.pop(session.get('sid'),None)
+            previous=states.pop(session.get('sid'),None)
             session.clear()
+        if store is not None and previous and previous.get('db_id'):
+            try:
+                store.end_session(previous['db_id'])
+            except Exception:
+                app.logger.exception('Chat history session could not be closed')
         return jsonify(message='Seçimleriniz ve yanıtlarınız temizlendi.')
 
     @app.errorhandler(413)
@@ -229,4 +244,11 @@ def create_app(suggester=None):
 
 
 if __name__=='__main__':
-    create_app().run(host='127.0.0.1',port=5000,debug=False)
+    # Only the directly started app uses PostgreSQL (DATABASE_URL from .env).
+    try:
+        from .db import store_from_env
+    except ImportError:
+        from db import store_from_env
+    import logging
+    logging.basicConfig(level=logging.INFO)
+    create_app(store=store_from_env()).run(host='127.0.0.1',port=5000,debug=False)

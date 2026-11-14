@@ -18,6 +18,31 @@ python -B health_web/app.py
 terminalinde `Ctrl+C` ile kapatıp yeniden başlatın. Tarayıcı eski dosyaları
 gösterirse `Ctrl+F5` ile yenileyin. Yeni ana etkileşim serbest metin sohbetidir.
 
+### Sohbet geçmişi (yerel PostgreSQL)
+
+Sohbetler bu bilgisayardaki yerel PostgreSQL veritabanında saklanır; hiçbir uzak
+sunucuya gönderilmez. Kurulum:
+
+1. `medisense` veritabanını oluşturun: `CREATE DATABASE medisense;`
+2. Proje kökündeki `.env.example` dosyasını `.env` olarak kopyalayıp
+   `DATABASE_URL` içindeki şifreyi doldurun. `.env` Git'e eklenmez; şifre koda yazılmaz.
+3. Bağlantıyı test edip tabloları oluşturun:
+
+   ```powershell
+   python -B health_web/db.py
+   ```
+
+- **Saklanan veriler:** `chat_sessions` (oturum başlığı, durum, kaydedilen
+  belirtiler) ve `chat_messages` (kullanıcı ve asistan mesajları). Tarayıcı
+  çerezindeki oturum kimliği saklanmaz; her sohbete ayrı rastgele bir kimlik verilir.
+- **Otomatik silme:** Son etkinliği **30 günden eski** sohbetler ve mesajları,
+  uygulama her başlatıldığında otomatik olarak silinir.
+- **Kişisel bilgi istenmez:** Uygulama ad, soyad, T.C. kimlik numarası, telefon
+  veya adres gibi kişisel bilgiler sormaz. Mesajlar olduğu gibi saklandığı için
+  bu tür bilgileri sohbete yazmayın.
+- `DATABASE_URL` tanımlı değilse veya veritabanına ulaşılamazsa sohbet yine
+  çalışır, yalnızca geçmiş kaydedilmez. Testler veritabanına hiç bağlanmaz.
+
 Örnek: “Üç gündür başım ağrıyor, öksürüyorum ve halsizim.” Ardından soruya
 “Var”, “Yok”, “Bilmiyorum” veya açıklayıcı bir cümleyle yanıt verilebilir.
 “Yanlış söyledim, baş ağrım yok” önceki kaydı düzeltir. “Başka ne olabilir?”
@@ -131,9 +156,11 @@ yakınmaların önemsiz olduğu anlamına gelmez. Güvenlik kuralları tüm acil
 kapsayan klinik triyaj yerine geçmez.
 
 `prototype_ml/`, `data/`, model ve eğitim dosyalarına yazılmaz. Bytecode da bu
-korunan klasörlerde oluşturulmaz. Sohbet ve yanıtlar tek Flask sürecinin belleğinde
-tutulur; kalıcı tarayıcı deposu veya sağlık verisi veritabanı kullanılmaz. Bir
-saat hareketsizlikte, sunucu yeniden başlatılınca veya Yeni sohbet ile temizlenir.
+korunan klasörlerde oluşturulmaz. Etkin sohbet tek Flask sürecinin belleğinde
+tutulur; bir saat hareketsizlikte, sunucu yeniden başlatılınca veya Yeni sohbet
+ile bellekten temizlenir. Sohbet geçmişi ayrıca yerel PostgreSQL veritabanına
+kaydedilir ve 30 gün sonra otomatik silinir (bkz. "Sohbet geçmişi"). Kalıcı
+tarayıcı deposu kullanılmaz.
 Bu, çok süreçli üretim yayını veya klinik kullanım için doğrulanmış bir sistem değildir.
 
 ## Testler
