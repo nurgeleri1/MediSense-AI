@@ -1,0 +1,69 @@
+{
+  "change": "frontend_redesign_gokyuzu",
+  "date": "2026-11-14",
+  "branch": "gelistirme",
+  "scope": "Yalnız arayüz: templates/index.html, static/style.css, static/app.js ve yerel Inter fontları. Backend, API sözleşmesi, model, NLP, NHS içerikleri, ilaç modülü ve acil durum kontrolleri değişmedi.",
+  "reference_design": {
+    "file": "medisense-tasarim-referans.html (İndirilenler klasöründen yalnız okundu; projeye kopyalanmadı)",
+    "sha256": "a653ba0cc68fea8c9598605d081a384ea208d573b4ec7f0b35370f8513e7201e"
+  },
+  "files": {
+    "health_web/static/app.js": {
+      "previous_sha256": "ed083fa80440847a5be2db4697add9203aa56cd2ccd9eac4a07acc2983a01dfb",
+      "sha256": "78352eeebb87f1c1ba8786a708fdb9f77012e3814f52260f31870d47b5221ca3"
+    },
+    "health_web/static/style.css": {
+      "previous_sha256": "6870f5d6a502698225a2764569091bc8ea50d81a15c67d8c14dce1dc5d0b48cb",
+      "sha256": "a50fabb91a1814558a30a6801f3071df6fe2222ed6b6e6eba1a58da99789506e"
+    },
+    "health_web/templates/index.html": {
+      "previous_sha256": "23770c0f8b00ff6f3ec4e82927b803bbb3629da31626f606313e281ee38628cd",
+      "sha256": "f0ff260d870c4a66b30dbca1779f1c27c76d1c7b6523adaebaaaa6fedabb4a79"
+    }
+  },
+  "added_files": {
+    "health_web/static/fonts/inter-latin-wght-normal.woff2": {
+      "sha256": "88df0b5a7bc397dbc13a26bb8b3742cc62cd1c9b0dded57da7832416d6f52f42",
+      "source": "npm @fontsource-variable/inter@5.0.16 (jsDelivr), files/inter-latin-wght-normal.woff2"
+    },
+    "health_web/static/fonts/inter-latin-ext-wght-normal.woff2": {
+      "sha256": "a2bfd9fe607d28fd07b05046e622818b8b5b94a358d53853a0d3f03e597cdc71",
+      "source": "npm @fontsource-variable/inter@5.0.16 (jsDelivr), files/inter-latin-ext-wght-normal.woff2"
+    },
+    "health_web/static/fonts/Inter-OFL-LICENSE.txt": {
+      "sha256": "426ef06df3fa0af49e84ec5c89908fa9234a756e6872deeae0016bb1822f0544",
+      "license": "SIL Open Font License 1.1 (The Inter Project Authors)"
+    }
+  },
+  "security": {
+    "content_security_policy": "Değişmedi (default-src 'self'; script-src 'self'; style-src 'self'; ...). Satır içi stil ve betik yok.",
+    "external_requests": "Yok. Google Fonts kullanılmaz; font yerel /static/fonts altından yüklenir.",
+    "clinical_display": "Yüzde, olasılık veya güçlü/zayıf uyum barı yok. 'Evde takip' seviyesi otomatik seçilmez."
+  },
+  "preexisting_integrity_state": {
+    "note": "Bu tasarımdan önce de kilitler tutmuyordu: HEAD (5bb2be0) dosyaları kayıtlı zincir/manifest değerleriyle eşleşmiyordu.",
+    "asset_integrity_chain_expected": {
+      "health_web/static/app.js": "8513ff3a40dc3cad55c7334a06ff314dffdbe7b536ee31e87e0f47f4b0e75fb6",
+      "health_web/static/style.css": "7d77a5faab2b1b663dffa65f17055da3c57870e3334c477c7c8eea574cffd595"
+    },
+    "recommendations_before_expected": {
+      "static/app.js": "0bd5e7619487617b669793c83ab9b3a6e932a52b83fcf745b01f024fba8f50dd",
+      "static/style.css": "7d77a5faab2b1b663dffa65f17055da3c57870e3334c477c7c8eea574cffd595"
+    },
+    "affected_tests_already_failing_before_redesign": [
+      "test_medicines.MedicineEvidenceTests.test_model_datasets_and_design_are_unchanged",
+      "test_health_recommendations.RecommendationTests.test_original_catalog_and_nhs_safety_content_are_unchanged"
+    ]
+  },
+  "integrity_updates_pending_approval": [
+    "asset_integrity.py: bu raporu zincire ekleme (dosya şu an her adımda yalnız app.js bekliyor; style.css ve index.html için genişletme gerekir).",
+    "migration_reports/recommendations_before.json: static/app.js ve static/style.css değerlerinin bilinçli güncellenmesi.",
+    "drug_protected_manifest.json: statik dosya ve şablon değerlerinin bilinçli güncellenmesi.",
+    "Bu güncellemeler test/kilit dosyalarını değiştirdiği için onay olmadan uygulanmadı."
+  ],
+  "verification": {
+    "full_suite": "562 test; 44 başarısız/hata. Backend commit'leri sonrası taban çizgisiyle aynı küme; yeni başarısızlık yok.",
+    "frontend_tests": "test_advice_visibility ve test_abdominal_replies geçti; test_followup_transport tarayıcı testi geçti (#facts kimliği korundu); test_recommendation_render önceden de başarısızdı.",
+    "browser": "Headless Edge ile masaüstü 1440x900 ve mobil 390x844; konsol hatası ve CSP ihlali yok, yatay taşma yok."
+  }
+}

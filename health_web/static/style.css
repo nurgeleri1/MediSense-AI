@@ -1,1007 +1,549 @@
 @charset "UTF-8";
-.source-links{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:12px}
-.source-links a{display:block;max-width:100%;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:2px}
-.sidebar{overflow-y:auto}.followup-question{font-weight:600;color:#3568FF;margin:18px 0 0}
-#chat-main{scroll-behavior:auto!important;overflow-anchor:none}
-.messages::after{content:"";display:block;height:var(--reply-space,0px)}
-.messages{display:flow-root}
-.messages>.message{position:relative;clear:both}
-.delivery-status{display:block;margin-top:6px;font-size:11px;color:#986952;white-space:normal}
-.composer-area .typing{width:100%;padding:0 4px 10px;margin:0 auto;min-height:34px}
-:root{--navy:#3568FF;--ink:#172B32;--teal:#3568FF;--muted:#53657F;--line:#DCE7FF;--bg:#F5F8FF}*{box-sizing:border-box}body{margin:0;background:var(--bg);font:14px/1.7 "Segoe UI",Arial,sans-serif;color:var(--ink)}button,input,textarea{font:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:wait}a{color:inherit;text-decoration:none}.icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}.sprite{position:absolute;width:0;height:0;overflow:hidden}[hidden]{display:none!important}:focus-visible{outline:3px solid #6489FF;outline-offset:4px}.skip{position:fixed;top:-100px;left:16px;background:white;padding:12px;z-index:50}.skip:focus{top:10px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.sidebar{position:fixed;inset:0 auto 0 0;width:270px;background:#F5F8FF;border-right:1px solid #DCE7FF;padding:32px 22px 22px;display:flex;flex-direction:column;z-index:10}.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:23px;letter-spacing:-1px;color:var(--navy)}.brand b{font-weight:400;color:var(--teal)}.brand-symbol{height:35px;width:35px;background:var(--teal);color:white;display:grid;place-items:center;border-radius:11px}.brand-symbol .icon{stroke-width:3;width:24px;height:24px}.new-chat{display:flex;align-items:center;gap:10px;border:1px solid #DCE7FF;background:white;color:#3568FF;border-radius:10px;font-size:12px;font-weight:600;padding:12px 13px;margin-top:34px;box-shadow:0 2px 5px #3568FF10}.new-chat .icon{width:17px;height:17px}.new-chat>span{margin-left:auto;color:#53657F}.new-chat:hover{border-color:#6489FF}.sidebar-section{font-size:9px;letter-spacing:1.5px;color:#53657F;margin:30px 10px 10px;font-weight:650}.active-conversation{background:#DCE7FF;color:#3568FF;border:1px solid #DCE7FF;display:flex;align-items:center;gap:10px;border-radius:9px;padding:12px;font-size:12px}.active-conversation .icon{width:17px;height:17px}.dot{display:inline-block;height:6px;width:6px;border-radius:50%;background:#3568FF}.active-conversation .dot{margin-left:auto}.sidebar-info{margin:40px 12px 22px;padding-top:12px;color:#53657F}.sidebar-info>.icon{width:31px;height:31px;color:#6489FF}.sidebar-info h2{font-size:22px;letter-spacing:-.6px;font-weight:500;line-height:1.4;color:#3568FF;margin:16px 0 10px}.sidebar-info p{font-size:11px;line-height:1.9;color:#53657F}.info-line{width:30px;height:1px;background:#DCE7FF;margin:23px 0 16px}.sidebar-info>span{font-size:11px;color:#53657F}.sidebar-info small{display:block;font-size:10px;color:#53657F;margin-top:4px}.sidebar-bottom{margin-top:auto;border-top:1px solid #DCE7FF;padding:18px 8px 0;display:flex;align-items:center;gap:10px;font-size:11px;color:#53657F}.sidebar-bottom small{display:block;font-size:9px;color:#53657F}.project-dot{width:8px;height:8px;background:#6489FF;border:3px solid #DCE7FF;box-sizing:content-box;border-radius:50%}.observation-box{font-size:10px;color:#53657F;margin:0 8px 20px;max-height:26vh;overflow:auto}.observation-box summary{cursor:pointer}.observation-box summary>span{background:#DCE7FF;padding:1px 6px;border-radius:5px;font-size:9px}.observation-box p{font-size:10px;color:#53657F}.fact{display:flex;justify-content:space-between;gap:7px;margin:8px 0;color:#172B32}.fact-value{white-space:nowrap;color:#53657F}.main-shell{margin-left:270px;height:100dvh;display:flex;flex-direction:column}.chat-header{height:88px;flex-shrink:0;border-bottom:1px solid var(--line);padding:0 40px;display:flex;justify-content:space-between;align-items:center;background:#FFFFFF}.header-left{display:flex;align-items:center;gap:15px}.header-left h1{font-size:15px;letter-spacing:-.2px;font-weight:600;margin:0}.header-left>div>span{font-size:10px;color:#53657F;display:flex;align-items:center;gap:6px;margin-top:2px}.header-left .dot{width:5px;height:5px}.urgent-link{display:flex;align-items:center;gap:6px;color:#a18165;font-size:10px;padding:7px 11px;border-radius:7px;background:#fbf6ed;border:1px solid #f0e7d7}.urgent-link .icon{width:14px;height:14px}.icon-button{border:0;background:none;padding:5px;color:#3568FF}.mobile-menu{display:none}#chat-main{flex:1;min-height:0;overflow:auto;scrollbar-width:thin;scrollbar-color:#DCE7FF transparent;scroll-behavior:smooth}.welcome{max-width:760px;margin:0 auto;padding:66px 35px 30px;text-align:center}.welcome-mark{width:68px;height:68px;border-radius:21px;background:#DCE7FF;box-shadow:0 0 0 9px #F5F8FF;display:grid;place-items:center;margin:0 auto 33px;position:relative;transform:rotate(-7deg)}.welcome-mark>.icon{width:35px;height:35px;color:#3568FF;transform:rotate(7deg)}.welcome-mark>span{position:absolute;right:-6px;top:-5px;background:white;border:1px solid #DCE7FF;border-radius:50%;height:23px;width:23px;color:#3568FF;font-size:16px;line-height:20px}.eyebrow{color:#3568FF;font-size:9px;letter-spacing:2px;font-weight:650}.welcome h2{font-size:43px;font-weight:500;letter-spacing:-1.8px;line-height:1.22;margin:13px 0 18px}.welcome h2 em{font-style:normal;color:var(--teal)}.welcome>p{font-size:13px;color:#53657F;line-height:1.9}.starter-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}.starter{position:relative;text-align:left;background:white;border:1px solid #DCE7FF;border-radius:12px;padding:17px 34px 16px 17px;transition:border-color .2s,transform .2s}.starter:hover{border-color:#6489FF;transform:translateY(-2px)}.starter span{display:block;font-size:11px;font-weight:550;color:#172B32}.starter small{display:block;font-size:10px;margin-top:6px;color:#53657F}.starter b{position:absolute;right:15px;top:16px;font-size:15px;font-weight:400;color:#53657F}.welcome-note{display:flex;align-items:center;justify-content:center;gap:6px;font-size:9px;color:#53657F;margin-top:24px}.welcome-note .icon{height:13px;width:13px}.messages{max-width:820px;margin:0 auto;padding:28px 35px 10px}.message{display:flex;gap:15px;margin:0 0 30px;align-items:flex-start}.message.user{justify-content:flex-end;margin-top:8px}.message.user .message-body{background:#DCE7FF;border:1px solid #DCE7FF;border-radius:16px 4px 16px 16px;padding:12px 18px;max-width:84%;color:#172B32;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}.assistant-avatar{display:inline-flex;align-items:center;justify-content:center;position:relative;width:29px;height:29px;flex-shrink:0;background:#3568FF;color:white;border-radius:9px;font-size:20px;font-weight:600;letter-spacing:-3px;padding-right:4px;margin-top:3px}.assistant-avatar>span{position:absolute;font-size:11px;right:3px;top:0;letter-spacing:0;color:#FFFFFF}.message.assistant .message-body{flex:1;min-width:0;color:#172B32;font-size:13px;line-height:1.95}.assistant-name{display:block;color:#3568FF;font-size:11px;font-weight:650;margin-bottom:7px}.message-text{white-space:pre-wrap;overflow-wrap:anywhere}.message.status-emergency .message-body{padding:17px;background:#fff3f0;border:1px solid #eed1c8;border-radius:12px;color:#984f42}.message.status-safety_clarification .message-body{padding:16px;background:#fffaf0;border:1px solid #eee2c8;border-radius:12px}.candidate{padding:14px 16px;background:white;border:1px solid #DCE7FF;border-radius:11px;margin:12px 0}.candidate h3{font-size:13px;margin:0 0 6px;color:#3568FF;font-weight:650}.candidate p{font-size:11px;color:#53657F;line-height:1.85;margin:0}.matches{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}.match{background:#F5F8FF;padding:2px 7px;border-radius:4px;font-size:9px;color:#53657F}.emergency-call{display:inline-flex;margin-top:12px;padding:8px 17px;border-radius:8px;background:#a4483b;color:white;font-size:13px;font-weight:600}.typing{max-width:820px;padding:0 35px 20px;margin:auto;display:flex;align-items:center;gap:12px;color:#53657F;font-size:11px}.typing-dots{display:flex;gap:3px}.typing-dots i{height:4px;width:4px;background:#6489FF;border-radius:50%;animation:blink 1.2s infinite}.typing-dots i:nth-child(2){animation-delay:.2s}.typing-dots i:nth-child(3){animation-delay:.4s}.composer-area{padding:15px 35px 17px;flex-shrink:0;background:linear-gradient(transparent,var(--bg) 20%)}.composer{max-width:750px;margin:auto;background:white;border:1px solid #DCE7FF;box-shadow:0 5px 25px #3568FF10;border-radius:16px;padding:15px 17px 10px;transition:border-color .2s}.composer:focus-within{border-color:#6489FF;box-shadow:0 0 0 3px #3568FF10}.composer textarea{width:100%;min-height:28px;max-height:130px;border:0;outline:0;background:none;resize:none;color:#172B32;font-size:13px;line-height:1.7;padding:0;overflow:auto}.composer textarea::placeholder{color:#53657F}.composer-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:8px}.composer-bottom>span{font-size:9px;color:#53657F}.composer button{background:#3568FF;color:white;border:0;display:grid;place-items:center;border-radius:9px;width:33px;height:33px;transition:background .2s}.composer button .icon{width:19px;height:19px}.composer button:hover:not(:disabled){background:#6489FF}.composer-disclaimer{font-size:9px;color:#53657F;display:flex;align-items:center;justify-content:center;gap:4px;text-align:center;margin:12px auto 0;max-width:760px;flex-wrap:wrap;line-height:1.6}.composer-disclaimer .icon{width:12px;height:12px}.composer-disclaimer a{text-decoration:underline;text-underline-offset:2px}.connection-error{max-width:750px;margin:0 auto 9px;background:#fff3ed;border:1px solid #eed8cc;border-radius:9px;padding:10px;color:#986952;font-size:12px}dialog{border:1px solid #DCE7FF;border-radius:18px;max-width:430px;width:calc(100% - 32px);padding:25px;color:var(--ink);box-shadow:0 20px 80px #172B3230}dialog::backdrop{background:#172B3250}dialog h2{font-size:19px;margin:0 0 10px}dialog p{font-size:12px;color:#53657F}.dialog-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:24px}.dialog-actions button{border:1px solid #DCE7FF;border-radius:8px;background:white;color:#3568FF;padding:8px 13px;font-size:11px}.dialog-actions button:last-child{background:var(--teal);color:white;border-color:var(--teal)}@keyframes blink{50%{opacity:.25}}@media(min-width:1600px){.welcome{padding-top:110px}.starter-grid{margin-top:45px}.composer-area{padding-bottom:25px}}@media(max-height:800px) and (min-width:721px){.welcome{padding-top:35px}.welcome-mark{width:55px;height:55px;margin-bottom:23px}.welcome h2{font-size:37px}.starter-grid{margin-top:23px}.welcome-note{margin-top:15px}.sidebar-info{margin-top:25px}}@media(max-width:1050px){.sidebar{width:235px;padding-inline:18px}.main-shell{margin-left:235px}.brand{font-size:21px}.chat-header{padding-inline:26px}.messages{padding-inline:25px}.welcome{padding-inline:25px}.welcome h2{font-size:38px}.starter{padding:14px 27px 14px 13px}.starter span{font-size:10px}.starter small{font-size:9px}.sidebar-info{margin-inline:8px}}@media(max-width:720px){.sidebar{transform:translateX(-100%);transition:transform .2s;width:270px;box-shadow:15px 0 50px #3568FF1a}.sidebar.open{transform:translateX(0)}.main-shell{margin-left:0}.chat-header{height:72px;padding-inline:18px}.mobile-menu{display:block}.urgent-link{font-size:9px;padding:6px 7px}.urgent-link .icon{width:12px}.header-left{gap:10px}.header-left h1{font-size:14px}.header-left>div>span{font-size:9px}.welcome{padding:40px 24px 15px}.welcome h2{font-size:36px}.welcome>p{font-size:12px}.welcome-mark{width:58px;height:58px;margin-bottom:28px}.starter-grid{margin-top:26px;gap:9px}.starter span{font-size:10px;line-height:1.5}.starter small{font-size:9px}.starter b{right:11px}.welcome-note{font-size:8px;margin-top:19px}.messages{padding:24px 19px 10px}.message{gap:10px;margin-bottom:25px}.message.assistant .message-body{font-size:13px}.message.user .message-body{font-size:12px;padding:10px 14px;max-width:89%}.assistant-avatar{width:25px;height:25px;border-radius:8px;font-size:18px}.assistant-avatar>span{font-size:10px}.composer-area{padding:10px 13px 12px;padding-bottom:max(12px,env(safe-area-inset-bottom))}.composer{padding:13px 13px 9px}.composer textarea{font-size:16px;min-height:30px}.composer-bottom>span{font-size:8px}.composer-disclaimer{font-size:8px;margin-top:8px}.desktop-only{display:none}.typing{padding-inline:20px;font-size:10px}.candidate{padding:12px}.candidate h3{font-size:13px}.candidate p{font-size:11px}.sidebar-info{margin-top:28px}.observation-box{max-height:24vh}}@media(max-width:360px){.starter-grid{grid-template-columns:1fr}.starter{padding:10px 30px 10px 12px}.welcome{padding-top:25px}.welcome-mark{margin-bottom:20px}.welcome h2{font-size:32px}.urgent-link{font-size:8px}.welcome>p{font-size:11px}.starter small{margin-top:3px}.welcome-note{font-size:8px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-/* White chat surfaces; emergency and safety colors retain their own rules. */
-.main-shell,#chat-main{background:#FFFFFF}
-.message.assistant:not(.status-emergency):not(.status-safety_clarification) .message-body{background:#FFFFFF}
-.header-left h1,.welcome h2,dialog h2{color:#3568FF}
-.active-conversation{color:#172B32}
-.source-links{display:block}
-.source-links>summary{cursor:pointer;color:#3568FF}
+/* ==========================================================================
+   MediSense AI - arayüz stilleri
+   Referans: medisense-tasarim-referans.html (Gökyüzü). Tüm renkler :root
+   değişkenleridir. CSP gereği satır içi stil kullanılmaz; Inter yereldir.
+   ========================================================================== */
 
-/* MediSense AI — Modern mavi-beyaz tasarım */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("fonts/inter-latin-ext-wght-normal.woff2") format("woff2-variations"),
+       url("fonts/inter-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+                 U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("fonts/inter-latin-wght-normal.woff2") format("woff2-variations"),
+       url("fonts/inter-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+                 U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191,
+                 U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
 :root {
-  --navy: #3568FF;
-  --ink: #1B2A44;
-  --teal: #3568FF;
-  --muted: #64748B;
-  --line: #E5EBF8;
-  --bg: #F7F9FE;
+  /* Zeminler */
+  --bg-app: #F7FBFE;
+  --bg-surface: #FFFFFF;
+  --bg-soft: #F2F8FC;
+  --border: #E3EEF6;
+  --border-strong: #CADCEA;
+
+  /* Ana renk (gökyüzü mavisi) */
+  --primary: #0369A1;
+  --primary-hover: #075985;
+  --primary-soft: #E6F4FD;
+  --primary-ink: #075985;
+  --primary-muted: #98B4CA;
+
+  /* Metin (en açık gri #5B6E7F) */
+  --text: #0F1E2B;
+  --text-body: #1F2F3D;
+  --text-button: #2C3D4C;
+  --text-muted: #475A6B;
+  --text-subtle: #5B6E7F;
+  --text-on-primary: #FFFFFF;
+
+  /* Durum renkleri */
+  --danger: #DC2626;
+  --danger-hover: #B91C1C;
+  --danger-soft: #FEF2F2;
+  --danger-border: #FECACA;
+  --danger-title: #991B1B;
+  --danger-text: #7F1D1D;
+  --warn-soft: #FFFBEB;
+  --warn-border: #FCD34D;
+  --warn-strong: #D97706;
+  --warn-title: #92400E;
+  --warn-text: #78350F;
+  --ok: #047857;
+  --link: #1D4ED8;
+  --link-hover: #1E3A8A;
+  --focus: #0EA5E9;
+
+  --shadow-composer: 0 4px 16px rgba(17, 24, 39, 0.06);
+  --shadow-drawer: 0 10px 40px rgba(15, 30, 43, 0.18);
+  --overlay: rgba(15, 30, 43, 0.35);
+
+  --sidebar-w: 260px;
+  --summary-w: 320px;
+  --column-w: 760px;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
 
+/* ---------- Temel ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { height: 100%; }
 body {
-  font-family: Inter, "Segoe UI", system-ui, sans-serif;
-  font-size: 14px;
-  line-height: 1.65;
-  letter-spacing: -.008em;
-}
-
-/* Sol menü */
-.sidebar {
-  background: linear-gradient(180deg, #F7F9FF, #F1F5FF);
-  border-right: 1px solid #E4EAF7;
-  padding: 27px 18px 19px;
-  box-shadow: 3px 0 18px #253C7B05;
-}
-
-.brand {
-  font-size: 21px;
-  letter-spacing: -.65px;
-  gap: 11px;
-  padding: 4px 5px;
-}
-
-.brand-symbol {
-  width: 38px;
-  height: 38px;
-  border-radius: 13px;
-  box-shadow: 0 5px 14px #3568FF2A;
-}
-
-.new-chat {
-  font-size: 13px;
-  margin-top: 32px;
-  border-radius: 13px;
-  padding: 12px 14px;
-  box-shadow: 0 3px 12px #183A7510;
-}
-
-.sidebar-section {
-  font-size: 10px;
-  letter-spacing: 1.25px;
-  margin-top: 28px;
-}
-
-.active-conversation {
-  background: #E7EEFF;
-  border-color: #DCE6FF;
-  border-radius: 12px;
-  font-size: 12px;
-  padding: 13px 12px;
-}
-
-.sidebar-info {
-  margin: 30px 9px 20px;
-  padding: 19px 14px;
-  background: #FFFFFFAA;
-  border: 1px solid #E6ECFA;
-  border-radius: 16px;
-}
-
-.sidebar-info h2 {
-  font-size: 19px;
-  line-height: 1.32;
-  font-weight: 650;
-  margin: 12px 0 8px;
-  color: #263A69;
-}
-
-.sidebar-info p {
-  font-size: 12px;
-  line-height: 1.65;
-}
-
-.sidebar-bottom {
-  font-size: 12px;
-}
-
-/* Ana sohbet alanı */
-.main-shell,
-#chat-main {
-  background: #FFFFFF;
-}
-
-.chat-header {
-  height: 78px;
-  padding: 0 clamp(20px, 4vw, 62px);
-  box-shadow: 0 1px 0 #EEF2FA;
-}
-
-.header-left h1 {
-  color: #233659;
-  font-size: 17px;
-  font-weight: 700;
-  letter-spacing: -.35px;
-}
-
-.header-left > div > span {
-  font-size: 11px;
-  margin-top: 3px;
-}
-
-/* Acil durum bağlantısı */
-.urgent-link {
-  font-size: 12px;
-  font-weight: 600;
-  padding: 9px 13px;
-  background: #FFF7F1;
-  color: #9B4E32;
-  border-color: #F3DDD0;
-  border-radius: 11px;
-}
-
-.urgent-link .icon {
-  width: 16px;
-  height: 16px;
-}
-
-#chat-main {
-  scrollbar-color: #C9D8F4 transparent;
-}
-
-/* Karşılama ekranı */
-.welcome {
-  max-width: 800px;
-  padding-top: clamp(42px, 8vh, 90px);
-}
-
-.welcome-mark {
-  background: #E8EFFF;
-  border-radius: 22px;
-  box-shadow: 0 0 0 9px #F7F9FF;
-}
-
-.welcome h2 {
-  font-size: clamp(32px, 3.5vw, 46px);
-  font-weight: 700;
-  color: #1C2B48;
-  letter-spacing: -1.5px;
-}
-
-.welcome h2 em {
-  color: #3568FF;
-}
-
-.welcome > p {
-  font-size: 14px;
-  line-height: 1.75;
-}
-
-.starter {
-  border-radius: 16px;
-  padding: 19px 37px 19px 19px;
-  box-shadow: 0 4px 16px #284EA50B;
-}
-
-.starter span {
-  font-size: 13px;
-  font-weight: 650;
-}
-
-.starter small {
-  font-size: 11px;
-}
-
-/* Sohbet mesajları */
-.messages {
-  max-width: 960px;
-  width: 100%;
-  padding: 30px clamp(18px, 3.5vw, 48px) 10px;
-}
-
-.message {
-  gap: 13px;
-  margin-bottom: 25px;
-}
-
-.message.user {
-  margin-top: 6px;
-  margin-bottom: 26px;
-}
-
-.message.user .message-body {
-  font-size: 14px;
+  margin: 0;
+  background: var(--bg-app);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 15px;
   line-height: 1.6;
-  max-width: min(78%, 650px);
-  padding: 12px 17px;
-  border-radius: 18px 18px 5px 18px;
-  background: #E5EDFF;
-  border-color: #DDE7FF;
-  box-shadow: 0 2px 8px #3568FF0A;
+  -webkit-font-smoothing: antialiased;
+}
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: var(--link); }
+a:hover { color: var(--link-hover); }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.icon {
+  width: 20px; height: 20px; flex: none;
+  fill: none; stroke: currentColor; stroke-width: 2;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+.skip {
+  position: fixed; top: -100px; left: 16px; z-index: 60;
+  padding: 10px 14px; border-radius: 10px;
+  background: var(--bg-surface); color: var(--text);
+}
+.skip:focus { top: 12px; }
+.mobile-only { display: none; }
+
+/* ---------- Üç bölmeli düzen ---------- */
+.app-layout {
+  display: grid;
+  grid-template-columns: var(--sidebar-w) minmax(0, 1fr) var(--summary-w);
+  height: 100vh;
+  height: 100dvh;
 }
 
-.assistant-avatar {
-  width: 34px;
-  height: 34px;
-  border-radius: 12px;
-  font-size: 21px;
-  box-shadow: 0 4px 12px #3568FF27;
+/* ---------- Sol menü ---------- */
+.sidebar {
+  background: var(--bg-surface);
+  border-right: 1px solid var(--border);
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow-y: auto;
+  min-height: 0;
+}
+.brand { display: flex; align-items: center; gap: 10px; padding: 4px 4px 8px; }
+.brand-mark {
+  width: 36px; height: 36px; border-radius: 10px;
+  background: var(--primary); color: var(--text-on-primary);
+  display: grid; place-items: center;
+}
+.brand-name { font-size: 18px; font-weight: 700; letter-spacing: -0.01em; white-space: nowrap; }
+.new-chat {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  height: 44px; border: 0; border-radius: 10px;
+  background: var(--primary); color: var(--text-on-primary);
+  font-size: 15px; font-weight: 600;
+  transition: background-color .15s ease;
+}
+.new-chat:hover:not(:disabled) { background: var(--primary-hover); }
+.new-chat .icon { width: 18px; height: 18px; stroke-width: 2.2; }
+.history { display: flex; flex-direction: column; gap: 4px; }
+.history-group {
+  font-size: 12px; font-weight: 600; color: var(--text-subtle);
+  text-transform: uppercase; letter-spacing: 0.06em;
+  padding: 0 8px 6px;
+}
+.history-group + .history-item { margin-top: 0; }
+.history-item ~ .history-group { padding-top: 14px; }
+.history-item {
+  display: flex; flex-direction: column; gap: 2px;
+  padding: 10px 12px; border-radius: 10px; color: var(--text);
+}
+.history-item.is-active { background: var(--primary-soft); }
+.history-title {
+  font-size: 14px; font-weight: 600;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.history-meta { font-size: 13px; color: var(--text-muted); }
+.history-empty { margin: 0; padding: 4px 12px; font-size: 13px; color: var(--text-subtle); }
+.sidebar-note {
+  margin-top: auto; padding: 12px; border-radius: 10px;
+  background: var(--bg-soft); border: 1px solid var(--border);
+  font-size: 12px; line-height: 1.5; color: var(--text-muted);
 }
 
-.assistant-name {
-  font-size: 12px;
-  margin-bottom: 8px;
-  color: #3568FF;
+/* ---------- Orta: sohbet ---------- */
+.chat-shell {
+  display: flex; flex-direction: column;
+  min-width: 0; min-height: 0;
+  background: var(--bg-app);
+}
+.chat-header {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 12px; padding: 16px 32px;
+  background: var(--bg-surface); border-bottom: 1px solid var(--border);
+}
+.header-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.header-titles { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.chat-header h1 {
+  margin: 0; font-size: 18px; font-weight: 600;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.header-meta { font-size: 13px; color: var(--text-muted); }
+.header-actions { display: flex; align-items: center; gap: 10px; }
+.urgent-link {
+  display: flex; align-items: center; gap: 8px;
+  height: 40px; padding: 0 16px; border-radius: 10px;
+  background: var(--danger); color: var(--text-on-primary);
+  font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap;
+}
+.urgent-link:hover { background: var(--danger-hover); color: var(--text-on-primary); }
+.urgent-link .icon { width: 16px; height: 16px; }
+.icon-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-width: 40px; height: 40px; padding: 0 10px; border-radius: 10px;
+  border: 1px solid var(--border); background: var(--bg-surface); color: var(--primary-ink);
+  font-size: 14px; font-weight: 600;
+}
+.icon-button:hover { background: var(--primary-soft); }
+.summary-toggle, .icon-button.mobile-only { display: none; }
+
+.chat-main {
+  flex: 1; min-height: 0; overflow-y: auto;
+  padding: 32px 24px;
+  overflow-anchor: none;
+  scroll-behavior: auto;
+}
+.chat-column {
+  width: 100%; max-width: var(--column-w); margin: 0 auto;
+  display: flex; flex-direction: column; gap: 24px;
 }
 
+/* Karşılama */
+.welcome { text-align: center; padding: 40px 8px 8px; }
+.welcome-mark {
+  width: 56px; height: 56px; border-radius: 16px; margin: 0 auto 20px;
+  display: grid; place-items: center;
+  background: var(--primary-soft); color: var(--primary-ink);
+}
+.welcome-mark .icon { width: 28px; height: 28px; }
+.welcome h2 { margin: 0 0 10px; font-size: 28px; font-weight: 700; letter-spacing: -0.02em; }
+.welcome p { margin: 0 auto; max-width: 520px; color: var(--text-muted); }
+.starter-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px; margin-top: 28px; text-align: left;
+}
+.starter {
+  display: flex; flex-direction: column; gap: 4px;
+  padding: 16px; border-radius: 14px;
+  border: 1px solid var(--border); background: var(--bg-surface); color: var(--text);
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.starter:hover { border-color: var(--primary); box-shadow: var(--shadow-composer); }
+.starter span { font-size: 15px; font-weight: 600; }
+.starter small { font-size: 13px; color: var(--text-muted); }
+
+/* Mesajlar */
+.messages { display: flex; flex-direction: column; gap: 24px; }
+.messages::after { content: ""; display: block; height: var(--reply-space, 0px); }
+.message.user { display: flex; justify-content: flex-end; }
+.message.user .message-body {
+  max-width: 80%; padding: 14px 18px;
+  border-radius: 16px 16px 4px 16px;
+  background: var(--primary); color: var(--text-on-primary);
+  font-size: 15px; line-height: 1.6;
+}
+.message.user .message-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.message.send-failed .message-body { background: var(--primary-muted); }
+.delivery-status { display: block; margin-top: 6px; font-size: 13px; }
+
+.message.assistant { display: flex; gap: 12px; align-items: flex-start; }
+.avatar {
+  flex: none; width: 32px; height: 32px; border-radius: 9px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--primary-soft); color: var(--primary-ink);
+}
+.avatar svg, .avatar .icon { width: 18px; height: 18px; }
 .message.assistant .message-body {
-  font-size: 14px;
-  line-height: 1.75;
-  color: #26354C;
+  flex: 1; min-width: 0;
+  display: flex; flex-direction: column; gap: 14px;
 }
+.assistant-name { font-size: 14px; font-weight: 600; color: var(--text); }
+.message.assistant .message-text {
+  margin: 0; font-size: 15px; line-height: 1.65; color: var(--text-body);
+  white-space: pre-wrap; overflow-wrap: anywhere;
+}
+.message.assistant .message-text:empty { display: none; }
+.emergency-heading { margin: 0; font-size: 16px; font-weight: 700; color: var(--danger-title); }
 
-.message-text {
-  line-height: 1.75;
+/* Kartlar */
+.card, .detected, .question-card, .candidate {
+  padding: 16px; border-radius: 14px;
+  background: var(--bg-surface); border: 1px solid var(--border);
+  display: flex; flex-direction: column; gap: 10px;
 }
+.card-label, .detected-label, .question-counter {
+  font-size: 13px; font-weight: 600; color: var(--text-muted);
+}
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  padding: 6px 12px; border-radius: 999px;
+  background: var(--primary-soft); color: var(--primary-ink);
+  font-size: 14px; font-weight: 500; line-height: 1.3;
+}
+.chips-muted .chip { background: var(--bg-soft); color: var(--text-muted); border: 1px solid var(--border); }
 
-.message.assistant .message-body > .message-text {
-  margin-bottom: 12px;
+/* Öneri kartları (sınıf adları testlerle uyumlu korunur) */
+.recommendation { flex-direction: row; align-items: flex-start; gap: 12px; }
+.recommendation-icon {
+  flex: none; width: 32px; height: 32px; border-radius: 9px;
+  display: grid; place-items: center;
+  background: var(--primary-soft); color: var(--primary-ink);
 }
+.recommendation-icon svg { width: 18px; height: 18px; }
+.recommendation-content { min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.recommendation h3 { margin: 0; font-size: 15px; font-weight: 600; color: var(--text); }
+.recommendation .message-text { font-size: 15px; }
+.recommendation-doctor .recommendation-icon { background: var(--warn-soft); color: var(--warn-title); }
+.recommendation-warning { background: var(--danger-soft); border-color: var(--danger-border); }
+.recommendation-warning .recommendation-icon { background: var(--bg-surface); color: var(--danger); }
+.recommendation-warning h3 { color: var(--danger-title); }
+.recommendation-warning .message-text { color: var(--danger-text); }
 
-/* Hastalık ve öneri kartları */
-.candidate {
-  margin: 10px 0;
-  padding: 15px 18px;
-  background: #FCFDFF;
-  border: 1px solid #E4EBFA;
-  border-radius: 15px;
-  box-shadow: 0 2px 9px #183A7508;
-}
+.candidate h3 { margin: 0; font-size: 15px; font-weight: 600; }
+.candidate p { margin: 0; color: var(--text-body); }
 
-.candidate h3 {
-  font-size: 14px;
-  font-weight: 700;
-  margin-bottom: 7px;
-  color: #2C58C6;
+/* Soru kartı */
+.question-card { padding: 18px; gap: 14px; }
+.followup-question { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.5; color: var(--text); }
+.answer-buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+.answer-button {
+  display: inline-flex; align-items: center; gap: 6px;
+  height: 44px; padding: 0 20px; border-radius: 10px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-surface); color: var(--text-button);
+  font-size: 15px; font-weight: 500;
+  transition: border-color .15s ease, background-color .15s ease;
 }
+.answer-button:hover:not(:disabled) { border-color: var(--primary); }
+.answer-button:disabled { cursor: default; }
+.answer-check { display: none; }
+.answer-check svg { width: 16px; height: 16px; }
+.answer-button.is-selected {
+  border-color: var(--primary); background: var(--primary-soft);
+  color: var(--primary-ink); font-weight: 600;
+}
+.answer-button.is-selected .answer-check { display: inline-flex; }
+.answer-buttons.is-answered .answer-button:not(.is-selected) {
+  color: var(--text-subtle); background: var(--bg-soft); border-color: var(--border);
+}
+.question-reason summary { cursor: pointer; font-size: 14px; color: var(--primary-ink); font-weight: 500; }
+.question-reason p { margin: 6px 0 0; font-size: 14px; color: var(--text-muted); }
+.question-hint { margin: 0; font-size: 13px; color: var(--text-subtle); }
 
-.candidate p,
-.candidate .message-text {
-  font-size: 13px;
-  line-height: 1.7;
-  color: #33445D;
+/* Güvenlik ve acil durum mesajları */
+.message.status-emergency .message-body,
+.message.status-urgent_assessment .message-body {
+  padding: 16px; border-radius: 14px;
+  background: var(--danger-soft); border: 1px solid var(--danger-border);
 }
+.message.status-emergency .message-text,
+.message.status-urgent_assessment .message-text { color: var(--danger-text); }
+.message.status-safety_clarification .question-card { border-color: var(--warn-border); background: var(--warn-soft); }
+.emergency-call {
+  align-self: flex-start;
+  display: inline-flex; align-items: center; gap: 8px;
+  height: 44px; padding: 0 18px; border-radius: 10px;
+  background: var(--danger); color: var(--text-on-primary);
+  font-size: 15px; font-weight: 600; text-decoration: none;
+}
+.emergency-call:hover { background: var(--danger-hover); color: var(--text-on-primary); }
 
-.recommendation {
-  background: #FAFCFF;
-  border-left: 3px solid #9CB7FF;
-  padding: 14px 17px;
-  margin: 10px 0;
-}
-
-.recommendation h3 {
-  margin: 0 0 7px;
-  font-size: 13px;
-}
-
-.recommendation .message-text {
-  white-space: pre-wrap;
-}
-
-/* Acil durumların özel görünümü */
-.message.status-emergency .message-body {
-  border: 1px solid #E8B9AE;
-  border-left: 4px solid #B54B3D;
-  border-radius: 15px;
-  padding: 18px;
-  background: #FFF5F2;
-  color: #8E3B2D;
-}
-
-.message.status-safety_clarification .message-body {
-  border-left: 4px solid #B98233;
-  border-radius: 15px;
-}
-
-/* Takip soruları */
-.followup-question {
-  color: #244CB3;
-  font-size: 14px;
-  font-weight: 700;
-  margin: 14px 0 7px;
-}
-
-.question-reason {
-  font-size: 12px;
-  color: #60708A;
-  margin: 8px 0;
-}
-
-.question-reason summary {
-  cursor: pointer;
-  width: fit-content;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-/* Açılır kaynaklar */
-.source-links {
-  margin-top: 12px;
-  border: 1px solid #E6ECFA;
-  border-radius: 12px;
-  padding: 10px 13px;
-  background: #F9FBFF;
-  font-size: 12px;
-}
-
-.source-links > summary {
-  font-size: 12px;
-  font-weight: 650;
-  cursor: pointer;
-  color: #315FCF;
-  list-style-position: inside;
-}
-
-.source-list {
-  margin: 10px 0 3px;
-  padding-left: 20px;
-}
-
-.source-item {
-  margin: 6px 0;
-  line-height: 1.5;
-}
-
-.source-links a {
-  font-size: 12px;
-  color: #315FCF;
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
+/* Yazıyor göstergesi */
+.typing { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-muted); }
+.typing-dots { display: flex; gap: 4px; }
+.typing-dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--primary); animation: blink 1.2s infinite; }
+.typing-dots i:nth-child(2) { animation-delay: .2s; }
+.typing-dots i:nth-child(3) { animation-delay: .4s; }
+@keyframes blink { 50% { opacity: .25; } }
 
 /* Mesaj yazma alanı */
-.typing {
-  max-width: 960px;
-  font-size: 12px;
+.composer-area { padding: 0 24px 20px; }
+.composer-column {
+  width: 100%; max-width: var(--column-w); margin: 0 auto;
+  display: flex; flex-direction: column; gap: 8px;
 }
-
-.composer-area {
-  background: linear-gradient(180deg, #FFFFFF00, #FFFFFF 22%);
-  padding: 12px clamp(18px, 3.5vw, 48px) 14px;
-  border-top: 1px solid #F1F4FA;
-}
-
 .composer {
-  max-width: 860px;
-  border: 1px solid #DCE5F6;
-  border-radius: 19px;
-  padding: 12px 15px 10px;
-  box-shadow: 0 6px 24px #274A8D12;
+  display: flex; align-items: flex-end; gap: 10px;
+  padding: 10px 10px 10px 18px; border-radius: 16px;
+  background: var(--bg-surface); border: 1.5px solid var(--border-strong);
+  box-shadow: var(--shadow-composer);
 }
-
-.composer:focus-within {
-  border-color: #88A9FF;
-  box-shadow: 0 0 0 3px #3568FF10,
-              0 7px 26px #274A8D12;
-}
-
+.composer:focus-within { border-color: var(--primary); }
 .composer textarea {
-  font-size: 14px;
-  min-height: 25px;
-  line-height: 1.6;
+  flex: 1; min-height: 44px; max-height: 160px;
+  border: 0; outline: 0; resize: none; background: transparent;
+  font-size: 15px; line-height: 1.5; padding: 10px 0; color: var(--text);
 }
-
-.composer-bottom {
-  margin-top: 5px;
-}
-
-.composer-bottom > span {
-  font-size: 10px;
-}
-
+.composer textarea::placeholder { color: var(--text-subtle); }
 .composer button {
-  height: 36px;
-  width: 36px;
-  border-radius: 11px;
-  box-shadow: 0 3px 10px #3568FF26;
+  flex: none; width: 44px; height: 44px; border: 0; border-radius: 12px;
+  display: grid; place-items: center;
+  background: var(--primary); color: var(--text-on-primary);
 }
-
-.composer-disclaimer {
-  font-size: 10px;
-  margin: 9px auto 0;
+.composer button:hover:not(:disabled) { background: var(--primary-hover); }
+.composer button:disabled { background: var(--primary-muted); cursor: not-allowed; }
+.composer-hint {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px;
+  padding: 0 4px; font-size: 12px; color: var(--text-subtle);
 }
-
-/* Tablet */
-@media (max-width: 1050px) {
-  .messages {
-    padding-inline: 24px;
-  }
-
-  .chat-header {
-    padding-inline: 25px;
-  }
-
-  .sidebar-info {
-    padding: 14px 11px;
-  }
-
-  .welcome {
-    padding-inline: 24px;
-  }
-}
-
-/* Telefon */
-@media (max-width: 720px) {
-  .chat-header {
-    height: 70px;
-    padding-inline: 16px;
-  }
-
-  .header-left h1 {
-    font-size: 15px;
-  }
-
-  .urgent-link {
-    font-size: 10px;
-    padding: 7px 9px;
-  }
-
-  .messages {
-    padding: 22px 15px 8px;
-  }
-
-  .message {
-    gap: 9px;
-    margin-bottom: 22px;
-  }
-
-  .message.user .message-body {
-    font-size: 13px;
-    max-width: 88%;
-    padding: 10px 13px;
-  }
-
-  .message.assistant .message-body {
-    font-size: 13px;
-    line-height: 1.7;
-  }
-
-  .assistant-avatar {
-    height: 29px;
-    width: 29px;
-    border-radius: 10px;
-  }
-
-  .candidate {
-    padding: 12px 13px;
-  }
-
-  .candidate h3 {
-    font-size: 13px;
-  }
-
-  .candidate p,
-  .candidate .message-text {
-    font-size: 12px;
-  }
-
-  .composer-area {
-    padding: 9px 12px max(10px, env(safe-area-inset-bottom));
-  }
-
-  .composer {
-    padding: 11px 12px 8px;
-    border-radius: 16px;
-  }
-
-  .composer textarea {
-    font-size: 16px;
-  }
-
-  .composer-disclaimer {
-    font-size: 9px;
-  }
-
-  .welcome {
-    padding: 36px 20px 18px;
-  }
-
-  .starter span {
-    font-size: 11px;
-  }
-
-  .starter small {
-    font-size: 10px;
-  }
-}
-
-@media (max-width: 380px) {
-  .urgent-link {
-    font-size: 9px;
-  }
-
-  .header-left h1 {
-    font-size: 14px;
-  }
-
-  .messages {
-    padding-inline: 11px;
-  }
-}
-
-/* Son görünüm iyileştirmeleri */
-
-/* Daha okunabilir sohbet */
-.message.assistant .message-body {
-  font-size: 15px;
-  line-height: 1.8;
-}
-
-.message.user .message-body {
-  font-size: 14px;
-  padding: 13px 18px;
-}
-
-/* Sohbeti biraz daralt */
-.messages,
-.typing {
-  max-width: 820px;
-}
-
-/* Mesaj kutusu */
-.composer,
 .connection-error {
-  max-width: 780px;
+  padding: 10px 14px; border-radius: 10px;
+  background: var(--danger-soft); border: 1px solid var(--danger-border);
+  color: var(--danger-text); font-size: 14px;
 }
 
-.composer {
-  border-radius: 20px;
+/* ---------- Sağ: Belirti özeti ---------- */
+.summary {
+  background: var(--bg-surface); border-left: 1px solid var(--border);
+  padding: 24px 20px;
+  display: flex; flex-direction: column; gap: 20px;
+  overflow-y: auto; min-height: 0;
 }
-
-/* Öneri kartları */
-.candidate,
-.recommendation {
-  border-radius: 16px;
-  padding: 17px 20px;
+.summary-head { display: flex; align-items: center; justify-content: space-between; }
+.summary-head h2 { margin: 0; font-size: 16px; font-weight: 700; }
+.summary-section { display: flex; flex-direction: column; gap: 10px; }
+.summary-section h3 {
+  margin: 0; font-size: 13px; font-weight: 600; color: var(--text-muted);
+  text-transform: uppercase; letter-spacing: 0.06em;
 }
+.summary-section .chip { font-size: 13px; }
+.summary-sub { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
+.summary-sub h4 { margin: 0; font-size: 13px; font-weight: 600; color: var(--text-muted); }
+.summary-empty { margin: 0; font-size: 14px; color: var(--text-subtle); }
+.summary-note { margin: 0; font-size: 12px; line-height: 1.5; color: var(--text-subtle); }
 
-/* Başlık ve kaynaklar */
-.candidate h3,
-.recommendation h3 {
-  font-size: 15px;
+/* Yönlendirme kartı (Evde takip asla otomatik seçilmez) */
+.triage-card {
+  padding: 16px; border-radius: 14px;
+  display: flex; flex-direction: column; gap: 12px;
+  background: var(--bg-soft); border: 1px solid var(--border);
 }
+.triage-title { display: flex; align-items: center; gap: 8px; color: var(--text-muted); }
+.triage-title .icon { width: 18px; height: 18px; }
+.triage-title span { font-size: 15px; font-weight: 700; }
+.triage-text { margin: 0; font-size: 14px; line-height: 1.55; color: var(--text-muted); }
+.triage-scale { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.triage-step { display: flex; flex-direction: column; gap: 6px; }
+.triage-step i { display: block; height: 6px; border-radius: 3px; background: var(--border); }
+.triage-step span { font-size: 12px; color: var(--text-muted); }
+.triage-card[data-level="doctor"] { background: var(--warn-soft); border-color: var(--warn-border); }
+.triage-card[data-level="doctor"] .triage-title { color: var(--warn-title); }
+.triage-card[data-level="doctor"] .triage-text { color: var(--warn-text); }
+.triage-card[data-level="doctor"] [data-step="doctor"] i { background: var(--warn-strong); }
+.triage-card[data-level="doctor"] [data-step="doctor"] span { font-weight: 700; color: var(--warn-title); }
+.triage-card[data-level="emergency"] { background: var(--danger-soft); border-color: var(--danger-border); }
+.triage-card[data-level="emergency"] .triage-title { color: var(--danger-title); }
+.triage-card[data-level="emergency"] .triage-text { color: var(--danger-text); }
+.triage-card[data-level="emergency"] [data-step="emergency"] i { background: var(--danger); }
+.triage-card[data-level="emergency"] [data-step="emergency"] span { font-weight: 700; color: var(--danger-title); }
 
-.source-links {
-  background: #f8faff;
-  border-radius: 13px;
+/* Yanıtlar tablosu */
+.answer-table {
+  display: flex; flex-direction: column;
+  border: 1px solid var(--border); border-radius: 12px; overflow: hidden;
 }
-
-/* Takip sorusu */
-.followup-question {
-  font-size: 15px;
-  margin-top: 20px;
+.answer-table:empty { display: none; }
+.answer-row {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+  padding: 10px 14px; font-size: 14px;
 }
+.answer-row + .answer-row { border-top: 1px solid var(--border); }
+.answer-question { color: var(--text-muted); min-width: 0; overflow-wrap: anywhere; }
+.answer-value { flex: none; max-width: 50%; text-align: right; font-weight: 600; color: var(--text); overflow-wrap: anywhere; }
+.answer-value.is-yes { color: var(--primary-ink); }
+.answer-value.is-no { color: var(--ok); }
+.answer-value.is-unsure, .answer-value.is-pending { color: var(--text-subtle); font-weight: 500; }
 
-/* Mobil görünüm */
-@media (max-width: 760px) {
-  .message.assistant .message-body {
-    font-size: 13px;
-  }
+/* Olası durumlar (yüzde veya olasılık barı yok) */
+.conditions { display: flex; flex-direction: column; gap: 12px; }
+.condition { display: flex; flex-direction: column; gap: 4px; }
+.condition-name { font-size: 14px; font-weight: 600; }
+.condition-match { font-size: 13px; color: var(--text-muted); }
 
-  .messages {
-    padding-inline: 14px;
-  }
-
-  .candidate,
-  .recommendation {
-    padding: 13px 14px;
-  }
+/* Uyarı kutusu */
+.warning-box {
+  padding: 14px; border-radius: 12px;
+  background: var(--danger-soft); border: 1px solid var(--danger-border);
+  display: flex; flex-direction: column; gap: 8px;
 }
+.warning-title { font-size: 14px; font-weight: 700; color: var(--danger-title); }
+.warning-box ul { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: var(--danger-text); }
 
-/* MediSense AI - Takip soruları */
-
-.question-card {
-  margin-top: 18px;
-  padding: 20px;
-  background: #f7f9ff;
-  border: 1px solid #dce6ff;
-  border-radius: 18px;
+/* ---------- Diyalog ---------- */
+dialog {
+  width: calc(100% - 32px); max-width: 420px; padding: 24px;
+  border: 1px solid var(--border); border-radius: 16px;
+  color: var(--text); background: var(--bg-surface); box-shadow: var(--shadow-drawer);
 }
-
-.question-card-title {
-  margin-bottom: 10px;
-  color: #3568ff;
-  font-size: 13px;
-  font-weight: 700;
-}
-
-.question-card .followup-question {
-  margin: 0 0 18px;
-  color: #233553;
-  font-size: 15px;
-  font-weight: 650;
-  line-height: 1.6;
-}
-
-.answer-buttons {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
-}
-
-.answer-button {
-  min-height: 44px;
-  padding: 10px;
-  border: 1px solid #dce5fa;
-  border-radius: 12px;
-  background: white;
-  color: #315cc4;
-  font-size: 13px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: background .2s, border-color .2s;
-}
-
-.answer-button:not(:disabled):hover {
-  background: #eaf0ff;
-  border-color: #91afff;
-}
-
-.answer-button:disabled {
-  opacity: .45;
-  cursor: default;
-}
-
-.question-card .question-reason {
-  margin: 14px 0 0;
-  font-size: 12px;
-}
-
-@media (max-width: 480px) {
-  .question-card {
-    padding: 14px;
-  }
-
-  .answer-buttons {
-    gap: 6px;
-  }
-
-  .answer-button {
-    padding: 8px 5px;
-    font-size: 12px;
-  }
-}
-
-/* Daha sade sağlık önerileri */
-
-.recommendation {
-  position: relative;
-  margin: 10px 0;
-  padding: 16px 18px 16px 54px;
-  background: #fff;
-  border: 1px solid #e7ecf5;
-  border-left: 1px solid #e7ecf5;
-  border-radius: 15px;
-  box-shadow: 0 3px 14px rgba(30, 55, 100, .035);
-}
-
-.recommendation::before {
-  content: "✦";
-  position: absolute;
-  top: 17px;
-  left: 16px;
-  display: grid;
-  place-items: center;
-  width: 26px;
-  height: 26px;
-  border-radius: 9px;
-  background: #eaf0ff;
-  color: #3568ff;
-  font-size: 16px;
-}
-
-.recommendation h3 {
-  margin: 0 0 7px;
-  color: #223654;
-  font-size: 14px;
-  font-weight: 700;
-}
-
-.recommendation .message-text {
-  margin: 0;
-  color: #51617a;
-  font-size: 13px;
-  line-height: 1.8;
-}
-
-/* Takip sorusu */
-
-.question-card {
-  padding: 18px;
-  background: #fff;
-  border: 1px solid #e3eaf7;
-  border-radius: 16px;
-}
-
-.question-card-title {
-  margin-bottom: 8px;
-  color: #71819b;
-  font-size: 11px;
+dialog::backdrop { background: var(--overlay); }
+dialog h2 { margin: 0 0 8px; font-size: 18px; }
+dialog p { margin: 0; color: var(--text-muted); }
+.dialog-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; }
+.dialog-actions button {
+  height: 40px; padding: 0 16px; border-radius: 10px;
+  border: 1.5px solid var(--border-strong); background: var(--bg-surface); color: var(--text-button);
   font-weight: 600;
 }
+.dialog-actions button:last-child { background: var(--primary); border-color: var(--primary); color: var(--text-on-primary); }
 
-.question-card .followup-question {
-  color: #1e3152;
-  font-size: 15px;
-  font-weight: 700;
+.scrim { position: fixed; inset: 0; background: var(--overlay); z-index: 30; }
+
+/* ---------- Duyarlı düzen ---------- */
+@media (max-width: 1200px) {
+  :root { --summary-w: 290px; --sidebar-w: 240px; }
+  .chat-header { padding: 14px 24px; }
 }
 
-/* Cevap butonları */
-
-.answer-button {
-  background: #f0f4ff;
-  border: 1px solid #d8e4ff;
-  color: #315cc4;
-  border-radius: 11px;
-  font-weight: 700;
-}
-
-.answer-button:not(:disabled):hover {
-  background: #3568ff;
-  border-color: #3568ff;
-  color: #fff;
-}
-
-.answer-button:disabled {
-  opacity: .55;
-  background: #f4f6fa;
-  color: #8492ac;
-}
-
-/* Modern, yuvarlak cevap butonları */
-
-.answer-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 16px;
-}
-
-.answer-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: auto;
-  min-width: 92px;
-  min-height: 42px;
-  padding: 10px 18px;
-  border-radius: 999px;
-  font-size: 13px;
-  font-weight: 700;
-  box-shadow: none;
-  transform: none;
-}
-
-.answer-yes {
-  color: #16804b;
-  background: #eaf8f0;
-  border: 1px solid #bde9cd;
-}
-
-.answer-no {
-  color: #b84343;
-  background: #fff0f0;
-  border: 1px solid #f4cece;
-}
-
-.answer-unknown {
-  color: #66758d;
-  background: #f1f4fa;
-  border: 1px solid #dde3ee;
-}
-
-.answer-yes:not(:disabled):hover {
-  color: #fff;
-  background: #16804b;
-  border-color: #16804b;
-}
-
-.answer-no:not(:disabled):hover {
-  color: #fff;
-  background: #b84343;
-  border-color: #b84343;
-}
-
-.answer-unknown:not(:disabled):hover {
-  color: #fff;
-  background: #66758d;
-  border-color: #66758d;
-}
-
-.answer-button:disabled {
-  opacity: .45;
-  cursor: default;
-  transform: none;
-}
-
-@media (max-width: 480px) {
-  .answer-buttons {
-    gap: 7px;
+@media (max-width: 899px) {
+  .app-layout { grid-template-columns: minmax(0, 1fr); }
+  .mobile-only, .icon-button.mobile-only { display: inline-flex; }
+  .summary-toggle { display: inline-flex; }
+  .chat-header { flex-wrap: nowrap; }
+  .header-left { flex: 1 1 auto; }
+  .header-meta { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; }
+  .header-actions { flex: none; }
+  .sidebar, .summary {
+    position: fixed; top: 0; bottom: 0; z-index: 40;
+    width: min(86vw, 340px);
+    box-shadow: var(--shadow-drawer);
+    transition: transform .2s ease;
   }
-
-  .answer-button {
-    min-width: 0;
-    padding: 9px 13px;
-    font-size: 12px;
-  }
+  .sidebar { left: 0; transform: translateX(-105%); }
+  .summary { right: 0; transform: translateX(105%); }
+  .sidebar.open, .summary.open { transform: translateX(0); }
+  .chat-header { padding: 12px 16px; }
+  .chat-header h1 { font-size: 16px; }
+  .urgent-link { padding: 0 12px; }
+  .chat-main { padding: 20px 14px; }
+  .composer-area { padding: 0 12px max(12px, env(safe-area-inset-bottom)); }
+  .message.user .message-body { max-width: 88%; }
+  .composer textarea { font-size: 16px; }
 }
 
-/* Ortak öneri kartı */
-
-.recommendation {
-  position: relative;
-  margin: 10px 0;
-  padding: 18px 18px 18px 62px;
-  background: #ffffff;
-  border: 1px solid #e5eaf3;
-  border-radius: 17px;
-  box-shadow: 0 4px 15px rgba(32, 50, 78, .035);
+@media (max-width: 520px) {
+  .urgent-link span { display: none; }
+  .urgent-link { width: 40px; padding: 0; justify-content: center; }
+  .summary-toggle span { display: none; }
+  .starter-grid { grid-template-columns: minmax(0, 1fr); }
+  .welcome h2 { font-size: 24px; }
+  .answer-button { flex: 1 1 auto; justify-content: center; padding: 0 14px; }
+  .composer-hint span:first-child { display: none; }
 }
 
-.recommendation::before {
-  content: "";
-  position: absolute;
-  top: 17px;
-  left: 17px;
-  width: 30px;
-  height: 30px;
-  border-radius: 10px;
-  background: #e8f7ef;
-}
-
-.recommendation::after {
-  content: "♥";
-  position: absolute;
-  top: 20px;
-  left: 25px;
-  font-size: 17px;
-  color: #188457;
-}
-
-.recommendation h3 {
-  margin: 1px 0 8px;
-  font-size: 14px;
-  font-weight: 750;
-  color: #20324e;
-}
-
-.recommendation .message-text {
-  color: #56667e;
-  font-size: 13px;
-  line-height: 1.8;
-}
-
-/* 2. kart: Doktora başvuru */
-
-.recommendation:nth-of-type(2)::before {
-  background: #fff3e5;
-}
-
-.recommendation:nth-of-type(2)::after {
-  content: "✚";
-  color: #c27822;
-  left: 24px;
-}
-
-/* 3. kart: Bölüm önerisi */
-
-.recommendation:nth-of-type(3)::before {
-  background: #eaf0ff;
-}
-
-.recommendation:nth-of-type(3)::after {
-  content: "⌂";
-  color: #3568ff;
-  left: 25px;
-}
-
-/* ======================================
-   MEDISENSE - ÖZEL İKONLU SAĞLIK KARTLARI
-   ====================================== */
-
-.recommendation {
-  display: flex;
-  align-items: flex-start;
-  gap: 14px;
-  position: relative;
-  padding: 19px;
-  margin: 12px 0;
-  background: #fff;
-  border: 1px solid #e6ebf3;
-  border-radius: 17px;
-  box-shadow: 0 4px 18px rgba(31, 51, 85, .035);
-}
-
-/* Eski CSS yıldız ikonlarını kaldır */
-
-.recommendation::before,
-.recommendation::after {
-  content: none !important;
-  display: none !important;
-}
-
-.recommendation-icon {
-  display: grid;
-  place-items: center;
-  flex: 0 0 40px;
-  width: 40px;
-  height: 40px;
-  border-radius: 12px;
-}
-
-.recommendation-icon svg {
-  display: block;
-  width: 22px;
-  height: 22px;
-}
-
-.recommendation-content {
-  flex: 1;
-  min-width: 0;
-}
-
-.recommendation h3 {
-  margin: 1px 0 9px;
-  font-size: 14px;
-  font-weight: 750;
-  line-height: 1.5;
-  color: #20324e;
-}
-
-.recommendation .message-text {
-  margin: 0;
-  color: #52627b;
-  font-size: 13px;
-  line-height: 1.85;
-  white-space: pre-wrap;
-}
-
-/* Yeşil: öneriler */
-
-.recommendation-care .recommendation-icon {
-  background: #e7f7ef;
-  color: #188457;
-}
-
-/* Turuncu: doktora başvuru */
-
-.recommendation-doctor .recommendation-icon {
-  background: #fff1e4;
-  color: #c27822;
-}
-
-/* Mavi: bölüm önerisi */
-
-.recommendation-department .recommendation-icon {
-  background: #eaf0ff;
-  color: #3568ff;
-}
-
-@media (max-width: 480px) {
-  .recommendation {
-    gap: 10px;
-    padding: 14px;
-  }
-
-  .recommendation-icon {
-    flex-basis: 34px;
-    width: 34px;
-    height: 34px;
-    border-radius: 10px;
-  }
-
-  .recommendation-icon svg {
-    width: 19px;
-    height: 19px;
-  }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
