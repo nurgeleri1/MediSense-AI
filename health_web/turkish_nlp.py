@@ -21,7 +21,9 @@ PHRASES = {
  'electric_shock_pain':[r'elektrik carpar gibi agri'],
  'retention_of_urine':[r'idrar yapamiyorum',r'cisimi yapamiyorum'],
  'blood_in_urine':[r'idrarimda kan (?:var|goruyorum)',r'kanli idrar'],
- 'frequent_urination':[r'(?:cok )?sik (?:sik )?idrara cikiyorum',r'sik sik cisimi yapiyorum'],
+ 'frequent_urination':[r'(?:cok )?sik (?:sik )?idrara cikiyorum',r'sik sik cisimi yapiyorum',
+     r'sik (?:sik )?idrar yapiyorum',r'sik (?:sik )?idrara gidiyorum',r'idrara sik (?:sik )?cikiyorum',
+     r'surekli idrara cikiyorum'],
  'urinary_hesitancy':[r'idrara baslamakta zorlaniyorum'],
  'weak_urine_stream':[r'idrarim zayif akiyor'],
  'flank_pain':[r'yan tarafimda agri',r'bogrum agriyor'],
@@ -37,7 +39,12 @@ PHRASES = {
  'skin_redness':[r'cildim (?:kip)?kirmizi oldu',r'cildimde kizariklik'],
  'vomiting_blood':[r'kan kusuyorum',r'kan kustum'],
  'acute_airway_swelling':[r'(?:dilim|dudaklarim|bogazim) (?:aniden|birden) sisti',r'(?:aniden|birden) (?:dilim|dudaklarim|bogazim) sisti',r'bogazim (?:aniden )?kapaniyor'],
- 'headache':[r'bas(?:im|imda|imin)? (?:da )?agri(?:yor|si|m|m var|sindan)?',r'bas agr(?:isi|im|imda)',r'kafam agriyor',r'basim zonkluyor',r'bas agrim zonkluyor'],
+ 'headache':[r'bas(?:im|imda|imin)? (?:da )?agri(?:yor|si|m|m var|sindan)?',r'bas agr(?:isi|im|imda)',r'kafam agriyor',r'basim zonkluyor',r'bas agrim zonkluyor',
+             # One explicit intensity word between site and verb; severity -> context only.
+             r'(?:basim|kafam) (?:cok fena|cok|fena|asiri|hafif|biraz) agriyor',
+             # Pressure-type headache wording (positive forms only).
+             r'basimda baski(?: hissi)?',r'basimin (?:iki|her iki|bir) tarafinda baski',
+             r'basimda sikisma(?: hissi)?',r'(?:basim|kafam) sikisiyor',r'(?:basim|kafam) sikistiriliyor'],
  'cough':[r'oksur(?:uyorum|uyom|uyo|dum|uk|ugum|ugumun|ugumde|ugunuz|uyor olmak)',
           r'oksurmeye basla(?:dim|madim)'],
  'sneezing':[r'hapsir(?:iyorum|iyom|iyo|dim)'],
@@ -58,7 +65,8 @@ PHRASES = {
  'neck_tension':[r'boynumda gerginlik',r'boyun gerginli(?:gi|gim)'],
  'scalp_tenderness':[r'sacli derim(?:de)? hassas(?:iyet)?',r'sacli deri(?:de)? hassasiyet'],
  'dizziness':[r'basim (?:da )?donuyor',r'bas donme(?:si|m)'],
- 'sweating':[r'terliyorum',r'terleme(?:m)?'], 'trembling':[r'titriyorum',r'titreme(?:m)?'],
+ 'sweating':[r'terliyorum',r'terleme(?:m)?',r'terlemeye basl(?:iyorum|adim)'], 'trembling':[r'titriyorum',r'titreme(?:m)?',
+     r'(?:ellerim|ayaklarim|bacaklarim)(?: (?:ellerim|ayaklarim))? titriyor'],
  'restlessness':[r'huzursuz(?:um|luk|lugum)?'], 'anxiety':[r'kaygili(?:yim)?',r'kaygi(?:m)?'],
  'breathlessness':[r'nefes darligi(?:m)?',r'nefesim daraliyor',r'nefes almakta gucluk',
                   r'nefes almakta zorlaniyorum',r'nefesim yetmiyor'],
@@ -75,8 +83,11 @@ PHRASES = {
  'weakness_of_one_body_side':[r'vucudumun (?:bir|tek) tarafinda gucsuzluk'],
  'loss_of_consciousness':[r'bilincimi kaybettim',r'bilinc kaybi'],
  'persistent_sudden_chest_pain':[r'(?:aniden|birden) baslayan ve gecmeyen gogus agrisi'],
- 'muscle_pain':[r'kaslarim (?:da )?agriyor',r'kas agrim'], 'itching':[r'kasiniyorum',r'kasinti(?:m)?'],
- 'skin_rash':[r'dokuntu(?:m)?',r'cildimde dokuntu'], 'dry_mouth':[r'agzim kuru',r'agiz kurulugu(?:m)?'],
+ 'muscle_pain':[r'kaslarim (?:da )?agriyor',r'kas agrim'], 'itching':[r'kasiniyorum',r'kasinti(?:m)?',
+     r'(?:cildim|derim) kasiniyor'],
+ 'skin_rash':[r'dokuntu(?:m)?',r'cildimde dokuntu',
+     # Plural/possessive and an optional explicit "kirmizi"; colour is not recorded as skin_redness.
+     r'(?:(?:cildimde|derimde|vucudumda) )?(?:kirmizi )?dokuntu(?:m|ler|lerim)?'], 'dry_mouth':[r'agzim kuru',r'agiz kurulugu(?:m)?'],
  'thirst':[r'cok susuyorum',r'susuzluk hissi'], 'back_pain':[r'sirtim agriyor',r'sirt agrim'],
  'lower_back_pain':[r'belim agriyor',r'bel agrim'], 'ear_pain':[r'kulagim agriyor',r'kulak agrim'],
  'insomnia':[r'uyuyamiyorum',r'uykusuz(?:um|luk)'],
@@ -110,16 +121,31 @@ def patterns():
         'redness_of_eyes':[r'gozlerim kizardi',r'gozlerim kizarik',r'goz(?:lerimde|umde|de)? kizarikli(?:gi|k|gim)'],
         'hoarse_voice':[r'sesim kisik',r'sesim kisildi'],
         'sensitivity_to_light':[r'isiga hassas(?:im|iyet)?',r'isiktan rahatsiz ol(?:uyorum|muyorum)',
-                                r'isik (?:beni )?rahatsiz (?:ediyor|etmiyor)'],
+                                r'isik (?:beni )?rahatsiz (?:ediyor|etmiyor)',
+                                r'isiga (?:bakinca|bakarken|baktigimda) rahatsiz ol(?:uyorum|muyorum)',
+                                r'isiga bakamiyorum',r'isik gozumu rahatsiz (?:ediyor|etmiyor)'],
+        # Possessive form only; "basim donuyor" remains dizziness, never vertigo.
+        'vertigo':[r'donme hissim'],
+        # Positive forms only; negated verbs ("acikmiyorum", "acligim gecti") match nothing.
+        'excessive_hunger':[r'(?:surekli|cok|hep|sik sik) acikiyorum',r'acligim gecmiyor'],
         'sensitivity_to_sound':[r'sese hassas(?:im|iyet)?',r'sesten rahatsiz oluyorum'],
         'white_mouth_patches':[r'agzimda beyaz (?:plaklar|lekeler)'],
         'diabetes_medication_context':[r'diyabetim var',r'seker hastasiyim',r'insulin kullaniyorum',
             r'kan sekerini dusuren ilac kullaniyorum'],
         'sharp_abdominal_pain':[r'karnimda keskin (?:bir )?agri'],
         'sharp_chest_pain':[r'gogsumde keskin (?:bir )?agri'],
-        'lower_abdominal_pain':[r'alt karnim agriyor',r'karnimin alt(?:inda| kisminda) agri'],
+        'lower_abdominal_pain':[r'alt karnim agriyor',r'karnimin alt(?:inda| kisminda) agri',
+                                r'alt karin bolgemde agri',r'alt karnimda agri'],
         'upper_abdominal_pain':[r'ust karnim agriyor',r'karnimin ust(?:unde| kisminda) agri'],
-        'heartburn':[r'midem yaniyor'],
+        'heartburn':[r'midem yaniyor',r'midemde yanma(?: hissi)?',r'mide yanmam'],
+        'wheezing':[r'hiriltim',r'hiriltili nefes aliyorum',r'nefes alirken hirilti(?:m)?',r'gogsumde hirilti'],
+        'pale_skin':[r'cildim soluk',r'yuzum(?:un)? soluk'],
+        # Positive form only; "nefes alirken zorlanmiyorum" matches nothing.
+        'shortness_of_breath':[r'nefes alirken zorlaniyorum'],
+        # Explicit positive forms only; "capaklanmiyor" matches nothing.
+        'eye_discharge':[r'goz(?:um|lerim)(?:de)? capak(?:laniyor|lanmis|lanma|landi)?'],
+        # Positive forms only; "bulanik gormuyorum" matches nothing.
+        'blurred_vision':[r'bulanik goruyorum',r'goz(?:um|lerim) bulanik goruyor',r'gorusum bulaniklasti'],
         'painful_urination':[r'idrar yaparken agri(?:m)?'],
         'frequent_urination':[r'sik idrara cikiyorum'],
         'burning_micturition':[r'cisimi yaparken yaniyor',r'idrar yaparken yaniyor',r'idrar yaparken yanma'],
@@ -132,6 +158,13 @@ def patterns():
 
 
 PATTERNS=patterns()
+# Bare coordinated eye fragments ("..., kızarıklık var ve sürekli sulanıyor").
+# Used only when the preceding clause is an explicit eye site or eye fragment.
+EYE_FRAGMENTS=(('itchy_eyes',r'kasinti(?:m)?|kasiniyor'),
+               ('redness_of_eyes',r'kizariklik|kizariyor|kizardi|kizarmiyor'),
+               ('watery_eyes',r'sulaniyor|sulanma|sulanmiyor'),
+               ('eye_discharge',r'capak|capaklaniyor|capaklanmis|capaklanma'))
+HEADACHE_PRESSURE=re.compile(r'\b(?:baski|sikis\w*|sikistiril\w*)\b')
 
 
 def polarity(text):
@@ -208,10 +241,12 @@ def extract(text, pending=None):
     segments=re.split(r'([.!?;,\n]+|\b(?:ama|fakat|ancak|ve)\b)',normalized)
     clauses=[]
     list_links=[]
+    joiners=[]  # separator after each clause; used only by the skin itching fragment rule
     for i in range(0,len(segments),2):
         if segments[i].strip():
             clauses.append(segments[i].strip())
             list_links.append(i+1<len(segments) and segments[i+1].strip() in (',','ve'))
+            joiners.append(segments[i+1].strip() if i+1<len(segments) else '')
     facts, mentions={},[]
     triage=stroke_warnings(normalized)
     try:
@@ -223,6 +258,7 @@ def extract(text, pending=None):
     unclear=[]
     if re.search(r'\bsik sik tuvalete gidiyorum\b',normalized):
         unclear.append('Sık tuvalete gitmekle idrara çıkmayı mı, dışkılamayı mı kastediyorsunuz?')
+    eye_ctx=None  # index of the last clause that is an explicit eye site/fragment
     for index,clause in enumerate(clauses):
         # Explicit uncertainty still answers the pending question when a user
         # separately adds a symptom ("Bilmiyorum, ayrıca öksürüyorum").
@@ -244,17 +280,29 @@ def extract(text, pending=None):
         candidates=[]
         for token,pattern in PATTERNS:
             candidates.extend((m.start(),m.end(),token) for m in pattern.finditer(clause))
-        # A coordinated fragment inherits only an explicit eye site in this sentence.
+        # A coordinated fragment inherits only an explicit eye site in this sentence:
+        # the directly preceding clause names the eye or is itself an eye fragment.
         # "Göz kızarıklığı ve kaşıntı" differs from "... ve kolumda kaşıntı".
-        if index and list_links[index-1] and re.search(r'\bgoz\w*\b',clauses[index-1]):
-            fragment=re.fullmatch(r'(?:kasinti(?:m)?|kasiniyor)(?: (?:var|yok|degil|emin degilim))?',clause)
-            if fragment:candidates=[(0,len(clause),'itchy_eyes')]
+        eye_fragment=None
+        if index and list_links[index-1] and eye_ctx==index-1:
+            for eye_token,eye_word in EYE_FRAGMENTS:
+                if re.fullmatch(r'(?:surekli |hep |cok )?(?:'+eye_word+r')(?: (?:var|yok|degil|oluyor|emin degilim))?',clause):
+                    eye_fragment=eye_token;break
+            if eye_fragment:candidates=[(0,len(clause),eye_fragment)]
+        # Same idea for an explicit skin/rash site in the preceding clause of the
+        # same sentence ("Cildimde döküntü var ve/ama kaşınıyor/kaşınmıyor").
+        # The eye rule above keeps priority; a sentence boundary does not link.
+        elif (index and joiners[index-1] in (',','ve','ama','fakat','ancak')
+                and re.search(r'\b(?:cild\w*|cilt\w*|derim\w*|deride|dokuntu\w*)\b',clauses[index-1])):
+            fragment=re.fullmatch(r'(?:kasinti(?:m)?(?: da)?|kasiniyor|kasinmiyor)(?: (?:var|yok|degil|emin degilim))?',clause)
+            if fragment:candidates=[(0,len(clause),'itching')]
         # "Boğazım şişmiş ve ağrıyor": inherit only the explicit throat site
         # immediately before the conjunction, not an unrelated body location.
         if index and list_links[index-1] and re.search(
                 r'\bbogazim (?:sismis|sisti|sisiyor|sis)(?: degil)?$',clauses[index-1]):
             fragment=re.fullmatch(r'(?:agriyor|agrimiyor)(?: (?:emin degilim|gibi))?',clause)
             if fragment:candidates.append((0,len(clause),'sore_throat'))
+        if re.search(r'\bgoz\w*\b',clause) or eye_fragment:eye_ctx=index
         # Longest explicit phrase wins (high fever must not also imply generic fever).
         chosen=[]
         for start,end,token in sorted(candidates,key=lambda x:(-(x[1]-x[0]),x[0],x[2])):
@@ -267,7 +315,8 @@ def extract(text, pending=None):
                               (r'(?:kusmuyorum|kusmadim)','vomiting'),
                               (r'nefes almakta zorlanmiyorum','breathlessness'),
                               (r'terlemiyorum','sweating'),(r'titremiyorum','trembling'),
-                              (r'basim (?:da )?agrimiyor','headache'),(r'burnum akm(?:iyor|iyo)','runny_nose'),
+                              (r'basim (?:da )?agrimiyor','headache'),(r'kafam agrimiyor','headache'),
+                              (r'burnum akm(?:iyor|iyo)','runny_nose'),
                               (r'basim donmuyor','dizziness'),
                               (r'kaslarim (?:da )?agrimiyor','muscle_pain'),
                               (r'bogazim (?:da )?agrimiyor','sore_throat'),
@@ -276,6 +325,7 @@ def extract(text, pending=None):
                               (r'cisimi yaparken yanmiyor','burning_micturition'),
                               (r'idrar yaparken yanmiyor','burning_micturition'),
                               (r'goz(?:um|lerim) kasinmiyor','itchy_eyes'),
+                              (r'(?:cildim|derim) kasinmiyor','itching'),
                               (r'goz(?:um|lerim) kizarmiyor','redness_of_eyes'),
                               (r'goz(?:um|lerim) sulanmiyor','watery_eyes'),
                               (r'karnim agrimiyor','abdominal_pain'),
@@ -306,6 +356,11 @@ def extract(text, pending=None):
                 continue
             # "Elektrik çarpar gibi ağrı" describes pain quality, not uncertainty.
             cue_local=re.sub(r'\bgibi\b','',local,count=1) if token=='electric_shock_pain' else local
+            # "Sanki başım sıkıştırılıyor" describes pressure, not uncertainty. Only for
+            # the headache pressure phrases; every other "sanki/gibi" stays uncertain.
+            if token=='headache' and HEADACHE_PRESSURE.search(clause[start:end]):
+                cue_local=re.sub(r'\b(?:sanki|gibi)\b','',cue_local)
+                prefix=re.sub(r'\b(?:sanki|gibi)\b','',prefix)
             value=polarity(cue_local)
             if token=='sensitivity_to_light' and re.search(r'\b(?:etmiyor|olmuyorum)\b',cue_local):
                 value='yok'
@@ -327,6 +382,12 @@ def extract(text, pending=None):
                         value=polarity(following); break
                     if POS.search(following): break
                     if not list_links[next_index]: break
+            # Negation bound to this symptom only: "döküntü (hiç) oluşmadı/çıkmadı".
+            # Shared NEG/polarity() stay unchanged (abdominal/glucose flows use them);
+            # an uncertain wording ("galiba", "gibi") is never turned into "yok".
+            if (re.match(r'(?:hic )?(?:olusmadi|cikmadi)\b',clause[end:].strip())
+                    and not UNSURE.search(prefix+cue_local)):
+                value='yok'
             # The negative verb in "nefes alamıyorum" describes a positive
             # complaint, but a subsequent explicit denial must retain its scope.
             # Conflicting/uncertain denial needs clarification, never forced yes.
@@ -339,7 +400,24 @@ def extract(text, pending=None):
             facts[token]=value
             if token=='headache' and value=='var' and re.search(r'\bzonkluyor\b',local):
                 context['headache_quality']='throbbing'
+            elif token=='headache' and value=='var' and HEADACHE_PRESSURE.search(clause[start:end]):
+                context.setdefault('headache_quality','pressing')  # context only, never a model feature
+            # Intensity inside the matched headache phrase only; never a model feature.
+            intensity=re.search(r'\b(cok fena|cok|fena|asiri|hafif|biraz)\b',clause[start:end]) if token=='headache' and value=='var' else None
+            if intensity:
+                context['headache_severity']='mild' if intensity[1] in ('hafif','biraz') else 'severe'
             mentions.append({'symptom':token,'value':value,'evidence':clause[start:end]})
+    # Timing/trigger context only; never a symptom fact or model feature. Set only
+    # for an affirmative own-complaint clause ("Geceleri öksürüğüm artıyor").
+    for clause in clauses:
+        if re.search(r'\b(?:annem|babam|arkadasim|esim|cocugum|olursa|olsaydi|ornek|ornegin)\b',clause):continue
+        if polarity(clause)!='var' or re.search(r'\b\w+m[iu]yor\w*\b|\b\w+m[ae]d[iu]m?\b',clause):continue
+        if re.search(r'\bgeceleri\b',clause) and re.search(r'\b(?:artiyor|oluyor|kotulesiyor|siddetleniyor|uyandiriyor)\b',clause):
+            context['worse_at_night']='var'
+        if re.search(r'\byemek(?:ler)?(?:den|ten) sonra\b',clause):
+            context['worse_after_meals']='var'
+        if re.search(r'\b(?:merdiven|yokus) cikarken\b|\byururken\b|\befor sirasinda\b',clause):
+            context['exertional']='var'
     # A short answer is bound ONLY to the single outstanding question.
     stripped=normalized.strip(' .!?')
     if not facts and pending and not re.search(r'\b(?:nedir|ne demek|nasil|neden|hakkinda)\b',normalized):
@@ -366,7 +444,13 @@ def extract(text, pending=None):
     if 'unable_to_swallow' in facts:
         triage['unable_to_swallow']=facts.pop('unable_to_swallow')
     # Duration is kept as conversational context, never fabricated into a model symptom.
-    durations=re.findall(r'\b(?:\d+|bir|iki|uc|dort|bes|alti|yedi) (?:gundur|haftadir|aydir|saattir)\b',normalized)
+    durations=re.findall(r'\b(?:(?:\d+|bir|iki|uc|dort|bes|alti|yedi) (?:gundur|haftadir|aydir|saattir)'
+        # Explicit relative onset phrases only; context, never a model symptom.
+        r'|(?:dun|dun gece|dun aksam|dun sabah|bugun|bu sabah|bu aksam|gecen hafta) basladi'
+        r'|(?:dunden|dun geceden|dun aksamdan|dun sabahtan|bugunden|bu sabahtan|bu aksamdan|gecen haftadan) beri)\b',normalized)
+    # A bare time word is accepted only as the whole message ("Dün.", "Bu sabah").
+    if not durations and re.fullmatch(r'(?:dun|dun gece|dun aksam|bugun|bu sabah|bu aksam)',stripped):
+        durations=[stripped]
     return {'facts':facts,'triage':triage,'context':context,'mentions':mentions,'clarifications':list(dict.fromkeys(unclear)),
             'durations':durations,'recall':bool(INTENTS.search(normalized)),
             'greeting':bool(re.fullmatch(r'(?:merhaba|selam|iyi gunler|tesekkurler|tesekkur ederim)[.! ]*',normalized))}
