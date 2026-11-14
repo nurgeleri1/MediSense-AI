@@ -139,6 +139,12 @@ def process(text,parsed,spec):
         if not value and parsed.get('durations') and kind!='onset_mode':
             value=', '.join(parsed['durations'])
             parsed['context'][key+'_time' if kind=='onset' else key]=value
+    elif kind=='explanation' and spec['question'].get('open_prompt') and (uncertain or re.fullmatch(
+            r'(?:hayir|yok|hayir yok|(?:hayir )?baska (?:bir )?(?:yakinmam|sikayetim) yok)',segment)):
+        # Only the flagged "other complaints" prompt: "no" is a real answer here,
+        # uncertainty stays uncertain (never negative). Not a symptom fact.
+        value='bilmiyorum' if uncertain else 'yok'
+        parsed['context']['other_complaints']=value
     elif kind=='explanation' and key and not re.fullmatch(r'evet(?: var)?|hayir(?: yok)?|var|yok',segment):
         parsed['context'][key]=text.strip()[:1000];value=text
     elif kind=='explanation' and not key and not re.fullmatch(r'evet(?: var)?|hayir(?: yok)?|var|yok',segment):

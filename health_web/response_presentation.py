@@ -100,8 +100,25 @@ def useful_questions(raw,positive,negative,uncertain):
         from labels import LABELS
     audit=raw.get('candidate_audit',[])
     if not audit:return []
+    # Question-pool filter only; the audit, candidates and leader are unchanged.
+    # Same nonspecific set as assessment_policy.cautious_result().
+    nonspecific={'nausea','dizziness','fatigue'}
+    eligible=[set(r['matched_symptoms']) for r in audit if r.get('matched_symptoms')
+              and r.get('compatibility') in ('supported','needs_clarification')]
+    supported_sets=[set(r['matched_symptoms']) for r in audit if r.get('matched_symptoms')
+                    and r.get('compatibility')=='supported']
+    has_specific=any(matched-nonspecific for matched in eligible)
+    def weak(record):
+        matched=set(record.get('matched_symptoms',[]))
+        # (a) Only nonspecific matches while another candidate has specific evidence.
+        if has_specific and matched<=nonspecific:return True
+        # (b) A single match already contained in a larger supported candidate.
+        return len(matched)==1 and any(matched<other for other in supported_sets)
     pool=[r for r in audit if r.get('matched_symptoms') and
           r.get('compatibility') in ('supported','needs_clarification')][:3]
+    # Filter after choosing the top three; never backfill from lower ranks, so
+    # the filter can only remove questions, not introduce new ones.
+    pool=[r for r in pool if not weak(r)]
     if not pool:return []
     # Recover relevant blockers beyond the three displayed candidates. One
     # nonspecific match remains uncertainty, not a reason to tour the catalog.
@@ -112,7 +129,7 @@ def useful_questions(raw,positive,negative,uncertain):
     # its catalog questions merely to change an internal missing-field list.
     blockers=[r for r in blocking_rivals(audit) if len(set(r['matched_symptoms']))>=2
               and set(r['matched_symptoms'])-covered
-              and not r.get('explicit_conflicts')]
+              and not r.get('explicit_conflicts') and not weak(r)]
     for item in blockers:
         if item not in pool:pool.append(item)
     rules={r['disease']:r for r in knowledge()['rules']}
@@ -152,6 +169,9 @@ def useful_questions(raw,positive,negative,uncertain):
         # The combined exposure token cannot distinguish medicine use from
         # chemical poisoning. It is not a routine disease discriminator.
         if token=='noninfectious_exposure':continue
+        # Anatomy is never collected in this chat; do not assume it or ask it
+        # just to separate model candidates.
+        if token=='prostate_context':continue
         key=next(iter(canonical([token])))
         if key not in targets or key in known:continue
         yes=assess(order,list(positive)+[token],negative,uncertain)

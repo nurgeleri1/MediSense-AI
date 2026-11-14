@@ -232,6 +232,11 @@ def _respond(chat,text,engine,safety_tokens=()):
                 'Yanıtınızdaki açıklamayı son sorumla güvenle eşleştiremedim. '+
                 'Son soruya “evet”, “hayır” veya “emin değilim” diyebilir; yeni belirtinizi ayrıca anlatabilirsiniz. '+
                 'Önceki belirtilerinizi koruyorum.')
+        if destination=='context_clarification':
+            return record(chat,text,'clarification',
+                'Bu bilgiyi hangi yakınmanızla ilişkilendireceğimi anlayamadım. '
+                'Örneğin “boğaz ağrım orta şiddette” veya “öksürüğüm dün başladı” şeklinde yazabilirsiniz. '
+                'Önceki belirtilerinizi koruyorum.')
         if destination=='health_information':
             return record(chat,text,destination,
                 'Bu bir sağlık konusu. Bu soru için doğrulanmış bir açıklama veya önerim bulunmuyor. '
@@ -252,6 +257,9 @@ def _respond(chat,text,engine,safety_tokens=()):
     chat['context'].update(parsed.get('context',{}))
     if active_answer and active_answer['question'].get('safety') and answer['handled']:
         chat['pending_safety']=False
+    # Close only the answered open "other complaints" prompt; other prompts unchanged.
+    if active_answer and active_answer['question'].get('open_prompt') and answer['handled']:
+        chat.pop('active_followup',None)
     if (chat['pending'] in parsed['facts'] or chat['pending'] in parsed.get('triage',{})
             or chat['pending'] in parsed.get('context',{})):
         chat['pending']=None
@@ -467,6 +475,15 @@ def _respond(chat,text,engine,safety_tokens=()):
         # Previously asked questions are excluded from new question selection.
         question_pool=(raw.get('questions',[]) if status=='safety_clarification' else
                        useful_questions(raw,positive,negative,uncertain))
+        # With the hypoglycaemia cluster and a source-supported hypoglycaemia
+        # candidate, do not steer towards panic or vertigo. Glucose and safety
+        # questions are added after this point and are not filtered.
+        if (status!='safety_clarification' and glucose_context.clustered(chat['facts'])
+                and any(r.get('disease')=='hypoglycemia' and r.get('compatibility')=='supported'
+                        for r in raw.get('candidate_audit',[]))):
+            question_pool=[q for q in question_pool
+                           if q.get('symptom') not in ('recurrent_panic_concern','vertigo',
+                                                        'hearing_difficulty','ringing_in_ear')]
         if glucose_risk and not glucose_question and status!='safety_clarification':
             question_pool=[]
             chat['pending']=None
@@ -485,8 +502,12 @@ def _respond(chat,text,engine,safety_tokens=()):
                        and chat['facts'].get(q['symptom'])=='bilmiyorum'))
                    and (q['symptom'] not in chat['asked'] or q['symptom']=='hypo_red_flags')]
         pending_useful=any(q.get('symptom')==chat['pending'] for q in question_pool)
+        # Completion needs an actual model assessment. Unmapped symptoms alone
+        # (e.g. runny_nose) produce no audit/candidates and must not "complete".
+        model_assessed=bool(raw.get('candidate_audit') or raw.get('candidates')
+                            or raw.get('status')=='possible_conditions')
         enough_information=(status not in ('emergency','safety_clarification','assessment_finished')
-            and not answer['needs_clarification'] and not abdominal_question and not glucose_question and not chat['pending_safety'] and bool(positive) and (
+            and not answer['needs_clarification'] and not abdominal_question and not glucose_question and not chat['pending_safety'] and bool(positive) and model_assessed and (
                 supported_leader(raw.get('candidate_audit',[])) is not None or
                 (not available and not pending_useful)))
         needs_clarification=not parsed['facts'] and not parsed.get('triage') and not parsed.get('context') and not parsed['recall'] and not parsed['greeting'] and not info_intent
@@ -581,7 +602,7 @@ def _respond(chat,text,engine,safety_tokens=()):
             parts.append('Bu ifadeyle hangi belirtiyi kastettiğinizi anlayamadım.')
         if not questions and not chat['pending'] and status!='safety_clarification' and not info_intent and not enough_information:
             if not chat['open_prompt_sent']:
-                questions=[{'id':None,'text':'Şu anda yaşadığınız başka bir yakınmayı kendi sözlerinizle anlatır mısınız?'}]
+                questions=[{'id':None,'text':'Şu anda yaşadığınız başka bir yakınmayı kendi sözlerinizle anlatır mısınız?','open_prompt':True}]
                 chat['open_prompt_sent']=True
             else:
                 parts.append('Başka bir yakınmanız varsa veya yanıtınızı düzeltmek isterseniz yazabilirsiniz.')

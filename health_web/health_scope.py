@@ -25,7 +25,7 @@ ALIASES = {
     'Tension-type headache': ['gerilim tipi baş ağrısı'],
     'Foodborne illness': ['gıda zehirlenmesi'],
 }
-HEALTH = re.compile(r'\b(?:saglik\w*|hastali\w*|hastalik\w*|belirti\w*|doktor\w*|ilac\w*|asi|asilar\w*|beslen\w*|uyku\w*|egzersiz\w*|vitamin\w*|gebelik\w*|hamile\w*|adet|ruh\w*|psikoloj\w*|stres\w*|diyabet\w*|kanser\w*|tansiyon\w*|alerji\w*|enfeksiyon\w*|tedavi\w*|agri\w*|ates\w*|oksur\w*|icimde|bogazim\w*|vucudum\w*|kalbim\w*|basim\w*|his\w*|pirl?pir\w*|panik\w*|sivi\w*)\b')
+HEALTH = re.compile(r'\b(?:saglik\w*|hastali\w*|hastalik\w*|belirti\w*|doktor\w*|ilac\w*|asi|asilar\w*|beslen\w*|uyku\w*|egzersiz\w*|vitamin\w*|gebelik\w*|hamile\w*|adet|ruh\w*|psikoloj\w*|stres\w*|diyabet\w*|kanser\w*|tansiyon\w*|alerji\w*|enfeksiyon\w*|tedavi\w*|agri\w*|ates\w*|oksur\w*|icimde|bogazim\w*|vucudum\w*|kalbim\w*|basim\w*|his\w*|pirl?pir\w*|panik\w*|sivi\w*|cilt\w*|cild\w*|deri|derim\w*|deride|derisi\w*|dokuntu\w*|kasin\w*|kizarik\w*|kizari(?:yor|di)\w*)\b')
 # Stock vocabulary must not match sensory verbs: "hissediyorum", "hissetmiyorum".
 OFF_TOPIC = re.compile(r'\b(?:futbol\w*|mac|borsa\w*|bitcoin\w*|hisse(?:ler\w*|si(?:ni|ne|nde|nden)?|nin|yi|ye|de|den|m|miz|niz)?|python|javascript|kod yaz|programlama|hava durumu|baskent\w*|cumhurbaskani|secim\w*|siir yaz|yemek tarifi|film oner\w*|matematik)\b')
 
@@ -79,6 +79,11 @@ def route(text, parsed, chat):
     if chat['facts'] and (parsed['recall'] or re.search(
             r'\b(?:ne yapmaliyim|ne yapabilirim|neler yap|bu durum|bu hastalik|nedir|ne demek)\b', normalized)):
         return None, []
+    # Within an ongoing symptom conversation an unparsed short reply ("Orta",
+    # "Hafif") is likely context for a reported complaint; ask, never refuse.
+    # Explicit off-topic requests were already refused above.
+    if chat['facts']:
+        return 'context_clarification', []
     return 'out_of_scope', []
 
 

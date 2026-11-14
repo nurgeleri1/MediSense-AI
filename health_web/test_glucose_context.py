@@ -52,7 +52,9 @@ class GlucoseContextTests(unittest.TestCase):
             supplied=set(call.args[0])|set(call.kwargs['negative'])|set(call.kwargs['uncertain'])
             self.assertFalse(any(t.startswith('hypo_') for t in supplied))
         self.assertLessEqual(chat['followup_count'],5)
-        message=respond(chat,'Hayır yok',engine)
+        # Nonspecific-only candidates (e.g. flu via fatigue) no longer add a
+        # follow-up question, so the assessment completes right after the
+        # blood glucose measurement answer.
         self.assertTrue(message['assessment_complete'])
         self.assertFalse(message['questions'])
         self.assertIsNone(chat['pending'])
