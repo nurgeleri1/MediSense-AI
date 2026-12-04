@@ -32,16 +32,23 @@ sunucuya gönderilmez. Kurulum:
    python -B health_web/db.py
    ```
 
+- **Hesaplar:** Uygulama açıldığında giriş ekranı gelir; ad, e-posta ve şifreyle
+  kayıt olunur. `users` tablosunda yalnız ad, e-posta ve Argon2id şifre özeti
+  tutulur; düz metin şifre saklanmaz. Oturum imzası için `.env` içinde
+  `SECRET_KEY` gerekir (bkz. `.env.example`).
 - **Saklanan veriler:** `chat_sessions` (oturum başlığı, durum, kaydedilen
-  belirtiler) ve `chat_messages` (kullanıcı ve asistan mesajları). Tarayıcı
-  çerezindeki oturum kimliği saklanmaz; her sohbete ayrı rastgele bir kimlik verilir.
-- **Otomatik silme:** Son etkinliği **30 günden eski** sohbetler ve mesajları,
-  uygulama her başlatıldığında otomatik olarak silinir.
-- **Kişisel bilgi istenmez:** Uygulama ad, soyad, T.C. kimlik numarası, telefon
-  veya adres gibi kişisel bilgiler sormaz. Mesajlar olduğu gibi saklandığı için
-  bu tür bilgileri sohbete yazmayın.
-- `DATABASE_URL` tanımlı değilse veya veritabanına ulaşılamazsa sohbet yine
-  çalışır, yalnızca geçmiş kaydedilmez. Testler veritabanına hiç bağlanmaz.
+  belirtiler, devam etmek için konuşma bağlamı, sahibi olan hesap) ve
+  `chat_messages` (kullanıcı ve asistan mesajları). Her kullanıcı yalnız kendi
+  sohbetlerini görür, devam ettirir ve silebilir.
+- **Saklama süresi:** Otomatik silme yoktur. Kullanıcı sohbetleri kullanıcı
+  silene kadar saklanır; silme onay penceresinden sonra sohbet ve mesajları tek
+  işlemde silinir. Hesaplardan önce kaydedilmiş eski sohbetler hiçbir kullanıcıya
+  gösterilmez, atanmaz ve otomatik silinmez.
+- **Kişisel bilgi:** Hesap için ad ve e-posta dışında kişisel bilgi istenmez.
+  Mesajlar olduğu gibi saklandığı için T.C. kimlik numarası, telefon veya adres
+  gibi bilgileri sohbete yazmayın.
+- Veritabanına ulaşılamazsa giriş devre dışı bırakılmaz; sayfa ve API güvenli
+  bir hata döndürür. Testler veritabanına hiç bağlanmaz.
 
 Örnek: “Üç gündür başım ağrıyor, öksürüyorum ve halsizim.” Ardından soruya
 “Var”, “Yok”, “Bilmiyorum” veya açıklayıcı bir cümleyle yanıt verilebilir.
@@ -75,7 +82,7 @@ en fazla üç aday ve bildirilen, kaynakla ilişkili belirtiler gösterilir.
 - `templates/index.html`, `static/style.css`, `static/app.js`: sohbet ekranı.
 - `test_app.py`, `test_chat.py`: eski API ve yeni sohbet regresyon testleri.
 - `validate_migration_102.py`: testler, gerçek yerel HTTP ve dosya bütünlüğü denetimi.
-- `chat_change_report.txt`, `test_results.txt`, `example_conversations.json`:
+- `chat_change_report.txt`, [`reports/test_results.txt`](reports/test_results.txt), `example_conversations.json`:
   hata analizi ve test kanıtları.
 
 Sohbet API’si: `POST /api/chat`, JSON gövdesi `{ "message": "Ateşim yok" }`.
@@ -158,8 +165,9 @@ kapsayan klinik triyaj yerine geçmez.
 `prototype_ml/`, `data/`, model ve eğitim dosyalarına yazılmaz. Bytecode da bu
 korunan klasörlerde oluşturulmaz. Etkin sohbet tek Flask sürecinin belleğinde
 tutulur; bir saat hareketsizlikte, sunucu yeniden başlatılınca veya Yeni sohbet
-ile bellekten temizlenir. Sohbet geçmişi ayrıca yerel PostgreSQL veritabanına
-kaydedilir ve 30 gün sonra otomatik silinir (bkz. "Sohbet geçmişi"). Kalıcı
+ile bellekten temizlenir. Sohbet geçmişi ve bağlamı ayrıca yerel PostgreSQL
+veritabanına kaydedilir; bellekten silinen etkin sohbet giriş yapan kullanıcı için
+veritabanından geri yüklenir (bkz. "Sohbet geçmişi"). Kalıcı
 tarayıcı deposu kullanılmaz.
 Bu, çok süreçli üretim yayını veya klinik kullanım için doğrulanmış bir sistem değildir.
 
@@ -264,7 +272,7 @@ python -B -m unittest health_web.test_medicine_csv_flow -v
 python -B -m unittest health_web.test_drug_conditions -v
 ```
 
-`drug_test_results.txt` tüm web testlerinin son çalıştırma kaydını içerir. Koruma
+[`reports/drug_test_results.txt`](reports/drug_test_results.txt) tüm web testlerinin son çalıştırma kaydını içerir. Koruma
 testi model, veri ve tasarım dosyalarının başlangıç özetlerini karşılaştırır.
 IDE'de kullanıcı tarafından düzenlenebilen `prototype_ml/benim_testim.py` bu
 karşılaştırmada hariçtir; bu dosya servis tarafından içe aktarılmaz veya değiştirilmez.

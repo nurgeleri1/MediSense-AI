@@ -72,23 +72,23 @@
         }
       ],
       "active_question": null,
-      "status": "out_of_scope"
+      "status": "possible_conditions"
     }
   ],
   "events": [
     {
       "status": 200,
-      "session_hash": "80d4e81ffe6437d2e3a48aa8fe7d23a6f541f9ae3653e76dfa5bc12016816da7",
+      "session_hash": "25cdcfa23fbe18ae5948a073d451b78f0dcf39b79576c5f5166beafa98b5daee",
       "csrf_present": true
     },
     {
       "status": 200,
-      "session_hash": "80d4e81ffe6437d2e3a48aa8fe7d23a6f541f9ae3653e76dfa5bc12016816da7",
+      "session_hash": "25cdcfa23fbe18ae5948a073d451b78f0dcf39b79576c5f5166beafa98b5daee",
       "csrf_present": true
     },
     {
       "status": 200,
-      "session_hash": "80d4e81ffe6437d2e3a48aa8fe7d23a6f541f9ae3653e76dfa5bc12016816da7",
+      "session_hash": "25cdcfa23fbe18ae5948a073d451b78f0dcf39b79576c5f5166beafa98b5daee",
       "csrf_present": true
     }
   ],

@@ -2,6 +2,8 @@ Flask>=3.1,<4
 numpy>=2.3,<3
 scikit-learn==1.9.1
 joblib>=1.5,<2
-# Optional PostgreSQL chat history (DATABASE_URL in .env)
+# PostgreSQL accounts and chat history (DATABASE_URL and SECRET_KEY in .env)
 psycopg2-binary>=2.9.10,<3
 python-dotenv>=1.0,<2
+# Argon2id password hashing
+argon2-cffi>=25.1,<26

@@ -21,4 +21,11 @@ def emergency(positive):
     if 'acute_airway_swelling' in p or 'retention_of_urine' in p or bleeding or chest or severe_breathing:
         return dict(status='emergency',candidates=[],questions=[],sources=SOURCES,
                     message='Bildirilen bulgular acil değerlendirme gerektirebilir. 112’yi arayın; sohbetin sonucunu beklemeyin.')
+    # NHS: sıkışma/ağırlık/baskı şeklindeki göğüs ağrısı acil aramayı gerektirir. Bildirilmişse
+    # eşlik eden bulgu sorulmaz ve hastalık sıralaması yapılmaz (yanlış güvence olmasın).
+    if 'chest_tightness' in p:
+        return dict(status='emergency',candidates=[],questions=[],sources=SOURCES[:1],
+            message='Göğüste sıkışma, baskı veya ağırlık hissi kalp kaynaklı acil bir durumun belirtisi olabilir. '
+                    'Hemen 112’yi arayın; belirti birkaç gündür sürse ya da zaman zaman hafiflese bile beklemeyin. '
+                    'Kendiniz araç kullanmayın ve bu sohbetin sonucunu beklemeyin. Bu bir tanı değildir.')
     return None

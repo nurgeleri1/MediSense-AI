@@ -2,6 +2,7 @@
 
 /* MediSense AI - istemci arayüzü.
    API sözleşmesi değişmez: GET /api/bootstrap, POST /api/chat, DELETE /api/session.
+   Ek (salt okunur): GET /api/history, GET /api/history/<id> - bu tarayıcının kayıtlı sohbetleri.
    Belirti özeti yalnız sunucudan gelen gerçek sohbet verisiyle doldurulur. */
 
 const $ = s => document.querySelector(s);
@@ -13,7 +14,12 @@ const state = {
   rendered: 0,
   pendingView: null,
   readingHistory: false,
-  knownPositive: null
+  knownPositive: null,
+  viewing: null,      // görüntülenen geçmiş sohbetin kimliği (salt okunur)
+  liveChat: null,     // güncel sohbetin son anlık görüntüsü
+  historyLoading: false,
+  user: null,         // giriş yapan kullanıcı (yalnız ad ve e-posta)
+  pendingDelete: null // onay bekleyen silme: {id, title}
 };
 
 function el(tag, className, text) {
@@ -31,8 +37,16 @@ const ICONS = {
   doctor: '<path d="M6 3v5a6 6 0 0 0 12 0V3"/><path d="M4 3h4M16 3h4"/><path d="M12 14v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="12" r="2"/>',
   department: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 6v6M9 9h6M9 21v-5h6v5"/>',
   warning: '<path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/>',
-  phone: '<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>'
+  phone: '<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>',
+  trash: '<path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6"/>',
+  chat: '<path d="M21 11a9 9 0 0 1-9 9 10 10 0 0 1-4-.8L3 21l1.5-5A9 9 0 1 1 21 11Z"/>'
 };
+
+/* Görüntü için ilk harf büyük (Türkçe yerel ayar: "i" → "İ"); kayıtlı veri değişmez. */
+function displayTitle(text) {
+  const value = String(text || "").trim();
+  return value ? value.charAt(0).toLocaleUpperCase("tr-TR") + value.slice(1) : value;
+}
 
 function iconSpan(className, paths) {
   const span = el("span", className);
@@ -45,49 +59,135 @@ function iconSpan(className, paths) {
 
 function busy(value) {
   state.busy = value;
-  $("#message-input").disabled = value;
+  $("#message-input").disabled = value || Boolean(state.viewing);
   $("#send").disabled =
-    value || !state.ready || !$("#message-input").value.trim();
+    value || !state.ready || Boolean(state.viewing) || !$("#message-input").value.trim();
   $("#new-chat").disabled = value;
   $("#typing").hidden = !value;
   $("#messages").setAttribute("aria-busy", String(value));
 }
 
-function error(text) {
+/* tone "info": bilgilendirme (ör. CSRF anahtarı yenilendi), gerçek hata gibi kırmızı görünmez. */
+function error(text, tone = "error") {
   $("#connection-error").textContent = text;
   $("#connection-error").hidden = !text;
+  $("#connection-error").classList.toggle("is-info", Boolean(text) && tone === "info");
 }
 
+/* Sunucu JSON hata metni yoksa (HTML hata sayfası, boş gövde) gösterilecek Türkçe
+   mesajlar. Sunucu tarafındaki hata ayrıntıları hiçbir zaman gösterilmez. */
+const STATUS_MESSAGES = {
+  400: "İstek geçersiz. Lütfen girdiğiniz bilgiyi kontrol edin.",
+  401: "Oturumunuz sona erdi. Giriş sayfasına yönlendiriliyorsunuz.",
+  403: "Bu işlem için izin doğrulanamadı. Sayfayı yenileyip tekrar deneyin.",
+  404: "İstenen kayıt veya işlem bulunamadı.",
+  405: "Bu işlem desteklenmiyor.",
+  409: "İşlem mevcut durumla çakıştı. Sayfayı yenileyip tekrar deneyin.",
+  413: "Gönderilen içerik çok büyük.",
+  429: "Çok fazla istek gönderildi. Lütfen biraz bekleyip tekrar deneyin.",
+  500: "Beklenmeyen bir sunucu hatası oluştu. Lütfen tekrar deneyin. Acil durumda 112’yi arayın.",
+  502: "Hizmet şu anda kullanılamıyor. Lütfen biraz sonra tekrar deneyin. Acil durumda 112’yi arayın.",
+  503: "Hizmet şu anda kullanılamıyor. Lütfen biraz sonra tekrar deneyin. Acil durumda 112’yi arayın.",
+  504: "Sunucu zamanında yanıt vermedi. Lütfen tekrar deneyin. Acil durumda 112’yi arayın."
+};
+const CSRF_RENEWED = "Oturum güvenlik anahtarınız yenilendi. İşleminiz gönderilmedi; lütfen tekrar deneyin.";
+const OFFLINE = "Sunucuya ulaşılamadı. Bağlantınızı kontrol edip tekrar deneyin.";
+
+function apiError(message, status, code) {
+  const failure = new Error(message);
+  failure.status = status;
+  failure.code = code || null;
+  return failure;
+}
+
+/* CSRF anahtarını /api/bootstrap ile yeniler. İstek tekrar gönderilmez. */
+async function renewCsrf() {
+  try {
+    const response = await fetch("/api/bootstrap", { headers: { "Content-Type": "application/json" } });
+    const data = await response.json();
+    if (response.status === 401 && data.login_required) {
+      window.location.assign("/login");
+      return false;
+    }
+    if (response.ok && data.csrf_token) {
+      state.csrf = data.csrf_token;
+      return true;
+    }
+  } catch {
+    // Yenilenemezse kullanıcıya sayfayı yenilemesi söylenir.
+  }
+  return false;
+}
+
+/* options: fetch seçenekleri; ayrıca fallback (işleme özel yedek hata metni) ve
+   offline (bağlantı kurulamazsa gösterilecek metin). */
 async function api(path, options = {}) {
+  const { fallback, offline, ...fetchOptions } = options;
   let response;
 
   try {
     response = await fetch(path, {
-      ...options,
+      ...fetchOptions,
       headers: {
         "Content-Type": "application/json",
         "X-CSRF-Token": state.csrf
       }
     });
   } catch {
-    throw new Error(
-      "Sunucuya ulaşılamadı. Mesajınız kutuda duruyor; bağlantı sağlanınca tekrar gönderebilirsiniz."
-    );
+    throw apiError(offline || OFFLINE, 0);
   }
 
-  let data;
+  let data = null;
 
   try {
     data = await response.json();
   } catch {
-    throw new Error("Sunucudan geçerli yanıt alınamadı.");
+    data = null;  // HTML hata sayfası veya boş gövde: durum koduna göre mesaj
+  }
+
+  if (response.status === 401 && data && data.login_required) {
+    // Oturum sona erdi: giriş ekranına dön.
+    window.location.assign("/login");
+    throw apiError(STATUS_MESSAGES[401], 401);
+  }
+
+  if (response.status === 403 && data && data.code === "csrf") {
+    const renewed = await renewCsrf();
+    throw apiError(renewed ? CSRF_RENEWED : STATUS_MESSAGES[403], 403, "csrf");
   }
 
   if (!response.ok) {
-    throw new Error(data.error || "Mesaj değerlendirilemedi.");
+    const serverText = data && typeof data.error === "string" ? data.error : "";
+    throw apiError(
+      serverText || STATUS_MESSAGES[response.status] || fallback || "İşlem tamamlanamadı. Lütfen tekrar deneyin.",
+      response.status,
+      data && data.code
+    );
+  }
+
+  if (!data) {
+    throw apiError(fallback || "Sunucudan geçerli yanıt alınamadı.", response.status);
   }
 
   return data;
+}
+
+/* Sohbet geçmişine kayıt uyarısı (yalnız /api/chat yanıtındaki saved alanına göre).
+   Sunucu bazı durumlarda kaydı bu sohbet için kalıcı olarak durdurabildiğinden
+   metin yeniden denemeyi vaat etmez. */
+function saveWarning(show) {
+  const box = $("#save-warning");
+  if (show) {
+    box.replaceChildren(
+      el("strong", "", "Sohbetiniz geçmişe kaydedilemedi."),
+      document.createTextNode(
+        " Son mesajınız değerlendirildi ancak sohbet geçmişinize (veritabanına) kaydedilemedi. " +
+        "Kaydın daha sonra tamamlanacağı garanti değildir. Sayfayı kapatırsanız veya oturumunuz " +
+        "sona ererse kaydedilmemiş mesajlar kaybolabilir. Kayıt başarılı olursa bu uyarı kendiliğinden kalkar."
+      )
+    );
+  }
+  box.hidden = !show;
 }
 
 /* ========================================
@@ -331,6 +431,7 @@ function updateQuestionButtons() {
       message === last &&
       message.classList.contains("assistant") &&
       !state.busy &&
+      !state.viewing &&
       state.ready;
 
     for (const group of message.querySelectorAll(".answer-buttons")) {
@@ -411,8 +512,8 @@ function triageLevel(messages) {
     return { level: "pending", safety: true };
   }
 
-  // "Evde takip" hiçbir zaman otomatik seçilmez. "Doktor" yalnız tamamlanmış
-  // değerlendirmede veya sunucu bölüm önerisi verdiğinde gösterilir.
+  // Seviyeler yalnız "pending" (değerlendirme sürüyor), "doctor" ve "emergency".
+  // "Doktor" yalnız tamamlanmış değerlendirmede veya sunucu bölüm önerisi verdiğinde gösterilir.
   const doctorSignal = assistants.some(m =>
     m.assessment_complete ||
     m.presentation?.mode === "final" ||
@@ -449,7 +550,48 @@ function renderTriage(messages) {
   $("#triage-card").setAttribute("data-level", level);
   $("#triage-heading").textContent = texts[level][0];
   $("#triage-text").textContent = texts[level][1];
+  renderMhrs(level, departments);
 }
+
+/* MHRS randevu butonu: yalnız "Doktor" seviyesinde (acilde 112 öne çıkar). Bölüm adı
+   sunucunun önerdiği bölümlerden ilkidir; MHRS'de bölüme doğrudan bağlantı olmadığı için
+   tıklanınca panoya kopyalanır. */
+const MHRS_NOTE = "Alternatif: ALO 182 · e-Nabız · MHRS mobil uygulaması";
+let mhrsNoteTimer = 0;
+
+function renderMhrs(level, departments) {
+  const department = departments[0] || "";
+  state.mhrsDepartment = department;
+  $("#mhrs-action").hidden = level !== "doctor";
+  $("#mhrs-link").setAttribute("aria-label", "MHRS'den randevu al. MHRS yeni sekmede açılır." +
+    (department ? ` Önerilen bölüm adı (${department}) panoya kopyalanır.` : ""));
+}
+
+function showMhrsNote(text, copied) {
+  const note = $("#mhrs-note");
+  clearTimeout(mhrsNoteTimer);
+  note.textContent = text;
+  note.classList.toggle("is-copied", copied);
+  mhrsNoteTimer = setTimeout(() => {
+    note.textContent = MHRS_NOTE;
+    note.classList.remove("is-copied");
+  }, 3000);
+}
+
+/* Bağlantının kendisi MHRS'yi yeni sekmede açar (target=_blank, noopener noreferrer);
+   burada yalnız bölüm adı kopyalanır, gezinme engellenmez. */
+$("#mhrs-link").addEventListener("click", () => {
+  const department = state.mhrsDepartment;
+  if (!department) return;
+  const copy = typeof navigator !== "undefined" && navigator.clipboard && navigator.clipboard.writeText
+    ? navigator.clipboard.writeText(department)
+    : Promise.reject(new Error("clipboard unavailable"));
+  copy.then(
+    () => showMhrsNote(`'${department}' panoya kopyalandı`, true),
+    // Pano erişimi yoksa kopyalandı demeyiz; bölüm adı yine de görünür.
+    () => showMhrsNote(`Önerilen bölüm: ${department}`, false)
+  );
+});
 
 function renderAnswers(observations, messages) {
   const byId = Object.fromEntries(observations.map(o => [o.id, o]));
@@ -515,7 +657,9 @@ function renderConditions(messages) {
   if (!source) {
     const finished = messages.some(m => m.role === "assistant" && m.assessment_complete);
     container.replaceChildren(el("p", "summary-empty", finished
-      ? "Bu değerlendirmede ayrı bir aday listesi sunulmadı; ayrıntılar yanıt metnindedir."
+      ? (endedWithInsufficientInfo(messages)
+          ? "Yeterli ayırt edici bilgi bulunamadığı için hastalık adayı gösterilmedi. Yeni bir belirti ekleyebilirsiniz."
+          : "Bu değerlendirmede ayrı bir aday listesi sunulmadı; ayrıntılar yanıt metnindedir.")
       : "Henüz olası durum yok."));
     return;
   }
@@ -562,7 +706,7 @@ function renderWarnings(messages) {
   $("#summary-warnings").replaceChildren(...items.map(text => el("li", "", text)));
 }
 
-function updateSummary(chat) {
+function updateSummary(chat, archived = false) {
   const observations = chat.observations || [];
   const messages = chat.messages || [];
   const positive = observations.filter(o => o.value === "var");
@@ -570,17 +714,25 @@ function updateSummary(chat) {
   const unsure = observations.filter(o => o.value === "bilmiyorum");
 
   const firstUser = messages.find(m => m.role === "user");
-  const title = firstUser ? shorten(firstUser.text, 48) : "Yeni sohbet";
+  const title = firstUser ? displayTitle(shorten(firstUser.text, 48)) : "Yeni sohbet";
   const answered = renderAnswers(observations, messages);
 
   $("#chat-title").textContent = title;
   $("#chat-meta").textContent =
     `${positive.length} belirti algılandı · ${answered} soru yanıtlandı`;
+  // "0 belirti · 0 soru" bilgi taşımaz: sayılar sıfırken satır gizlenir.
+  $("#chat-meta").hidden = !positive.length && !answered;
+  applySummaryVisibility(positive.length);
 
-  $("#current-chat-title").textContent = title;
-  $("#current-chat-meta").textContent = positive.length
-    ? `${positive.length} belirti · ${chat.assessment_complete ? "tamamlandı" : "devam ediyor"}`
-    : "Henüz belirti yok";
+  // Geçmiş sohbet görüntülenirken kenar çubuğundaki güncel sohbet kartı değişmez.
+  if (!archived) {
+    $("#current-chat-title").textContent = title;
+    $("#current-chat-meta").textContent = positive.length
+      ? `${positive.length} belirti · ${chat.assessment_complete
+          ? (endedWithInsufficientInfo(messages) ? "tamamlandı, bilgi yetersiz" : "tamamlandı")
+          : "devam ediyor"}`
+      : "Henüz belirti yok";
+  }
 
   if (positive.length) {
     fillChips($("#summary-symptoms"), positive.map(o => o.label));
@@ -598,6 +750,37 @@ function updateSummary(chat) {
   renderTriage(messages);
   renderConditions(messages);
   renderWarnings(messages);
+  renderStatus(chat, messages, archived);
+}
+
+/* Son tamamlanan değerlendirme "yeterli bilgi yok" ile mi bitti? (aday adı verilmedi) */
+function endedWithInsufficientInfo(messages) {
+  const last = [...messages].reverse().find(m => m.role === "assistant" && m.assessment_complete);
+  return last?.completion_reason === "insufficient_information";
+}
+
+/* Üst çubuktaki durum etiketi: yalnız gerçek sohbet durumundan türetilir. */
+function renderStatus(chat, messages, archived) {
+  const started = messages.some(m => m.role === "user");
+  const { level, safety = false } = triageLevel(messages);
+  let tone = "idle";
+  let label = "Yeni";
+
+  if (archived) {
+    tone = "archive"; label = "Geçmiş sohbet";
+  } else if (level === "emergency") {
+    tone = "emergency"; label = "Acil değerlendirme";
+  } else if (safety) {
+    tone = "safety"; label = "Güvenlik sorusu";
+  } else if (chat.assessment_complete) {
+    tone = "done";
+    label = endedWithInsufficientInfo(messages) ? "Tamamlandı · bilgi yetersiz" : "Tamamlandı";
+  } else if (started) {
+    tone = "active"; label = "Değerlendiriliyor";
+  }
+
+  $("#chat-status").dataset.tone = tone;
+  $("#chat-status").textContent = label;
 }
 
 /* ========================================
@@ -651,6 +834,8 @@ function showReplyStart(article, view) {
    ======================================== */
 
 function render(chat, initial = false, view = null) {
+  state.liveChat = chat;
+
   const started = chat.messages.some(
     message => message.role === "user"
   );
@@ -734,7 +919,7 @@ function render(chat, initial = false, view = null) {
    ======================================== */
 
 async function send(text) {
-  if (state.busy || !state.ready || !text.trim()) {
+  if (state.busy || !state.ready || state.viewing || !text.trim()) {
     return;
   }
 
@@ -788,10 +973,19 @@ async function send(text) {
   try {
     const data = await api("/api/chat", {
       method: "POST",
-      body: JSON.stringify({ message: text })
+      body: JSON.stringify({ message: text }),
+      fallback: "Mesajınız değerlendirilemedi. Lütfen tekrar deneyin.",
+      offline: "Sunucuya ulaşılamadı. Mesajınız kutuda duruyor; bağlantı sağlanınca tekrar gönderebilirsiniz."
     });
 
     render(data.chat, false, view);
+
+    // saved yalnız veritabanı etkinken gelir: false -> uyarı göster, true -> kaldır.
+    if (data.saved === false) {
+      saveWarning(true);
+    } else if (data.saved === true) {
+      saveWarning(false);
+    }
   } catch (e) {
     view.optimistic.classList.add("send-failed");
 
@@ -802,7 +996,10 @@ async function send(text) {
           el(
             "span",
             "delivery-status",
-            "Gönderim doğrulanamadı. Yeniden gönderebilirsiniz."
+            // CSRF: sunucu isteği işlemedi, mesajın gönderilmediği kesin.
+            e.code === "csrf"
+              ? "Gönderilmedi. Mesajınız kutuda; tekrar gönderebilirsiniz."
+              : "Gönderim doğrulanamadı. Yeniden gönderebilirsiniz."
           )
         );
     }
@@ -813,7 +1010,7 @@ async function send(text) {
       state.pendingView = null;
     }
 
-    error(e.message);
+    error(e.message, e.code === "csrf" ? "info" : "error");
   } finally {
     busy(false);
     updateQuestionButtons();
@@ -971,12 +1168,13 @@ $("#confirm-reset").addEventListener("click", async () => {
 
   try {
     await api("/api/session", {
-      method: "DELETE"
+      method: "DELETE",
+      fallback: "Yeni sohbet başlatılamadı. Lütfen tekrar deneyin."
     });
 
     window.location.reload();
   } catch (e) {
-    error(e.message);
+    error(e.message, e.code === "csrf" ? "info" : "error");
     busy(false);
     updateQuestionButtons();
   }
@@ -991,10 +1189,93 @@ function setPanel(panel, toggle, open) {
   $(toggle).setAttribute("aria-expanded", String(open));
 }
 
+/* Masaüstünde (>= 1280 px) özet paneli sabit sütundur; daha dar ekranlarda çekmecedir.
+   Boş sohbette kapalı başlar, ilk belirti algılanınca sağdan kayarak açılır. "Özet" düğmesiyle
+   verilen tercih oturum boyunca (sessionStorage) hatırlanır ve otomatik açılmanın önüne geçer.
+   Dar ekranda çekmece sohbeti örttüğü için otomatik açılmaz; yalnız düğmeyle açılır. */
+const SUMMARY_PREF_KEY = "medisense.summaryPref";
+const wideScreen = typeof window !== "undefined" && window.matchMedia
+  ? window.matchMedia("(min-width: 1280px)")
+  : null;
+const motionReduced = typeof window !== "undefined" && window.matchMedia
+  ? window.matchMedia("(prefers-reduced-motion: reduce)")
+  : null;
+let summaryApplied = false;
+
+function isWide() {
+  return Boolean(wideScreen && wideScreen.matches);
+}
+
+function summaryPref() {
+  try {
+    return sessionStorage.getItem(SUMMARY_PREF_KEY);
+  } catch {
+    return null; // depo kapalıysa tercih yalnız bu sayfada geçerlidir
+  }
+}
+
+function saveSummaryPref(open) {
+  try {
+    sessionStorage.setItem(SUMMARY_PREF_KEY, open ? "open" : "closed");
+  } catch {
+    // Tarayıcı deposu kapalıysa tercih yalnız bu sayfada geçerlidir.
+  }
+}
+
+function syncSummaryToggle() {
+  if (isWide()) {
+    const collapsed = $("#app-layout").classList.contains("summary-collapsed");
+    $("#summary-toggle").setAttribute("aria-expanded", String(!collapsed));
+  }
+}
+
+/* Açarken sağdan kayarak belirir, kapatırken kayarak çekilir (yalnız transform/opacity).
+   Hareket azaltmada anında açılır/kapanır. */
+function setSummaryCollapsed(collapsed, animate = false) {
+  const layout = $("#app-layout");
+  const panel = $("#summary-panel");
+  if (layout.classList.contains("summary-collapsed") === collapsed) {
+    syncSummaryToggle();
+    return;
+  }
+  const motion = animate && !(motionReduced && motionReduced.matches) && typeof panel.animate === "function";
+  if (typeof panel.getAnimations === "function") {
+    for (const animation of panel.getAnimations()) animation.cancel();
+  }
+  if (collapsed && motion) {
+    panel.animate([{ transform: "none", opacity: 1 }, { transform: "translateX(24px)", opacity: 0 }],
+      { duration: 160, easing: "ease-in" }).finished.then(() => {
+      layout.classList.add("summary-collapsed");
+      syncSummaryToggle();
+    }, () => {}); // iptal edildiyse (yeniden açıldı) kapatma
+    return;
+  }
+  layout.classList.toggle("summary-collapsed", collapsed);
+  if (!collapsed && motion) {
+    panel.animate([{ transform: "translateX(32px)", opacity: 0 }, { transform: "none", opacity: 1 }],
+      { duration: 220, easing: "ease-out" });
+  }
+  syncSummaryToggle();
+}
+
+/* Her render'da: kullanıcı tercihi varsa o, yoksa belirti algılandıysa açık. */
+function applySummaryVisibility(symptomCount) {
+  if (!isWide()) return;
+  const pref = summaryPref();
+  const open = pref ? pref === "open" : symptomCount > 0;
+  setSummaryCollapsed(!open, summaryApplied);
+  summaryApplied = true;
+}
+
 function closePanels() {
   setPanel("#sidebar", "#menu-toggle", false);
   setPanel("#summary-panel", "#summary-toggle", false);
   $("#scrim").hidden = true;
+  syncSummaryToggle();
+}
+
+if (wideScreen && wideScreen.addEventListener) {
+  wideScreen.addEventListener("change", closePanels);
 }
 
 $("#menu-toggle").addEventListener("click", () => {
@@ -1005,14 +1286,412 @@ $("#menu-toggle").addEventListener("click", () => {
 });
 
 $("#summary-toggle").addEventListener("click", () => {
+  if (isWide()) {
+    const open = $("#app-layout").classList.contains("summary-collapsed");
+    saveSummaryPref(open);
+    setSummaryCollapsed(!open, true);
+    return;
+  }
   const open = !$("#summary-panel").classList.contains("open");
   closePanels();
   setPanel("#summary-panel", "#summary-toggle", open);
   $("#scrim").hidden = !open;
 });
 
-$("#summary-close").addEventListener("click", closePanels);
+$("#summary-close").addEventListener("click", () => {
+  if (isWide()) {
+    saveSummaryPref(false);
+    setSummaryCollapsed(true, true);
+  } else {
+    closePanels();
+  }
+});
 $("#scrim").addEventListener("click", closePanels);
+
+/* ========================================
+   SOHBET GEÇMİŞİ (PostgreSQL, salt okunur)
+   ======================================== */
+
+function historyStatus(text, retry = false) {
+  const status = $("#history-status");
+  status.replaceChildren();
+  status.hidden = !text;
+  if (!text) return;
+
+  status.append(document.createTextNode(text));
+
+  if (retry) {
+    const button = el("button", "history-retry", "Tekrar dene");
+    button.type = "button";
+    button.addEventListener("click", loadHistory);
+    status.append(el("br"), button);
+  }
+}
+
+function formatDate(iso) {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return "";
+  return date.toLocaleString("tr-TR", {
+    day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"
+  });
+}
+
+/* Sol menü durum chip'i: tamamlandı (teal/gri), tamamlanmadı (amber), acil uyarı (kırmızı). */
+function historyOutcome(item) {
+  if (item.status === "emergency") return { label: "acil uyarı", tone: "emergency" };
+  return item.assessment_complete
+    ? { label: "tamamlandı", tone: "done" }
+    : { label: "tamamlanmadı", tone: "open" };
+}
+
+function historyMeta(item) {
+  const meta = el("span", "history-meta");
+  const date = formatDate(item.updated_at);
+  if (date) meta.append(el("span", "history-date", date));
+  const outcome = historyOutcome(item);
+  meta.append(el("span", `history-chip is-${outcome.tone}`, outcome.label));
+  return meta;
+}
+
+function markActiveHistory(id) {
+  const current = $("#current-chat");
+  current.classList.toggle("is-active", !id);
+  if (id) current.removeAttribute("aria-current");
+  else current.setAttribute("aria-current", "true");
+
+  for (const item of document.querySelectorAll("#history-list .history-item")) {
+    const active = item.dataset.id === id;
+    item.classList.toggle("is-active", active);
+    if (active) item.setAttribute("aria-current", "true");
+    else item.removeAttribute("aria-current");
+  }
+}
+
+function renderDashboard(all, currentId) {
+  if (!state.user) return;
+  const complete = all.filter(item => item.assessment_complete).length;
+  $("#stat-total").textContent = String(all.length);
+  $("#stat-complete").textContent = String(complete);
+  $("#stat-last").textContent = all.length ? formatDate(all[0].updated_at) : "–";
+  $("#dashboard-stats").hidden = false;
+
+  // Son sohbet listesi sol menüde zaten var. Burada yalnız tamamlanmamış en son sohbet
+  // (acil uyarılı olanlar hariç) için tek bir "devam et" kartı gösterilir; yoksa hiçbir şey.
+  const unfinished = all.find(item => item.id !== currentId && !item.assessment_complete
+                                      && item.status !== "emergency");
+  state.resumeCandidate = unfinished ? unfinished.id : null;
+  $("#resume-card").hidden = !unfinished;
+  if (!unfinished) return;
+  $("#resume-title").textContent = displayTitle(shorten(unfinished.title || "Adsız sohbet", 70));
+  const date = formatDate(unfinished.updated_at);
+  $("#resume-meta").textContent = date ? `Son güncelleme: ${date}` : "";
+}
+
+/* "Devam et": sohbeti doğrudan sürdürür; sürdürülemiyorsa salt okunur görünümde açar. */
+$("#resume-continue").addEventListener("click", async () => {
+  const id = state.resumeCandidate;
+  if (!id || state.busy || !state.ready) return;
+  if (!(await resumeArchived(id))) {
+    error(""); // sürdürülemeyen (eski) sohbet: hatayı göstermek yerine okunur görünümde aç
+    await openArchived(id, $("#resume-continue"));
+  }
+});
+
+/* Sohbet geçmişinde arama: yalnız yüklenmiş başlıklar tarayıcıda süzülür. */
+function applyHistoryFilter() {
+  const query = $("#history-search").value.trim().toLocaleLowerCase("tr-TR");
+  let visible = 0;
+  let total = 0;
+
+  for (const row of document.querySelectorAll("#history-list .history-row")) {
+    total += 1;
+    const title = row.querySelector(".history-title")?.textContent.toLocaleLowerCase("tr-TR") || "";
+    const match = !query || title.includes(query);
+    row.hidden = !match;
+    if (match) visible += 1;
+  }
+
+  if (query && total && !visible) {
+    historyStatus("Aramanızla eşleşen sohbet yok.");
+  } else if (total) {
+    historyStatus("");
+  }
+}
+
+$("#history-search").addEventListener("input", applyHistoryFilter);
+
+function renderHistory(data) {
+  const list = $("#history-list");
+  // Güncel sohbet "Güncel" kartında gösterilir; listede tekrarlanmaz.
+  const sessions = (data.sessions || []).filter(item => item.id !== data.current_id);
+
+  // Arka arkaya aynı başlıklı sohbetler: saat zaten ayırt eder; ek olarak soluk "(2)", "(3)".
+  let previousKey = null;
+  let repeat = 0;
+  list.replaceChildren(...sessions.map(item => {
+    const key = String(item.title || "").trim().toLocaleLowerCase("tr-TR");
+    repeat = key === previousKey ? repeat + 1 : 1;
+    previousKey = key;
+
+    const row = el("div", "history-row");
+    const button = el("button", "history-item");
+    button.type = "button";
+    button.dataset.id = item.id;
+    const line = el("span", "history-line");
+    if (historyOutcome(item).tone === "emergency") line.append(iconSpan("history-alert", ICONS.warning));
+    line.append(el("span", "history-title", displayTitle(shorten(item.title, 48))));
+    if (repeat > 1) line.append(el("span", "history-dup", `(${repeat})`));
+    button.append(line, historyMeta(item));
+    button.addEventListener("click", () => openArchived(item.id, button));
+    row.append(button);
+
+    if (state.user) {
+      const remove = el("button", "history-delete");
+      remove.type = "button";
+      remove.setAttribute("aria-label", `Sohbeti sil: ${shorten(item.title, 40)}`);
+      remove.title = "Sohbeti sil";
+      remove.append(iconSpan("history-delete-icon", ICONS.trash));
+      remove.addEventListener("click", () => askDelete(item));
+      row.append(remove);
+    }
+    return row;
+  }));
+
+  historyStatus(sessions.length ? "" : "Henüz kayıtlı önceki sohbet yok.");
+  markActiveHistory(state.viewing);
+  renderDashboard(data.sessions || [], data.current_id);
+  applyHistoryFilter();
+}
+
+/* ========================================
+   SOHBET SİLME (onaylı, yalnız kendi sohbetleri)
+   ======================================== */
+
+function askDelete(item) {
+  if (state.busy) return;
+  state.pendingDelete = { id: item.id, title: item.title };
+  $("#delete-text").textContent =
+    `“${shorten(item.title, 60)}” sohbeti ve tüm mesajları kalıcı olarak silinecek. Bu işlem geri alınamaz.`;
+  closePanels();
+  $("#delete-dialog").showModal();
+}
+
+async function confirmDelete() {
+  const target = state.pendingDelete;
+  $("#delete-dialog").close();
+  state.pendingDelete = null;
+  if (!target) return;
+
+  busy(true);
+  try {
+    const data = await api(`/api/history/${encodeURIComponent(target.id)}`, {
+      method: "DELETE",
+      fallback: "Sohbet silinemedi. Lütfen tekrar deneyin."
+    });
+    if (data.active_reset) {
+      // Açık sohbet silindi: ona ait kayıt uyarısı artık geçerli değil.
+      saveWarning(false);
+    }
+    if (state.viewing === target.id) {
+      // Görüntülenen sohbet silindi: güncel sohbete dön.
+      state.viewing = null;
+      $("#archive-banner").hidden = true;
+      markActiveHistory(null);
+    }
+    if (data.active_reset || !state.viewing) {
+      render(data.state.chat, true);
+    }
+    error("");
+  } catch (e) {
+    error(e.message, e.code === "csrf" ? "info" : "error");
+  } finally {
+    busy(false);
+    updateQuestionButtons();
+    loadHistory();
+  }
+}
+
+$("#cancel-delete").addEventListener("click", () => {
+  state.pendingDelete = null;
+  $("#delete-dialog").close();
+});
+$("#confirm-delete").addEventListener("click", confirmDelete);
+
+/* ========================================
+   KULLANICI VE ÇIKIŞ
+   ======================================== */
+
+function showUser(user) {
+  state.user = user;
+  if (!user) return;
+  const initials = String(user.name || "?").trim().split(/\s+/).slice(0, 2)
+    .map(part => part.charAt(0).toLocaleUpperCase("tr-TR")).join("");
+  $("#user-avatar").textContent = initials || "?";
+  $("#user-name").textContent = user.name || "";
+  $("#user-email").textContent = user.email || "";
+  $("#user-box").hidden = false;
+  const first = String(user.name || "").trim().split(/\s+/)[0];
+  $("#welcome-greeting").textContent = first ? `Merhaba, ${first}` : "Merhaba";
+  $("#welcome-greeting").hidden = false;
+}
+
+$("#logout").addEventListener("click", async () => {
+  if (state.busy) return;
+  busy(true);
+  try {
+    await api("/api/auth/logout", { method: "POST" });
+  } catch {
+    // Sunucuya ulaşılamasa da giriş ekranına dönülür; çerez süresi zaten sınırlıdır.
+  }
+  window.location.assign("/login");
+});
+
+async function loadHistory() {
+  if (state.historyLoading) return;
+  state.historyLoading = true;
+  historyStatus("Geçmiş sohbetler yükleniyor…");
+  $("#history-status").setAttribute("aria-busy", "true");
+
+  try {
+    const data = await api("/api/history", { fallback: "Geçmiş sohbetler yüklenemedi." });
+
+    if (!data.enabled) {
+      $("#history-list").replaceChildren();
+      historyStatus("Sohbet geçmişi kapalı; sohbetler yalnız bu oturumda tutulur.");
+      return;
+    }
+
+    $("#reset-dialog p").textContent =
+      "Güncel sohbet geçmişe kaydedildi; yeni sohbet boş bir oturumla başlar.";
+    renderHistory(data);
+  } catch (e) {
+    historyStatus("Geçmiş sohbetler yüklenemedi. Sohbet etmeye devam edebilirsiniz.", true);
+  } finally {
+    state.historyLoading = false;
+    $("#history-status").removeAttribute("aria-busy");
+  }
+}
+
+function showArchived(saved) {
+  state.viewing = saved.id;
+  state.pendingView = null;
+  error("");
+
+  // Kendi sohbetinize, konuşma bağlamı sunucuda geri yüklenerek devam edebilirsiniz.
+  $("#archive-resume").hidden = !saved.resumable;
+  $("#archive-text").textContent = saved.resumable
+    ? "Geçmiş bir sohbeti görüntülüyorsunuz. Devam ederseniz önceki bağlam korunur."
+    : "Geçmiş bir sohbeti görüntülüyorsunuz. Bu sohbet salt okunurdur.";
+  $("#archive-banner").hidden = false;
+  $("#welcome").hidden = true;
+  $("#messages").replaceChildren();
+
+  let lastQuestionArticle = null;
+
+  for (const message of saved.messages || []) {
+    const article = renderMessage(message);
+
+    if (message.role === "assistant") {
+      lastQuestionArticle = (message.questions || []).length ? article : null;
+    } else if (message.role === "user" && lastQuestionArticle) {
+      restoreSelection(lastQuestionArticle, message.text);
+      lastQuestionArticle = null;
+    }
+  }
+
+  if (!(saved.messages || []).length) {
+    $("#messages").append(el("p", "history-empty", "Bu sohbette kayıtlı mesaj yok."));
+  }
+
+  updateSummary({
+    messages: saved.messages || [],
+    observations: saved.observations || [],
+    assessment_complete: saved.assessment_complete
+  }, true);
+
+  markActiveHistory(saved.id);
+  busy(false);
+  updateQuestionButtons();
+  $("#chat-main").scrollTop = 0;
+}
+
+async function openArchived(id, button) {
+  if (state.busy || !state.ready) return;
+  if (state.viewing === id) {
+    closePanels();
+    return;
+  }
+
+  button.disabled = true;
+  const meta = button.querySelector(".history-meta");
+  const previousMeta = meta ? [...meta.childNodes] : []; // tarih + durum chip'i geri konur
+  if (meta) meta.textContent = "Yükleniyor…";
+
+  try {
+    const data = await api(`/api/history/${encodeURIComponent(id)}`, {
+      fallback: "Sohbet açılamadı. Lütfen tekrar deneyin."
+    });
+    closePanels();
+    showArchived(data.session);
+  } catch (e) {
+    error(e.message, e.code === "csrf" ? "info" : "error");
+  } finally {
+    button.disabled = false;
+    if (meta) meta.replaceChildren(...previousMeta);
+  }
+}
+
+function returnToLive() {
+  if (!state.viewing) {
+    closePanels();
+    return;
+  }
+
+  state.viewing = null;
+  $("#archive-banner").hidden = true;
+  error("");
+  markActiveHistory(null);
+
+  if (state.liveChat) {
+    render(state.liveChat, true);
+  }
+
+  busy(false);
+  updateQuestionButtons();
+  closePanels();
+}
+
+/* Görüntülenen (ya da "devam et" kartındaki) sohbeti sürdürür; başarıyı döndürür. */
+async function resumeArchived(id = state.viewing) {
+  if (!id || state.busy) return false;
+  let resumed = false;
+  busy(true);
+  try {
+    const data = await api(`/api/history/${encodeURIComponent(id)}/resume`, {
+      method: "POST",
+      fallback: "Sohbete devam edilemedi. Lütfen tekrar deneyin."
+    });
+    // Devam edilen sohbetin tamamı veritabanından geldi: önceki kayıt uyarısı geçersiz.
+    saveWarning(false);
+    state.viewing = null;
+    $("#archive-banner").hidden = true;
+    markActiveHistory(null);
+    render(data.state.chat, true);
+    error("");
+    resumed = true;
+  } catch (e) {
+    error(e.message, e.code === "csrf" ? "info" : "error");
+  } finally {
+    busy(false);
+    updateQuestionButtons();
+    loadHistory();
+  }
+  return resumed;
+}
+
+$("#current-chat").addEventListener("click", returnToLive);
+$("#archive-back").addEventListener("click", returnToLive);
+$("#archive-resume").addEventListener("click", () => resumeArchived());
 
 /* ========================================
    UYGULAMAYI BAŞLAT
@@ -1022,11 +1701,16 @@ api("/api/bootstrap")
   .then(data => {
     state.csrf = data.csrf_token;
     state.ready = true;
+    showUser(data.user || null);
 
     render(data.state.chat, true);
     busy(false);
     updateQuestionButtons();
+
+    // Geçmiş, sohbetten bağımsız yüklenir; hatası sohbeti engellemez.
+    loadHistory();
   })
   .catch(e => {
     error(e.message);
+    historyStatus("Geçmiş sohbetler yüklenemedi.", true);
   });

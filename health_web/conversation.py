@@ -1,12 +1,13 @@
 """Stateful Turkish dialogue around the unchanged symptom ranking function."""
 try:
     from . import assessment_context
+    from . import dizziness_safety
     from . import followup_answers
     from . import glucose_context
     from .abdominal_safety import assessment as abdominal_assessment, SOURCES as ABDOMINAL_SOURCES, LOCATION_REPLIES, unresolved_report as unresolved_abdominal_report, clarify_report as clarify_abdominal_report
-    from .health_scope import route, educational, record, REFUSAL, OFF_TOPIC
+    from .health_scope import route, educational, record, REFUSAL, OFF_TOPIC, CLOSING_REPLY, UNRECOGNIZED_COMPLAINT
     from .medicines import answer as drug_answer, emergency_reason as drug_emergency_reason, personal_context_information
-    from .assessment_policy import cautious_result
+    from .assessment_policy import cautious_result, insufficient_evidence
     from .mapping_102 import NHS_KEYS, knowledge_candidates, CLARIFICATIONS
     from .turkish_nlp import extract, fold, polarity
     from .labels import LABELS, AMBIGUOUS
@@ -18,14 +19,16 @@ try:
     from .source_links import unique_sources
     from .response_presentation import present, supported_leader, useful_questions, advice_sections, advice_policy
     from .final_assessment import finish
+    from . import trauma_safety
 except ImportError:
     import assessment_context
+    import dizziness_safety
     import followup_answers
     import glucose_context
     from abdominal_safety import assessment as abdominal_assessment, SOURCES as ABDOMINAL_SOURCES, LOCATION_REPLIES, unresolved_report as unresolved_abdominal_report, clarify_report as clarify_abdominal_report
-    from health_scope import route, educational, record, REFUSAL, OFF_TOPIC
+    from health_scope import route, educational, record, REFUSAL, OFF_TOPIC, CLOSING_REPLY, UNRECOGNIZED_COMPLAINT
     from medicines import answer as drug_answer, emergency_reason as drug_emergency_reason, personal_context_information
-    from assessment_policy import cautious_result
+    from assessment_policy import cautious_result, insufficient_evidence
     from mapping_102 import NHS_KEYS, knowledge_candidates, CLARIFICATIONS
     from turkish_nlp import extract, fold, polarity
     from labels import LABELS, AMBIGUOUS
@@ -37,6 +40,19 @@ except ImportError:
     from source_links import unique_sources
     from response_presentation import present, supported_leader, useful_questions, advice_sections, advice_policy
     from final_assessment import finish
+    import trauma_safety
+
+GENERIC_CARE = 'Bu yakınmalar için önerebileceğim doğrulanmış bir evde bakım bilgisi bulunmuyor.'
+
+
+def _without_generic_care(message):
+    """Remove only the 'no verified home care' section (it stands alone when care is empty)."""
+    line = '• '+GENERIC_CARE
+    block = 'Size Önerilerim\n'+line
+    message['sections'] = [s for s in message.get('sections',[]) if s.get('text') != line]
+    message['text'] = '\n\n'.join(p for p in message.get('text','').split('\n\n') if p != block)
+    return message
+
 
 WELCOME = ('Merhaba, ben MediSense. Nasıl hissettiğinizi kendi cümlelerinizle anlatabilirsiniz. '
            'Belirtilerinizi birlikte netleştirip olası durumları değerlendirebiliriz. '
@@ -75,9 +91,26 @@ def _respond(chat,text,engine,safety_tokens=()):
     parsed=extract(text,chat['pending'] if not active_answer or active_answer['type']=='binary' else None)
     answer=(followup_answers.process(text,parsed,active_answer) if not OFF_TOPIC.search(fold(text)) else
             dict(handled=False,needs_clarification=False,clarification=None))
+    # Injury pain severity also accepts natural replies ("çok şiddetli ağrıyor").
+    if active_answer and active_answer['key']=='trauma_pain_severity' and not answer['handled']:
+        level=trauma_safety.severity_reply(fold(text))
+        if level:
+            parsed['context']['trauma_pain_severity']=level
+            answer=dict(handled=True,needs_clarification=False,clarification=None)
+    # A correction ("düşmedim") closes the injury flow: its open question is obsolete.
+    if active_answer and (active_answer['key'] or '').startswith('trauma_'):
+        merged_facts=dict(chat['facts'],**parsed['facts'])
+        merged_context=dict(chat['context'],**parsed['context'])
+        if (not trauma_safety.active(merged_facts,merged_context)
+                and not trauma_safety.site_unclear(merged_facts,merged_context)):
+            chat.pop('active_followup',None)
+            if active_answer['question'].get('safety'):chat['pending_safety']=False
+            active_answer=None
+            answer=dict(handled=False,needs_clarification=False,clarification=None)
     pending_text=next((q.get('text','') for q in chat['messages'][-1].get('questions',[])
                        if q.get('id')==chat['pending']),'')
     glucose_context.capture(fold(text),parsed,chat['pending'],polarity,pending_text)
+    dizziness_safety.capture(parsed)  # red-flag answer -> triage, never a model fact
     location_prompts={CLARIFICATIONS[key] for key in ('abdominal_pain','stomach_pain','belly_pain')}
     previous_questions=chat['messages'][-1].get('questions',[]) if chat['messages'] else []
     location_reply=fold(text).strip(' .!?')
@@ -117,9 +150,23 @@ def _respond(chat,text,engine,safety_tokens=()):
             message='Bilinç değişikliği, bayılma ya da ciddi kötüleşme acil değerlendirme gerektirir. '
                     '112’yi arayın; sohbetin sonucunu beklemeyin. Bu bir tanı değildir. '
                     'Bilinci bozuk veya güvenle yutamayan kişiye ağızdan yiyecek, içecek ya da ilaç vermeyin.')
+    # A positive answer to the dizziness red-flag question joins the same emergency
+    # mechanism; existing emergencies keep their own wording and priority.
+    if dizziness_safety.urgent(active_triage) and not extra_emergency:
+        extra_emergency=dizziness_safety.emergency_result()
     if abdomen and abdomen[0]=='emergency':
         extra_emergency=dict(status='emergency',message=abdomen[1],sources=ABDOMINAL_SOURCES,
                              candidates=[],questions=[])
+    # Ankle/foot injury red flags join the same emergency mechanism; existing
+    # emergencies (stroke, chest, airway, abdomen, glucose) keep priority.
+    trauma_safety.merge(chat['context'],parsed['context'])
+    trauma=trauma_safety.assessment(dict(chat['facts'],**parsed['facts']),dict(chat['context'],**parsed['context']))
+    if trauma and trauma[0]=='emergency' and not extra_emergency:
+        extra_emergency=dict(status='emergency',message=trauma[1],sources=trauma[2],candidates=[],questions=[])
+    # Urgent advice is shown once per new set of findings; later messages are
+    # evaluated normally (emergency checks above still run every turn).
+    trauma_urgent=bool(trauma and trauma[0]=='urgent_assessment'
+                       and chat.get('trauma_urgent_shown')!=list(trauma[3]))
     emergency = bool(extra_emergency) or bool(active & set(safety_tokens)) or (
         'chest_pain' in active and bool(active & {'sweating','nausea','dizziness','breathlessness','shortness_of_breath'}))
     emergency = emergency or parsed['triage'].get('unable_to_swallow',chat['triage'].get('unable_to_swallow'))=='var'
@@ -148,7 +195,7 @@ def _respond(chat,text,engine,safety_tokens=()):
         if exposure['question']:
             message['questions']=[{'id':'chemical_exposure','text':exposure['question']}]
         return message
-    if not emergency and not abdominal_uncertain and not (abdomen and abdomen[0]=='urgent_assessment'):
+    if not emergency and not abdominal_uncertain and not (abdomen and abdomen[0]=='urgent_assessment') and not trauma_urgent:
         if not OFF_TOPIC.search(fold(text)):
             glucose_updates={k:v for k,v in parsed['context'].items()
                              if k in glucose_context.QUESTIONS or k=='hypo_diabetes_question_version'}
@@ -210,7 +257,8 @@ def _respond(chat,text,engine,safety_tokens=()):
         destination, diseases = (None,[]) if (answer['handled'] or location_answer or
             any(k in parsed['context'] for k in glucose_context.QUESTIONS) or
             (previous_context_question and parsed['context']) or
-            (chat['facts'].get('abdominal_pain')=='var' and parsed['context'].get('abdominal_pain_location')) or
+            (any(chat['facts'].get(t)=='var' for t in ('abdominal_pain','abdominal_cramps'))
+             and parsed['context'].get('abdominal_pain_location')) or
             parsed['context'].get('chemical_exposure_denied')) else route(text,parsed,chat)
         if (active_answer and answer['needs_clarification'] and not parsed['facts']
                 and not parsed['triage'] and not parsed['context'] and not OFF_TOPIC.search(fold(text))):
@@ -237,12 +285,26 @@ def _respond(chat,text,engine,safety_tokens=()):
                 'Bu bilgiyi hangi yakınmanızla ilişkilendireceğimi anlayamadım. '
                 'Örneğin “boğaz ağrım orta şiddette” veya “öksürüğüm dün başladı” şeklinde yazabilirsiniz. '
                 'Önceki belirtilerinizi koruyorum.')
+        if destination=='trauma_guidance':
+            # An injury report that could not be parsed: safe routing, never the generic fallback.
+            return record(chat,text,'clarification',trauma_safety.fallback(),trauma_safety.SOURCES)
         if destination=='health_information':
             return record(chat,text,destination,
                 'Bu bir sağlık konusu. Bu soru için doğrulanmış bir açıklama veya önerim bulunmuyor. '
                 'İlgili hastalığın adını veya şu anda yaşadığınız belirtileri yazabilirsiniz. Kişisel değerlendirme için sağlık uzmanına danışın.')
         if destination=='greeting':
             return record(chat,text,destination,'Merhaba. Sağlıkla ilgili sorunuzu veya yaşadığınız belirtileri anlatabilirsiniz.')
+        if destination=='unrecognized_complaint':
+            # A health complaint no pattern recognised: ask, never refuse or guess a symptom.
+            return record(chat,text,'clarification',UNRECOGNIZED_COMPLAINT)
+        if destination=='closing':
+            # "Başka bir şey yok": the completed result stands; nothing is re-evaluated or repeated.
+            status=(chat.get('last_result') or {}).get('status') or 'possible_conditions'
+            # Not a new assessment: no assessment_complete/completion_reason here, so the UI keeps
+            # reading the previous final message (e.g. "bilgi yetersiz"); chat['finalized'] stays True.
+            message=record(chat,text,status,CLOSING_REPLY)
+            message.update(followup_count=chat.get('followup_count',0),max_followup_questions=5)
+            return message
     changes=[]
     for token,value in parsed['facts'].items():
         previous=chat['facts'].get(token)
@@ -272,6 +334,20 @@ def _respond(chat,text,engine,safety_tokens=()):
     if abdomen and abdomen[0]=='urgent_assessment' and not emergency:
         chat['pending']=None;chat['pending_safety']=False;chat['finalized']=False
         message=record(chat,text,'urgent_assessment',abdomen[1],ABDOMINAL_SOURCES)
+        message.update(assessment_complete=False,clinical_probability=False,
+                       followup_count=chat.get('followup_count',0),max_followup_questions=5)
+        return message
+    if trauma_urgent and not emergency and not (abdomen and abdomen[0]=='urgent_assessment'):
+        chat['pending']=None;chat['pending_safety']=False;chat['finalized']=False
+        chat['trauma_urgent_shown']=list(trauma[3])
+        message=record(chat,text,'urgent_assessment',trauma[1],trauma[2])
+        # Not yet asked: keep the grouped safety question after the advice.
+        safety=trauma_safety.next_question(chat['facts'],chat['context'],urgent_shown=True)
+        if safety and safety.get('safety'):
+            message['questions']=[safety]
+            message['text']+='\n\n'+safety['text']
+            message['safety_pending']=True
+            chat['pending_safety']=True
         message.update(assessment_complete=False,clinical_probability=False,
                        followup_count=chat.get('followup_count',0),max_followup_questions=5)
         return message
@@ -330,7 +406,9 @@ def _respond(chat,text,engine,safety_tokens=()):
     chat['safety_questions']=raw.get('questions',[]) if status=='safety_clarification' else []
     current=raw.get('candidates',[])[:3] if status=='possible_conditions' else []
     info_intent,named=intent(text,current or chat['last_candidates'])
-    if (chat['facts'].get('abdominal_pain')=='var' and not info_intent
+    # Abdominal cramps get the same location/severity/onset/red-flag safety questions as
+    # abdominal pain. Safety questions only: the cramp is never sent to the model as pain.
+    if (any(chat['facts'].get(t)=='var' for t in ('abdominal_pain','abdominal_cramps')) and not info_intent
             and status not in ('emergency','safety_clarification','assessment_finished')):
         specific=any(chat['facts'].get(t)=='var' for t in ('lower_abdominal_pain','upper_abdominal_pain',
                      'left_lower_abdominal_pain','right_upper_abdominal_pain'))
@@ -352,6 +430,16 @@ def _respond(chat,text,engine,safety_tokens=()):
         if abdominal_question:
             if abdominal_question['context_key']=='abdominal_severity':
                 abdominal_question['answer_type']='text'
+            raw=dict(raw,assessment_incomplete=True)
+    # Ankle/foot injury questions, safety first; context kept in chat['context'].
+    trauma_active=trauma_safety.active(chat['facts'],chat['context'])
+    trauma_question=None
+    trauma_texts=[]  # kept if the final assessment rebuilds the message text
+    if (not abdominal_question and not info_intent
+            and status not in ('emergency','safety_clarification','assessment_finished')):
+        trauma_question=trauma_safety.next_question(chat['facts'],chat['context'],
+                                                    urgent_shown=bool(chat.get('trauma_urgent_shown')))
+        if trauma_question:
             raw=dict(raw,assessment_incomplete=True)
     signature=(status,tuple((c['disease'],tuple(c.get('matched_symptoms',[])),tuple(c.get('explicit_conflicts',[]))) for c in current))
     result_changed=signature!=chat.get('last_signature')
@@ -400,6 +488,11 @@ def _respond(chat,text,engine,safety_tokens=()):
                          'Bu bilgilerle hastalık adı ya da psikiyatrik tanı önermek için yeterli dayanak yok; daha fazla bilgi gerekiyor.')
         elif status=='assessment_finished':
             parts.append('Güvenlik yanıtınızı kaydettim. Değerlendirme bitirilmiş durumda; yeni bir hastalık listesi sunmuyorum.')
+        elif raw.get('insufficient_evidence'):
+            # Nonspecific observations only: no candidate names, also in this reply.
+            if result_changed:
+                parts.append('Bildirdiğiniz belirtiler tek başına birçok farklı nedenle görülebilir. '
+                             'Bu bilgilerle hastalık adı önermeyeceğim; birkaç soruyla netleştirmeye çalışalım.')
         elif status=='possible_conditions' and (result_changed or (raw.get('ranking_policy') and not info_intent)):
             parts.append('Olası Hastalıklar\nAnlattığınız belirtiler şu durumlarla ilişkili olabilir. Bunlar kesin tanı değildir; sıralama tıbbi olasılık göstermez:')
             for item in current:
@@ -467,6 +560,10 @@ def _respond(chat,text,engine,safety_tokens=()):
                 and any(c['disease'].lower()=='migraine' for c in current)):
             parts.append('Zonklayıcı baş ağrısı ve ışığa hassasiyet migrenle uyumlu olabilir. Bu, kesin tanı değildir.')
             refs.append(source('migraine'))
+        if (status=='possible_conditions' and trauma_active
+                and any(c['disease']=='sprain or strain' for c in current)):
+            parts.append(trauma_safety.candidate_note())
+            trauma_texts.append(parts[-1])
         refs.extend(recommendations['sources'])
         if status!='safety_clarification':
             sections=advice_sections(recommendations)
@@ -506,8 +603,13 @@ def _respond(chat,text,engine,safety_tokens=()):
         # (e.g. runny_nose) produce no audit/candidates and must not "complete".
         model_assessed=bool(raw.get('candidate_audit') or raw.get('candidates')
                             or raw.get('status')=='possible_conditions')
+        # Reported dizziness: one grouped red-flag question, asked once, never counted in
+        # the five follow-ups. The assessment cannot complete before it is answered.
+        dizzy_question=(dizziness_safety.next_question(chat['facts'],chat['triage'])
+                        if status not in ('emergency','safety_clarification','assessment_finished')
+                        and not info_intent else None)
         enough_information=(status not in ('emergency','safety_clarification','assessment_finished')
-            and not answer['needs_clarification'] and not abdominal_question and not glucose_question and not chat['pending_safety'] and bool(positive) and model_assessed and (
+            and not answer['needs_clarification'] and not abdominal_question and not trauma_question and not glucose_question and not chat['pending_safety'] and not dizzy_question and bool(positive) and model_assessed and (
                 supported_leader(raw.get('candidate_audit',[])) is not None or
                 (not available and not pending_useful)))
         needs_clarification=not parsed['facts'] and not parsed.get('triage') and not parsed.get('context') and not parsed['recall'] and not parsed['greeting'] and not info_intent
@@ -545,6 +647,21 @@ def _respond(chat,text,engine,safety_tokens=()):
                          'çok şiddetli ağrı, bayılma veya kanlı kusma varsa 112’yi arayın.')
                 chat['abdominal_advice_presented']=True
             refs.extend(ABDOMINAL_SOURCES)
+        elif trauma_question and status!='safety_clarification' and (
+                trauma_question.get('safety') or chat.get('followup_count',0)<5 or any(
+                    (q.get('context_key'),q.get('id'))==(trauma_question.get('context_key'),trauma_question.get('id'))
+                    for q in previous_questions)):
+            questions=[trauma_question]
+            repeated_question=any((q.get('context_key'),q.get('id'))==(trauma_question.get('context_key'),trauma_question.get('id'))
+                                  for q in previous_questions)
+            token=trauma_question.get('id')
+            chat['pending']=token
+            chat['pending_safety']=bool(trauma_question.get('safety'))
+            if token and token not in chat['asked']:chat['asked'].append(token)
+            if trauma_active and not chat.get('trauma_intro_presented'):
+                parts.append(trauma_safety.intro(chat['context']))
+                chat['trauma_intro_presented']=True
+            refs.extend(trauma_safety.SOURCES)
         elif enough_information and not info_intent:
             chat['pending']=None
             parts.append('Şimdilik başka sorum yok. Yeni bir belirti olursa veya bir yanıtınızı düzeltmek isterseniz yazabilirsiniz.')
@@ -567,6 +684,16 @@ def _respond(chat,text,engine,safety_tokens=()):
             chat['clarified_inputs'].append(clarify_key)
             chat['pending']=None
             chat['open_prompt_sent']=True
+        elif (dizzy_question and not chat['pending'] and not glucose_question
+              and (chat.get('followup_count',0)>=1 or not available)):
+            # After the first discriminating question (or at once when none exists). An
+            # ongoing glucose safety sequence is not interrupted; the question follows it
+            # and the assessment cannot complete before it is answered.
+            questions=[{'id':dizziness_safety.KEY,'text':dizzy_question['text'],'safety':True}]
+            refs.extend(dizzy_question['sources'])
+            chat['pending']=dizziness_safety.KEY
+            chat['pending_safety']=True
+            if dizziness_safety.KEY not in chat['asked']:chat['asked'].append(dizziness_safety.KEY)
         elif not chat['pending'] and available and not info_intent and (status=='safety_clarification' or chat.get('followup_count',0)<5):
             q=available[0]
             token=q['symptom']
@@ -591,9 +718,22 @@ def _respond(chat,text,engine,safety_tokens=()):
                        {'id':token,'text':LABELS.get(token,token)+' var mı?'}]
             repeated_question=True
 
+        # All injury questions answered without red flags: NHS self-care once.
+        if (trauma_active and not trauma_question and not chat.get('trauma_selfcare_presented')
+                and not chat.get('trauma_urgent_shown')
+                and status not in ('safety_clarification','assessment_finished')):
+            if not chat.get('trauma_intro_presented'):
+                parts.append(trauma_safety.intro(chat['context']))
+                chat['trauma_intro_presented']=True
+            parts.append(trauma_safety.self_care())
+            trauma_texts.append(parts[-1])
+            chat['trauma_selfcare_presented']=True
+            refs.extend(trauma_safety.SOURCES)
         unresolved=[q['symptom'] for q in raw.get('questions',[]) if q.get('symptom') in uncertain or chat['triage'].get(q.get('symptom'))=='bilmiyorum']
         if status=='safety_clarification' and unresolved:
             parts.append('Emin olmadığınız acil belirtiler henüz netleşmedi. Belirtinin adını yazarak yanıtınızı açıklayabilirsiniz; sağlık uzmanına başvurmanız uygun olur.')
+        if dizziness_safety.unresolved(parsed.get('triage',{})):
+            parts.append(dizziness_safety.UNRESOLVED_NOTE)  # not re-asked; kept visible in the final summary
         if parsed['clarifications'] and not questions and not info_intent and not enough_information:
             if not chat['pending'] and not chat['open_prompt_sent']:
                 questions=[{'id':None,'text':parsed['clarifications'][0]}]
@@ -640,8 +780,16 @@ def _respond(chat,text,engine,safety_tokens=()):
     if (status not in ('emergency','safety_clarification','assessment_finished') and not info_intent
             and (chat.get('followup_count',0)>=5 or enough_information)
             and not chat['pending'] and not questions):
-        message=finish(chat,raw,recommendations,base=message,
-                       reason='question_limit' if chat.get('followup_count',0)>=5 else 'sufficient_information')
+        # Too little discriminating evidence (one or only nonspecific symptoms): the
+        # assessment ends without naming a condition; not a forced prediction.
+        reason=('insufficient_information' if insufficient_evidence(raw)
+                else 'question_limit' if chat.get('followup_count',0)>=5 else 'sufficient_information')
+        message=finish(chat,raw,recommendations,base=message,reason=reason)
+        # Injury self-care and the sprain caution must survive the rebuilt final text.
+        missing=[t for t in trauma_texts if t not in message['text']]
+        if missing:
+            message['text']+='\n\n'+'\n\n'.join(missing)
+            message['sources']=unique_sources(message.get('sources',[])+trauma_safety.SOURCES)
     elif status in ('emergency','safety_clarification'):
         chat['finalized']=False
     if status in ('emergency','safety_clarification') and (chat['triage'] or 'difficulty_swallowing' in chat['facts']):
@@ -654,6 +802,12 @@ def _respond(chat,text,engine,safety_tokens=()):
     message=glucose_context.protect(message,chat)
     message=assessment_context.attach(message,raw)
     message=advice_policy(message,chat.get('displayed_recommendations'),requested=bool(info_intent))
+    # The ankle/foot injury flow gives its own NHS self-care text (now or after its
+    # questions), so the generic "no verified home care" line would contradict it.
+    # Other conditions, the drug module and urgent-only injury flows are unchanged.
+    if (trauma_safety.active(chat['facts'],chat['context'])
+            and (chat.get('trauma_selfcare_presented') or not chat.get('trauma_urgent_shown'))):
+        message=_without_generic_care(message)
     chat['displayed_recommendations']=recommendations
     chat['last_result']={'status':status,'candidates':current}
     chat['last_signature']=signature

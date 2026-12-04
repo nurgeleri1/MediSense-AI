@@ -73,7 +73,8 @@ def parse(text, polarity):
 
 
 def assessment(facts,triage,context):
-    abdominal=any(facts.get(t)=='var' for t in ('abdominal_pain','stomach_pain','sharp_abdominal_pain',
+    # Abdominal cramps share the abdominal red-flag and location triage (context only).
+    abdominal=any(facts.get(t)=='var' for t in ('abdominal_pain','abdominal_cramps','stomach_pain','sharp_abdominal_pain',
                   'lower_abdominal_pain','upper_abdominal_pain')) or any(triage.get(t)=='var' for t in
                     ('right_lower_abdominal_pain','abdominal_pain_reported'))
     if not abdominal:return None

@@ -1,62 +1,22 @@
-# MediSense AI - Git dışlama kuralları
-# Not: Resmî ilaç kaynak PDF'leri (health_web/drug_sources/) bilerek dahildir;
-# uzak depo yalnızca ÖZEL (private) olarak kullanılmalıdır.
-
-# ---- Python cache / build ----
-__pycache__/
-*.py[cod]
-*.egg-info/
-.pytest_cache/
-.mypy_cache/
-.ipynb_checkpoints/
-
-# ---- Sanal ortamlar ----
-.venv/
-venv/
-env/
-ENV/
-
-# ---- Gizli anahtarlar / ortam ----
-.env
+﻿.env
 .env.*
 !.env.example
-!.env.sample
-!.env.template
-*.pem
-*.key
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
 instance/
 
-# ---- IDE / OS / geçici ----
-.vscode/
-.idea/
-Thumbs.db
-desktop.ini
-.DS_Store
-*.tmp
-*.log
-~$*
-
-# ---- Büyük yedekler ve arşivler ----
-/medisense_backup/
-/backups/
-/health_web.zip
+# Yerel yedekler ve arşivler (GitHub'a yüklenmez)
 *.zip
+*.bundle
+medisense_backup/
+backups/
+health_web/archive/
 
-# ---- Vendored araç (pip ile kurulabilir: requirements-sources.txt) ----
-health_web/.source_tools/
-
-# ---- Çok büyük, web uygulamasının yüklemediği modeller ----
-# (train_medisense_102.py ile yeniden üretilebilir; diskte korunur)
-health_web/models_102/random_forest.joblib
+# Kullanılmayan büyük modeller (etkin model: models_102/logistic_regression.joblib)
 health_web/models_102/extra_trees.joblib
-health_web/archive/legacy_200/models_200/random_forest.joblib
-health_web/archive/legacy_200/models_200/extra_trees.joblib
-health_web/archive/legacy_200/data/medisense_200_hastalik_egitim.csv
-prototype_ml/artifacts/random_forest.joblib
-
-# ---- Kök dizindeki tek seferlik test çıktıları ----
-/after_regressions.txt
-/before_regressions.txt
-/baseline_tests.txt
-/focused_tests.txt
-/verified_tests.txt
+health_web/models_102/random_forest.joblib

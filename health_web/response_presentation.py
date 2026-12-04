@@ -115,10 +115,7 @@ def useful_questions(raw,positive,negative,uncertain):
         # (b) A single match already contained in a larger supported candidate.
         return len(matched)==1 and any(matched<other for other in supported_sets)
     pool=[r for r in audit if r.get('matched_symptoms') and
-          r.get('compatibility') in ('supported','needs_clarification')][:3]
-    # Filter after choosing the top three; never backfill from lower ranks, so
-    # the filter can only remove questions, not introduce new ones.
-    pool=[r for r in pool if not weak(r)]
+          r.get('compatibility') in ('supported','needs_clarification') and not weak(r)][:3]
     if not pool:return []
     # Recover relevant blockers beyond the three displayed candidates. One
     # nonspecific match remains uncertainty, not a reason to tour the catalog.
@@ -141,13 +138,29 @@ def useful_questions(raw,positive,negative,uncertain):
         other=rules.get(item['disease'],{})
         targets.update(item.get('missing_discriminators',[]))
         targets.update(other.get('distinctive_symptoms',[]))
+    # A candidate supported only by nonspecific observations (e.g. hypoglycaemia via
+    # dizziness alone) has no missing discriminator, so its own documented catalog
+    # questions were never asked. Add them; the yes/no signature test below still
+    # drops any question whose answer would not change the assessment.
+    # Only when every supported candidate rests on nonspecific observations, so flows
+    # with specific evidence keep their existing question choice and order.
+    weak_only=bool(supported_sets) and all(matched<=nonspecific for matched in supported_sets)
+    if weak_only:
+        for item in pool:
+            if item.get('compatibility')=='supported':
+                targets.update(rules.get(item['disease'],{}).get('questions',[]))
     targets=canonical(targets)
     known=canonical(positive,True)|canonical(negative)|canonical(uncertain)
     order=[r['disease'] for r in sorted(audit,key=lambda r:r['model_rank'])]
     blocker_names={b['disease'] for b in blockers}
     def signature(records):
         lead=supported_leader(records)
-        return (lead['disease'] if lead else None,
+        # Nonspecific-only evidence: whether any supported candidate would rest on >=2
+        # reported symptoms, one specific (assessment_policy.insufficient_evidence). Such an
+        # answer decides whether a condition may be named at all. Other flows: unchanged.
+        sufficient=weak_only and any(r.get('compatibility')=='supported' and len(set(r['matched_symptoms']))>=2
+                                     and set(r['matched_symptoms'])-nonspecific for r in records)
+        return (sufficient,lead['disease'] if lead else None,
                 tuple(r['disease'] for r in records if r.get('compatibility')=='supported')[:3],
                 tuple((r['disease'],r.get('compatibility'),tuple(r.get('missing_discriminators',[])),
                        tuple(r.get('denied_discriminators',[])),tuple(r.get('uncertain_discriminators',[])))

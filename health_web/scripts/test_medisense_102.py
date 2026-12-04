@@ -8,7 +8,7 @@ import json
 import joblib
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent  # health_web/ (script lives in health_web/scripts/)
 MODEL_DIR = ROOT / 'models_102'
 MODEL_NAME = 'logistic_regression'  # 'random_forest' veya 'extra_trees' de olabilir
 

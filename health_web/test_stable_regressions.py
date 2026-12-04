@@ -4,39 +4,21 @@ Run from the project root:
     python -B -m unittest health_web.test_stable_regressions -v
 No training, real patient records, live server, or external services are used.
 """
-from contextlib import ExitStack
 import re
 import unittest
-from unittest.mock import Mock, patch
+from unittest.mock import Mock
 
 from health_web.app import create_app, existing_assistant
 from health_web.conversation import new_conversation, respond
 from health_web.model_102 import suggest
 from health_web.response_presentation import supported_leader
 from health_web.turkish_nlp import extract
+# Offline guard (no network) shared with other regression modules.
+from health_web.offline_test_guard import setUpModule, tearDownModule
 
 
 GI_MESSAGE = 'Dün geceden beri karnım ağrıyor, ishalim var, midem bulanıyor ve birkaç kez kustum.'
 COLD_MESSAGE = 'Burnum akıyor. Hapşırma var. Boğazım ağrıyor ve öksürüyorum.'
-
-
-def setUpModule():
-    # Flask's in-process client needs no sockets. Fail any attempted network use,
-    # including name resolution, instead of silently relying on internet access.
-    global _network_guards
-    _network_guards = ExitStack()
-    try:
-        for target in ('socket.create_connection', 'socket.getaddrinfo',
-                       'socket.socket.connect', 'socket.socket.connect_ex'):
-            _network_guards.enter_context(patch(
-                target, side_effect=AssertionError('Network access is forbidden in offline regressions')))
-    except BaseException:
-        _network_guards.close()
-        raise
-
-
-def tearDownModule():
-    _network_guards.close()
 
 
 class StableChatRegressions(unittest.TestCase):

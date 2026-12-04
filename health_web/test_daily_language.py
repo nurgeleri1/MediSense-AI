@@ -5,7 +5,7 @@ from unittest.mock import Mock
 from health_web.app import create_app
 from health_web.model_102 import map_tokens, load_bundle, suggest
 from health_web.turkish_nlp import extract
-from health_web.test_stable_regressions import setUpModule, tearDownModule
+from health_web.offline_test_guard import setUpModule, tearDownModule
 
 
 class DailyLanguageTests(unittest.TestCase):

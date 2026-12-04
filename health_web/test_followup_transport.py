@@ -131,13 +131,22 @@ class FollowupTransportTests(unittest.TestCase):
                     self.assertEqual(facts['muscle_pain'],value)
                     self.assertTrue(all(facts[k]=='var' for k in ('sore_throat','fever','fatigue')))
                     self.assertEqual(result['message']['status'],'possible_conditions')
-                    self.assertTrue(result['message']['recommendations']['care'])
+                # Care advice belongs to the evaluated answer. A "Hayır" after the assessment
+                # completed (no open question) is a closing reply, never a clarification request.
+                self.assertTrue(second['message']['recommendations']['care'])
+                self.assertNotIn('ilişkilendireceğimi anlayamadım',third['message']['text'])
+                if second['chat']['active_question'] is None:
+                    self.assertIn('Değerlendirme tamamlandı',third['message']['text'])
+                else:
+                    self.assertTrue(third['message']['recommendations']['care'])
                 self.assertNotEqual(second['chat']['active_question'],'muscle_pain')
                 self.assertEqual(len({e['session_hash'] for e in events[start:]}),1)
                 self.assertEqual(len(events[start:]),3)
                 self.assertTrue(all(e['csrf_present'] and e['status']==200 for e in events[start:]))
                 proofs.append(dict(answer=answer,events=events[start:],observations=second['chat']['observations']))
-        (HERE/'migration_reports/followup_real_http.json').write_text(json.dumps(proofs,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        # Proof is written to the system temp folder; the tracked report in the repo is not changed.
+        (Path(tempfile.gettempdir())/'medisense_followup_real_http.json').write_text(
+            json.dumps(proofs,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 
     @unittest.skipUnless(BROWSER,'No installed Chromium browser')
     def test_real_browser_form_fetch_render_and_cookie_session(self):

@@ -14,6 +14,31 @@ except ImportError:
     from web_safety import STROKE_SOURCE
 
 REFUSAL = 'Ben yalnızca sağlık konularında yardımcı olabilen bir sağlık asistanıyım. Bu konu benim alanım değil.'
+# A bare closing reply ("Hayır", "Yok", "Teşekkürler") after a completed assessment
+# means "nothing else"; it is not context for a complaint. Whole message only:
+# "hayır ama ateşim yükseldi" carries a symptom and is processed normally.
+CLOSING = re.compile(r'(?:(?:hayir|yok|hayir yok|baska yok|baska (?:bir )?(?:sey|yakinmam|sikayetim) yok|'
+                     r'yok baska|tamam|anladim)(?:,? (?:tesekkurler|tesekkur ederim|sagol|sag ol))?|'
+                     r'tesekkurler|tesekkur ederim|cok tesekkurler|sagol|sag ol)')
+CLOSING_REPLY = ('Anladım. Değerlendirme tamamlandı; önceki sonuç ve öneriler geçerli. '
+                 'Yeni bir belirti olursa yazabilirsiniz.')
+# Trigger/onset context for a complaint already in the conversation
+# ("Dışarı çıktığımda artıyor"): processed normally so it is kept, never a fallback.
+TRIGGER_CONTEXT = {'worse_at_night', 'worse_after_meals', 'exertional', 'outdoor_trigger',
+                   'frequent_bowel_movements', 'positional_trigger', 'sudden_start'}
+# A first-person body site with a complaint verb that no symptom pattern recognised
+# ("Kulağım uğulduyor", "Tırnaklarım kırılıyor"): a health complaint to clarify,
+# never "not my field". Nothing is guessed or mapped to a symptom.
+BODY_COMPLAINT = re.compile(
+    r'\b(?:kulag(?:im|imda|imin)|kulaklarim\w*|tirnag(?:im)\w*|tirnaklarim\w*|dis(?:im|imde|lerim)\w*|'
+    r'diz(?:im|imde|lerim)\w*|omz(?:um|umda)|omuzlarim\w*|sirtim\w*|belim\w*|boynum\w*|goz(?:um|lerim)\w*|'
+    r'burnum\w*|bogazim\w*|karnim\w*|midem\w*|basim\w*|kafam\w*|kolum\w*|kollarim\w*|bacag(?:im|imda)|'
+    r'bacaklarim\w*|ayag(?:im|imda)|ayaklarim\w*|elim\w*|ellerim\w*|parmag(?:im|imda|larim)\w*|gogsum\w*|'
+    r'kalbim\w*|cildim\w*|derim\w*|saclarim\w*|dudag(?:im|larim)\w*|dilim\w*|agzim\w*|kasig(?:im|imda)|'
+    r'kalcam\w*|bilegim\w*|yuzum\w*|vucudum\w*)\b[^.!?]*?\b\w+(?:iyor|uyor|yor|yorum|di|du|ti|tu|mis|mus)\b')
+UNRECOGNIZED_COMPLAINT = ('Anlattığınız yakınmayı henüz tanıdığım bir belirtiyle güvenle eşleştiremedim. '
+                          'Aynı yakınmayı başka sözcüklerle veya eşlik eden belirtilerle anlatabilir misiniz? '
+                          'Yakınma ani başladıysa, çok şiddetliyse veya sizi endişelendiriyorsa sağlık uzmanına başvurun.')
 ALIASES = {
     'Influenza': ['grip'], 'Common Cold': ['soğuk algınlığı'],
     'Migraine': ['migren'], 'Acute sinusitis': ['sinüzit'],
@@ -26,6 +51,10 @@ ALIASES = {
     'Foodborne illness': ['gıda zehirlenmesi'],
 }
 HEALTH = re.compile(r'\b(?:saglik\w*|hastali\w*|hastalik\w*|belirti\w*|doktor\w*|ilac\w*|asi|asilar\w*|beslen\w*|uyku\w*|egzersiz\w*|vitamin\w*|gebelik\w*|hamile\w*|adet|ruh\w*|psikoloj\w*|stres\w*|diyabet\w*|kanser\w*|tansiyon\w*|alerji\w*|enfeksiyon\w*|tedavi\w*|agri\w*|ates\w*|oksur\w*|icimde|bogazim\w*|vucudum\w*|kalbim\w*|basim\w*|his\w*|pirl?pir\w*|panik\w*|sivi\w*|cilt\w*|cild\w*|deri|derim\w*|deride|derisi\w*|dokuntu\w*|kasin\w*|kizarik\w*|kizari(?:yor|di)\w*)\b')
+# Injury words that the symptom extractor could not map. "Kırıklık" (malaise),
+# "ateşim düşmedi" and "kalp çarpması" are deliberately not matched.
+TRAUMA = re.compile(r'\b(?:kirik(?!li)\w*|kirildi\w*|kirdim|kirilmis\w*|catlak\w*|burk\w*|incin\w*|incit\w*|'
+                    r'sakat\w*|yaralan\w*|dustum|dusup|dustugum\w*|carptim|travma\w*|ezildi\w*)\b')
 # Stock vocabulary must not match sensory verbs: "hissediyorum", "hissetmiyorum".
 OFF_TOPIC = re.compile(r'\b(?:futbol\w*|mac|borsa\w*|bitcoin\w*|hisse(?:ler\w*|si(?:ni|ne|nde|nden)?|nin|yi|ye|de|den|m|miz|niz)?|python|javascript|kod yaz|programlama|hava durumu|baskent\w*|cumhurbaskani|secim\w*|siir yaz|yemek tarifi|film oner\w*|matematik)\b')
 
@@ -62,10 +91,22 @@ def route(text, parsed, chat):
             and not re.search(r'\b(?:nedir|ne demek|nasil|neden|hakkinda)\b',normalized)
             and re.match(r'^(?:evet|hayir|emin degilim|bilmiyorum)\b',normalized)):
         return 'followup_clarification', []
+    # Completed assessment, no open question, only a closing phrase: acknowledge
+    # instead of asking which complaint the word belongs to (or greeting again).
+    if (chat['facts'] and chat.get('finalized') and not chat.get('pending')
+            and CLOSING.fullmatch(normalized.strip(' .!?'))):
+        return 'closing', []
     if named:
         return 'information', named
+    # Unparsed injury report: safe trauma routing instead of the generic fallback.
+    if TRAUMA.search(normalized) and not re.search(r'\b(?:nedir|ne demek|hakkinda)\b', normalized):
+        return 'trauma_guidance', []
     if re.search(r'\b(?:icimde|garip bir his|tarif edemedigim|yeni bir sey soyleyemiyorum)\b',normalized):
         return 'clarification', []
+    if chat['facts'] and set(parsed['context']) & TRIGGER_CONTEXT:
+        return None, []
+    if BODY_COMPLAINT.search(normalized):
+        return 'unrecognized_complaint', []
     if chat['facts'] and not OFF_TOPIC.search(normalized) and re.search(
             r'\b(?:ne yapmaliyim|ne yapabilirim|neler yap|bu durum|bu hastalik|nedir|ne demek|bakim oner|nasil iyilesirim)\b', normalized):
         return None, []
