@@ -68,8 +68,9 @@ class FakeStore:
             raise NotOwner(session_id)
         if not row:
             row = self.sessions[session_id] = dict(user_id=user_id, owner_hash=owner, messages={})
+        # Mirrors COALESCE(chat_sessions.title, EXCLUDED.title): an existing title is kept.
         row.update(state=_json_safe({k: v for k, v in chat.items() if k != 'messages'}),
-                   title=next((m['text'] for m in chat['messages'] if m['role'] == 'user'), None),
+                   title=row.get('title') or next((m['text'] for m in chat['messages'] if m['role'] == 'user'), None),
                    status=snapshot.get('status'), assessment_complete=bool(snapshot.get('assessment_complete')),
                    observations=snapshot.get('observations', []))
         for position in range(start, len(chat['messages'])):
@@ -105,6 +106,15 @@ class FakeStore:
         del self.sessions[session_id]  # messages are part of the row: cascade
         return True
 
+    def rename_user_session(self, user_id, session_id, title):
+        self._check()
+        row = self.sessions.get(session_id)
+        if not row or not user_id or row['user_id'] != user_id:
+            return None
+        row['title'] = title
+        return dict(id=session_id, title=title, status=row['status'],
+                    assessment_complete=row['assessment_complete'], updated_at='2026-11-14T18:00:00+03:00')
+
 
 def csrf_from_page(response):
     return re.search(r'name="csrf-token" content="([^"]+)"', response.text).group(1)
@@ -124,6 +134,9 @@ class Client:
 
     def delete(self, path):
         return self.http.delete(path, headers={'X-CSRF-Token': self.csrf or ''})
+
+    def patch(self, path, body=None):
+        return self.http.patch(path, json=body, headers={'X-CSRF-Token': self.csrf or ''})
 
     def register(self, name='Ayşe Yılmaz', email='ayse@example.com', password=PASSWORD, confirm=None,
                  consent=True, consent_version=CONSENT_VERSION):
@@ -439,6 +452,107 @@ class HistoryIsolationTests(AuthTestCase):
     def test_invalid_ids_are_not_found(self):
         self.assertEqual(self.ayse.http.get('/api/history/xyz').status_code, 404)
         self.assertEqual(self.ayse.delete('/api/history/xyz').status_code, 404)
+
+
+class RenameTests(AuthTestCase):
+    """PATCH /api/history/<id>: rename an own chat (title only)."""
+
+    def setUp(self):
+        super().setUp()
+        self.ayse = self.client()
+        self.ayse.register()
+        self.ayse.bootstrap()
+        self.assertEqual(self.ayse.chat('Başım ağrıyor').status_code, 200)
+        self.chat_id = self.ayse.http.get('/api/history').get_json()['current_id']
+        self.path = f'/api/history/{self.chat_id}'
+        self.mehmet = self.client()
+        self.mehmet.register(name='Mehmet', email='mehmet@example.com')
+        self.mehmet.bootstrap()
+
+    def title(self):
+        return self.store.sessions[self.chat_id]['title']
+
+    def test_rename_returns_200_with_trimmed_title_and_is_stored(self):
+        response = self.ayse.patch(self.path, {'title': '  Baş ağrısı takibi  '})
+        self.assertEqual(response.status_code, 200)
+        self.assertTrue(response.is_json)
+        session = response.get_json()['session']
+        self.assertEqual((session['id'], session['title']), (self.chat_id, 'Baş ağrısı takibi'))
+        self.assertEqual(self.title(), 'Baş ağrısı takibi')
+        listed = self.ayse.http.get('/api/history').get_json()['sessions']
+        self.assertEqual([s['title'] for s in listed], ['Baş ağrısı takibi'])
+        self.assertEqual(self.ayse.http.get(self.path).get_json()['session']['title'], 'Baş ağrısı takibi')
+
+    def test_title_of_exactly_100_characters_is_accepted(self):
+        response = self.ayse.patch(self.path, {'title': 'a' * 100})
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(self.title(), 'a' * 100)
+
+    def test_renamed_title_is_kept_when_the_chat_continues(self):
+        self.assertEqual(self.ayse.patch(self.path, {'title': 'Yeni ad'}).status_code, 200)
+        self.assertEqual(self.ayse.chat('Öksürüyorum').status_code, 200)
+        self.assertEqual(self.ayse.http.get('/api/history').get_json()['current_id'], self.chat_id)
+        self.assertEqual(self.title(), 'Yeni ad')
+
+    def test_without_login_gets_401(self):
+        http = self.app.test_client()
+        http.get('/login')  # a session exists, but no account and no CSRF header
+        response = http.patch(self.path, json={'title': 'Ele geçirildi'})
+        self.assertEqual(response.status_code, 401)
+        self.assertIs(response.get_json()['login_required'], True)
+        self.assertEqual(self.title(), 'Başım ağrıyor')
+
+    def test_missing_or_wrong_csrf_token_gets_403(self):
+        missing = self.ayse.http.patch(self.path, json={'title': 'Yeni ad'})
+        wrong = self.ayse.http.patch(self.path, json={'title': 'Yeni ad'}, headers={'X-CSRF-Token': 'yanlis'})
+        for response in (missing, wrong):
+            self.assertEqual(response.status_code, 403)
+            self.assertEqual(response.get_json()['code'], 'csrf')
+        self.assertEqual(self.title(), 'Başım ağrıyor')
+
+    def test_put_is_csrf_checked_too(self):
+        # No PUT route exists: without a token the CSRF check answers first (403), with it 405.
+        self.assertEqual(self.ayse.http.put(self.path, json={'title': 'x'}).status_code, 403)
+        self.assertEqual(self.ayse.http.put(self.path, json={'title': 'x'},
+                                            headers={'X-CSRF-Token': self.ayse.csrf}).status_code, 405)
+
+    def test_invalid_bodies_get_400_and_change_nothing(self):
+        cases = {'empty': {'title': ''}, 'only spaces': {'title': '   '}, '101 characters': {'title': 'a' * 101},
+                 'no title field': {'name': 'Yeni ad'}, 'not a string': {'title': 123},
+                 'JSON array': ['Yeni ad'], 'no body': None}
+        for label, body in cases.items():
+            with self.subTest(label):
+                response = self.ayse.patch(self.path, body)
+                self.assertEqual(response.status_code, 400)
+                self.assertEqual(response.get_json()['field'], 'title')
+                self.assertTrue(response.get_json()['error'])
+        not_json = self.ayse.http.patch(self.path, data='title=Yeni ad', content_type='text/plain',
+                                        headers={'X-CSRF-Token': self.ayse.csrf})
+        self.assertEqual(not_json.status_code, 400)
+        self.assertEqual(not_json.get_json()['field'], 'title')
+        self.assertEqual(self.title(), 'Başım ağrıyor')
+
+    def test_length_error_is_in_turkish(self):
+        response = self.ayse.patch(self.path, {'title': 'a' * 101})
+        self.assertEqual(response.get_json()['error'], 'Sohbet başlığı 1–100 karakter arasında olmalı.')
+
+    def test_other_users_chat_is_not_found(self):
+        response = self.mehmet.patch(self.path, {'title': 'Ele geçirildi'})
+        self.assertEqual(response.status_code, 404)
+        self.assertEqual(response.get_json()['error'], 'Sohbet bulunamadı.')
+        self.assertEqual(self.title(), 'Başım ağrıyor')
+
+    def test_unknown_and_invalid_ids_are_not_found(self):
+        self.assertEqual(self.ayse.patch(f'/api/history/{uuid.uuid4()}', {'title': 'Yeni ad'}).status_code, 404)
+        self.assertEqual(self.ayse.patch('/api/history/xyz', {'title': 'Yeni ad'}).status_code, 404)
+        self.assertEqual(self.title(), 'Başım ağrıyor')
+
+    def test_database_error_during_rename_gets_503(self):
+        with patch.object(self.store, 'rename_user_session', side_effect=RuntimeError('database down')):
+            response = self.ayse.patch(self.path, {'title': 'Yeni ad'})
+        self.assertEqual(response.status_code, 503)
+        self.assertTrue(response.get_json()['error'])
+        self.assertEqual(self.title(), 'Başım ağrıyor')
 
 
 class FlakyStore(FakeStore):
