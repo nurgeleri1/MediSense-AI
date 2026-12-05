@@ -179,7 +179,10 @@ class ChatStore:
                 """INSERT INTO chat_sessions (id, title, status, assessment_complete, observations,
                                               owner_hash, user_id, state)
                    VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
-                   ON CONFLICT (id) DO UPDATE SET updated_at = now(), title = EXCLUDED.title,
+                   ON CONFLICT (id) DO UPDATE SET updated_at = now(),
+                       -- Keep an existing title: the automatic one never changes after the
+                       -- first user message, and a user-chosen one must not be overwritten.
+                       title = COALESCE(chat_sessions.title, EXCLUDED.title),
                        status = EXCLUDED.status, assessment_complete = EXCLUDED.assessment_complete,
                        observations = EXCLUDED.observations, state = EXCLUDED.state
                    WHERE chat_sessions.user_id IS NOT DISTINCT FROM EXCLUDED.user_id""",
@@ -281,6 +284,20 @@ class ChatStore:
         with self._tx() as cur:
             cur.execute('DELETE FROM chat_sessions WHERE id = %s AND user_id = %s', (session_id, user_id))
             return cur.rowcount == 1
+
+    def rename_user_session(self, user_id, session_id, title):
+        """Set the title of one owned session; returns its summary, or None if not owned.
+
+        updated_at is left unchanged so renaming does not reorder the history list."""
+        if not user_id:
+            return None
+        with self._tx() as cur:
+            cur.execute('UPDATE chat_sessions SET title = %s WHERE id = %s AND user_id = %s RETURNING id',
+                        (title, session_id, user_id))
+            if cur.fetchone() is None:
+                return None
+            cur.execute(self._LIST + 'WHERE s.id = %s AND s.user_id = %s', (session_id, user_id))
+            return self._summary(cur.fetchone())
 
 
 def store_from_env():

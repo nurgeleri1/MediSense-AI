@@ -38,6 +38,7 @@ try:
 except ImportError:  # psycopg2 is only needed when a real database is used
     TRANSIENT_DB_ERRORS = ()
 LOGIN_REQUIRED = 'Bu işlem için giriş yapmanız gerekiyor.'
+TITLE_MAX = 100  # user-chosen chat title length (PATCH /api/history/<id>)
 # Logout is public so it never needs the database: CSRF is still required, and it
 # only clears the in-memory state and the session cookie.
 PUBLIC_PATHS = {'/login', '/register', '/forgot-password',
@@ -703,6 +704,32 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
                 if session.get('active_chat') == session_id:
                     session.pop('active_chat', None)
                 return jsonify(deleted=True, active_reset=active_reset, state=public_state(current))
+
+        @app.patch('/api/history/<session_id>')
+        def history_rename(session_id):
+            """Rename one of the account's chats; only the title changes."""
+            body = request.get_json(silent=True)
+            if not isinstance(body, dict) or 'title' not in body:
+                return jsonify(field='title', error='Geçerli bir JSON nesnesi ve "title" alanı gönderin.'),400
+            if not isinstance(body['title'], str):
+                return jsonify(field='title', error='Sohbet başlığı metin olmalı.'),400
+            title = body['title'].strip()
+            if not 1 <= len(title) <= TITLE_MAX:
+                return jsonify(field='title', error=f'Sohbet başlığı 1–{TITLE_MAX} karakter arasında olmalı.'),400
+            if store is None:
+                return jsonify(error=DB_UNAVAILABLE),503
+            session_id = history_id(session_id)
+            if not session_id:
+                return jsonify(error='Sohbet bulunamadı.'),404
+            try:
+                renamed = store.rename_user_session(g.user['id'], session_id, title)
+            except Exception:
+                app.logger.exception('Chat history could not be renamed')
+                return jsonify(error='Sohbet adı şu anda değiştirilemedi. Lütfen tekrar deneyin.'),503
+            if renamed is None:
+                # Missing and not-owned look the same, as for GET and DELETE.
+                return jsonify(error='Sohbet bulunamadı.'),404
+            return jsonify(session=renamed)
 
         @app.post('/api/history/<session_id>/resume')
         def history_resume(session_id):
