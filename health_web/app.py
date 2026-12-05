@@ -369,7 +369,7 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
 
     @app.before_request
     def protect():
-        if request.path.startswith('/api/') and request.method in ('POST','DELETE'):
+        if request.path.startswith('/api/') and request.method in ('POST','PUT','PATCH','DELETE'):
             origin = request.headers.get('Origin')
             if origin and origin.rstrip('/') != request.host_url.rstrip('/'):
                 return jsonify(error='İstek kaynağı doğrulanamadı.'),403
