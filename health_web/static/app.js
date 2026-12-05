@@ -39,6 +39,7 @@ const ICONS = {
   warning: '<path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/>',
   phone: '<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>',
   trash: '<path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6"/>',
+  pencil: '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>',
   chat: '<path d="M21 11a9 9 0 0 1-9 9 10 10 0 0 1-4-.8L3 21l1.5-5A9 9 0 1 1 21 11Z"/>'
 };
 
@@ -1446,6 +1447,14 @@ function renderHistory(data) {
     row.append(button);
 
     if (state.user) {
+      const rename = el("button", "history-rename");
+      rename.type = "button";
+      rename.setAttribute("aria-label", `Yeniden adlandır: ${shorten(item.title, 40)}`);
+      rename.title = "Yeniden adlandır";
+      rename.append(iconSpan("history-rename-icon", ICONS.pencil));
+      rename.addEventListener("click", () => startRename(row, item));
+      row.append(rename);
+
       const remove = el("button", "history-delete");
       remove.type = "button";
       remove.setAttribute("aria-label", `Sohbeti sil: ${shorten(item.title, 40)}`);
@@ -1461,6 +1470,90 @@ function renderHistory(data) {
   markActiveHistory(state.viewing);
   renderDashboard(data.sessions || [], data.current_id);
   applyHistoryFilter();
+}
+
+/* ========================================
+   SOHBETİ YENİDEN ADLANDIRMA (PATCH /api/history/<id>)
+   Satır içi form: Enter/Kaydet gönderir, Esc/İptal vazgeçer.
+   ======================================== */
+
+const TITLE_MAX = 100;  // sunucudaki sınırla aynı (app.py TITLE_MAX)
+
+function startRename(row, item) {
+  if (state.busy) return;
+  const original = Array.from(row.childNodes);
+  const form = el("form", "history-rename-form");
+  form.noValidate = true;  // sınırlar aşağıda Türkçe mesajla denetlenir
+
+  const input = el("input", "history-rename-input");
+  input.type = "text";
+  input.value = item.title || "";
+  input.maxLength = TITLE_MAX;
+  input.required = true;
+  input.setAttribute("aria-label", "Yeni sohbet başlığı");
+
+  const save = el("button", "history-rename-save", "Kaydet");
+  save.type = "submit";
+  const cancel = el("button", "history-rename-cancel", "İptal");
+  cancel.type = "button";
+
+  const restore = () => {
+    row.replaceChildren(...original);
+    row.classList.remove("is-renaming");
+  };
+
+  cancel.addEventListener("click", () => {
+    error("");
+    restore();
+  });
+  input.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+      event.preventDefault();
+      error("");
+      restore();
+    }
+  });
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    submitRename(item, input, [input, save, cancel], restore);
+  });
+
+  form.append(input, save, cancel);
+  row.classList.add("is-renaming");
+  row.replaceChildren(form);
+  input.focus();
+  input.select();
+}
+
+async function submitRename(item, input, controls, restore) {
+  const title = input.value.trim();
+  if (title.length < 1 || title.length > TITLE_MAX) {
+    input.setAttribute("aria-invalid", "true");
+    error(`Sohbet başlığı 1–${TITLE_MAX} karakter arasında olmalı.`);
+    input.focus();
+    return;
+  }
+  input.removeAttribute("aria-invalid");
+  if (title === (item.title || "").trim()) {
+    error("");
+    restore();
+    return;
+  }
+
+  controls.forEach(control => { control.disabled = true; });
+  try {
+    await api(`/api/history/${encodeURIComponent(item.id)}`, {
+      method: "PATCH",
+      body: JSON.stringify({ title }),
+      fallback: "Sohbet adı değiştirilemedi. Lütfen tekrar deneyin."
+    });
+    error("");
+    await loadHistory();  // liste ve "devam et" kartı yeni başlıkla yeniden çizilir
+  } catch (e) {
+    controls.forEach(control => { control.disabled = false; });
+    error(e.message, e.code === "csrf" ? "info" : "error");
+    input.focus();
+  }
 }
 
 /* ========================================
