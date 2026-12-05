@@ -348,7 +348,7 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
     # Order matters: Flask runs before_request functions in registration order.
     # require_login() runs first, so a logged-out user gets 401 (the frontend then
     # opens the login page) instead of a CSRF error; protect() then checks CSRF for
-    # every POST/DELETE, including the public login, register and logout endpoints.
+    # every POST/PUT/PATCH/DELETE, including the public login, register and logout endpoints.
     @app.before_request
     def require_login():
         """Every page and API except login/register needs an account (auth mode only)."""
