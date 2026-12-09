@@ -99,15 +99,16 @@
   --overlay: rgba(7, 26, 48, 0.45);
 
   /* Sol menü (açık tema): koyu petrol yeşili. Koyu temadaki lacivert değerler koyu tema bloklarında.
-     Metin kontrastları WCAG AA (≥ 4.5:1): beyaz/zemin 9.3, soluk/zemin 5.9, soluk/hover 4.7. */
-  --sidebar-bg: #0F4E5D;
-  --sidebar-bg-hover: #145D6D;
-  --sidebar-bg-active: #1A6B7C;
+     2026-12-09: zemin, hover ve seçili tonları %12 koyulaştırıldı (eski #0F4E5D / #145D6D / #1A6B7C).
+     Metin kontrastları WCAG AA (≥ 4.5:1): beyaz/zemin 10.6, soluk/zemin 6.7, soluk/hover 5.6, beyaz/seçili 7.4. */
+  --sidebar-bg: #0D4552;
+  --sidebar-bg-hover: #125260;
+  --sidebar-bg-active: #175E6D;
   --sidebar-border: rgba(255, 255, 255, 0.10);
   --sidebar-input-bg: rgba(255, 255, 255, 0.08);
   --sidebar-text: #FFFFFF;
   --sidebar-muted: #B7D3D9;
-  /* Türetilmiş: seçili satırdaki soluk metin (#B7D3D9 orada 3.9:1 kalır; bu 5.1:1) */
+  /* Türetilmiş: seçili satırdaki soluk metin (#B7D3D9 orada 4.7:1; bu 6.1:1) */
   --sidebar-active-muted: #DCEDF0;
   --sidebar-body: var(--sidebar-text);
   --sidebar-active-bar: var(--accent-bright);
