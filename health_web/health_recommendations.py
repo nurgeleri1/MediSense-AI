@@ -22,7 +22,14 @@ def knowledge():return json.loads(Path(__file__).with_suffix('.json').read_text(
 NARROWED_CARE={'resp_rest':{'cough','sore_throat'}}
 
 
-def recommend(facts,candidates=(),context=None,triage=None,status='possible_conditions',focus=()):
+def recommend(facts,candidates=(),context=None,triage=None,status='possible_conditions',focus=(),leader=None):
+    """leader: the disease the assessment singles out (response_presentation.supported_leader), or None.
+
+    2026-12-09 (user decision): with a leader, the 'when to see a doctor' items of the OTHER candidates
+    are not shown (anaemia leading must not bring pneumonia/asthma warnings); the leader's own items come
+    first, then symptom-based items (they match a reported symptom, so they stay relevant). Safety
+    warnings ('warnings') are never filtered.
+    """
     result={key:[] for key in ('care','avoid','doctor','warnings')}
     result.update(sources=[],missing_care=False)
     if status in ('emergency','safety_clarification','assessment_finished'):
@@ -36,6 +43,9 @@ def recommend(facts,candidates=(),context=None,triage=None,status='possible_cond
     blocked={k for k,v in facts.items() if v in ('var','bilmiyorum')}
     oral=not (blocked&{'difficulty_swallowing'} or (triage or {}).get('unable_to_swallow') in ('var','bilmiyorum') or (context or {}).get('fluid_restriction'))
     old=existing();diseases={c['disease'] for c in knowledge_candidates(candidates)}
+    lead=leader if isinstance(leader,str) else (leader or {}).get('disease')
+    doctor_pool=[c for c in candidates if c['disease']==lead] if lead else list(candidates)
+    leader_ids=set()
 
     def add(category,ident,text,refs,matched):
         if text in {r['text'] for r in result[category]}:return
@@ -62,9 +72,11 @@ def recommend(facts,candidates=(),context=None,triage=None,status='possible_cond
                 text=routine+'.'
             add('doctor','nhs_doctor_'+str(index),text,[source(rule['source'])],matched)
     if positive:
-        for c in knowledge_candidates(candidates):
+        for c in knowledge_candidates(doctor_pool or ([{'disease':lead}] if lead else [])):
             entry=old['conditions'].get(c['disease'],{})
-            if entry.get('doctor'):add('doctor','nhs_condition_'+c['disease'],entry['doctor'],[source(entry['source'])],positive)
+            if entry.get('doctor'):
+                add('doctor','nhs_condition_'+c['disease'],entry['doctor'],[source(entry['source'])],positive)
+                leader_ids.add('nhs_condition_'+c['disease'])
     for rule in knowledge()['rules']:
         if rule.get('verification_status')!='verified':continue
         ref=knowledge()['sources'].get(rule['source'])
@@ -74,9 +86,15 @@ def recommend(facts,candidates=(),context=None,triage=None,status='possible_cond
         if not canonical(rule.get('all',[]),True)<=positive:continue
         if canonical(rule.get('block_if',[]))&(positive|uncertain):continue
         if rule.get('require_candidates') and not set(rule['conditions'])&{c['disease'] for c in candidates}:continue
+        if lead and rule['category']=='doctor' and rule.get('conditions'):
+            # A disease-specific doctor item is shown for the leader only.
+            if lead not in rule['conditions']:continue
+            leader_ids.add(rule['id'])
         add(rule['category'],rule['id'],rule['text'],[ref],matched)
     # Each newly reported symptom can contribute; do not let a fixed first-four
     # respiratory list hide a later safety instruction about dizziness.
+    if lead:
+        result['doctor'].sort(key=lambda item:item['id'] not in leader_ids)
     for category,limit in [('care',5),('avoid',3),('doctor',5),('warnings',3)]:
         if category in ('care','avoid') and focus:
             result[category].sort(key=lambda item:not bool(set(item['matched_symptoms'])&focus))

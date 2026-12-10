@@ -92,7 +92,15 @@ def suggest(positive,negative=None,uncertain=None,model_name='logistic_regressio
     common=dict(backend='models_102',clinical_probability=False,unanswered_are_absent=False,
                 negative_scoring_applied=False,unknown_input=unmapped,
                 mapping_clarifications=[CLARIFICATIONS[t] for t in unmapped if t in CLARIFICATIONS])
-    if not p:
+    # 2026-12-08: an approved single specific sign that is a catalog label but not an LR feature
+    # (e.g. silvery scales) is still assessed by the source layer; the LR is evaluated on an empty
+    # input only to keep a stable candidate order. The model itself is unchanged.
+    try:
+        from .symptom_compatibility import SIGNATURES
+    except ImportError:
+        from symptom_compatibility import SIGNATURES
+    signature_only=not p and bool(pos & {t for req,_,_ in SIGNATURES.values() for t in req})
+    if not p and not signature_only:
         return dict(common,status='need_more_information',candidates=[],questions=[],
                     message='Modelde güvenle eşlenmiş olumlu belirti yok. Yakınmalarınızı netleştirelim.')
     model,meta,_=load_bundle(); index={name:i for i,name in enumerate(meta['feature_names'])}

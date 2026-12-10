@@ -21,6 +21,8 @@ def insufficient_evidence(raw):
     audit are unchanged; this is a presentation rule, not a clinical judgement.
     """
     supported=_supported(raw)
+    # A user-approved single specific sign (symptom_compatibility.SIGNATURES) is enough on its own.
+    if any(r.get('signature') for r in supported):return False
     return bool(supported) and not any(
         len(set(r.get('matched_symptoms',[])))>=2 and set(r.get('matched_symptoms',[]))-NONSPECIFIC
         for r in supported)

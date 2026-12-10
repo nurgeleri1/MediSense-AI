@@ -25,7 +25,8 @@ CLOSING_REPLY = ('Anladım. Değerlendirme tamamlandı; önceki sonuç ve öneri
 # Trigger/onset context for a complaint already in the conversation
 # ("Dışarı çıktığımda artıyor"): processed normally so it is kept, never a fallback.
 TRIGGER_CONTEXT = {'worse_at_night', 'worse_after_meals', 'exertional', 'outdoor_trigger',
-                   'frequent_bowel_movements', 'positional_trigger', 'sudden_start'}
+                   'frequent_bowel_movements', 'positional_trigger', 'sudden_start',
+                   'lying_trigger', 'morning_pattern', 'night_pattern'}
 # A first-person body site with a complaint verb that no symptom pattern recognised
 # ("Kulağım uğulduyor", "Tırnaklarım kırılıyor"): a health complaint to clarify,
 # never "not my field". Nothing is guessed or mapped to a symptom.
@@ -39,6 +40,39 @@ BODY_COMPLAINT = re.compile(
 UNRECOGNIZED_COMPLAINT = ('Anlattığınız yakınmayı henüz tanıdığım bir belirtiyle güvenle eşleştiremedim. '
                           'Aynı yakınmayı başka sözcüklerle veya eşlik eden belirtilerle anlatabilir misiniz? '
                           'Yakınma ani başladıysa, çok şiddetliyse veya sizi endişelendiriyorsa sağlık uzmanına başvurun.')
+# 2026-12-09: a message that looks like a symptom report (the speaker or their child + a body site or
+# a bodily sensation, and not phrased as a question) is never answered with the general-information
+# fallback; it gets "anlayamadım, biraz açar mısınız" with questions about the named body area.
+# Real questions ("X nedir?", "Y yapar mı?") keep the information path.
+QUESTION_FORM = re.compile(r'\?|\b(?:nedir|nelerdir|ne demek\w*|nasil|neden|niye|nicin|hangi\w*|kac|ne zaman|'
+                           r'ne olabilir|ne yapmali\w*|ne yapabilirim|ne iyi gelir|mi|mu|midir|mudur|misin|musun|'
+                           r'miyim|muyum|miyiz|muyuz|misiniz|musunuz)\b')
+OWN = re.compile(r'\b(?:ben|bende|benim|bana|kendimi|kendim)\b|\b\w{2,}(?:iyorum|uyorum|yorum|dim|dum|tim|tum)\b|'
+                 r'\b(?:cocug|oglum|kizim|bebeg|bebek|torun)\w*')
+BODY = re.compile(r'\b(?:bas(?:im|i|imda|inda|imin|inin)|kafa\w*|goz\w*|kulag\w*|kulak\w*|burn(?:um|u|umda|unda)|'
+                  r'agz\w*|dis(?:im|i|lerim|leri|imde|inde)|dil(?:im|i)|bogaz\w*|boyn\w*|ense\w*|gogs\w*|gogus\w*|'
+                  r'kalb\w*|karn\w*|karin|mide\w*|bagirsa\w*|sirt\w*|bel(?:im|i|imde|inde)|kol(?:um|u|umda|unda|lar\w*)|'
+                  r'el(?:im|i|imde|inde|ler\w*)|parmag\w*|parmak\w*|bacag\w*|bacak\w*|ayag\w*|ayak\w*|'
+                  r'diz(?:im|i|imde|inde|ler\w*)|omz\w*|omuz\w*|kalca\w*|kasig\w*|kasik\w*|cild\w*|cilt\w*|derim\w*|'
+                  r'derisi\w*|vucud\w*|sac(?:im|i|imda|inda|imin|larim\w*|lari\w*)|tirnag\w*|tirnak\w*|idrar\w*|'
+                  r'diski\w*|kaka\w*|popo\w*|makat\w*|yuz(?:um|u|umde|unde)|dudag\w*|cene(?:m|si)\w*|bileg\w*|'
+                  r'bilek\w*|dirsek\w*|dirseg\w*)\b')
+SENSATION = re.compile(r'\b(?:agri\w*|aci(?:yor|di)\w*|sizi\w*|sizl\w*|yan(?:iyor|ma)\w*|kasin\w*|sis(?:ti|iyor|lik|mis)\w*|'
+                       r'uyus\w*|karincalan\w*|zonkl\w*|ates\w*|oksur\w*|halsiz\w*|bulan\w*|tuhaf\w*|garip\w*|his\w*|'
+                       r'rahatsiz\w*|kizar\w*|leke\w*|sivilce\w*|yara\w*|morar\w*|kan(?:iyor|adi|ama)\w*|akinti\w*|'
+                       r'dokul\w*|kepek\w*|ishal\w*|kabiz\w*|nefes\w*|terl\w*|titr\w*|usu\w*|yorgun\w*)\b')
+
+
+def symptom_report(normalized):
+    """The message reads like a report of the speaker's (or their child's) complaint, not a question."""
+    if QUESTION_FORM.search(normalized):
+        return False
+    sites = [m.group(0) for m in BODY.finditer(normalized)]
+    # "kafam", "karnımda", "gözlerim": a first-person possessive body word is itself an own report.
+    own_site = any(re.search(r'm(?:da|de|in|dan|den)?$', s) for s in sites)
+    return bool(own_site or (OWN.search(normalized) and (sites or SENSATION.search(normalized))))
+
+
 ALIASES = {
     'Influenza': ['grip'], 'Common Cold': ['soğuk algınlığı'],
     'Migraine': ['migren'], 'Acute sinusitis': ['sinüzit'],
@@ -106,6 +140,9 @@ def route(text, parsed, chat):
     if chat['facts'] and set(parsed['context']) & TRIGGER_CONTEXT:
         return None, []
     if BODY_COMPLAINT.search(normalized):
+        return 'unrecognized_complaint', []
+    # A symptom-like statement that no pattern recognised: ask, never the information fallback.
+    if symptom_report(normalized) and not parsed['clarifications']:
         return 'unrecognized_complaint', []
     if chat['facts'] and not OFF_TOPIC.search(normalized) and re.search(
             r'\b(?:ne yapmaliyim|ne yapabilirim|neler yap|bu durum|bu hastalik|nedir|ne demek|bakim oner|nasil iyilesirim)\b', normalized):

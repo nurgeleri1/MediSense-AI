@@ -5,13 +5,15 @@ Domain triage adapters retain responsibility for medical decisions.
 """
 import re
 try:
-    from .turkish_nlp import fold
+    from .turkish_nlp import fold, spelling
     from .labels import LABELS
     from .abdominal_safety import LOCATION_REPLIES, onset_reply
+    from .glucose_context import parse_reading, UNIT_CLARIFICATION
 except ImportError:
-    from turkish_nlp import fold
+    from turkish_nlp import fold, spelling
     from labels import LABELS
     from abdominal_safety import LOCATION_REPLIES, onset_reply
+    from glucose_context import parse_reading, UNIT_CLARIFICATION
 
 TYPES={'binary','location','severity','onset_time','onset_mode','onset','explanation'}
 
@@ -24,7 +26,7 @@ def describe(question):
                     ('_onset_time','onset_time'),('_onset_mode','onset_mode'),('_onset','onset')]
                    if key and key.endswith(suffix)),None)
         if not kind:
-            kind='explanation' if question.get('answer_type')=='text' or key=='hypo_glucose' or not key else 'binary'
+            kind='explanation' if question.get('answer_type')=='text' or key in ('hypo_glucose','hypo_glucose_recheck') or not key else 'binary'
     return dict(type=kind,key=key,question=dict(question))
 
 
@@ -60,11 +62,34 @@ def clarification(spec):
     return prompts[spec['type']]
 
 
-def process(text,parsed,spec):
+def _identity(spec):
+    return spec['key'] or spec['question'].get('text','')
+
+
+def unclear(parsed):
+    """The reply carries no other information (no fact, triage or context)."""
+    return not parsed['facts'] and not parsed['triage'] and not parsed['context']
+
+
+def retry_exhausted(chat,spec):
+    """This question already asked for clarification once."""
+    return bool(spec) and chat.get('clarification_retry')==_identity(spec)
+
+
+def track(chat,spec,result,was_unclear):
+    """Remember one clarification request per question; any other reply resets it."""
+    if spec and result['needs_clarification'] and was_unclear:
+        chat['clarification_retry']=_identity(spec)
+    else:
+        chat.pop('clarification_retry',None)
+
+
+def process(text,parsed,spec,give_up=False):
+    """give_up: second unclear reply to the same question, recorded as unknown."""
     result=dict(handled=False,needs_clarification=False,clarification=None)
     if not spec:return result
     kind,key=spec['type'],spec['key']
-    normalized=fold(text).strip(' .!?')
+    normalized=spelling(fold(text)).strip(' .!?')  # everyday forms: "bilmiyom", "ağrıyo"
     # Legacy abdominal extraction accepts bare qualifiers. A typed question for
     # another site must not turn "çok şiddetli" into abdominal danger evidence.
     # An explicit new abdominal complaint still reaches independent triage.
@@ -98,7 +123,7 @@ def process(text,parsed,spec):
     if kind=='explanation' and not key and (parsed['facts'] or parsed['triage']):
         result['handled']=True
         return result
-    uncertain=bool(re.fullmatch(r'(?:pek |tam )?(?:bilmiyorum|emin degilim|emin olamiyorum|hatirlamiyorum)',segment))
+    uncertain=give_up or bool(re.fullmatch(r'(?:pek |tam )?(?:bilmiyorum|emin degilim|emin olamiyorum|hatirlamiyorum)',segment))
     value=None
     if kind=='binary':
         if uncertain:value='bilmiyorum'
@@ -119,6 +144,11 @@ def process(text,parsed,spec):
         parsed['context'][key]=value
     elif kind=='location' and key:
         location=LOCATION_REPLIES.get(segment)
+        if not location:
+            # "sağ alt bölgesi" names the same site as "sağ alt": drop only these closed
+            # region words and look the rest up in the same table. No guessing beyond it.
+            head=re.fullmatch(r'(.+?) (?:bolge(?:si|sinde|m|mde)?|taraf(?:i|inda|im|imda)?|kism(?:i|inda|im|imda))',segment)
+            location=head and LOCATION_REPLIES.get(head[1])
         if location:
             parsed['context'][key]=location;value=location
             if key=='abdominal_pain_location' and location=='sag alt':
@@ -145,13 +175,28 @@ def process(text,parsed,spec):
         # uncertainty stays uncertain (never negative). Not a symptom fact.
         value='bilmiyorum' if uncertain else 'yok'
         parsed['context']['other_complaints']=value
+    elif kind=='explanation' and key in ('hypo_glucose','hypo_glucose_recheck') and parse_reading(normalized):
+        # A value with mg/dl or mmol/L is stored with its unit; a bare number is
+        # never given a guessed unit and is clarified once (then recorded unknown).
+        measured=parse_reading(normalized)
+        if isinstance(measured,dict):
+            value=measured['text'];parsed['context'][key]=value
+        else:
+            result['needs_clarification']=True
+            result['clarification']=UNIT_CLARIFICATION
+            return result
+    elif kind=='explanation' and key in ('hypo_glucose','hypo_glucose_recheck') and re.fullmatch(
+            r'(?:hayir |yok )?(?:hayir|yok|olcmedim|olcemedim|olcmedik|olcemiyorum|bilgim yok|olcum yok|olcum yapmadim)',segment):
+        # "No measured value": the reading stays unknown; never a low or normal result.
+        value='yok'
+        parsed['context'][key]=value
     elif kind=='explanation' and key and not re.fullmatch(r'evet(?: var)?|hayir(?: yok)?|var|yok',segment):
         parsed['context'][key]=text.strip()[:1000];value=text
     elif kind=='explanation' and not key and not re.fullmatch(r'evet(?: var)?|hayir(?: yok)?|var|yok',segment):
         parsed['context'].setdefault('followup_explanations',[]).append(
             dict(question=spec['question'].get('text',''),answer=text.strip()[:1000]))
         value=text
-    result['handled']=value is not None
+    result['handled']=value is not None or give_up
     result['needs_clarification']=not result['handled']
     result['clarification']=clarification(spec) if result['needs_clarification'] else None
     return result
