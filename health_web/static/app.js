@@ -101,13 +101,20 @@ function apiError(message, status, code) {
   return failure;
 }
 
+/* Giriş ekranına döner. Sohbet önce sayfadan silinir; replace() ile bu sayfa geçmişte
+   kalmaz, böylece tarayıcının "geri" tuşu sohbeti yeniden göstermez. */
+function leaveToLogin() {
+  document.body.replaceChildren();
+  window.location.replace("/login");
+}
+
 /* CSRF anahtarını /api/bootstrap ile yeniler. İstek tekrar gönderilmez. */
 async function renewCsrf() {
   try {
     const response = await fetch("/api/bootstrap", { headers: { "Content-Type": "application/json" } });
     const data = await response.json();
     if (response.status === 401 && data.login_required) {
-      window.location.assign("/login");
+      leaveToLogin();
       return false;
     }
     if (response.ok && data.csrf_token) {
@@ -147,8 +154,8 @@ async function api(path, options = {}) {
   }
 
   if (response.status === 401 && data && data.login_required) {
-    // Oturum sona erdi: giriş ekranına dön.
-    window.location.assign("/login");
+    // Oturum sona erdi (süre veya hareketsizlik): giriş ekranına dön.
+    leaveToLogin();
     throw apiError(STATUS_MESSAGES[401], 401);
   }
 
@@ -1636,7 +1643,66 @@ $("#logout").addEventListener("click", async () => {
   } catch {
     // Sunucuya ulaşılamasa da giriş ekranına dönülür; çerez süresi zaten sınırlıdır.
   }
-  window.location.assign("/login");
+  leaveToLogin();
+});
+
+/* ========================================
+   HESABI SİLME (DELETE /api/auth/me; şifre ile onay, geri alınamaz)
+   ======================================== */
+
+function accountDeleteError(text) {
+  const box = $("#account-delete-error");
+  const input = $("#account-delete-password");
+  box.textContent = text || "";
+  box.hidden = !text;
+  if (text) {
+    input.setAttribute("aria-invalid", "true");
+    input.setAttribute("aria-describedby", box.id);
+  } else {
+    input.removeAttribute("aria-invalid");
+    input.removeAttribute("aria-describedby");
+  }
+}
+
+$("#delete-account").addEventListener("click", () => {
+  if (state.busy) return;
+  closePanels();
+  $("#account-delete-password").value = "";
+  accountDeleteError("");
+  $("#account-delete-dialog").showModal();
+  $("#account-delete-password").focus();
+});
+
+$("#cancel-account-delete").addEventListener("click", () => {
+  $("#account-delete-password").value = "";
+  $("#account-delete-dialog").close();
+});
+
+$("#account-delete-form").addEventListener("submit", async event => {
+  event.preventDefault();
+  const input = $("#account-delete-password");
+  const confirm = $("#confirm-account-delete");
+  if (!input.value) {
+    accountDeleteError("Hesabınızı silmek için şifrenizi yazın.");
+    input.focus();
+    return;
+  }
+  accountDeleteError("");
+  confirm.disabled = true;
+  try {
+    await api("/api/auth/me", {
+      method: "DELETE",
+      body: JSON.stringify({ password: input.value }),
+      fallback: "Hesabınız silinemedi. Lütfen tekrar deneyin."
+    });
+    input.value = "";
+    // Hesap ve oturum sunucuda silindi; giriş ekranı bir kez bilgi notu gösterir.
+    leaveToLogin();
+  } catch (e) {
+    accountDeleteError(e.message);
+    input.select();
+    confirm.disabled = false;
+  }
 });
 
 async function loadHistory() {
@@ -1785,6 +1851,123 @@ async function resumeArchived(id = state.viewing) {
 $("#current-chat").addEventListener("click", returnToLive);
 $("#archive-back").addEventListener("click", returnToLive);
 $("#archive-resume").addEventListener("click", () => resumeArchived());
+
+/* ========================================
+   HAREKETSİZLİKTE OTOMATİK ÇIKIŞ
+   Süreler sunucudan gelir (<body data-idle-*>, tek ayar: auth.IDLE_TIMEOUT). Hesapsız
+   (auth=False) çalışmada bu öznitelikler yoktur ve zamanlayıcı kurulmaz.
+   Sekmeler son hareket zamanını localStorage'da paylaşır: bir sekmedeki hareket diğerlerini
+   de açık tutar. localStorage'a YALNIZ bu zaman damgası (sayı) yazılır; sohbet içeriği veya
+   sağlık bilgisi hiçbir zaman yazılmaz. Asıl kontrol sunucudadır (imzalı çerezdeki
+   last_active); sayfa yalnız uyarır, sunucuya hareketi bildirir ve çıkışı başlatır.
+   ======================================== */
+
+(() => {
+  const config = document.body.dataset;
+  const timeout = Number(config.idleTimeout) * 1000;
+  const warning = Number(config.idleWarning) * 1000;
+  const heartbeat = Number(config.idleHeartbeat) * 1000;
+  if (!timeout || !warning || !heartbeat) return;
+
+  const KEY = "medisense.lastActivity";
+  const PASSIVE_THROTTLE = 5000; // kaydırma ve fare hareketi en çok 5 saniyede bir sayılır
+  const dialog = $("#idle-dialog");
+  let localLast = Date.now();
+  let lastBeat = Date.now();
+  let lastPassive = 0;
+  let ended = false;
+
+  function sharedLast() {
+    try {
+      return Number(window.localStorage.getItem(KEY)) || 0;
+    } catch {
+      return 0; // gizli pencere veya engelli depolama: yalnız bu sekmenin zamanı kullanılır
+    }
+  }
+
+  function lastActivity() {
+    return Math.max(localLast, sharedLast());
+  }
+
+  function beat() {
+    lastBeat = Date.now();
+    api("/api/auth/activity", { method: "POST" }).catch(() => {
+      // Ulaşılamazsa bir sonraki harekette tekrar denenir; 401 ise api() giriş ekranına döner.
+    });
+  }
+
+  function record(force) {
+    // Uyarı açıkken yalnız "Devam et" süreyi sıfırlar; okuyan kullanıcının fare hareketi
+    // uyarıyı sessizce kapatmasın.
+    if (ended || (dialog.open && !force)) return;
+    localLast = Date.now();
+    try {
+      window.localStorage.setItem(KEY, String(localLast));
+    } catch {
+      // Depolama yoksa sekmeler arası paylaşım olmaz; sunucu yine de bildirimi alır.
+    }
+    if (force || localLast - lastBeat >= heartbeat) beat();
+  }
+
+  function passive() {
+    const now = Date.now();
+    if (now - lastPassive < PASSIVE_THROTTLE) return;
+    lastPassive = now;
+    record(false);
+  }
+
+  async function expire() {
+    ended = true;
+    if (dialog.open) dialog.close();
+    document.body.replaceChildren(); // sohbet ekranda kalmasın
+    try {
+      await api("/api/auth/logout", { method: "POST", body: JSON.stringify({ reason: "idle" }) });
+    } catch {
+      // Sunucu oturumu zaten kendi süresiyle kapatır; giriş sayfası notu yine gösterir.
+    }
+    window.location.replace("/login");
+  }
+
+  function check() {
+    if (ended) return;
+    const idleFor = Date.now() - lastActivity();
+    if (idleFor >= timeout) {
+      expire();
+    } else if (idleFor >= timeout - warning) {
+      if (!dialog.open) dialog.showModal();
+    } else if (dialog.open) {
+      dialog.close(); // başka bir sekmede hareket oldu
+    }
+  }
+
+  for (const type of ["pointerdown", "keydown", "submit", "touchstart"]) {
+    document.addEventListener(type, () => record(false), { capture: true, passive: true });
+  }
+  for (const type of ["pointermove", "scroll", "wheel"]) {
+    document.addEventListener(type, passive, { capture: true, passive: true });
+  }
+  $("#idle-continue").addEventListener("click", () => {
+    record(true);
+    dialog.close();
+  });
+  // Esc uyarıyı sessizce kapatmasın; süre yalnız "Devam et" ile sıfırlanır.
+  dialog.addEventListener("cancel", event => event.preventDefault());
+  window.addEventListener("storage", event => {
+    if (event.key === KEY) check();
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) check();
+  });
+
+  record(false);
+  setInterval(check, 1000);
+})();
+
+/* Tarayıcının geri/ileri önbelleğinden (bfcache) geri gelen sayfa sunucuya sorulmadan
+   gösterilir; yeniden yüklenince oturum kapalıysa sunucu giriş sayfasına yönlendirir. */
+window.addEventListener("pageshow", event => {
+  if (event.persisted) window.location.reload();
+});
 
 /* ========================================
    UYGULAMAYI BAŞLAT

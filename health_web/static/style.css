@@ -852,6 +852,15 @@ dialog p { margin: 0; color: var(--text-muted); }
 .dialog-actions button:last-child:hover { background: var(--primary-hover); }
 .dialog-actions button.danger { background: var(--danger); border-color: var(--danger); color: var(--text-on-primary); }
 .dialog-actions button.danger:hover { background: var(--danger-hover); border-color: var(--danger-hover); }
+/* Hesabı silme penceresindeki şifre alanı (2026-12-09; yalnız bu pencere) */
+.dialog-field { display: flex; flex-direction: column; gap: 6px; margin-top: 16px; }
+.dialog-field label { font-size: 13.5px; font-weight: 600; color: var(--text-body); }
+.dialog-field input {
+  height: 40px; padding: 0 12px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
+  background: var(--bg-surface); color: var(--text);
+}
+.dialog-field input[aria-invalid="true"] { border-color: var(--danger); }
+.dialog-error { font-size: 13px; color: var(--danger-text); }
 
 .scrim { position: fixed; inset: 0; background: var(--overlay); z-index: 30; }
 
@@ -1449,7 +1458,6 @@ dialog p { margin: 0; color: var(--text-muted); }
   .summary-toggle span { display: none; }
   .welcome-hero { flex-direction: column; align-items: flex-start; }
   .answer-button { flex: 1 1 auto; justify-content: center; padding: 0 14px; }
-  .composer-hint span:first-child { display: none; }
   .auth-hero-body p { display: none; }
 }
 

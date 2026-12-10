@@ -16,7 +16,7 @@
   <script src="{{ url_for('static', filename='app.js') }}" defer></script>
 </head>
 
-<body>
+<body{% if idle %} data-idle-timeout="{{ idle.timeout }}" data-idle-warning="{{ idle.warning }}" data-idle-heartbeat="{{ idle.heartbeat }}"{% endif %}>
 
   <!-- Inline SVG simgeleri (emoji kullanılmaz) -->
   <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -52,6 +52,9 @@
     </symbol>
     <symbol id="i-logout" viewBox="0 0 24 24">
       <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>
+    </symbol>
+    <symbol id="i-user-x" viewBox="0 0 24 24">
+      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m17 8 5 5M22 8l-5 5"/>
     </symbol>
     <symbol id="i-search" viewBox="0 0 24 24">
       <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
@@ -122,6 +125,9 @@
             <span class="user-name" id="user-name"></span>
             <span class="user-email" id="user-email"></span>
           </span>
+          <button type="button" id="delete-account" class="icon-button logout-button" aria-label="Hesabımı sil" title="Hesabımı sil">
+            <svg class="icon"><use href="#i-user-x"/></svg>
+          </button>
           <button type="button" id="logout" class="icon-button logout-button" aria-label="Çıkış yap" title="Çıkış yap">
             <svg class="icon"><use href="#i-logout"/></svg>
           </button>
@@ -267,7 +273,6 @@
             </button>
           </form>
           <div class="composer-hint">
-            <span>Enter ile gönder · Shift + Enter yeni satır</span>
             <span>MediSense AI kesin tanı koymaz.</span>
           </div>
         </div>
@@ -361,6 +366,32 @@
     <div class="dialog-actions">
       <button id="cancel-delete" type="button">Vazgeç</button>
       <button id="confirm-delete" type="button" class="danger">Sil</button>
+    </div>
+  </dialog>
+
+  <!-- Hesabı silme: ne silineceğini açıkça yazar ve şifreyi yeniden ister (DELETE /api/auth/me). -->
+  <dialog id="account-delete-dialog" aria-labelledby="account-delete-title" aria-describedby="account-delete-text">
+    <h2 id="account-delete-title">Hesabınız silinsin mi?</h2>
+    <p id="account-delete-text">Hesabınız, tüm sohbetleriniz ve bu sohbetlerdeki bütün mesajlar kalıcı olarak
+      silinecek. Bu işlem geri alınamaz.</p>
+    <form id="account-delete-form" class="dialog-field" novalidate>
+      <label for="account-delete-password">Onaylamak için şifrenizi yazın</label>
+      <input id="account-delete-password" name="password" type="password" autocomplete="current-password"
+             maxlength="128" required>
+      <p class="dialog-error" id="account-delete-error" aria-live="polite" hidden></p>
+    </form>
+    <div class="dialog-actions">
+      <button id="cancel-account-delete" type="button">Vazgeç</button>
+      <button id="confirm-account-delete" type="submit" form="account-delete-form" class="danger">Hesabımı kalıcı olarak sil</button>
+    </div>
+  </dialog>
+
+  <dialog id="idle-dialog" aria-labelledby="idle-title" aria-describedby="idle-text">
+    <h2 id="idle-title">Hâlâ burada mısınız?</h2>
+    {% set idle_left = (idle.warning // 60) ~ ' dakika' if idle and idle.warning % 60 == 0 else (idle.warning if idle else 60) ~ ' saniye' %}
+    <p id="idle-text">Oturumunuz hareketsizlik nedeniyle {{ idle_left }} içinde kapanacak.</p>
+    <div class="dialog-actions">
+      <button id="idle-continue" type="button">Devam et</button>
     </div>
   </dialog>
 

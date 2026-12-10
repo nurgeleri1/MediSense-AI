@@ -34,6 +34,58 @@ def blocking_rivals(audit):
             not set(r['matched_symptoms'])<evidence]
 
 
+URGENT_WORDS=re.compile(r'112|acil|gecikme|hemen',re.I)
+_STOP={'ve','veya','ya','da','de','ile','ise','bir','bu','su','o','gibi','daha','cok','varsa','ederse','eslik',
+       'olursa','sizde','size','alin','doktora','basvurun','saglik','degerlendirmesi','degerlendirme'}
+
+
+def _stems(text):
+    try:
+        from .turkish_nlp import fold
+    except ImportError:
+        from turkish_nlp import fold
+    return {w[:5] for w in re.findall(r'[a-z0-9]+',fold(text)) if w not in _STOP and len(w)>1}
+
+
+def _near_duplicate(a,b):
+    """Two recommendations say the same thing: most content words (5-letter stems) of the shorter one
+    occur in the other (at least five), and every number word of the shorter one too (time thresholds never merge)."""
+    sa,sb=_stems(a),_stems(b)
+    if not sa or not sb:return False
+    small,large=(sa,sb) if len(sa)<=len(sb) else (sb,sa)
+    numbers={'bir','iki','uc','dort','bes','alti','yedi','sekiz','dokuz','on','yirmi','otuz'}
+    if {w for w in small if w.isdigit() or w in numbers}-large:return False
+    shared=small&large
+    return len(shared)>=5 and len(shared)/len(small)>=0.6
+
+
+ACTION=re.compile(r'\s*(?:(?:gecikmeden|hemen|mutlaka|vakit kaybetmeden) )?(?:bir )?(?:doktora başvurun|sağlık '
+                  r'değerlendirmesi alın|değerlendirme alın|tıbbi değerlendirme alın)\.?\s*$')
+
+
+def conditions(text):
+    """The warning conditions of a recommendation: its sentences split at commas and "veya/ya da", with
+    the closing action ("... doktora başvurun") removed."""
+    parts=[]
+    for sentence in re.split(r'(?<=[.!?])\s+',text.strip()):
+        sentence=ACTION.sub('',sentence).strip(' .;')
+        parts.extend(p.strip(' .;') for p in re.split(r',\s*|;\s*|\s+(?:veya|ya da)\s+',sentence))
+    return [p for p in parts if _stems(p)]
+
+
+def covered(condition,text):
+    """At least half of the condition's content words occur in the text."""
+    words=_stems(condition)
+    return len(words&_stems(text))*2>=len(words)
+
+
+def _merge_conditions(kept,dropped):
+    """The kept text plus every condition of the dropped repeat that it does not already state."""
+    missing=[c for c in conditions(dropped) if not covered(c,kept)]
+    if not missing:return kept
+    return kept.rstrip()+' Aynı öneri şu durumlarda da geçerlidir: '+', '.join(missing)+'.'
+
+
 def advice_sections(recommendations):
     """Compact display only; preserve original records and all warning content."""
     seen=set()
@@ -49,18 +101,22 @@ def advice_sections(recommendations):
     # Give safety messages priority over repeated text in routine sections.
     warnings=[text for r in recommendations.get('warnings',[]) if (text:=unique_text(r['text']))]
     doctors=[text for r in recommendations.get('doctor',[]) if (text:=unique_text(r['text']))]
-    # Share an identical action only for single-sentence conditions. Keep every
-    # condition and time threshold verbatim; never merge distinct urgent actions.
-    grouped={};ordered=[]
+    # 2026-12-09: every doctor recommendation is its own bullet (never joined with ";"), and a
+    # recommendation that repeats an earlier one in other words is dropped (_near_duplicate); when the
+    # repeat carries urgent wording ("gecikmeden", "hemen", "112") that the kept one lacks, the repeat
+    # is kept instead, so no urgent action is lost.
+    # 2026-12-09 (user decision): a dropped repeat never loses a condition of its own: its conditions
+    # that the kept item does not already state are appended to the kept item (_merge_conditions).
+    kept=[]
     for text in doctors:
-        match=re.fullmatch(r'([^.!?]+) (doktora başvurun|sağlık değerlendirmesi alın)\.',text)
-        if not match:
-            ordered.append(text);continue
-        action=match[2]
-        if action not in grouped:
-            grouped[action]=[];ordered.append(action)
-        grouped[action].append(match[1])
-    doctors=[('; '.join(grouped[item])+' '+item+'.') if item in grouped else item for item in ordered]
+        same=next((i for i,other in enumerate(kept) if _near_duplicate(text,other)),None)
+        if same is None:
+            kept.append(text)
+        elif URGENT_WORDS.search(text) and not URGENT_WORDS.search(kept[same]):
+            kept[same]=_merge_conditions(text,kept[same])
+        else:
+            kept[same]=_merge_conditions(kept[same],text)
+    doctors=kept
     care=[]
     for key in ('care','avoid'):
         for r in recommendations.get(key,[]):
@@ -75,10 +131,6 @@ def advice_sections(recommendations):
         care=care[:3]+[' '.join(care[3:])]
     if not care:
         care=['Bu yakınmalar için önerebileceğim doğrulanmış bir evde bakım bilgisi bulunmuyor.']
-    # Group related doctor instructions without removing distinct conditions,
-    # time thresholds, or urgent action wording.
-    if len(doctors)>3:
-        doctors=doctors[:2]+[' '.join(doctors[2:])]
     sections=[]
     for title,items in [('Size Önerilerim',care),
                         ('Ne Zaman Doktora Başvurmalısınız?',doctors),
@@ -88,16 +140,18 @@ def advice_sections(recommendations):
         sections.append(dict(title=title,text=text,block=title+'\n'+text))
     return sections
 
-def useful_questions(raw,positive,negative,uncertain):
+def useful_questions(raw,positive,negative,uncertain,_fallback=False):
     """Keep documented discriminators whose answer changes the existing assessment."""
     try:
         from .symptom_compatibility import assess, canonical, knowledge, questions as recorded_questions
         from .followup_prompts import question_text
         from .labels import LABELS
+        from .assessment_policy import insufficient_evidence
     except ImportError:
         from symptom_compatibility import assess, canonical, knowledge, questions as recorded_questions
         from followup_prompts import question_text
         from labels import LABELS
+        from assessment_policy import insufficient_evidence
     audit=raw.get('candidate_audit',[])
     if not audit:return []
     # Question-pool filter only; the audit, candidates and leader are unchanged.
@@ -138,6 +192,13 @@ def useful_questions(raw,positive,negative,uncertain):
         other=rules.get(item['disease'],{})
         targets.update(item.get('missing_discriminators',[]))
         targets.update(other.get('distinctive_symptoms',[]))
+    # Ö1 (2026-12): the shortlisted candidates' own documented questions are also targets
+    # (e.g. blood in urine for a urinary infection vs cystitis, eyelid pain for a stye vs a
+    # chalazion). Only questions whose yes/no answer changes the assessment survive the
+    # signature test below, so this adds discriminating questions, never a catalog tour.
+    for item in pool:
+        if item.get('compatibility')=='supported':
+            targets.update(rules.get(item['disease'],{}).get('questions',[]))
     # A candidate supported only by nonspecific observations (e.g. hypoglycaemia via
     # dizziness alone) has no missing discriminator, so its own documented catalog
     # questions were never asked. Add them; the yes/no signature test below still
@@ -145,6 +206,11 @@ def useful_questions(raw,positive,negative,uncertain):
     # Only when every supported candidate rests on nonspecific observations, so flows
     # with specific evidence keep their existing question choice and order.
     weak_only=bool(supported_sets) and all(matched<=nonspecific for matched in supported_sets)
+    # Fallback pass only (see the end): no supported candidate rests on >=2 reported
+    # symptoms with one specific, e.g. a single specific symptom such as frequent urination.
+    if _fallback:
+        weak_only=bool(supported_sets) and not any(len(matched)>=2 and matched-nonspecific
+                                                   for matched in supported_sets)
     if weak_only:
         for item in pool:
             if item.get('compatibility')=='supported':
@@ -194,6 +260,11 @@ def useful_questions(raw,positive,negative,uncertain):
     # current condition, rather than extending a more remote alternative.
     top_name=top.get('display_name',top['disease'])
     result.sort(key=lambda q:top_name not in q.get('related_conditions',[]))
+    # Narrow fallback: only when this filter leaves no question and the evidence is
+    # insufficient, also weigh the candidates' own documented questions. The yes/no
+    # signature test above still keeps only answers that can change the result.
+    if not result and not _fallback and insufficient_evidence(raw):
+        return useful_questions(raw,positive,negative,uncertain,_fallback=True)
     return result
 
 def supported_leader(audit):
@@ -216,7 +287,7 @@ def present(parts,sections,raw,current,recommendations,previous,compact,labels,i
             candidate_paragraphs=()):
     if raw.get('status')!='possible_conditions':
         return parts,sections,dict(mode='initial',lead_condition=None)
-    leader=None if raw.get('assessment_incomplete') else supported_leader(raw.get('candidate_audit',[]))
+    leader=None if (raw.get('assessment_incomplete') or raw.get('glucose_leader_withheld')) else supported_leader(raw.get('candidate_audit',[]))
     if information:
         return parts,sections,dict(mode='followup' if compact else 'initial',
                                    lead_condition=leader['disease'] if leader else None)
@@ -227,7 +298,12 @@ def present(parts,sections,raw,current,recommendations,previous,compact,labels,i
         name=leader.get('display_name',leader['disease'])
         summary='Şu ana kadar verdiğiniz bilgilere göre belirtileriniz en çok '+name+' ile örtüşüyor. Ancak bu kesin tanı değildir.'
     else:
-        summary='Anlattıklarınız birkaç farklı durumla ilişkili olabilir; şu anda tek bir durumu güvenle öne çıkaramıyorum.'
+        supported=[r for r in raw.get('candidate_audit',[]) if r.get('compatibility')=='supported']
+        if len(supported)==1:
+            # A single candidate is not "one of several": neutral wording instead.
+            summary='Durumu netleştirmek için birkaç bilgiye daha ihtiyacım var.'
+        else:
+            summary='Anlattıklarınız birkaç farklı durumla ilişkili olabilir; şu anda tek bir durumu güvenle öne çıkaramıyorum.'
     # Keep the current assessment visible on every turn; omit repeated generic
     # acknowledgements without touching corrections or informational answers.
     parts=[p for p in parts if not p.startswith(('Şu anki bilgilerle değerlendirme değişmedi.',

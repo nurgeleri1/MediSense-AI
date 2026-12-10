@@ -11,9 +11,7 @@ import time
 import os
 import uuid
 from copy import deepcopy
-from datetime import datetime, timedelta, timezone
 from flask import Flask, g, jsonify, redirect, render_template, request, session
-from flask.sessions import SecureCookieSessionInterface
 
 try:
     from .assessment_policy import cautious_result
@@ -41,8 +39,9 @@ LOGIN_REQUIRED = 'Bu işlem için giriş yapmanız gerekiyor.'
 TITLE_MAX = 100  # user-chosen chat title length (PATCH /api/history/<id>)
 # Logout is public so it never needs the database: CSRF is still required, and it
 # only clears the in-memory state and the session cookie.
-PUBLIC_PATHS = {'/login', '/register', '/forgot-password',
-                '/api/auth/login', '/api/auth/register', '/api/auth/logout'}
+PUBLIC_PATHS = {'/login', '/register', '/forgot-password', '/reset-password',
+                '/api/auth/login', '/api/auth/register', '/api/auth/logout',
+                '/api/auth/forgot-password', '/api/auth/reset-password'}
 
 
 class DatabaseUnavailable(Exception):
@@ -107,10 +106,7 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
                       SESSION_COOKIE_NAME='medisense_session', SESSION_COOKIE_HTTPONLY=True,
                       SESSION_COOKIE_SAMESITE='Strict', SESSION_TTL=3600,
                       SESSION_COOKIE_SECURE=os.environ.get('MEDISENSE_SECURE_COOKIES')=='1',
-                      # Upper bound for the signed cookie; each login's own lifetime (12 hours,
-                      # or 30 days with "Beni hatırla") is enforced by the session interface
-                      # below and by current_user().
-                      PERMANENT_SESSION_LIFETIME=timedelta(days=30), MEDISENSE_AUTH=bool(auth),
+                      MEDISENSE_AUTH=bool(auth),
                       # Send the session cookie only when it changes. Refreshing it on every
                       # response (static files, favicon) races with /api/bootstrap and can
                       # overwrite the new session id/CSRF binding with an older cookie.
@@ -120,25 +116,44 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
     app.extensions['medisense_states'] = states
     try:
         from .auth import (LoginThrottle, LOGIN_FAILED, TOO_MANY, hash_password, verify_password,
-                           validate_login, validate_registration, session_lifetime, session_expired,
-                           SHOW_UNFINISHED_AUTH_FEATURES, CONSENT_VERSION)
+                           validate_login, validate_registration, session_expired, idle_settings,
+                           idle_expired, remembered_email, IDLE_LOGOUT_NOTICE, REMEMBER_EMAIL_COOKIE,
+                           REMEMBER_EMAIL_AGE, SESSION_LIFETIME, SHOW_UNFINISHED_AUTH_FEATURES,
+                           CONSENT_VERSION, RESET_TOKEN_TTL, FORGOT_SENT, FORGOT_TOO_MANY, RESET_INVALID,
+                           RESET_DONE, DELETE_WRONG_PASSWORD, ACCOUNT_DELETED, new_reset_token,
+                           reset_token_hash, validate_forgot, validate_reset)
         from .db import DuplicateEmail, NotOwner
+        from . import mailer
     except ImportError:
         from auth import (LoginThrottle, LOGIN_FAILED, TOO_MANY, hash_password, verify_password,
-                          validate_login, validate_registration, session_lifetime, session_expired,
-                          SHOW_UNFINISHED_AUTH_FEATURES, CONSENT_VERSION)
+                          validate_login, validate_registration, session_expired, idle_settings,
+                          idle_expired, remembered_email, IDLE_LOGOUT_NOTICE, REMEMBER_EMAIL_COOKIE,
+                          REMEMBER_EMAIL_AGE, SESSION_LIFETIME, SHOW_UNFINISHED_AUTH_FEATURES,
+                          CONSENT_VERSION, RESET_TOKEN_TTL, FORGOT_SENT, FORGOT_TOO_MANY, RESET_INVALID,
+                          RESET_DONE, DELETE_WRONG_PASSWORD, ACCOUNT_DELETED, new_reset_token,
+                          reset_token_hash, validate_forgot, validate_reset)
         from db import DuplicateEmail, NotOwner
+        import mailer
 
-    class LoginLifetimeSessions(SecureCookieSessionInterface):
-        """Cookie expiry follows the login's own lifetime instead of one app-wide value."""
-        def get_expiration_time(self, app, session):
-            if not session.permanent:
-                return None
-            return datetime.now(timezone.utc) + session_lifetime(session.get('remember'))
-
-    app.session_interface = LoginLifetimeSessions()
+    # Inactivity logout (auth mode). The environment may shorten it for a manual check only.
+    app.config['MEDISENSE_IDLE'] = idle_settings(os.environ)
+    # Cookie lifetime; current_user() also ends logins older than this (12 hours) and
+    # sessions idle longer than MEDISENSE_IDLE['timeout'].
+    app.config['PERMANENT_SESSION_LIFETIME'] = SESSION_LIFETIME
     throttle = LoginThrottle()
     app.extensions['medisense_throttle'] = throttle
+    # Password reset requests: every request counts (not only failures), per (ip, e-mail) and per ip.
+    forgot_throttle = LoginThrottle(per_account=3, per_ip=10)
+    app.extensions['medisense_forgot_throttle'] = forgot_throttle
+    # Reset form: invalid or expired tokens per ip.
+    reset_throttle = LoginThrottle(per_account=10, per_ip=20)
+    app.extensions['medisense_reset_throttle'] = reset_throttle
+
+    def run_in_background(job):
+        threading.Thread(target=job, daemon=True).start()
+    # The e-mail lookup and sending run after the response, so the answer time does not reveal
+    # whether the e-mail has an account. Tests replace this with a direct call.
+    app.extensions['medisense_dispatch'] = run_in_background
 
     def state():
         now = time.monotonic()
@@ -168,11 +183,19 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
         if not uid:
             g.user = None
             return None
-        # A login older than its lifetime (12 hours, 30 days with "Beni hatırla") ends here,
-        # even if the browser still sends the cookie.
-        if session_expired(session.get('login_at'), session.get('remember')):
+        # A login older than 12 hours ends here, even if the browser still sends the cookie.
+        if session_expired(session.get('login_at')):
             session.clear()
             g.user = None
+            return None
+        # Inactivity: the signed cookie carries the last activity time, so an idle session
+        # stays invalid even if the same cookie is sent again later or the server restarted.
+        idle = app.config['MEDISENSE_IDLE']
+        if idle_expired(session.get('last_active'), idle['timeout'] + idle['grace']):
+            end_session_state()
+            session['idle_logout'] = True  # one-time note on the login page
+            g.user = None
+            g.idle_logout = True
             return None
         if store is None:
             raise DatabaseUnavailable()
@@ -186,16 +209,34 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
         g.user = user
         return user
 
-    def start_login(user, remember=False):
-        """New session for this account (no fixation); old in-memory state is dropped.
-        remember=True ("Beni hatırla") keeps the login for 30 days instead of 12 hours."""
+    def end_session_state():
+        """Forget the session: in-memory chat state, the signed cookie, and close the saved chat."""
+        with guard:
+            previous = states.pop(session.get('sid'), None)
+            session.clear()
+        if store is not None and previous and previous.get('db_id'):
+            try:
+                store.end_session(previous['db_id'])
+            except Exception:
+                app.logger.exception('Chat session could not be closed at logout')
+
+    def touch_activity(force=False):
+        """Record activity in the signed cookie. Rewritten at most every 15 seconds so that
+        ordinary requests do not resend the cookie each time (see SESSION_REFRESH_EACH_REQUEST)."""
+        now = int(time.time())
+        last = session.get('last_active')
+        if force or not isinstance(last, (int, float)) or now - last >= 15:
+            session['last_active'] = now
+
+    def start_login(user):
+        """New session for this account (no fixation); old in-memory state is dropped."""
         with guard:
             states.pop(session.get('sid'), None)
             session.clear()
             session.permanent = True
             session['uid'] = user['id']
             session['login_at'] = int(time.time())
-            session['remember'] = bool(remember)
+            session['last_active'] = int(time.time())
             g.user = user
             return state()
 
@@ -364,8 +405,10 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
                                    notice=DB_UNAVAILABLE),503
         if user is None:
             if api:
-                return jsonify(error=LOGIN_REQUIRED, login_required=True),401
+                extra = {'reason': 'idle'} if g.get('idle_logout') else {}
+                return jsonify(error=LOGIN_REQUIRED, login_required=True, **extra),401
             return redirect('/login')
+        touch_activity()
         return None
 
     @app.before_request
@@ -380,7 +423,8 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
 
     @app.get('/')
     def home():
-        return render_template('index.html')
+        # Without accounts there is nothing to log out of, so the page gets no idle timer.
+        return render_template('index.html', idle=app.config['MEDISENSE_IDLE'] if auth else None)
 
     if auth:
         def auth_page(mode):
@@ -391,10 +435,15 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
                 return render_template('auth.html', mode=mode, csrf_token=state()['csrf'],
                                        notice=DB_UNAVAILABLE, show_unfinished=SHOW_UNFINISHED_AUTH_FEATURES,
                                        consent_version=CONSENT_VERSION),503
+            info = IDLE_LOGOUT_NOTICE if session.pop('idle_logout', None) else None
+            if session.pop('account_deleted', None):
+                info = ACCOUNT_DELETED
+            token = request.args.get('token', '') if mode == 'reset' else ''
             return render_template('auth.html', mode=mode, csrf_token=state()['csrf'],
-                                   notice=None if store is not None else DB_UNAVAILABLE,
+                                   notice=None if store is not None else DB_UNAVAILABLE, info=info,
+                                   remembered_email=remembered_email(request.cookies.get(REMEMBER_EMAIL_COOKIE)),
                                    show_unfinished=SHOW_UNFINISHED_AUTH_FEATURES,
-                                   consent_version=CONSENT_VERSION)
+                                   consent_version=CONSENT_VERSION, reset_token=token)
 
         @app.get('/login')
         def login_page():
@@ -404,10 +453,66 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
         def register_page():
             return auth_page('register')
 
-        # Placeholder page only: no reset API exists yet (see TODO in static/auth.js).
         @app.get('/forgot-password')
         def forgot_password_page():
             return auth_page('forgot')
+
+        # The link in the reset e-mail: /reset-password?token=...
+        @app.get('/reset-password')
+        def reset_password_page():
+            return auth_page('reset')
+
+        @app.post('/api/auth/forgot-password')
+        def forgot_password():
+            """Same answer whether or not the e-mail has an account (no account enumeration)."""
+            clean, problem = validate_forgot(request.get_json(silent=True))
+            if problem:
+                return jsonify(**problem),400
+            ip = request.remote_addr or 'unknown'
+            if forgot_throttle.blocked(ip, clean['email']):
+                return jsonify(error=FORGOT_TOO_MANY),429
+            forgot_throttle.failed(ip, clean['email'])  # every request counts
+            if store is None:
+                return jsonify(error=DB_UNAVAILABLE),503
+            # APP_BASE_URL (.env) fixes the link's address; without it the request's own address
+            # is used (development). A forged Host header must not choose where the link points.
+            base = (os.environ.get('APP_BASE_URL') or request.host_url).rstrip('/')
+            email = clean['email']
+            minutes = int(RESET_TOKEN_TTL.total_seconds() // 60)
+
+            def job():
+                try:
+                    user, _ = store.get_user_by_email(email)
+                    if user is None:
+                        return
+                    token, token_hash = new_reset_token()
+                    store.create_reset_token(user['id'], token_hash, minutes)
+                    mailer.send_reset_link(user['email'], f'{base}/reset-password?token={token}', minutes)
+                except Exception:
+                    app.logger.exception('Password reset e-mail could not be prepared or sent')
+
+            app.extensions['medisense_dispatch'](job)
+            return jsonify(message=FORGOT_SENT)
+
+        @app.post('/api/auth/reset-password')
+        def reset_password():
+            clean, problem = validate_reset(request.get_json(silent=True))
+            if problem:
+                return jsonify(**problem),400
+            ip = request.remote_addr or 'unknown'
+            if reset_throttle.blocked(ip, 'reset'):
+                return jsonify(error=TOO_MANY),429
+            if store is None:
+                return jsonify(error=DB_UNAVAILABLE),503
+            try:
+                ok = store.reset_password(reset_token_hash(clean['token']), hash_password(clean['password']))
+            except Exception:
+                app.logger.exception('Password reset failed')
+                return jsonify(error=DB_UNAVAILABLE),503
+            if not ok:
+                reset_throttle.failed(ip, 'reset')
+                return jsonify(error=RESET_INVALID),400
+            return jsonify(message=RESET_DONE)
 
         @app.post('/api/auth/register')
         def register():
@@ -451,24 +556,71 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
                 store.record_login(user['id'], new_hash)
             except Exception:
                 app.logger.exception('Login time could not be recorded')
-            current = start_login(user, remember=clean['remember'])
-            return jsonify(user=user, csrf_token=current['csrf'])
+            current = start_login(user)
+            response = jsonify(user=user, csrf_token=current['csrf'])
+            # "E-postamı hatırla": only the address, in its own cookie; the session is unchanged.
+            if clean['remember']:
+                response.set_cookie(REMEMBER_EMAIL_COOKIE, clean['email'],
+                                    max_age=int(REMEMBER_EMAIL_AGE.total_seconds()), httponly=True,
+                                    samesite='Strict', secure=app.config['SESSION_COOKIE_SECURE'], path='/')
+            else:
+                response.delete_cookie(REMEMBER_EMAIL_COOKIE, path='/', samesite='Strict',
+                                       secure=app.config['SESSION_COOKIE_SECURE'], httponly=True)
+            return response
 
         @app.post('/api/auth/logout')
         def logout():
-            with guard:
-                previous = states.pop(session.get('sid'), None)
-                session.clear()
-            if store is not None and previous and previous.get('db_id'):
-                try:
-                    store.end_session(previous['db_id'])
-                except Exception:
-                    app.logger.exception('Chat session could not be closed at logout')
+            body = request.get_json(silent=True)
+            idle = isinstance(body, dict) and body.get('reason') == 'idle'
+            end_session_state()
+            if idle:
+                session['idle_logout'] = True  # the page's own idle timer ended the session
             return jsonify(message='Çıkış yapıldı.')
+
+        @app.post('/api/auth/activity')
+        def activity():
+            """The page reports clicks, typing, scrolling and mouse movement (throttled)."""
+            touch_activity(force=True)
+            return jsonify(ok=True)
 
         @app.get('/api/auth/me')
         def me():
             return jsonify(user=g.user)
+
+        @app.delete('/api/auth/me')
+        def delete_account():
+            """Delete the account after the password is confirmed; chats and messages cascade."""
+            body = request.get_json(silent=True)
+            password = body.get('password') if isinstance(body, dict) and isinstance(body.get('password'), str) else ''
+            if not password:
+                return jsonify(field='password', error='Hesabınızı silmek için şifrenizi yazın.'),400
+            ip = request.remote_addr or 'unknown'
+            email = g.user['email'].lower()
+            if throttle.blocked(ip, email):
+                return jsonify(error=TOO_MANY),429
+            try:
+                stored_hash = store.get_password_hash(g.user['id'])
+            except Exception:
+                app.logger.exception('Account deletion: password lookup failed')
+                return jsonify(error=DB_UNAVAILABLE),503
+            ok, _ = verify_password(stored_hash, password[:256])
+            if not ok:
+                throttle.failed(ip, email)
+                return jsonify(field='password', error=DELETE_WRONG_PASSWORD),401
+            throttle.succeeded(ip, email)
+            try:
+                deleted = store.delete_user(g.user['id'])
+            except Exception:
+                app.logger.exception('Account deletion failed')
+                return jsonify(error='Hesabınız şu anda silinemedi. Lütfen tekrar deneyin.'),503
+            if not deleted:
+                return jsonify(error='Hesap bulunamadı.'),404
+            end_session_state()
+            session['account_deleted'] = True  # one-time note on the login page
+            response = jsonify(message=ACCOUNT_DELETED, redirect='/login')
+            response.delete_cookie(REMEMBER_EMAIL_COOKIE, path='/', samesite='Strict',
+                                   secure=app.config['SESSION_COOKIE_SECURE'], httponly=True)
+            return response
 
     @app.get('/api/bootstrap')
     def bootstrap():
@@ -491,7 +643,11 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
         body=request.get_json(silent=True)
         if not isinstance(body,dict) or not isinstance(body.get('message'),str):
             return jsonify(error='Lütfen bir mesaj yazın.'),400
-        text=body['message'].strip()
+        # Invisible characters (zero-width, word joiner, BOM, soft hyphen, direction marks)
+        # are removed and horizontal whitespace runs (double spaces, no-break spaces, tabs)
+        # become one space, so "Sık idrara" matches like "Sık idrara". Newlines stay.
+        text=re.sub(r'[­​-‏⁠-⁤﻿]','',body['message'])
+        text=re.sub(r'[^\S\n]+',' ',text).strip()
         if not text or len(text)>2000:
             return jsonify(error='Mesajınız 1–2000 karakter arasında olmalı.'),400
         try:
@@ -614,14 +770,14 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
         with guard:
             previous=states.pop(session.get('sid'),None)
             uid=session.get('uid')
-            login_at,remember=session.get('login_at'),session.get('remember')
+            login_at=session.get('login_at')
             session.clear()
             if auth and uid:
                 # New chat only: the account stays logged in with its original lifetime.
                 session.permanent=True
                 session['uid']=uid
                 session['login_at']=login_at
-                session['remember']=bool(remember)
+                session['last_active']=int(time.time())
         if store is not None and previous and previous.get('db_id'):
             try:
                 store.end_session(previous['db_id'])
