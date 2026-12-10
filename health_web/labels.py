@@ -87,6 +87,9 @@ import json
 from pathlib import Path
 LABELS.update(json.loads(Path(__file__).with_name('symptom_compatibility.json').read_text(encoding='utf-8'))['context_labels'])
 LABELS.update(json.loads(Path(__file__).with_name('conditions_102.json').read_text(encoding='utf-8'))['context_labels'])
+# 2026-12-08: food-related onset (context only, never a model feature).
+LABELS['food_exposure']='Yakınmanın bir yiyecekten sonra başlaması'
+LABELS['groin_lump_reducible']='Kasık şişliğinin ıkınınca veya öksürünce belirginleşip yatınca küçülmesi'
 GROUPS = {
  'Baş ve duyu': ['headache','dizziness','vertigo','neck_tension','scalp_tenderness','ear_pain','ear_itching','ear_discharge','hearing_difficulty','red_eye','itchy_eyes','dry_eyes','blurred_vision','eye_discharge','loss_of_smell','reduced_smell','taste_changes','sinus_pressure','facial_pain','morning_headache','severe_one_sided_headache','numbness','tingling'],
  'Solunum': ['cough','runny_nose','blocked_nose','sneezing','continuous_sneezing','sore_throat','breathlessness','shortness_of_breath','sputum','phlegm','painful_swallowing','difficulty_swallowing','throat_irritation','congestion','loud_snoring','breathing_pauses_sleep'],
