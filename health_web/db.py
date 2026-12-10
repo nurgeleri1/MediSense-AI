@@ -70,6 +70,16 @@ CREATE INDEX IF NOT EXISTS chat_sessions_user_idx ON chat_sessions (user_id, upd
 -- NULL for accounts created before consent was recorded.
 ALTER TABLE users ADD COLUMN IF NOT EXISTS consent_at TIMESTAMPTZ;
 ALTER TABLE users ADD COLUMN IF NOT EXISTS consent_version TEXT;
+-- Password reset: only the SHA-256 of the e-mailed token is stored; one use, 30 minutes.
+CREATE TABLE IF NOT EXISTS password_reset_tokens (
+    id          UUID PRIMARY KEY,
+    user_id     UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    token_hash  TEXT NOT NULL UNIQUE,
+    created_at  TIMESTAMPTZ NOT NULL DEFAULT now(),
+    expires_at  TIMESTAMPTZ NOT NULL,
+    used_at     TIMESTAMPTZ
+);
+CREATE INDEX IF NOT EXISTS password_reset_tokens_user_idx ON password_reset_tokens (user_id);
 """
 
 
@@ -164,6 +174,44 @@ class ChatStore:
                             (new_hash, user_id))
             else:
                 cur.execute('UPDATE users SET last_login_at = now() WHERE id = %s', (user_id,))
+
+    def get_password_hash(self, user_id):
+        """Stored Argon2id hash of this account, or None."""
+        with self._tx() as cur:
+            cur.execute('SELECT password_hash FROM users WHERE id = %s', (user_id,))
+            row = cur.fetchone()
+        return row[0] if row else None
+
+    def delete_user(self, user_id):
+        """Delete the account; its chats, messages and reset tokens go with it (ON DELETE CASCADE)."""
+        with self._tx() as cur:
+            cur.execute('DELETE FROM users WHERE id = %s', (user_id,))
+            return cur.rowcount == 1
+
+    # ---------- password reset ----------
+    def create_reset_token(self, user_id, token_hash, minutes):
+        """Store a new reset token (its hash only); earlier unused tokens of the account stop working."""
+        with self._tx() as cur:
+            cur.execute('UPDATE password_reset_tokens SET used_at = now() WHERE user_id = %s AND used_at IS NULL',
+                        (user_id,))
+            cur.execute('INSERT INTO password_reset_tokens (id, user_id, token_hash, expires_at) '
+                        'VALUES (%s, %s, %s, now() + make_interval(mins => %s))',
+                        (str(uuid.uuid4()), user_id, token_hash, int(minutes)))
+
+    def reset_password(self, token_hash, password_hash):
+        """In one transaction: use a valid (unused, unexpired) token and set the new password hash.
+
+        Returns True on success, False when the token is unknown, used or expired. The token is
+        marked used by the same UPDATE that checks it, so it cannot be used twice."""
+        with self._tx() as cur:
+            cur.execute('UPDATE password_reset_tokens SET used_at = now() '
+                        'WHERE token_hash = %s AND used_at IS NULL AND expires_at > now() RETURNING user_id',
+                        (token_hash,))
+            row = cur.fetchone()
+            if row is None:
+                return False
+            cur.execute('UPDATE users SET password_hash = %s WHERE id = %s', (password_hash, row[0]))
+            return cur.rowcount == 1
 
     # ---------- conversations ----------
     def save_turn(self, session_id, chat, snapshot, start, owner=None, user_id=None):

@@ -1,7 +1,9 @@
 "use strict";
 
-/* MediSense AI - giriş, kayıt ve şifre sıfırlama (yer tutucu) ekranı.
-   POST /api/auth/login | /api/auth/register (JSON, X-CSRF-Token). Başarıda ana ekrana geçer. */
+/* MediSense AI - giriş, kayıt, şifremi unuttum ve yeni şifre ekranı.
+   POST /api/auth/login | /api/auth/register (JSON, X-CSRF-Token): başarıda ana ekrana geçer.
+   POST /api/auth/forgot-password: hesap olsun olmasın aynı bilgi notu gösterilir.
+   POST /api/auth/reset-password (/reset-password?token=…): başarıda giriş ekranına döner. */
 
 const form = document.querySelector("#auth-form");
 const errorBox = document.querySelector("#auth-error");
@@ -267,7 +269,7 @@ function setLoading(on) {
   if (submitLabel) submitLabel.textContent = on ? submitLabel.dataset.busy : idleLabel;
 }
 
-/* Kayıtta sunucunun zorunlu şifre kuralları (auth.validate_registration ile aynı). */
+/* Kayıtta ve yeni şifrede sunucunun zorunlu şifre kuralları (auth.password_problem ile aynı). */
 const REQUIRED_RULES = {
   length: value => value.length >= 10,
   letter: value => /\p{L}/u.test(value),
@@ -275,7 +277,7 @@ const REQUIRED_RULES = {
 };
 function requiredRulesMet() {
   const password = form.querySelector("#password");
-  if (mode !== "register" || !password) return true;
+  if ((mode !== "register" && mode !== "reset") || !password) return true;
   return Object.values(REQUIRED_RULES).every(check => check(password.value));
 }
 
@@ -554,8 +556,8 @@ function values() {
     data[input.name] = input.value;
   }
   const remember = form.querySelector("#remember");
-  // TODO(backend): Sunucu "remember" alanını henüz okumuyor; oturum her durumda
-  // PERMANENT_SESSION_LIFETIME (12 saat) sürer. Destek eklenince çerez süresi buna bağlanmalı.
+  // "E-postamı hatırla": sunucu yalnız e-posta adresini ayrı bir çerezde saklar (giriş formunu
+  // doldurmak için). Oturum süresini değiştirmez; 15 dakika hareketsizlik kuralı her oturumda geçerli.
   if (remember) data.remember = remember.checked;
   // KVKK açık rıza: sunucu consent=true ve güncel metin sürümü olmadan kaydı reddeder;
   // rızanın zamanını (sunucu saati) ve sürümünü kullanıcıyla birlikte saklar.
@@ -595,14 +597,7 @@ form.addEventListener("submit", async event => {
     }
   }
 
-  if (mode === "forgot") {
-    // TODO(backend): POST /api/auth/forgot-password yok. Eklenince e-posta kayıtlı olsun olmasın
-    // aynı yanıtı dönmeli (hesap varlığı sızmasın), süreli ve tek kullanımlık bağlantı göndermeli.
-    showInfo("Şifre sıfırlama henüz kullanıma açılmadı; e-posta gönderilmedi.");
-    return;
-  }
-
-  if (mode === "register" && data.password !== data.password_confirm) {
+  if ((mode === "register" || mode === "reset") && data.password !== data.password_confirm) {
     showFieldError("password_confirm", "Şifreler birbiriyle aynı değil.");
     return;
   }
@@ -616,7 +611,8 @@ form.addEventListener("submit", async event => {
   let succeeded = false;
 
   try {
-    const response = await fetch(`/api/auth/${mode === "register" ? "register" : "login"}`, {
+    const endpoint = { register: "register", forgot: "forgot-password", reset: "reset-password" }[mode] || "login";
+    const response = await fetch(`/api/auth/${endpoint}`, {
       method: "POST",
       headers: { "Content-Type": "application/json", "X-CSRF-Token": csrf },
       body: JSON.stringify(data)
@@ -626,6 +622,25 @@ form.addEventListener("submit", async event => {
       body = await response.json();
     } catch {
       body = {};
+    }
+    if (response.ok && mode === "forgot") {
+      // Hesap olsun olmasın aynı not; form temizlenir, sayfa değişmez.
+      succeeded = true;
+      form.reset();
+      submit.removeAttribute("aria-busy");
+      setLoading(false);
+      syncSubmit();
+      rings.reset();
+      showInfo(body.message || "Bu e-posta adresiyle kayıtlı bir hesap varsa sıfırlama bağlantısı gönderildi.");
+      return;
+    }
+    if (response.ok && mode === "reset") {
+      // Şifre değişti: not gösterilir, kısa süre sonra giriş ekranına dönülür (buton kapalı kalır).
+      succeeded = true;
+      rings.reset();
+      showInfo(body.message || "Şifreniz değiştirildi.");
+      window.setTimeout(() => window.location.assign("/login"), 2500);
+      return;
     }
     if (response.ok) {
       succeeded = true;

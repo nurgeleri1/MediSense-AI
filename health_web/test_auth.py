@@ -9,7 +9,7 @@ from email.utils import parsedate_to_datetime
 from unittest.mock import patch
 import psycopg2
 from health_web.app import create_app
-from health_web.auth import LoginThrottle, CONSENT_VERSION
+from health_web.auth import LoginThrottle, CONSENT_VERSION, REMEMBER_EMAIL_COOKIE
 from health_web.db import DuplicateEmail, NotOwner, _json_safe
 from health_web.model_102 import suggest
 
@@ -754,7 +754,9 @@ def session_cookie_expiry(response):
     return None
 
 
-class RememberMeTests(AuthTestCase):
+class RememberEmailTests(AuthTestCase):
+    """"E-postamı hatırla" keeps only the e-mail address; every session lasts at most 12 hours."""
+
     def setUp(self):
         super().setUp()
         self.client().register()
@@ -765,38 +767,68 @@ class RememberMeTests(AuthTestCase):
         remaining = expires - datetime.now(timezone.utc)
         self.assertLess(abs(remaining - expected), timedelta(minutes=5), remaining)
 
-    def test_remember_true_keeps_login_for_thirty_days(self):
-        response = self.client().login(remember=True)
-        self.assertEqual(response.status_code, 200)
-        self.assert_lifetime(response, timedelta(days=30))
+    def email_cookie(self, response):
+        for header in response.headers.getlist('Set-Cookie'):
+            if header.startswith(REMEMBER_EMAIL_COOKIE + '='):
+                return header
+        return None
 
-    def test_without_remember_login_lasts_twelve_hours(self):
-        for remember in (None, False, 'true', 1):  # only a JSON true counts
+    def test_session_lasts_twelve_hours_with_or_without_the_box(self):
+        for remember in (None, False, True, 'true', 1):
             with self.subTest(remember=remember):
                 response = self.client().login(remember=remember)
                 self.assertEqual(response.status_code, 200)
                 self.assert_lifetime(response, timedelta(hours=12))
 
-    def test_server_ends_expired_logins_even_if_cookie_is_kept(self):
-        for remember, alive, dead in ((False, timedelta(hours=11), timedelta(hours=13)),
-                                      (True, timedelta(days=29), timedelta(days=31))):
-            with self.subTest(remember=remember):
-                client = self.client()
-                client.login(remember=remember)
-                start = time.time()
-                with patch('health_web.auth.time.time', return_value=start + alive.total_seconds()):
-                    self.assertEqual(client.http.get('/api/auth/me').status_code, 200)
-                with patch('health_web.auth.time.time', return_value=start + dead.total_seconds()):
-                    self.assertEqual(client.http.get('/api/auth/me').status_code, 401)
+    def test_box_keeps_only_the_email_in_its_own_cookie(self):
+        client = self.client()
+        header = self.email_cookie(client.login(email='AYSE@example.com', remember=True))
+        self.assertIsNotNone(header)
+        self.assertIn('ayse@example.com', header)
+        self.assertIn('HttpOnly', header)
+        self.assertIn('SameSite=Strict', header)
+        self.assertNotIn(PASSWORD, header)
+        client.post('/api/auth/logout')
+        page = client.http.get('/login').text
+        self.assertIn('value="ayse@example.com"', page)
+        self.assertRegex(page, r'id="remember"[^>]*checked')
+        self.assertIn('E-postamı hatırla', page)
+        self.assertNotIn('Beni hatırla', page)
 
-    def test_new_chat_keeps_remembered_login(self):
+    def test_unticked_box_forgets_the_email(self):
+        client = self.client()
+        client.login(remember=True)
+        client.post('/api/auth/logout')
+        header = self.email_cookie(client.login(remember=False))
+        self.assertIsNotNone(header)
+        self.assertRegex(header, r'(Max-Age=0|Expires=Thu, 01 Jan 1970)')
+        page = client.http.get('/login').text
+        self.assertNotIn('value="ayse@example.com"', page)
+        self.assertNotRegex(page, r'id="remember"[^>]*checked')
+
+    def test_invalid_email_cookie_is_not_prefilled(self):
+        http = self.app.test_client()
+        http.set_cookie(REMEMBER_EMAIL_COOKIE, '"><script>x</script>')
+        page = http.get('/login').text
+        self.assertNotIn('<script>x', page)
+        self.assertNotRegex(page, r'id="email"[^>]*value=')
+
+    def test_server_ends_logins_older_than_twelve_hours(self):
+        client = self.client()
+        client.login(remember=True)
+        start = time.time()
+        later = start + timedelta(hours=13).total_seconds()
+        with patch('health_web.auth.time.time', return_value=later):
+            with client.http.session_transaction() as cookie:
+                cookie['last_active'] = int(later)  # active, but the login itself is too old
+            self.assertEqual(client.http.get('/api/auth/me').status_code, 401)
+
+    def test_new_chat_keeps_the_login(self):
         client = self.client()
         client.login(remember=True)
         client.bootstrap()
         self.assertEqual(client.delete('/api/session').status_code, 200)
-        start = time.time()
-        with patch('health_web.auth.time.time', return_value=start + timedelta(days=2).total_seconds()):
-            self.assertEqual(client.http.get('/api/auth/me').status_code, 200)
+        self.assertEqual(client.http.get('/api/auth/me').status_code, 200)
 
     def test_session_without_login_time_must_log_in_again(self):
         client = self.client()
@@ -836,9 +868,11 @@ class ConsentTests(AuthTestCase):
 
 
 class UnfinishedFeatureFlagTests(AuthTestCase):
-    def test_reset_link_and_language_selector_are_hidden(self):
+    def test_language_selector_is_hidden_and_reset_link_shown(self):
+        # 2026-12-09: the reset API exists, so the "Şifremi unuttum" link is always shown;
+        # the TR/EN selector stays behind SHOW_UNFINISHED_AUTH_FEATURES.
         page = self.app.test_client().get('/login').text
-        self.assertNotIn('href="/forgot-password"', page)
+        self.assertIn('href="/forgot-password"', page)
         self.assertNotIn('lang-switch', page)
         self.assertIn('id="remember"', page)
 

@@ -3,7 +3,9 @@
 No plain-text password is stored or logged. Error messages are in Turkish and
 safe to show; login failures never reveal whether the e-mail exists.
 """
+import hashlib
 import re
+import secrets
 import threading
 import time
 from datetime import timedelta
@@ -20,9 +22,20 @@ PASSWORD_MIN, PASSWORD_MAX = 10, 128
 LOGIN_FAILED = 'E-posta veya şifre hatalı.'
 TOO_MANY = 'Çok fazla başarısız deneme yapıldı. Lütfen 15 dakika sonra tekrar deneyin.'
 
-# Session length: "Beni hatırla" keeps the login for 30 days, otherwise 12 hours.
+# Absolute session length. "E-postamı hatırla" no longer extends it: it only keeps the
+# e-mail address in its own cookie (REMEMBER_EMAIL_COOKIE) to prefill the login form.
 SESSION_LIFETIME = timedelta(hours=12)
-REMEMBER_LIFETIME = timedelta(days=30)
+REMEMBER_EMAIL_COOKIE = 'medisense_email'
+REMEMBER_EMAIL_AGE = timedelta(days=30)
+
+# Inactivity logout: the single setting for every session. The page warns IDLE_WARNING
+# before the end. For a manual browser check the length can be shortened for one run with
+# environment variables (see idle_settings); nothing shorter is written in the code.
+IDLE_TIMEOUT = timedelta(minutes=15)
+IDLE_WARNING = timedelta(minutes=1)
+IDLE_TIMEOUT_ENV = 'MEDISENSE_IDLE_TIMEOUT_SECONDS'
+IDLE_WARNING_ENV = 'MEDISENSE_IDLE_WARNING_SECONDS'
+IDLE_LOGOUT_NOTICE = 'Oturumunuz hareketsizlik nedeniyle kapatıldı.'
 
 # KVKK consent: the register request must carry consent=true and this text version.
 # The text is still a placeholder draft (see templates/auth.html); bump the version
@@ -31,22 +44,70 @@ CONSENT_VERSION = 'kvkk-v0-draft'
 CONSENT_REQUIRED = 'Hesap oluşturmak için Aydınlatma Metni’ni okuyup açık rıza vermeniz gerekiyor.'
 CONSENT_OUTDATED = 'Onay metni güncellenmiş olabilir. Sayfayı yenileyip metni tekrar onaylayın.'
 
-# Single switch for unfinished login-screen features (password reset link, TR/EN
-# selector). Their code stays in place; /forgot-password still exists but is not linked.
+# Single switch for unfinished login-screen features (TR/EN selector). The "Şifremi unuttum"
+# link is always shown since the reset API exists (2026-12-09).
 SHOW_UNFINISHED_AUTH_FEATURES = False
 
+# Password reset (2026-12-09). The same answer is given whether or not the e-mail has an
+# account. The link is valid RESET_TOKEN_TTL and once; only the token's SHA-256 is stored.
+RESET_TOKEN_TTL = timedelta(minutes=30)
+FORGOT_SENT = ('Bu e-posta adresiyle kayıtlı bir hesap varsa şifre sıfırlama bağlantısı gönderildi. '
+               'Bağlantı 30 dakika geçerlidir ve bir kez kullanılabilir.')
+FORGOT_TOO_MANY = 'Çok fazla sıfırlama isteği gönderildi. Lütfen 15 dakika sonra tekrar deneyin.'
+RESET_INVALID = 'Bu sıfırlama bağlantısı geçersiz, kullanılmış veya süresi dolmuş. Yeni bir bağlantı isteyin.'
+RESET_DONE = 'Şifreniz değiştirildi. Yeni şifrenizle giriş yapabilirsiniz.'
+RESET_TOKEN = re.compile(r'^[A-Za-z0-9_-]{43}$')
+# Account deletion (2026-12-09): the password is asked again.
+DELETE_WRONG_PASSWORD = 'Şifre hatalı. Hesabınız silinmedi.'
+ACCOUNT_DELETED = 'Hesabınız, tüm sohbetleriniz ve mesajlarınız kalıcı olarak silindi.'
 
-def session_lifetime(remember):
-    return REMEMBER_LIFETIME if remember else SESSION_LIFETIME
 
-
-def session_expired(login_at, remember, now=None):
-    """True when a login is older than its lifetime. A session without a login time
+def session_expired(login_at, now=None):
+    """True when a login is older than SESSION_LIFETIME. A session without a login time
     (issued before this rule existed) is treated as expired: the user logs in again."""
     if not isinstance(login_at, (int, float)):
         return True
     now = time.time() if now is None else now
-    return now - login_at > session_lifetime(remember).total_seconds()
+    return now - login_at > SESSION_LIFETIME.total_seconds()
+
+
+def idle_settings(environ=None):
+    """Seconds for the inactivity logout: timeout, warning, heartbeat and server grace.
+
+    Defaults come from IDLE_TIMEOUT/IDLE_WARNING. The two environment variables are only
+    for a temporary manual check (e.g. 120 and 30); invalid values fall back to the
+    defaults. The page reports activity to the server at most every `heartbeat` seconds,
+    so the server waits `grace` seconds longer than the page before it ends a session."""
+    environ = {} if environ is None else environ
+    timeout = int(IDLE_TIMEOUT.total_seconds())
+    warning = int(IDLE_WARNING.total_seconds())
+    try:
+        custom_timeout = int(environ.get(IDLE_TIMEOUT_ENV) or 0)
+        custom_warning = int(environ.get(IDLE_WARNING_ENV) or 0)
+    except ValueError:
+        custom_timeout = custom_warning = 0
+    if custom_timeout >= 30:
+        timeout = custom_timeout
+        warning = min(warning, timeout // 2)
+    if 5 <= custom_warning < timeout:
+        warning = custom_warning
+    heartbeat = max(10, min(60, timeout // 4))
+    return {'timeout': timeout, 'warning': warning, 'heartbeat': heartbeat, 'grace': heartbeat + 15}
+
+
+def idle_expired(last_active, timeout_with_grace, now=None):
+    """True when the last recorded activity is older than the allowed idle time. A session
+    without an activity time (issued before this rule existed) is treated as expired."""
+    if not isinstance(last_active, (int, float)):
+        return True
+    now = time.time() if now is None else now
+    return now - last_active > timeout_with_grace
+
+
+def remembered_email(value):
+    """The e-mail kept by "E-postamı hatırla", or '' when the cookie is missing or invalid."""
+    email = normalize_email(value)
+    return email if len(email) <= 254 and EMAIL.match(email) else ''
 
 
 def hash_password(password):
@@ -62,6 +123,29 @@ def verify_password(stored_hash, password):
     if not stored_hash:
         return False, None
     return True, (_hasher.hash(password) if _hasher.check_needs_rehash(stored_hash) else None)
+
+
+def new_reset_token():
+    """(token for the e-mail link, SHA-256 hex stored in the database)."""
+    token = secrets.token_urlsafe(32)
+    return token, reset_token_hash(token)
+
+
+def reset_token_hash(token):
+    return hashlib.sha256(token.encode('ascii')).hexdigest()
+
+
+def password_problem(password, confirm):
+    """The registration password rules; {'field', 'error'} or None. Shared by register and reset."""
+    if len(password) < PASSWORD_MIN:
+        return {'field': 'password', 'error': f'Şifre en az {PASSWORD_MIN} karakter olmalı.'}
+    if len(password) > PASSWORD_MAX:
+        return {'field': 'password', 'error': f'Şifre en fazla {PASSWORD_MAX} karakter olabilir.'}
+    if not re.search(r'[^\W\d_]', password) or not re.search(r'\d', password):
+        return {'field': 'password', 'error': 'Şifre en az bir harf ve bir rakam içermeli.'}
+    if password != confirm:
+        return {'field': 'password_confirm', 'error': 'Şifreler birbiriyle aynı değil.'}
+    return None
 
 
 def normalize_email(value):
@@ -85,14 +169,9 @@ def validate_registration(body):
         return None, {'field': 'email', 'error': 'E-posta adresinizi yazın.'}
     if len(email) > 254 or not EMAIL.match(email):
         return None, {'field': 'email', 'error': 'Geçerli bir e-posta adresi yazın (ornek@alan.com).'}
-    if len(password) < PASSWORD_MIN:
-        return None, {'field': 'password', 'error': f'Şifre en az {PASSWORD_MIN} karakter olmalı.'}
-    if len(password) > PASSWORD_MAX:
-        return None, {'field': 'password', 'error': f'Şifre en fazla {PASSWORD_MAX} karakter olabilir.'}
-    if not re.search(r'[^\W\d_]', password) or not re.search(r'\d', password):
-        return None, {'field': 'password', 'error': 'Şifre en az bir harf ve bir rakam içermeli.'}
-    if password != confirm:
-        return None, {'field': 'password_confirm', 'error': 'Şifreler birbiriyle aynı değil.'}
+    problem = password_problem(password, confirm)
+    if problem:
+        return None, problem
     if body.get('consent') is not True:
         return None, {'field': 'consent', 'error': CONSENT_REQUIRED}
     if body.get('consent_version') != CONSENT_VERSION:
@@ -111,8 +190,35 @@ def validate_login(body):
         return None, {'field': 'password', 'error': 'Şifrenizi yazın.'}
     if len(email) > 254 or len(password) > PASSWORD_MAX:
         return None, {'field': None, 'error': LOGIN_FAILED}
-    # Only an explicit JSON true counts; anything else keeps the 12-hour session.
+    # Only an explicit JSON true keeps the e-mail for the next login; it never changes
+    # how long the session lasts.
     return {'email': email, 'password': password, 'remember': body.get('remember') is True}, None
+
+
+def validate_forgot(body):
+    if not isinstance(body, dict):
+        return None, {'field': None, 'error': 'Geçerli bir form gönderin.'}
+    email = normalize_email(body.get('email'))
+    if not email:
+        return None, {'field': 'email', 'error': 'E-posta adresinizi yazın.'}
+    if len(email) > 254 or not EMAIL.match(email):
+        return None, {'field': 'email', 'error': 'Geçerli bir e-posta adresi yazın (ornek@alan.com).'}
+    return {'email': email}, None
+
+
+def validate_reset(body):
+    """Token from the link plus a new password under the registration rules."""
+    if not isinstance(body, dict):
+        return None, {'field': None, 'error': 'Geçerli bir form gönderin.'}
+    token = body.get('token') if isinstance(body.get('token'), str) else ''
+    password = body.get('password') if isinstance(body.get('password'), str) else ''
+    confirm = body.get('password_confirm') if isinstance(body.get('password_confirm'), str) else ''
+    if not RESET_TOKEN.match(token):
+        return None, {'field': None, 'error': RESET_INVALID}
+    problem = password_problem(password, confirm)
+    if problem:
+        return None, problem
+    return {'token': token, 'password': password}, None
 
 
 class LoginThrottle:

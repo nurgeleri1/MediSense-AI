@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#0B2240">
   <meta name="description" content="MediSense AI - Türkçe yapay zekâ destekli sağlık asistanı.">
   <meta name="csrf-token" content="{{ csrf_token }}">
-  <title>{{ 'Kayıt ol' if mode == 'register' else 'Şifremi unuttum' if mode == 'forgot' else 'Giriş yap' }} | MediSense AI</title>
+  <title>{{ 'Kayıt ol' if mode == 'register' else 'Şifremi unuttum' if mode == 'forgot' else 'Yeni şifre' if mode == 'reset' else 'Giriş yap' }} | MediSense AI</title>
   <link rel="icon" href="{{ url_for('static', filename='favicon.svg') }}" type="image/svg+xml">
   <link rel="preload" href="{{ url_for('static', filename='fonts/inter-latin-wght-normal.woff2') }}"
         as="font" type="font/woff2" crossorigin>
@@ -154,7 +154,7 @@
 
     <div class="auth-panel">
       <section class="auth-card" aria-labelledby="auth-title">
-        {% if mode != 'forgot' %}
+        {% if mode not in ('forgot', 'reset') %}
         <div class="auth-tabs" role="tablist" aria-label="Hesap" data-active="{{ mode }}">
           <span class="auth-tab-indicator" aria-hidden="true"></span>
           <a href="/login" id="tab-login" role="tab" class="auth-tab{{ ' is-active' if mode == 'login' }}"
@@ -166,13 +166,16 @@
         </div>
         {% endif %}
 
-        <div id="auth-tabpanel" {% if mode != 'forgot' %}role="tabpanel" aria-labelledby="tab-{{ mode }}"{% endif %}>
+        <div id="auth-tabpanel" {% if mode not in ('forgot', 'reset') %}role="tabpanel" aria-labelledby="tab-{{ mode }}"{% endif %}>
         {% if mode == 'register' %}
         <h1 id="auth-title">Hesap oluşturun</h1>
         <p class="auth-lead">Birkaç bilgiyle hesabınızı oluşturun.</p>
         {% elif mode == 'forgot' %}
         <h1 id="auth-title">Şifrenizi mi unuttunuz?</h1>
         <p class="auth-lead">Hesabınıza kayıtlı e-posta adresini yazın.</p>
+        {% elif mode == 'reset' %}
+        <h1 id="auth-title">Yeni şifre belirleyin</h1>
+        <p class="auth-lead">Kayıttaki şifre kuralları geçerlidir: en az 10 karakter, harf ve rakam.</p>
         {% else %}
         <!-- Başlık sayfa açılınca saate göre değişir (Günaydın / İyi günler / İyi akşamlar). -->
         <h1 id="auth-title" data-greeting>Tekrar hoş geldiniz</h1>
@@ -180,7 +183,7 @@
         {% endif %}
 
         <div id="auth-error" class="auth-error" aria-live="polite" {% if not notice %}hidden{% endif %}>{{ notice or '' }}</div>
-        <div id="auth-info" class="auth-info" aria-live="polite" hidden></div>
+        <div id="auth-info" class="auth-info" aria-live="polite" {% if not info %}hidden{% endif %}>{{ info or '' }}</div>
 
         <form id="auth-form" class="auth-form" data-mode="{{ mode }}" novalidate>
           {% if mode == 'register' %}
@@ -190,21 +193,26 @@
             <p class="field-error" id="name-error" aria-live="polite" hidden></p>
           </div>
           {% endif %}
+          {% if mode == 'reset' %}
+          <!-- E-postadaki bağlantının tek kullanımlık anahtarı; sunucu yalnız özetini saklar. -->
+          <input type="hidden" id="token" name="token" value="{{ reset_token }}">
+          {% else %}
           <div class="field">
             <label for="email">E-posta</label>
-            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required{% if mode == 'login' and remembered_email %} value="{{ remembered_email }}"{% endif %}>
             <p class="email-suggest" id="email-suggest" aria-live="polite" hidden>
               <button type="button" class="email-suggest-btn"><strong class="email-suggest-domain"></strong> mu demek istediniz?</button>
             </p>
             <p class="field-error" id="email-error" aria-live="polite" hidden></p>
           </div>
+          {% endif %}
 
           {% if mode != 'forgot' %}
           <div class="field">
             <label for="password">Şifre</label>
             <div class="field-control">
               <input id="password" name="password" type="password" maxlength="128" required
-                     autocomplete="{{ 'new-password' if mode == 'register' else 'current-password' }}">
+                     autocomplete="{{ 'new-password' if mode in ('register', 'reset') else 'current-password' }}">
               <button type="button" class="password-toggle" data-target="password"
                       aria-controls="password" aria-pressed="false" aria-label="Şifreyi göster" title="Şifreyi göster">
                 <svg class="icon eye-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
@@ -212,7 +220,7 @@
               </button>
             </div>
             <p class="caps-warning" id="password-caps" aria-live="polite" hidden>Caps Lock açık</p>
-            {% if mode == 'register' %}
+            {% if mode in ('register', 'reset') %}
             <div class="strength" id="password-strength" data-score="0">
               <div class="strength-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
               <span class="strength-label" id="strength-label" aria-live="polite">Şifre gücü</span>
@@ -240,17 +248,15 @@
           {% if mode == 'login' %}
           <div class="field-row">
             <label class="check" for="remember">
-              <input id="remember" name="remember" type="checkbox">
-              <span>Beni hatırla</span>
+              <!-- Yalnız e-posta adresini hatırlar; oturum süresini uzatmaz. -->
+              <input id="remember" name="remember" type="checkbox"{% if remembered_email %} checked{% endif %}>
+              <span>E-postamı hatırla</span>
             </label>
-            {% if show_unfinished %}
-            <!-- Sıfırlama API'si yok; auth.SHOW_UNFINISHED_AUTH_FEATURES ile kapalı. -->
             <a class="forgot-link" href="/forgot-password">Şifremi unuttum</a>
-            {% endif %}
           </div>
           {% endif %}
 
-          {% if mode == 'register' %}
+          {% if mode in ('register', 'reset') %}
           <div class="field">
             <label for="password_confirm">Şifre (tekrar)</label>
             <div class="field-control">
@@ -264,6 +270,8 @@
             <p class="caps-warning" id="password_confirm-caps" aria-live="polite" hidden>Caps Lock açık</p>
             <p class="field-error" id="password_confirm-error" aria-live="polite" hidden></p>
           </div>
+          {% endif %}
+          {% if mode == 'register' %}
           <div class="field consent">
             <label class="check" for="consent">
               <input id="consent" name="consent" type="checkbox" aria-describedby="consent-hint"
@@ -284,6 +292,8 @@
             <span class="auth-submit-label" data-busy="Hesap oluşturuluyor…">Hesap oluştur</span>
             {% elif mode == 'forgot' %}
             <span class="auth-submit-label" data-busy="Gönderiliyor…">Sıfırlama bağlantısı gönder</span>
+            {% elif mode == 'reset' %}
+            <span class="auth-submit-label" data-busy="Kaydediliyor…">Şifreyi değiştir</span>
             {% else %}
             <span class="auth-submit-label" data-busy="Giriş yapılıyor…">Giriş yap</span>
             {% endif %}
@@ -293,7 +303,7 @@
         <p class="auth-switch">
           {% if mode == 'register' %}
             Zaten hesabınız var mı? <a href="/login">Giriş yapın</a>
-          {% elif mode == 'forgot' %}
+          {% elif mode in ('forgot', 'reset') %}
             Şifrenizi hatırladınız mı? <a href="/login">Giriş ekranına dönün</a>
           {% else %}
             Hesabınız yok mu? <a href="/register">Kayıt olun</a>
