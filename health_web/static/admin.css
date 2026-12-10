@@ -34,7 +34,9 @@
   box-shadow: var(--shadow-sm);
 }
 .admin-stat-label { font-size: 13px; color: var(--text-muted); }
-.admin-stat-value { font-size: 28px; font-weight: 700; color: var(--text); }
+.admin-stat-note { font-size: 12px; color: var(--text-subtle); }
+/* margin-top: auto keeps the numbers on one line even when only one card has a note. */
+.admin-stat-value { margin-top: auto; font-size: 28px; font-weight: 700; color: var(--text); }
 
 .admin-panel {
   padding: 18px 20px; background: var(--bg-surface); border: 1px solid var(--border);

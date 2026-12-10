@@ -62,7 +62,7 @@ function renderUsers(users) {
     role.dataset.label = "Rol";
     const status = el("td");
     status.dataset.label = "Durum";
-    const badge = el("span", "admin-badge", user.is_active ? "Aktif" : "Devre dışı");
+    const badge = el("span", "admin-badge", user.is_active ? "Açık" : "Devre dışı");
     badge.dataset.tone = user.is_active ? "active" : "disabled";
     status.append(badge);
     const created = el("td", "", user.created_at ? dateFormat.format(new Date(user.created_at)) : "Bilinmiyor");
