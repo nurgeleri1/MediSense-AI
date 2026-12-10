@@ -61,6 +61,20 @@ RESET_TOKEN = re.compile(r'^[A-Za-z0-9_-]{43}$')
 DELETE_WRONG_PASSWORD = 'Şifre hatalı. Hesabınız silinmedi.'
 ACCOUNT_DELETED = 'Hesabınız, tüm sohbetleriniz ve mesajlarınız kalıcı olarak silindi.'
 
+# Roles and account status (2026-12-10). An administrator sees counts and a masked account
+# list only; no endpoint returns chat content, names or health information to them.
+ADMIN_ROLE = 'admin'
+ACCOUNT_DISABLED = 'Hesabınız devre dışı bırakılmış.'
+ADMIN_ONLY = 'Bu işlem için yönetici yetkisi gerekiyor.'
+LAST_ADMIN = 'Son aktif yönetici hesabı devre dışı bırakılamaz veya silinemez.'
+SELF_STATUS = 'Kendi hesabınızın durumunu değiştiremezsiniz.'
+
+
+def mask_email(email):
+    """'nur@example.com' -> 'n***@example.com': first character of the name part, full domain."""
+    local, _, domain = (email or '').partition('@')
+    return f'{local[:1]}***@{domain}' if local and domain else '***'
+
 
 def session_expired(login_at, now=None):
     """True when a login is older than SESSION_LIFETIME. A session without a login time

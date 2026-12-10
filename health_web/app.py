@@ -121,8 +121,9 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
                            REMEMBER_EMAIL_AGE, SESSION_LIFETIME, SHOW_UNFINISHED_AUTH_FEATURES,
                            CONSENT_VERSION, RESET_TOKEN_TTL, FORGOT_SENT, FORGOT_TOO_MANY, RESET_INVALID,
                            RESET_DONE, DELETE_WRONG_PASSWORD, ACCOUNT_DELETED, new_reset_token,
-                           reset_token_hash, validate_forgot, validate_reset)
-        from .db import DuplicateEmail, NotOwner
+                           reset_token_hash, validate_forgot, validate_reset, ADMIN_ROLE, ACCOUNT_DISABLED,
+                           ADMIN_ONLY, LAST_ADMIN, SELF_STATUS, mask_email)
+        from .db import DuplicateEmail, NotOwner, LastAdmin
         from . import mailer
     except ImportError:
         from auth import (LoginThrottle, LOGIN_FAILED, TOO_MANY, hash_password, verify_password,
@@ -131,8 +132,9 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
                           REMEMBER_EMAIL_AGE, SESSION_LIFETIME, SHOW_UNFINISHED_AUTH_FEATURES,
                           CONSENT_VERSION, RESET_TOKEN_TTL, FORGOT_SENT, FORGOT_TOO_MANY, RESET_INVALID,
                           RESET_DONE, DELETE_WRONG_PASSWORD, ACCOUNT_DELETED, new_reset_token,
-                          reset_token_hash, validate_forgot, validate_reset)
-        from db import DuplicateEmail, NotOwner
+                          reset_token_hash, validate_forgot, validate_reset, ADMIN_ROLE, ACCOUNT_DISABLED,
+                          ADMIN_ONLY, LAST_ADMIN, SELF_STATUS, mask_email)
+        from db import DuplicateEmail, NotOwner, LastAdmin
         import mailer
 
     # Inactivity logout (auth mode). The environment may shorten it for a manual check only.
@@ -206,6 +208,12 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
             raise DatabaseUnavailable() from None
         if user is None:
             session.clear()
+        elif not user['is_active']:
+            # Disabled by an administrator: the open session ends at its next request.
+            end_session_state()
+            session['account_disabled'] = True  # one-time note on the login page
+            g.account_disabled = True
+            user = None
         g.user = user
         return user
 
@@ -405,10 +413,31 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
                                    notice=DB_UNAVAILABLE),503
         if user is None:
             if api:
-                extra = {'reason': 'idle'} if g.get('idle_logout') else {}
+                extra = ({'reason': 'disabled'} if g.get('account_disabled') else
+                         {'reason': 'idle'} if g.get('idle_logout') else {})
                 return jsonify(error=LOGIN_REQUIRED, login_required=True, **extra),401
             return redirect('/login')
         touch_activity()
+        return None
+
+    def admin_path(path):
+        """/admin, /admin/... and /api/admin/...: every address of the administration area."""
+        return path in ('/admin', '/api/admin') or path.startswith(('/admin/', '/api/admin/'))
+
+    # Runs after require_login (so g.user is the account just re-read from the database) and
+    # before protect(): it covers every admin address, including ones without a route (404).
+    @app.before_request
+    def require_admin():
+        if not auth or not admin_path(request.path):
+            return None
+        user = g.get('user')
+        api = request.path.startswith('/api/')
+        if user is None:  # require_login normally stopped the request already
+            return (jsonify(error=LOGIN_REQUIRED, login_required=True),401) if api else redirect('/login')
+        if user.get('role') != ADMIN_ROLE:
+            if api:
+                return jsonify(error=ADMIN_ONLY),403
+            return render_template('forbidden.html'),403
         return None
 
     @app.before_request
@@ -424,7 +453,9 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
     @app.get('/')
     def home():
         # Without accounts there is nothing to log out of, so the page gets no idle timer.
-        return render_template('index.html', idle=app.config['MEDISENSE_IDLE'] if auth else None)
+        is_admin = bool(auth and g.get('user') and g.user.get('role') == ADMIN_ROLE)
+        return render_template('index.html', idle=app.config['MEDISENSE_IDLE'] if auth else None,
+                               is_admin=is_admin)
 
     if auth:
         def auth_page(mode):
@@ -438,6 +469,8 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
             info = IDLE_LOGOUT_NOTICE if session.pop('idle_logout', None) else None
             if session.pop('account_deleted', None):
                 info = ACCOUNT_DELETED
+            if session.pop('account_disabled', None):
+                info = ACCOUNT_DISABLED
             token = request.args.get('token', '') if mode == 'reset' else ''
             return render_template('auth.html', mode=mode, csrf_token=state()['csrf'],
                                    notice=None if store is not None else DB_UNAVAILABLE, info=info,
@@ -552,6 +585,10 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
                 throttle.failed(ip, clean['email'])
                 return jsonify(error=LOGIN_FAILED),401
             throttle.succeeded(ip, clean['email'])
+            if not user['is_active']:
+                # Only someone who knows the password learns that the account is disabled;
+                # a wrong password above gets the same 401 as an unknown e-mail.
+                return jsonify(error=ACCOUNT_DISABLED, code='account_disabled'),403
             try:
                 store.record_login(user['id'], new_hash)
             except Exception:
@@ -610,6 +647,8 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
             throttle.succeeded(ip, email)
             try:
                 deleted = store.delete_user(g.user['id'])
+            except LastAdmin:
+                return jsonify(error=LAST_ADMIN),409
             except Exception:
                 app.logger.exception('Account deletion failed')
                 return jsonify(error='Hesabınız şu anda silinemedi. Lütfen tekrar deneyin.'),503
@@ -912,6 +951,55 @@ def create_app(suggester=None, store=None, auth=False, secret_key=None):
                 mark_saved(current, session_id, chat)
                 session['active_chat'] = session_id
                 return jsonify(state=public_state(current))
+
+        # ---------- administration ----------
+        # require_admin() has already answered 401/403 for everyone but an active admin.
+        # Only these fields ever leave the server: no name, no chats, no health data.
+        def admin_user(row):
+            return {'id': row['id'], 'email': mask_email(row['email']), 'role': row['role'],
+                    'is_active': row['is_active'], 'created_at': row['created_at']}
+
+        @app.get('/admin')
+        def admin_page():
+            return render_template('admin.html', csrf_token=state()['csrf'])
+
+        @app.get('/api/admin/stats')
+        def admin_stats():
+            try:
+                return jsonify(stats=store.admin_stats())
+            except Exception:
+                app.logger.exception('Admin stats failed')
+                return jsonify(error=DB_UNAVAILABLE),503
+
+        @app.get('/api/admin/users')
+        def admin_users():
+            try:
+                rows = store.admin_list_users()
+            except Exception:
+                app.logger.exception('Admin user list failed')
+                return jsonify(error=DB_UNAVAILABLE),503
+            return jsonify(users=[admin_user(row) for row in rows])
+
+        @app.patch('/api/admin/users/<user_id>')
+        def admin_set_active(user_id):
+            body = request.get_json(silent=True)
+            if not isinstance(body, dict) or set(body) != {'is_active'} or not isinstance(body['is_active'], bool):
+                return jsonify(field='is_active', error='Geçerli bir durum gönderin: {"is_active": true/false}.'),400
+            target = history_id(user_id)  # UUID check; anything else is "not found"
+            if target is None:
+                return jsonify(error='Kullanıcı bulunamadı.'),404
+            if target == g.user['id']:
+                return jsonify(error=SELF_STATUS),409
+            try:
+                row = store.set_user_active(target, body['is_active'])
+            except LastAdmin:
+                return jsonify(error=LAST_ADMIN),409
+            except Exception:
+                app.logger.exception('Admin status change failed')
+                return jsonify(error=DB_UNAVAILABLE),503
+            if row is None:
+                return jsonify(error='Kullanıcı bulunamadı.'),404
+            return jsonify(user=admin_user(row))
 
     @app.errorhandler(413)
     def too_large(error):

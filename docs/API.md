@@ -78,10 +78,10 @@ dosyasının sonu) olarak çalışır.
 | 201 | Kayıt oluşturuldu (yalnız kayıt) |
 | 400 | Gövde veya alan geçersiz (`error`, çoğu durumda `field`) |
 | 401 | Giriş gerekli (`login_required: true`) ya da e-posta/şifre hatalı |
-| 403 | CSRF token eksik/yanlış (`code: "csrf"`) ya da `Origin` farklı |
+| 403 | CSRF token eksik/yanlış (`code: "csrf"`), `Origin` farklı, yönetici olmayan kullanıcı `/api/admin/…` adresinde ya da devre dışı hesapla doğru şifre (`code: "account_disabled"`) |
 | 404 | Kayıt veya endpoint yok; başka kullanıcının kaydı da `404` döner |
 | 405 | Bu adreste bu metot yok (`Allow` başlığında izinli metotlar) |
-| 409 | Mevcut durumla çakışma (aynı e-posta, devam ettirilemeyen sohbet) |
+| 409 | Mevcut durumla çakışma (aynı e-posta, devam ettirilemeyen sohbet, yöneticinin kendi durumunu değiştirmesi, son aktif yöneticiyi kapatma veya silme) |
 | 413 | İstek gövdesi 24 KB'tan büyük |
 | 429 | Çok fazla başarısız giriş denemesi |
 | 500 | Beklenmeyen sunucu hatası |
@@ -116,6 +116,10 @@ Giriş gerektiren bir API'de veritabanına ulaşılamazsa giriş kontrolü `503`
 | PATCH | `/api/history/<id>` | Evet | Evet | Sohbet başlığını değiştirir |
 | DELETE | `/api/history/<id>` | Evet | Evet | Sohbeti ve mesajlarını siler |
 | POST | `/api/history/<id>/resume` | Evet | Evet | Kayıtlı sohbeti devam ettirir |
+| GET | `/admin` | Yönetici | Hayır | Yönetim paneli sayfası |
+| GET | `/api/admin/stats` | Yönetici | Hayır | Toplam kullanıcı, aktif kullanıcı, toplam sohbet |
+| GET | `/api/admin/users` | Yönetici | Hayır | Son 50 hesap (maskeli e-posta, rol, durum, kayıt tarihi) |
+| PATCH | `/api/admin/users/<id>` | Yönetici | Evet | Hesabı devre dışı bırakır / yeniden açar |
 
 `<id>` bir UUID'dir. UUID biçiminde olmayan bir değer `404` döner.
 
@@ -163,12 +167,14 @@ Kurallar ([auth.py](../health_web/auth.py) `validate_registration`):
 - E-posta geçerli olmalı, en fazla 254 karakter; büyük/küçük harf farkı gözetilmeden tekil.
 - Şifre 10–128 karakter olmalı, en az bir harf ve bir rakam içermeli, `password_confirm` ile aynı olmalı.
 - `consent` alanı `true` olmalı; `consent_version` güncel metnin sürümüyle aynı olmalı.
+- Gövdedeki başka alanlar (ör. `role`, `is_active`) yok sayılır: her yeni hesap aktif bir `user` olur.
 
 Yanıt `201`:
 
 ```json
 {
-  "user": { "id": "126a3292-…", "name": "Ayşe Yılmaz", "email": "ayse@example.com" },
+  "user": { "id": "126a3292-…", "name": "Ayşe Yılmaz", "email": "ayse@example.com",
+            "role": "user", "is_active": true },
   "csrf_token": "BhDju9vY…"
 }
 ```
@@ -198,7 +204,8 @@ Yanıt `200`:
 
 ```json
 {
-  "user": { "id": "126a3292-…", "name": "Ayşe Yılmaz", "email": "ayse@example.com" },
+  "user": { "id": "126a3292-…", "name": "Ayşe Yılmaz", "email": "ayse@example.com",
+            "role": "user", "is_active": true },
   "csrf_token": "tsm98vcs…"
 }
 ```
@@ -207,8 +214,8 @@ Yanıt `200`:
 |---|---|
 | 200 | Giriş yapıldı |
 | 400 | E-posta veya şifre boş (`field` ile) |
-| 401 | `{"error": "E-posta veya şifre hatalı."}`. Bilinmeyen e-posta ile yanlış şifre aynı yanıtı alır. |
-| 403 | CSRF token eksik veya yanlış |
+| 401 | `{"error": "E-posta veya şifre hatalı."}`. Bilinmeyen e-posta ile yanlış şifre aynı yanıtı alır; devre dışı hesapta yanlış şifre de bu yanıtı alır. |
+| 403 | CSRF token eksik veya yanlış; ya da hesap devre dışı ve şifre doğru: `{"error": "Hesabınız devre dışı bırakılmış.", "code": "account_disabled"}` |
 | 429 | 15 dakika içinde aynı IP'den aynı e-postaya 5 veya aynı IP'den toplam 20 başarısız deneme: `{"error": "Çok fazla başarısız deneme yapıldı. Lütfen 15 dakika sonra tekrar deneyin."}` |
 | 503 | Veritabanına ulaşılamıyor |
 
@@ -287,10 +294,11 @@ Yanıt `200`: `{"ok": true}` · Hata: `401` (giriş yok veya oturum hareketsizli
 Yanıt `200`:
 
 ```json
-{ "user": { "id": "126a3292-…", "name": "Ayşe Yılmaz", "email": "ayse@example.com" } }
+{ "user": { "id": "126a3292-…", "name": "Ayşe Yılmaz", "email": "ayse@example.com", "role": "user", "is_active": true } }
 ```
 
-Hata: `401` (giriş yok).
+Hata: `401` (giriş yok). Hesap bu arada devre dışı bırakıldıysa oturum silinir ve
+`401` yanıtına `"reason": "disabled"` eklenir (giriş gerektiren her API'de aynı).
 
 ### DELETE /api/auth/me
 
@@ -314,6 +322,7 @@ Yanıt `200`:
 | 400 | Şifre boş (`field: "password"`) |
 | 401 | Giriş yok (`login_required: true`) ya da `{"field": "password", "error": "Şifre hatalı. Hesabınız silinmedi."}` (bu durumda `login_required` yoktur) |
 | 403 | CSRF token eksik veya yanlış |
+| 409 | `{"error": "Son aktif yönetici hesabı devre dışı bırakılamaz veya silinemez."}`; hiçbir şey silinmedi |
 | 429 | Çok fazla yanlış şifre (girişle aynı sınır) |
 | 503 | Veritabanına ulaşılamıyor; hesap silinmedi |
 
@@ -615,6 +624,85 @@ Yanıt `200`: `{"state": { "selected": [], "answers": {}, "result": null, "chat"
 | 404 | `{"error": "Sohbet bulunamadı."}` |
 | 409 | `{"error": "Bu sohbet devam ettirilemiyor; yalnızca görüntülenebilir."}` (kayıtlı bağlam eksik) |
 | 503 | Sohbet şu anda yüklenemedi |
+
+---
+
+## Yönetim
+
+Yalnız `role = 'admin'` olan ve aktif hesaplar içindir. Yetki her istekte sunucuda, rol
+veritabanından yeniden okunarak kontrol edilir (`app.py` `require_admin()`); menü
+bağlantısının gizlenmesi yalnız görünüm içindir. Kontrol `/admin`, `/admin/…` ve
+`/api/admin/…` altındaki **her** adresi kapsar (tanımsız olanlar dahil):
+
+| Durum | API (`/api/admin/…`) | Sayfa (`/admin`, `/admin/…`) |
+|---|---|---|
+| Giriş yok | `401` `{"error": "Bu işlem için giriş yapmanız gerekiyor.", "login_required": true}` | `302` → `/login` |
+| Giriş var, yönetici değil | `403` `{"error": "Bu işlem için yönetici yetkisi gerekiyor."}` | `403` "Bu sayfaya erişim yetkiniz yok" |
+| Yönetici | endpoint'in kendi yanıtı (tanımsız adres `404`) | `200` |
+
+Hiçbir yönetim yanıtında ad, tam e-posta, sohbet başlığı, mesaj veya sağlık bilgisi yoktur.
+Rol web'den değiştirilemez; ilk yönetici terminalden atanır (README, "Yönetici atama").
+
+### GET /api/admin/stats
+
+Yanıt `200`:
+
+```json
+{ "stats": { "total_users": 12, "active_users": 11, "total_chats": 40 } }
+```
+
+| Kod | Ne zaman |
+|---|---|
+| 200 | Sayılar |
+| 401 / 403 | Giriş yok / yönetici değil |
+| 503 | Veritabanına ulaşılamıyor |
+
+### GET /api/admin/users
+
+Kayıt tarihine göre en yeni 50 hesap. Arama ve sayfalama yoktur.
+
+Yanıt `200`:
+
+```json
+{ "users": [
+  { "id": "5f0c…", "email": "a***@example.com", "role": "user", "is_active": true,
+    "created_at": "2026-12-10T14:02:11.120000+00:00" }
+] }
+```
+
+`email` sunucuda maskelenir: ad kısmının ilk harfi + `***` + `@alan-adı`.
+
+| Kod | Ne zaman |
+|---|---|
+| 200 | Liste |
+| 401 / 403 | Giriş yok / yönetici değil |
+| 503 | Veritabanına ulaşılamıyor |
+
+### PATCH /api/admin/users/&lt;id&gt;
+
+Hesabı devre dışı bırakır (`false`) veya yeniden açar (`true`). Gövdede yalnız bu alan
+bulunabilir. Devre dışı hesabın sohbetleri silinmez; açık oturumu bir sonraki isteğinde
+`401` (`"reason": "disabled"`) ile kapanır. Şifre sıfırlama hesabı yeniden açmaz.
+
+İstek: `{ "is_active": false }`
+
+Yanıt `200`:
+
+```json
+{ "user": { "id": "5f0c…", "email": "a***@example.com", "role": "user", "is_active": false,
+            "created_at": "2026-12-10T14:02:11.120000+00:00" } }
+```
+
+| Kod | Ne zaman |
+|---|---|
+| 200 | Durum değişti |
+| 400 | Gövde `{"is_active": true/false}` değil (ör. `"false"` metni, `role` gibi başka alan) |
+| 401 | Giriş yok |
+| 403 | Yönetici değil; ya da CSRF token eksik/yanlış (`code: "csrf"`) |
+| 404 | `{"error": "Kullanıcı bulunamadı."}` (UUID değil veya hesap yok) |
+| 405 | `PUT` gibi başka bir metot (geçerli CSRF ile) |
+| 409 | `{"error": "Kendi hesabınızın durumunu değiştiremezsiniz."}` ya da `{"error": "Son aktif yönetici hesabı devre dışı bırakılamaz veya silinemez."}` |
+| 503 | Veritabanına ulaşılamıyor |
 
 ---
 

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erişim yok | MediSense AI</title>
+  <link rel="icon" href="{{ url_for('static', filename='favicon.svg') }}" type="image/svg+xml">
+  <script src="{{ url_for('static', filename='theme-init.js') }}"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='admin.css') }}">
+</head>
+<body class="admin-body">
+  <main class="admin-forbidden">
+    <h1>Bu sayfaya erişim yetkiniz yok</h1>
+    <p>Yönetim paneli yalnızca yönetici hesaplarına açıktır.</p>
+    <a class="admin-back" href="/">Sohbete dön</a>
+  </main>
+</body>
+</html>

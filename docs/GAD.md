@@ -3,9 +3,9 @@
 | | |
 |---|---|
 | Proje | MediSense AI – Yapay Zeka Destekli Sağlık Asistanı |
-| Belge sürümü | 1.0 (taslak) |
+| Belge sürümü | 1.1 (taslak) – yönetici rolü eklendi |
 | Tarih | 2026-12-10 |
-| Not | Bu belge, kodlama büyük ölçüde tamamlandıktan sonra mevcut uygulama incelenerek hazırlanmıştır. Durum sütunları 2026-12-10'daki koda ve aynı gün çalıştırılan test sonuçlarına dayanır (1009 test: 961 geçti, 46 başarısız, 2 hata). |
+| Not | Bu belge, kodlama büyük ölçüde tamamlandıktan sonra mevcut uygulama incelenerek hazırlanmıştır. Durum sütunları 2026-12-10'daki koda ve aynı gün çalıştırılan test sonuçlarına dayanır (1009 test: 961 geçti, 46 başarısız, 2 hata). Yönetici rolü eklendikten sonra aynı gün: 1038 test, 990 geçti, 46 başarısız, 2 hata; başarısızlar öncekiyle aynı 37 test, yeni kırılan yok. |
 
 ---
 
@@ -54,17 +54,18 @@ Kullanıcıdan tıbbi bilgi beklenmez; yazım hataları ve günlük ifadeler ("k
 |---|---|---|
 | Ziyaretçi | Giriş yapmamış kişi. Yalnız `PUBLIC_PATHS` adreslerine erişir (`app.py:42-44`). | Kodda var |
 | Kullanıcı | Kayıtlı ve giriş yapmış kişi. Yalnız kendi verisine erişir (her sorguda `user_id` filtresi, `db.py`). | Kodda var |
-| Yönetici | Kullanıcı listesini ve genel sayıları görür, hesabı devre dışı bırakır, **sohbet içeriklerini göremez.** | **Planlandı** (veritabanında rol sütunu yok) |
+| Yönetici | Genel sayıları ve son 50 hesabı (maskeli e-posta, rol, durum, kayıt tarihi) görür, hesabı devre dışı bırakır ve yeniden açar, **sohbet içeriklerini ve sağlık bilgilerini göremez.** Yalnız terminal komutuyla atanır (`python -B health_web/db.py --make-admin <e-posta>`). | Kodda var (`users.role`, `app.py` `require_admin()`) |
 
-| İşlem | Ziyaretçi | Kullanıcı | Yönetici (planlandı) |
+| İşlem | Ziyaretçi | Kullanıcı | Yönetici |
 |---|---|---|---|
 | Giriş, kayıt, şifre sıfırlama sayfaları ve API'leri | ✔ | – (girişliyse ana sayfaya yönlenir) | – |
 | Sohbet etme, belirti değerlendirme | ✘ (401 / giriş sayfası) | ✔ | ✔ (kullanıcı olarak) |
 | Kendi geçmişini görme, adlandırma, silme, devam ettirme | ✘ | ✔ | ✔ (yalnız kendi) |
 | Başka kullanıcının sohbetini görme | ✘ | ✘ (404) | ✘ |
 | Kendi hesabını silme | ✘ | ✔ (şifre onayıyla) | ✔ |
-| Kullanıcı listesi ve genel sayılar | ✘ | ✘ | ✔ (planlandı) |
-| Bir hesabı devre dışı bırakma | ✘ | ✘ | ✔ (planlandı) |
+| Yönetim paneli: sayılar ve maskeli kullanıcı listesi | ✘ (401 / giriş sayfası) | ✘ (403) | ✔ |
+| Bir hesabı devre dışı bırakma / yeniden açma | ✘ (401) | ✘ (403) | ✔ (kendi hesabı ve son aktif yönetici hariç: 409) |
+| Kendini veya başkasını yönetici yapma | ✘ | ✘ | ✘ (yalnız terminal komutu) |
 
 ## 5. Fonksiyonel gereksinimler
 
@@ -98,10 +99,10 @@ Kullanıcıdan tıbbi bilgi beklenmez; yazım hataları ve günlük ifadeler ("k
 - **FR-23** Kullanıcı eski bir sohbete kaldığı yerden devam edebilmelidir.
 - **FR-24** Kullanıcı yeni sohbet başlatabilmelidir.
 
-**Yönetim (planlandı)**
-- **FR-25** Yönetici kullanıcı listesini (ad, e-posta, kayıt ve son giriş tarihi) ve genel sayıları görebilmelidir.
-- **FR-26** Yönetici bir hesabı devre dışı bırakabilmelidir; devre dışı hesap giriş yapamaz.
-- **FR-27** Yönetici hiçbir sohbet içeriğine erişememelidir.
+**Yönetim**
+- **FR-25** Yönetici toplam kullanıcı, aktif kullanıcı ve toplam sohbet sayısını; son 50 hesabın maskeli e-postasını (`n***@example.com`), rolünü, durumunu ve kayıt tarihini görebilmelidir. Ad ve tam e-posta gösterilmez.
+- **FR-26** Yönetici onay penceresinden sonra bir hesabı devre dışı bırakabilmeli ve yeniden açabilmelidir. Devre dışı hesap giriş yapamaz (doğru şifrede 403), açık oturumu bir sonraki istekte düşer, şifre sıfırlama hesabı açmaz. Yönetici kendi hesabını ve son aktif yöneticiyi devre dışı bırakamaz; son aktif yönetici hesabını da silemez (409).
+- **FR-27** Yönetici hiçbir endpoint'ten sohbet içeriğine veya sağlık bilgisine erişememelidir. Kimse kayıt formundan veya API'den kendini yönetici yapamaz; ilk yönetici terminal komutuyla atanır.
 
 ## 6. Fonksiyonel olmayan gereksinimler
 
@@ -133,7 +134,7 @@ Kullanıcıdan tıbbi bilgi beklenmez; yazım hataları ve günlük ifadeler ("k
 | Acil bir durumun kaçırılması | Çok yüksek | Model öncesi kural tabanlı kırmızı bayraklar, güvenlik soruları, her sonuçta 112 notu | Kurallar yalnız tanımlı ifadeleri yakalar |
 | Kullanıcının sonucu teşhis sanması | Yüksek | Yüzde gösterilmez, "kesin tanı değildir" metni, yetersiz bilgide ad verilmez | – |
 | Model başarısının abartılması | Orta | Rapor sentetik veri uyarısı içerir; 2 belirtiyle doğruluk %53 olarak belgelenmiştir | Gerçek hastada doğrulama yok |
-| Sağlık verisinin sızması | Yüksek | Argon2id, sahiplik kontrolü, CSRF, CSP, parametreli SQL | Rol yok, HTTPS yok, KVKK metni yer tutucu |
+| Sağlık verisinin sızması | Yüksek | Argon2id, sahiplik kontrolü, rol kontrolü (yönetici sohbet göremez), CSRF, CSP, parametreli SQL | HTTPS yok, KVKK metni yer tutucu |
 | Kaba kuvvetle şifre deneme | Orta | Deneme sınırlama | Sınırlama süreç belleğinde; sunucu yeniden başlarsa sıfırlanır |
 | Yanlış ilaç bilgisi | Yüksek | Yalnız TİTCK prospektüsü, belirsiz üründe ürün/form sorusu | İlgili testlerin bir kısmı başarısız (FR-17) |
 | Günlük dilin anlaşılamaması | Orta | Günlük ifade katmanları, "anlayamadım" netleştirmesi | Senaryo raporunda 102 günlük ilk mesajın 6'sında hiç belirti tanınmadı |
@@ -188,9 +189,9 @@ Test durumu 2026-12-10 çalıştırmasına göredir. "Geçti" = ilgili testler b
 | FR-22 | `app.py` `history_delete()`; `db.py` `delete_user_session()` | `test_auth.py` – geçti | Karşılandı |
 | FR-23 | `app.py` `history_resume()`, `restore_chat()` | `test_auth.py` – geçti | Karşılandı |
 | FR-24 | `app.py` `reset()` (`DELETE /api/session`) | `test_auth.py` – geçti | Karşılandı |
-| FR-25 | – | test yok | Planlandı |
-| FR-26 | – | test yok | Planlandı |
-| FR-27 | – | test yok | Planlandı |
+| FR-25 | `app.py` `admin_stats()`, `admin_users()`; `db.py` `admin_stats()`, `admin_list_users()`; `auth.py` `mask_email()` | `test_admin.py` `ListingTests` – geçti | Karşılandı |
+| FR-26 | `app.py` `admin_set_active()`, `current_user()`, `login()`; `db.py` `set_user_active()`, `_guard_last_admin()` | `test_admin.py` `StatusTests`, `LastAdminDeletionTests`, `AdminSqlTests` – geçti | Karşılandı |
+| FR-27 | `app.py` `require_admin()`, `admin_user()`; `db.py` `make_admin()` | `test_admin.py` `AccessTests`, `NoSelfPromotionTests`, `NoHealthDataTests` – geçti | Karşılandı |
 | NFR-01 | `auth.py` `hash_password()`, `verify_password()` | `test_auth.py` – geçti | Karşılandı |
 | NFR-02 | `app.py` `protect()`, `headers()`, `create_app()` | `test_auth.py` (CSRF) – geçti | Karşılandı |
 | NFR-03 | `db.py` (tüm sorgular) | `test_account_recovery.py` (parametre kontrolü) – geçti | Karşılandı |
@@ -203,5 +204,5 @@ Test durumu 2026-12-10 çalıştırmasına göredir. "Geçti" = ilgili testler b
 | NFR-10 | `app.py` `chat()`, `MAX_CONTENT_LENGTH` | `test_auth.py`, `test_app.py` – geçti | Karşılandı |
 | NFR-11 | `app.py` `SESSION_COOKIE_SECURE` (ortam değişkeni) | test yok | Kısmen (canlı ortam yok) |
 
-**Özet:** 27 fonksiyonel gereksinimden 16'sı karşılandı, 8'i kısmen karşılandı, 3'ü planlandı.
+**Özet:** 27 fonksiyonel gereksinimden 19'u karşılandı, 8'i kısmen karşılandı.
 11 fonksiyonel olmayan gereksinimden 7'si karşılandı, 4'ü kısmen karşılandı.

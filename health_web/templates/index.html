@@ -13,6 +13,7 @@
   <!-- Tema tercihi ilk boyamadan önce uygulanır (giriş ekranıyla aynı dosya). -->
   <script src="{{ url_for('static', filename='theme-init.js') }}"></script>
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  {% if is_admin %}<link rel="stylesheet" href="{{ url_for('static', filename='admin.css') }}">{% endif %}
   <script src="{{ url_for('static', filename='app.js') }}" defer></script>
 </head>
 
@@ -119,6 +120,8 @@
       </div>
 
       <div class="sidebar-footer">
+        {# Yalnız yöneticiye çizilir; asıl yetki kontrolü sunucuda (app.py require_admin). #}
+        {% if is_admin %}<a class="admin-link" id="admin-link" href="/admin">Yönetim paneli</a>{% endif %}
         <div class="user-box" id="user-box" hidden>
           <span class="user-avatar" id="user-avatar" aria-hidden="true"></span>
           <span class="user-info">

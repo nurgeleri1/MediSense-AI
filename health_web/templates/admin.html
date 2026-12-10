@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F2A4A">
+  <meta name="csrf-token" content="{{ csrf_token }}">
+  <title>Yönetim paneli | MediSense AI</title>
+  <link rel="icon" href="{{ url_for('static', filename='favicon.svg') }}" type="image/svg+xml">
+  <script src="{{ url_for('static', filename='theme-init.js') }}"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='admin.css') }}">
+  <script src="{{ url_for('static', filename='admin.js') }}" defer></script>
+</head>
+<body class="admin-body">
+  <header class="admin-header">
+    <div class="admin-brand">
+      <span class="admin-brand-name">MediSense AI</span>
+      <span class="admin-brand-tag">Yönetim paneli</span>
+    </div>
+    <a class="admin-back" href="/">Sohbete dön</a>
+  </header>
+
+  <main class="admin-main">
+    <p class="admin-note">
+      Bu ekranda yalnızca hesap sayıları ve maskeli e-postalar görünür. Sohbet içerikleri ve
+      sağlık bilgileri yöneticiye gösterilmez.
+    </p>
+
+    <p class="admin-error" id="admin-error" role="alert" hidden></p>
+    <p class="admin-info" id="admin-info" role="status" aria-live="polite" hidden></p>
+
+    <section class="admin-stats" aria-label="Özet sayılar">
+      <div class="admin-stat">
+        <span class="admin-stat-label">Toplam kullanıcı</span>
+        <span class="admin-stat-value" id="stat-total">–</span>
+      </div>
+      <div class="admin-stat">
+        <span class="admin-stat-label">Aktif kullanıcı</span>
+        <span class="admin-stat-value" id="stat-active">–</span>
+      </div>
+      <div class="admin-stat">
+        <span class="admin-stat-label">Toplam sohbet</span>
+        <span class="admin-stat-value" id="stat-chats">–</span>
+      </div>
+    </section>
+
+    <section class="admin-panel" aria-labelledby="users-title">
+      <h2 id="users-title">Son 50 kullanıcı</h2>
+      <p class="admin-empty" id="users-status" role="status">Kullanıcılar yükleniyor…</p>
+      <table class="admin-table" id="users-table" hidden>
+        <thead>
+          <tr>
+            <th scope="col">E-posta</th>
+            <th scope="col">Rol</th>
+            <th scope="col">Durum</th>
+            <th scope="col">Kayıt tarihi</th>
+            <th scope="col"><span class="sr-only">İşlem</span></th>
+          </tr>
+        </thead>
+        <tbody id="users-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <dialog id="status-dialog" aria-labelledby="status-title" aria-describedby="status-text">
+    <h2 id="status-title"></h2>
+    <p id="status-text"></p>
+    <div class="dialog-actions">
+      <button id="status-cancel" type="button">Vazgeç</button>
+      <button id="status-confirm" type="button"></button>
+    </div>
+  </dialog>
+
+  <noscript>Yönetim paneli için JavaScript'i etkinleştirin.</noscript>
+</body>
+</html>

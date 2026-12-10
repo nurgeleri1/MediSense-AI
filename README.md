@@ -7,6 +7,7 @@ gösterir. **Tanı koymaz ve hekim muayenesinin yerini tutmaz.**
 
 ## Belgeler
 
+- [Gereksinim analizi (GAD)](docs/GAD.md): amaç, roller, gereksinimler ve izlenebilirlik
 - [API dokümantasyonu](docs/API.md): bütün endpoint'ler, kimlik doğrulama, CSRF,
   hata biçimi ve status kodları
 - [Uygulama ayrıntıları](health_web/README.md): sohbet akışı, sohbet geçmişi, ilaç
@@ -39,6 +40,37 @@ değerlerini doldurun. Tabloları oluşturmak ve bağlantıyı denemek için:
 ```powershell
 python -B health_web/db.py
 ```
+
+Bu komut ve uygulamanın açılışı eksik tablo/sütunları ekler (`CREATE … IF NOT EXISTS`,
+`ADD COLUMN IF NOT EXISTS`); var olan kullanıcılar ve sohbetler silinmez.
+
+### Veritabanı yedeği
+
+Şema değişikliği olan bir sürümü gerçek veritabanında ilk kez çalıştırmadan önce yedek alın
+(kullanıcı adı ve veritabanı adı `.env` içindeki `DATABASE_URL`'dekilerdir; şifre sorulur):
+
+```powershell
+pg_dump -h localhost -U KULLANICI -d medisense -F c -f medisense_yedek.dump
+# geri yükleme (gerekirse):
+pg_restore -h localhost -U KULLANICI -d medisense --clean --if-exists medisense_yedek.dump
+```
+
+## Yönetici
+
+Uygulamada iki rol vardır: `user` (her yeni hesap) ve `admin`. Kayıt formundan veya
+API'den kimse kendini yönetici yapamaz. İlk yönetici, **önce web'den normal kayıt olunan**
+ve aktif olan bir hesabın terminalden yetkilendirilmesiyle atanır (şifre sorulmaz, kodda
+şifre yoktur):
+
+```powershell
+python -B health_web/db.py --make-admin yonetici@ornek.com
+```
+
+Devre dışı bir hesap yönetici yapılamaz. Yönetici, kenar menüdeki **Yönetim paneli**
+bağlantısından (`/admin`) toplam/aktif kullanıcı ve toplam sohbet sayısını, son 50 hesabı
+(maskeli e-posta, rol, durum, kayıt tarihi) görür ve onay penceresiyle bir hesabı devre dışı
+bırakıp yeniden açabilir. Sohbet içeriklerini ve sağlık bilgilerini göremez. Kendi hesabını
+ve son aktif yöneticiyi devre dışı bırakamaz; son aktif yönetici hesabını silemez.
 
 ## Çalıştırma
 
@@ -94,5 +126,5 @@ Raporu okurken:
 | `health_web/templates/`, `health_web/static/` | Sayfalar, CSS ve JavaScript |
 | `health_web/models_102/` | Etkin Logistic Regression modeli ve metadata |
 | `health_web/data/` | Model veri seti ve ilaç verisi |
-| `docs/` | API dokümantasyonu ve tasarım notları |
+| `docs/` | Gereksinim analizi, API dokümantasyonu ve tasarım notları |
 | `prototype_ml/` | İlk model prototipi |

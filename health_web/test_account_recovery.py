@@ -30,6 +30,7 @@ class RecoveryStore(FakeStore):
 
     def delete_user(self, user_id):
         self._check()
+        self._guard_last_admin(user_id)  # same rule and order as db.ChatStore.delete_user
         if user_id not in self.users:
             return False
         del self.users[user_id]

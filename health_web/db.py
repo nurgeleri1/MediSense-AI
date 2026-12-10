@@ -80,7 +80,14 @@ CREATE TABLE IF NOT EXISTS password_reset_tokens (
     used_at     TIMESTAMPTZ
 );
 CREATE INDEX IF NOT EXISTS password_reset_tokens_user_idx ON password_reset_tokens (user_id);
+-- Roles and account status. Existing rows get the defaults: every current account stays
+-- an active 'user'; nothing is deleted. Admins are appointed only with
+-- `python -B health_web/db.py --make-admin <e-posta>` (never through the web).
+ALTER TABLE users ADD COLUMN IF NOT EXISTS role TEXT NOT NULL DEFAULT 'user'
+    CHECK (role IN ('user', 'admin'));
+ALTER TABLE users ADD COLUMN IF NOT EXISTS is_active BOOLEAN NOT NULL DEFAULT TRUE;
 """
+ADMIN_LIST_LIMIT = 50
 
 
 class DuplicateEmail(Exception):
@@ -89,6 +96,10 @@ class DuplicateEmail(Exception):
 
 class NotOwner(Exception):
     """The conversation id exists but belongs to another owner."""
+
+
+class LastAdmin(Exception):
+    """The change would leave no active administrator."""
 
 
 def load_env():
@@ -140,7 +151,8 @@ class ChatStore:
     # ---------- users ----------
     @staticmethod
     def _user(row):
-        return {'id': str(row[0]), 'name': row[1], 'email': row[2]} if row else None
+        return ({'id': str(row[0]), 'name': row[1], 'email': row[2], 'role': row[3], 'is_active': row[4]}
+                if row else None)
 
     def create_user(self, name, email, password_hash, consent_version=None):
         """consent_version: KVKK text the user consented to; the time is the server's now()."""
@@ -149,7 +161,7 @@ class ChatStore:
             with self._tx() as cur:
                 cur.execute('INSERT INTO users (id, name, email, password_hash, consent_at, consent_version) '
                             'VALUES (%s, %s, %s, %s, CASE WHEN %s IS NULL THEN NULL ELSE now() END, %s) '
-                            'RETURNING id, name, email',
+                            'RETURNING id, name, email, role, is_active',
                             (user_id, name, email, password_hash, consent_version, consent_version))
                 return self._user(cur.fetchone())
         except self._psycopg2.errors.UniqueViolation:
@@ -158,13 +170,14 @@ class ChatStore:
     def get_user_by_email(self, email):
         """(user dict, password hash) or (None, None)."""
         with self._tx() as cur:
-            cur.execute('SELECT id, name, email, password_hash FROM users WHERE lower(email) = lower(%s)', (email,))
+            cur.execute('SELECT id, name, email, role, is_active, password_hash FROM users '
+                        'WHERE lower(email) = lower(%s)', (email,))
             row = cur.fetchone()
-        return (self._user(row), row[3]) if row else (None, None)
+        return (self._user(row), row[5]) if row else (None, None)
 
     def get_user(self, user_id):
         with self._tx() as cur:
-            cur.execute('SELECT id, name, email FROM users WHERE id = %s', (user_id,))
+            cur.execute('SELECT id, name, email, role, is_active FROM users WHERE id = %s', (user_id,))
             return self._user(cur.fetchone())
 
     def record_login(self, user_id, new_hash=None):
@@ -183,10 +196,71 @@ class ChatStore:
         return row[0] if row else None
 
     def delete_user(self, user_id):
-        """Delete the account; its chats, messages and reset tokens go with it (ON DELETE CASCADE)."""
+        """Delete the account; its chats, messages and reset tokens go with it (ON DELETE CASCADE).
+
+        Raises LastAdmin (nothing deleted) when this is the last active administrator."""
         with self._tx() as cur:
+            self._guard_last_admin(cur, user_id)
             cur.execute('DELETE FROM users WHERE id = %s', (user_id,))
             return cur.rowcount == 1
+
+    # ---------- administration (no chat content, no names) ----------
+    @staticmethod
+    def _guard_last_admin(cur, user_id):
+        """Inside the caller's transaction: lock every active admin row (in id order, so two
+        concurrent calls wait for each other instead of deadlocking) and raise LastAdmin if
+        user_id is the only one. The locks are held until the caller's change commits, so two
+        admins cannot remove each other at the same moment."""
+        cur.execute("SELECT id FROM users WHERE role = 'admin' AND is_active ORDER BY id FOR UPDATE")
+        admins = [str(row[0]) for row in cur.fetchall()]
+        if admins == [str(user_id)]:
+            raise LastAdmin(user_id)
+
+    @staticmethod
+    def _admin_row(row):
+        return {'id': str(row[0]), 'email': row[1], 'role': row[2], 'is_active': row[3],
+                'created_at': row[4].isoformat() if row[4] else None}
+
+    def admin_stats(self):
+        """Counts only: no chat titles, messages or observations are read."""
+        with self._tx() as cur:
+            cur.execute('SELECT count(*), count(*) FILTER (WHERE is_active) FROM users')
+            total, active = cur.fetchone()
+            cur.execute('SELECT count(*) FROM chat_sessions')
+            chats = cur.fetchone()[0]
+        return {'total_users': total, 'active_users': active, 'total_chats': chats}
+
+    def admin_list_users(self, limit=ADMIN_LIST_LIMIT):
+        """The newest accounts: id, e-mail (masked by the caller), role, status, sign-up time."""
+        with self._tx() as cur:
+            cur.execute('SELECT id, email, role, is_active, created_at FROM users '
+                        'ORDER BY created_at DESC, id LIMIT %s', (int(limit),))
+            return [self._admin_row(row) for row in cur.fetchall()]
+
+    def set_user_active(self, user_id, active):
+        """Disable or re-enable an account. None if it does not exist; LastAdmin (nothing
+        changed) if it would disable the last active administrator."""
+        with self._tx() as cur:
+            if not active:
+                self._guard_last_admin(cur, user_id)
+            cur.execute('UPDATE users SET is_active = %s WHERE id = %s '
+                        'RETURNING id, email, role, is_active, created_at', (bool(active), user_id))
+            row = cur.fetchone()
+        return self._admin_row(row) if row else None
+
+    def make_admin(self, email):
+        """Terminal only. 'ok', 'already', 'missing' or 'inactive' (a disabled account is never promoted)."""
+        with self._tx() as cur:
+            cur.execute('SELECT id, role, is_active FROM users WHERE lower(email) = lower(%s) FOR UPDATE', (email,))
+            row = cur.fetchone()
+            if row is None:
+                return 'missing'
+            if not row[2]:
+                return 'inactive'
+            if row[1] == 'admin':
+                return 'already'
+            cur.execute("UPDATE users SET role = 'admin' WHERE id = %s AND is_active", (row[0],))
+            return 'ok' if cur.rowcount == 1 else 'inactive'
 
     # ---------- password reset ----------
     def create_reset_token(self, user_id, token_hash, minutes):
@@ -367,8 +441,24 @@ def store_from_env():
         return None
 
 
-def main():
-    """`python health_web/db.py`: test the connection and create missing tables/columns."""
+MAKE_ADMIN_MESSAGES = {
+    'ok': 'Tamam: {email} artık yönetici.',
+    'already': 'Değişiklik yok: {email} zaten yönetici.',
+    'missing': 'HATA: {email} adresiyle kayıtlı hesap yok. Önce bu adresle kayıt olun.',
+    'inactive': 'HATA: {email} hesabı devre dışı; devre dışı hesap yönetici yapılamaz.',
+}
+
+
+def main(argv=None):
+    """`python health_web/db.py`: test the connection and create missing tables/columns.
+
+    `python health_web/db.py --make-admin <e-posta>`: make an existing, active account an
+    administrator. No password is read or written."""
+    import argparse
+    parser = argparse.ArgumentParser(description='MediSense AI veritabanı aracı')
+    parser.add_argument('--make-admin', metavar='E_POSTA',
+                        help='var olan ve aktif bir hesabı yönetici yapar')
+    args = parser.parse_args(argv)
     url = load_env()
     if not url:
         print('HATA: DATABASE_URL bulunamadı. Proje kökündeki .env dosyasını kontrol edin.')
@@ -397,6 +487,15 @@ def main():
     print(f'Tablolar: {", ".join(tables)}')
     print(f'Sohbet oturumu: {total} (hesaba bağlı: {owned}, hesapsız eski kayıt: {total - owned})')
     print('Otomatik silme yok: kullanıcı sohbetleri kullanıcı silene kadar, eski kayıtlar süresiz saklanır.')
+    if args.make_admin:
+        email = args.make_admin.strip()
+        try:
+            result = store.make_admin(email)
+        except Exception as error:
+            print(f'HATA: yönetici atanamadı ({type(error).__name__}).')
+            return 1
+        print(MAKE_ADMIN_MESSAGES[result].format(email=email))
+        return 0 if result in ('ok', 'already') else 1
     return 0
 
 

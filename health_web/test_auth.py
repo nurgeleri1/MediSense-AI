@@ -10,7 +10,7 @@ from unittest.mock import patch
 import psycopg2
 from health_web.app import create_app
 from health_web.auth import LoginThrottle, CONSENT_VERSION, REMEMBER_EMAIL_COOKIE
-from health_web.db import DuplicateEmail, NotOwner, _json_safe
+from health_web.db import ADMIN_LIST_LIMIT, DuplicateEmail, LastAdmin, NotOwner, _json_safe
 from health_web.model_102 import suggest
 
 SECRET = 'test-secret-key-0123456789-abcdefghijklmnop'
@@ -37,22 +37,71 @@ class FakeStore:
             raise DuplicateEmail(email)
         user_id = str(uuid.uuid4())
         # Mirrors db.ChatStore: consent time is the server's now() when a version is given.
+        # Mirrors the column defaults: role 'user', is_active TRUE; created_at = now().
         self.users[user_id] = dict(id=user_id, name=name, email=email, password_hash=password_hash,
-                                   consent_version=consent_version,
+                                   consent_version=consent_version, role='user', is_active=True,
+                                   created_at=datetime.now(timezone.utc),
                                    consent_at=datetime.now(timezone.utc) if consent_version else None)
-        return dict(id=user_id, name=name, email=email)
+        return self._public(self.users[user_id])
+
+    @staticmethod
+    def _public(u):
+        return dict(id=u['id'], name=u['name'], email=u['email'], role=u['role'], is_active=u['is_active'])
 
     def get_user_by_email(self, email):
         self._check()
         for u in self.users.values():
             if u['email'].lower() == email.lower():
-                return dict(id=u['id'], name=u['name'], email=u['email']), u['password_hash']
+                return self._public(u), u['password_hash']
         return None, None
 
     def get_user(self, user_id):
         self._check()
         u = self.users.get(user_id)
-        return dict(id=u['id'], name=u['name'], email=u['email']) if u else None
+        return self._public(u) if u else None
+
+    # ---------- administration: mirrors db.ChatStore (counts and account fields only) ----------
+    def _guard_last_admin(self, user_id):
+        admins = [u['id'] for u in self.users.values() if u['role'] == 'admin' and u['is_active']]
+        if admins == [user_id]:
+            raise LastAdmin(user_id)
+
+    @staticmethod
+    def _admin_row(u):
+        return dict(id=u['id'], email=u['email'], role=u['role'], is_active=u['is_active'],
+                    created_at=u['created_at'].isoformat())
+
+    def admin_stats(self):
+        self._check()
+        return dict(total_users=len(self.users), active_users=sum(u['is_active'] for u in self.users.values()),
+                    total_chats=len(self.sessions))
+
+    def admin_list_users(self, limit=ADMIN_LIST_LIMIT):
+        self._check()
+        rows = sorted(self.users.values(), key=lambda u: (u['created_at'], u['id']), reverse=True)
+        return [self._admin_row(u) for u in rows[:limit]]
+
+    def set_user_active(self, user_id, active):
+        self._check()
+        if not active:
+            self._guard_last_admin(user_id)
+        u = self.users.get(user_id)
+        if u is None:
+            return None
+        u['is_active'] = bool(active)
+        return self._admin_row(u)
+
+    def make_admin(self, email):
+        self._check()
+        u = next((u for u in self.users.values() if u['email'].lower() == email.lower()), None)
+        if u is None:
+            return 'missing'
+        if not u['is_active']:
+            return 'inactive'
+        if u['role'] == 'admin':
+            return 'already'
+        u['role'] = 'admin'
+        return 'ok'
 
     def record_login(self, user_id, new_hash=None):
         if new_hash:
