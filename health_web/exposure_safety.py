@@ -24,6 +24,14 @@ def clarify(chat,text,parsed):
     denied=bool(re.search(r'\b(?:maruz kalmadim|temas etmedim|solumadim|icmedim|yutmadim|maruziyetim yok|temasim yok)\b',normalized))
     event=bool(re.search(r'\b(?:maruz kaldim|temas etti\w*|soludum|soluyorum|ictim|yuttum|sictadi|dokuldu)\b',normalized))
     poisoning=bool(re.search(r'\b(?:zehirlendim|zehirlenmis olabilirim|zehirlenme suphem var)\b',normalized))
+    # 2026-12-08 (user decision): "zehirlendim" with a food wording or only stomach/bowel complaints and
+    # no chemical word is food poisoning context (gastroenteritis flow with its own GI safety question),
+    # not a harmful-substance emergency. A bare "zehirlendim" or any chemical word keeps the 112 path.
+    food=bool(re.search(r'\b(?:yedi\w*|yedig\w*|yemek\w*|besin\w*|gida\w*|tavuk\w*|balik\w*|sut\w*|'
+                        r'mayonez\w*|bayat\w*|bozuk\w*|lokanta\w*|restoran\w*)\b|'
+                        r'\b(?:ishal\w*|kus\w*|bulan\w*|karnim\w*|midem\w*)\b',normalized))
+    if poisoning and food and not chemical:
+        poisoning=False
     # Educational or third-person mentions do not establish self exposure.
     hypothetical=bool(re.search(r'\b(?:nedir|olursa|annem|babam|arkadasim|cocugum)\b',normalized))
     legacy_yes=legacy and parsed['facts'].get('noninfectious_exposure') in ('var','bilmiyorum')

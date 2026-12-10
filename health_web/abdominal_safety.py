@@ -40,6 +40,11 @@ def onset_reply(text):
     return context
 
 
+OTHER_SITE=re.compile(r'\b(?:bas ?agri\w*|basim\w*|kafam\w*|gogs\w*|gogus\w*|belim\w*|sirtim\w*|disim\w*|'
+                      r'bogazim\w*|kulagim\w*|gozum\w*|gozlerim\w*|bacagim\w*|kolum\w*|eklem\w*|boynum\w*|'
+                      r'ensem\w*|dizim\w*|omzum\w*|ayagim\w*|elim\w*)\b')
+
+
 def parse(text, polarity):
     context={};triage={}
     abdominal_site_in_message=bool(re.search(r'\b(?:karnim\w*|karin)\b',text))
@@ -47,12 +52,16 @@ def parse(text, polarity):
         if re.search(r'\b(?:annem\w*|babam\w*|cocugum\w*|olursa|olsaydi|nedir|ornek)\b',clause):continue
         abdominal_description=bool(re.search(r'\b(?:karnim\w*|karin)\b',clause) or re.match(
             r'^\s*(?:agri\w*\b|hafif\b|orta siddet(?:te|li)\b|cok siddetli\b|dayanilmaz\b|aniden\b|birden\b|yavas yavas\b)',clause))
+        # A bare qualifier ("aniden çok şiddetli ...") describes the abdomen only when the clause
+        # names no other body site: "aniden çok şiddetli baş ağrısı" is a headache, not the abdomen.
+        if abdominal_description and not re.search(r'\b(?:karnim\w*|karin)\b',clause) and OTHER_SITE.search(clause):
+            abdominal_description=False
         if re.search(r'\b(?:karnim\w*|karin)\b.*\bagri\w*\b',clause):
             triage['abdominal_pain_reported']=polarity(clause)
         location_fragment=bool(abdominal_site_in_message and re.fullmatch(
             r'\s*(?:ozellikle\s+)?(?:sag alt|sol alt|sag ust|sol ust)(?:\s+(?:kisminda|tarafinda|bolgesinde))?\s*',clause))
         if re.search(r'\b(?:karnim\w*|karin|agri\w*)\b',clause) or location_fragment:
-            sites=list(re.finditer(r'\b(sag alt|sol alt|sag ust|sol ust|ust|alt)(?: taraf\w*| bolge\w*| kism\w*|ta|te|inda|unde)?\b',clause))
+            sites=list(re.finditer(r'\b(sag alt|sol alt|sag ust|sol ust|ust|alt)(?: taraf\w*| bolge\w*| kism\w*|ta|te|inda|unde|a|e)?\b',clause))
             # Prefer an explicit quadrant over an earlier broad "alt tarafı".
             site=max(sites,key=lambda m:len(m[1]),default=None)
             if site:
