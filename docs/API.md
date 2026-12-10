@@ -1,7 +1,7 @@
 # MediSense AI — API dokümantasyonu
 
-Bu belge `health_web/app.py` içindeki bütün route'ları anlatır: 4 HTML sayfası ve
-13 JSON API endpoint'i. Status kodları ve örnek yanıtlar, uygulamanın gerçek
+Bu belge `health_web/app.py` içindeki bütün route'ları anlatır: 5 HTML sayfası ve
+17 JSON API endpoint'i. Status kodları ve örnek yanıtlar, uygulamanın gerçek
 çalıştırılmasıyla (`auth=True`, test veritabanı yerine bellek içi depo) doğrulanmıştır.
 Uzun yanıtlar `…` ile kısaltılmıştır. Örneklerdeki kimlikler, token'lar ve tarihler
 temsilî değerlerdir.
@@ -16,11 +16,18 @@ dosyasının sonu) olarak çalışır.
 
 - Giriş veya kayıt başarılı olunca sunucu imzalı bir oturum cookie'si verir:
   `medisense_session` (HttpOnly, SameSite=Strict; `MEDISENSE_SECURE_COOKIES=1` ise Secure).
-- Oturum süresi 12 saattir; girişte `"remember": true` gönderilirse 30 gündür. Süre
-  sunucuda da denetlenir; cookie saklansa bile süresi dolan oturum kabul edilmez.
+- Oturum en çok 12 saat sürer. Ayrıca 15 dakika hareketsiz kalan oturum kapanır
+  (tek ayar: `health_web/auth.py` içindeki `IDLE_TIMEOUT`). Son hareket zamanı imzalı
+  cookie'de (`last_active`) tutulur ve her istekte sunucuda denetlenir; cookie saklanıp
+  sonradan yeniden gönderilse bile süresi dolan oturum kabul edilmez. Sayfa, tıklama, yazma,
+  kaydırma ve fare hareketini `POST /api/auth/activity` ile en çok dakikada bir bildirir;
+  bu gecikme için sunucu sayfadan 75 saniye fazla bekler.
+- Hareketsizlik nedeniyle kapanan oturumda API `401` yanıtına `"reason": "idle"` eklenir;
+  sonraki `/login` sayfası bir kez "Oturumunuz hareketsizlik nedeniyle kapatıldı." notunu gösterir.
 - Aşağıdakiler dışındaki bütün sayfa ve API'ler giriş ister:
-  `/login`, `/register`, `/forgot-password`, `/api/auth/login`, `/api/auth/register`,
-  `/api/auth/logout` ve `/static/…`.
+  `/login`, `/register`, `/forgot-password`, `/reset-password`, `/api/auth/login`,
+  `/api/auth/register`, `/api/auth/logout`, `/api/auth/forgot-password`,
+  `/api/auth/reset-password` ve `/static/…`.
 - Giriş yoksa API `401` döner, sayfalar `/login` adresine yönlendirir (`302`):
 
   ```json
@@ -90,11 +97,16 @@ Giriş gerektiren bir API'de veritabanına ulaşılamazsa giriş kontrolü `503`
 | GET | `/` | Evet (yoksa `/login`'e yönlendirir) | Hayır | Sohbet sayfası |
 | GET | `/login` | Hayır | Hayır | Giriş sayfası |
 | GET | `/register` | Hayır | Hayır | Kayıt sayfası |
-| GET | `/forgot-password` | Hayır | Hayır | Bilgilendirme sayfası (sıfırlama API'si yok) |
+| GET | `/forgot-password` | Hayır | Hayır | "Şifremi unuttum" formu |
+| GET | `/reset-password?token=…` | Hayır | Hayır | E-postadaki bağlantı: yeni şifre formu |
 | POST | `/api/auth/register` | Hayır | Evet | Hesap oluşturur ve giriş yapar |
 | POST | `/api/auth/login` | Hayır | Evet | Giriş yapar |
 | POST | `/api/auth/logout` | Hayır | Evet | Çıkış yapar |
+| POST | `/api/auth/forgot-password` | Hayır | Evet | Sıfırlama bağlantısı ister (hesap varlığını açığa vurmaz) |
+| POST | `/api/auth/reset-password` | Hayır | Evet | Bağlantıdaki token ile yeni şifreyi kaydeder |
+| POST | `/api/auth/activity` | Evet | Evet | Hareketsizlik zamanlayıcısı için hareket bildirir |
 | GET | `/api/auth/me` | Evet | Hayır | Giriş yapan kullanıcı |
+| DELETE | `/api/auth/me` | Evet | Evet | Şifre onayıyla hesabı, tüm sohbetleri ve mesajları siler |
 | GET | `/api/bootstrap` | Evet | Hayır | Belirti sözlüğü, CSRF token, oturum durumu |
 | POST | `/api/chat` | Evet | Evet | Serbest metin mesajı gönderir |
 | POST | `/api/evaluate` | Evet | Evet | Seçilen belirtilerle değerlendirme |
@@ -116,12 +128,14 @@ Giriş gerektiren bir API'de veritabanına ulaşılamazsa giriş kontrolü `503`
 Sohbet arayüzü (`templates/index.html`). Giriş yoksa `302` ile `/login`'e yönlendirir.
 Veritabanına ulaşılamazsa giriş sayfasını uyarıyla birlikte `503` ile gösterir.
 
-### GET /login · GET /register · GET /forgot-password
+### GET /login · GET /register · GET /forgot-password · GET /reset-password
 
-Giriş, kayıt ve "Şifremi unuttum" sayfaları (`templates/auth.html`). Sayfa,
+Giriş, kayıt, "Şifremi unuttum" ve yeni şifre sayfaları (`templates/auth.html`). Sayfa,
 CSRF token'ını `<meta name="csrf-token">` içinde taşır. Zaten giriş yapılmışsa `302`
-ile `/`'e yönlendirir. `/forgot-password` yalnızca bilgilendirme sayfasıdır; şifre
-sıfırlama API'si yoktur.
+ile `/`'e yönlendirir. Giriş formunda şifre alanının altında "Şifremi unuttum" bağlantısı
+vardır. `/reset-password?token=…` e-postadaki bağlantıdır; token formda gizli alan olarak
+taşınır ve kayıttaki şifre kuralları gösterilir. Hesap silindikten sonra `/login` bir kez
+"Hesabınız, tüm sohbetleriniz ve mesajlarınız kalıcı olarak silindi." notunu gösterir.
 
 ---
 
@@ -175,7 +189,9 @@ Yanıt `201`:
 { "email": "ayse@example.com", "password": "GuvenliSifre42", "remember": true }
 ```
 
-`remember` yalnızca JSON `true` ise oturum 30 gün sürer; aksi hâlde 12 saat sürer.
+`remember` ("E-postamı hatırla") yalnızca JSON `true` ise e-posta adresi 30 gün boyunca ayrı
+bir cookie'de (`medisense_email`, HttpOnly, SameSite=Strict) saklanır ve giriş formuna
+doldurulur; `true` değilse bu cookie silinir. Oturum süresini değiştirmez.
 Başarılı girişte oturum kimliği yenilenir.
 
 Yanıt `200`:
@@ -198,10 +214,73 @@ Yanıt `200`:
 
 ### POST /api/auth/logout
 
-Oturumu sonlandırır ve açık sohbeti kapatır. Gövde gerekmez. Veritabanı çalışmasa da
-çalışır, ancak CSRF token'ı yine gereklidir.
+Oturumu sonlandırır ve açık sohbeti kapatır. Gövde gerekmez; sayfanın hareketsizlik
+zamanlayıcısı `{"reason": "idle"}` gönderir, giriş sayfası da bu durumda hareketsizlik notunu
+gösterir. Veritabanı çalışmasa da çalışır, ancak CSRF token'ı yine gereklidir.
 
 Yanıt `200`: `{"message": "Çıkış yapıldı."}` · Hata: `403` (CSRF).
+
+### POST /api/auth/forgot-password
+
+Şifre sıfırlama bağlantısı ister. Hesap olsa da olmasa da **aynı yanıt** döner; böylece
+hangi e-postanın kayıtlı olduğu anlaşılmaz. Hesap arama ve e-posta gönderimi yanıttan
+sonra arka planda yapılır (yanıt süresi de hesabın varlığını göstermez).
+
+İstek: `{ "email": "ayse@example.com" }`
+
+- Hesap varsa 32 baytlık rastgele bir token üretilir. Veritabanına yalnızca SHA-256 özeti
+  yazılır (`password_reset_tokens.token_hash`). Token 30 dakika geçerlidir ve bir kez
+  kullanılabilir; yeni istek, aynı hesabın önceki kullanılmamış bağlantılarını geçersiz kılar.
+- Bağlantı: `APP_BASE_URL/reset-password?token=…`. `APP_BASE_URL` boşsa isteğin geldiği
+  adres kullanılır; yayında doldurulmalıdır.
+- E-posta `.env` içindeki SMTP ayarlarıyla gönderilir (`SMTP_HOST`, `SMTP_PORT`,
+  `SMTP_USER`, `SMTP_PASSWORD`, `SMTP_FROM`, `SMTP_SECURITY`; bkz. `.env.example`).
+  **`SMTP_HOST` boşsa (geliştirme modu)** e-posta gönderilmez; bağlantı yalnızca sunucu
+  terminaline yazdırılır. Bağlantı hiçbir zaman yanıtta dönmez.
+
+Yanıt `200`:
+
+```json
+{ "message": "Bu e-posta adresiyle kayıtlı bir hesap varsa şifre sıfırlama bağlantısı gönderildi. Bağlantı 30 dakika geçerlidir ve bir kez kullanılabilir." }
+```
+
+| Kod | Ne zaman |
+|---|---|
+| 200 | İstek alındı (hesap olsun olmasın) |
+| 400 | E-posta boş veya geçersiz biçimde (`field: "email"`) |
+| 403 | CSRF token eksik veya yanlış |
+| 429 | 15 dakika içinde aynı IP'den aynı e-postaya 3 veya aynı IP'den toplam 10 istek: `{"error": "Çok fazla sıfırlama isteği gönderildi. Lütfen 15 dakika sonra tekrar deneyin."}` |
+| 503 | Veritabanına ulaşılamıyor |
+
+### POST /api/auth/reset-password
+
+E-postadaki token ile yeni şifreyi kaydeder. Şifre kayıttaki kurallara uymalıdır
+(10–128 karakter, en az bir harf ve bir rakam, `password_confirm` ile aynı) ve Argon2id ile
+özetlenir. Token'ın kontrolü ve "kullanıldı" işareti tek SQL güncellemesinde yapılır; aynı
+bağlantı ikinci kez kullanılamaz.
+
+İstek:
+
+```json
+{ "token": "Vb0x…(43 karakter)", "password": "YeniSifre2026", "password_confirm": "YeniSifre2026" }
+```
+
+Yanıt `200`: `{"message": "Şifreniz değiştirildi. Yeni şifrenizle giriş yapabilirsiniz."}`
+
+| Kod | Ne zaman |
+|---|---|
+| 200 | Şifre değişti, token kullanılmış olarak işaretlendi |
+| 400 | Şifre kurala uymuyor (`field` ile) veya `{"error": "Bu sıfırlama bağlantısı geçersiz, kullanılmış veya süresi dolmuş. Yeni bir bağlantı isteyin."}` |
+| 403 | CSRF token eksik veya yanlış |
+| 429 | Aynı IP'den 15 dakikada 20 geçersiz token denemesi |
+| 503 | Veritabanına ulaşılamıyor |
+
+### POST /api/auth/activity
+
+Sayfadaki kullanıcı hareketini bildirir; oturumun son hareket zamanını yeniler. Gövde
+gerekmez, CSRF token'ı gereklidir.
+
+Yanıt `200`: `{"ok": true}` · Hata: `401` (giriş yok veya oturum hareketsizlikten kapandı), `403` (CSRF).
 
 ### GET /api/auth/me
 
@@ -212,6 +291,31 @@ Yanıt `200`:
 ```
 
 Hata: `401` (giriş yok).
+
+### DELETE /api/auth/me
+
+Hesabı siler. Şifre yeniden istenir. `users` satırı silinince sohbetler (`chat_sessions`),
+mesajlar (`chat_messages`) ve sıfırlama token'ları `ON DELETE CASCADE` ile birlikte silinir.
+Ardından oturum kapatılır ve "E-postamı hatırla" cookie'si silinir; arayüz giriş sayfasına döner.
+CSRF token'ı gereklidir. Arayüzde: kullanıcı kutusundaki "Hesabımı sil" düğmesi; onay
+penceresi neyin silineceğini yazar ve şifre ister.
+
+İstek: `{ "password": "GuvenliSifre42" }`
+
+Yanıt `200`:
+
+```json
+{ "message": "Hesabınız, tüm sohbetleriniz ve mesajlarınız kalıcı olarak silindi.", "redirect": "/login" }
+```
+
+| Kod | Ne zaman |
+|---|---|
+| 200 | Hesap ve bağlı bütün kayıtlar silindi, oturum kapandı |
+| 400 | Şifre boş (`field: "password"`) |
+| 401 | Giriş yok (`login_required: true`) ya da `{"field": "password", "error": "Şifre hatalı. Hesabınız silinmedi."}` (bu durumda `login_required` yoktur) |
+| 403 | CSRF token eksik veya yanlış |
+| 429 | Çok fazla yanlış şifre (girişle aynı sınır) |
+| 503 | Veritabanına ulaşılamıyor; hesap silinmedi |
 
 ---
 

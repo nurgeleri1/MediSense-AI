@@ -56,6 +56,36 @@ python -B -m unittest discover -s health_web -p "test_*.py" -v
 
 Testler gerçek veritabanına bağlanmaz; bellek içi bir depo kullanır.
 
+## Model değerlendirmesi
+
+```powershell
+python -m health_web.model_eval          # yaklaşık 2-3 dakika
+python -m health_web.model_eval --no-cv  # 5 katlı çapraz doğrulama olmadan, daha hızlı
+```
+
+Betik uygulamanın kullandığı modeli (`health_web/models_102/logistic_regression.joblib`)
+değiştirmeden ölçer. Test seti, eğitim betiği `train_medisense_102.py` ile aynı fonksiyon
+ve aynı seed (42) kullanılarak yeniden kurulur; yani eğitimde ayrılan test setinin aynısıdır.
+Sonuçlar `reports/model_eval_YYYY-MM-DD.md` dosyasına, karışıklık matrisleri aynı klasöre
+PNG olarak yazılır.
+
+Raporu okurken:
+
+- **Doğruluk / makro F1 / ağırlıklı F1:** ayrılmış test setinde. Makro F1 her hastalığa
+  eşit ağırlık verir; küçük sınıflardaki zayıflığı daha iyi gösterir.
+- **İlk 3 doğruluğu:** doğru hastalık modelin ilk üç adayı arasında mı? Uygulama en fazla
+  üç aday gösterdiği için bu ölçüt arayüze en yakın olanıdır.
+- **Taban çizgisi:** her zaman en sık sınıfı söyleyen model. Model bunu ne kadar aşıyorsa
+  o kadar şey öğrenmiştir.
+- **5 katlı çapraz doğrulama:** aynı ayarlarla 5 yeni model eğitilir; düşük standart sapma
+  sonucun tek bir bölmeye bağlı olmadığını gösterir.
+- **Az belirtiyle test:** her test örneğinde yalnız 2, 3 veya 4 belirti bırakılır.
+  Kullanıcılar sohbette genelde az belirti yazdığı için bu satırlar gerçek kullanıma daha yakındır.
+- **En kötü 15 hastalık ve karıştırılan çiftler:** modelin hangi hastalıkları ayıramadığını
+  gösterir (örneğin böbrek taşı ve böbrek enfeksiyonu).
+- **Sınırlamalar:** veri sentetiktir. Yüksek test doğruluğu gerçek hastalardaki başarıyı
+  göstermez; bu bir klinik doğrulama değildir.
+
 ## Klasör yapısı
 
 | Yol | İçerik |
