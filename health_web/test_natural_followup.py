@@ -38,7 +38,8 @@ class NaturalFollowupTests(unittest.TestCase):
             with self.subTest(text=text):self.assertEqual(extract(text,'muscle_pain')['facts'],facts)
 
     def test_two_turn_regression_updates_evidence_and_advances_question(self):
-        first=self.send(FIRST)
+        self.send(FIRST)
+        first=self.send('Hayır')  # grouped fever red-flag question first (step C)
         self.assertEqual(first['chat']['active_question'],'muscle_pain')
         self.assertEqual(first['message']['questions'][0]['text'],'Kaslarınızda ağrı var mı?')
         target=(recommend.__module__.rsplit('.',1)[0]+'.conversation.recommend') if '.' in recommend.__module__ else 'conversation.recommend'
@@ -85,7 +86,8 @@ class NaturalFollowupTests(unittest.TestCase):
         self.assertEqual(ids.count('muscle_pain'),1);self.assertEqual(ids.count('fatigue'),1)
 
     def test_question_reason_is_separate_from_text(self):
-        message=self.send(FIRST)['message'];q=message['questions'][0]
+        self.send(FIRST)
+        message=self.send('Hayır')['message'];q=message['questions'][0]  # after the fever red-flag question
         self.assertTrue(q['reason']);self.assertTrue(q['related_conditions'])
         self.assertNotIn(q['reason'],q['text']);self.assertNotIn(q['reason'],message['text'])
 

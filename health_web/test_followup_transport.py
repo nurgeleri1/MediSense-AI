@@ -124,7 +124,9 @@ class FollowupTransportTests(unittest.TestCase):
                     req=urllib.request.Request(base+'/api/chat',data=json.dumps({'message':text}).encode(),
                         headers={'Content-Type':'application/json','X-CSRF-Token':csrf})
                     with client.open(req) as response:return json.load(response)
-                first=send(FIRST);second=send(answer);third=send('Hayır')
+                send(FIRST)
+                first=send('Hayır')  # grouped fever red-flag question first (step C)
+                second=send(answer);third=send('Hayır')
                 self.assertEqual(first['chat']['active_question'],'muscle_pain')
                 for result in (second,third):
                     facts={f['id']:f['value'] for f in result['chat']['observations']}
@@ -141,7 +143,7 @@ class FollowupTransportTests(unittest.TestCase):
                     self.assertTrue(third['message']['recommendations']['care'])
                 self.assertNotEqual(second['chat']['active_question'],'muscle_pain')
                 self.assertEqual(len({e['session_hash'] for e in events[start:]}),1)
-                self.assertEqual(len(events[start:]),3)
+                self.assertEqual(len(events[start:]),4)  # + the fever red-flag answer (step C)
                 self.assertTrue(all(e['csrf_present'] and e['status']==200 for e in events[start:]))
                 proofs.append(dict(answer=answer,events=events[start:],observations=second['chat']['observations']))
         # Proof is written to the system temp folder; the tracked report in the repo is not changed.

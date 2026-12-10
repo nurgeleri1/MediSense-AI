@@ -121,6 +121,8 @@ ABDOMINAL = 'Karnım ağrıyor ve midem bulanıyor.'
 def completed_chat():
     chat = new_conversation()
     respond(chat, FIRST, suggest)
+    assert chat['pending'] == 'fever_red_flags', chat['pending']  # grouped fever red flags first (step C)
+    respond(chat, 'Hayır', suggest)
     assert chat['pending'] == 'muscle_pain', chat['pending']
     message = respond(chat, 'Evet', suggest)
     assert message['assessment_complete'] and chat['pending'] is None, message['text'][:200]
@@ -158,6 +160,7 @@ class ClosingAfterCompletedAssessmentTests(unittest.TestCase):
     def test_closing_word_before_completion_still_answers_the_open_question(self):
         chat = new_conversation()
         respond(chat, FIRST, suggest)
+        respond(chat, 'Hayır', suggest)  # grouped fever red-flag question first (step C)
         self.assertEqual(chat['pending'], 'muscle_pain')
         message = respond(chat, 'Hayır', suggest)
         self.assertNotEqual(message['text'], CLOSING_REPLY)

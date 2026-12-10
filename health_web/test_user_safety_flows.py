@@ -124,6 +124,7 @@ class UserSafetyFlows(unittest.TestCase):
     def test_new_symptom_reopens_consistently(self):
         chat = new_conversation()
         respond(chat, 'Boğazım ağrıyor, ateşim var, kendimi çok halsiz hissediyorum.', suggest)
+        respond(chat, 'Hayır', suggest)  # grouped fever red-flag question first (step C)
         respond(chat, 'Evet', suggest)
         self.assertTrue(chat['finalized'])
         message = respond(chat, 'Başım dönüyor.', suggest)
@@ -137,7 +138,9 @@ class UserSafetyFlows(unittest.TestCase):
             doctor=[dict(text='Üç gün sürerse doktora başvurun.'),
                     dict(text='On gün düzelmezse doktora başvurun.')]))
         text = '\n'.join(s['text'] for s in sections)
-        self.assertEqual(text.count('doktora başvurun'), 1)
+        # 2026-12-09 (user decision): each recommendation keeps its own action on its own bullet.
+        self.assertEqual(text.count('doktora başvurun'), 2)
+        self.assertNotIn(';', text)
         for item in ('Üç gün', 'On gün', '112'):self.assertIn(item, text)
 
 

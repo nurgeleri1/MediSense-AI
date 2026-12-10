@@ -89,7 +89,8 @@ class ResponseCompactionTests(unittest.TestCase):
         sections=advice_sections(recommendations)
         doctor=next(s for s in sections if s['title']=='Ne Zaman Doktora Başvurmalısınız?')
         alarm=next(s for s in sections if s['title']=='Acil Durum Belirtileri')
-        self.assertLessEqual(len(doctor['text'].splitlines()),3)
+        # 2026-12-09 (user decision): one bullet per recommendation, never merged into three lines.
+        self.assertEqual(len(doctor['text'].splitlines()),5)
         for text in doctors:self.assertIn(text,doctor['text'])
         for text in warnings:self.assertIn(text,alarm['text'])
 

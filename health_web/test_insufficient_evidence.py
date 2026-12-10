@@ -66,8 +66,9 @@ class DizzinessConversationTests(unittest.TestCase):
         asked = [q['id'] for m in messages for q in m.get('questions', [])]
         self.assertEqual(len(asked), len(set(asked)))  # nothing asked twice
         self.assertEqual(asked.count(dizziness_safety.KEY), 1)
-        self.assertEqual(asked.index(dizziness_safety.KEY), 1)  # after the first discriminator
-        self.assertNotEqual(asked[0], dizziness_safety.KEY)
+        # Step C: the grouped red-flag question is asked on the first turn, before any discriminator.
+        self.assertEqual(asked.index(dizziness_safety.KEY), 0)
+        self.assertEqual(asked[0], dizziness_safety.KEY)
         self.assertLessEqual(chat['followup_count'], 5)
         self.assertEqual(chat['followup_count'], len(asked) - 1)  # safety question not counted
         # The supported candidate's own documented discriminator is asked.
@@ -75,8 +76,7 @@ class DizzinessConversationTests(unittest.TestCase):
 
     def test_red_flag_yes_goes_to_emergency(self):
         chat = new_conversation()
-        respond(chat, EXAMPLE, suggest)
-        respond(chat, 'Hayır', suggest)
+        respond(chat, EXAMPLE, suggest)  # the red-flag question is asked first (step C)
         self.assertEqual(chat['pending'], dizziness_safety.KEY)
         engine = Mock(side_effect=AssertionError('Emergency must precede the model'))
         message = respond(chat, 'Evet', engine)
@@ -88,8 +88,7 @@ class DizzinessConversationTests(unittest.TestCase):
 
     def test_red_flag_unknown_is_not_repeated_and_stays_visible(self):
         chat = new_conversation()
-        respond(chat, EXAMPLE, suggest)
-        respond(chat, 'Hayır', suggest)
+        respond(chat, EXAMPLE, suggest)  # the red-flag question is asked first (step C)
         message = respond(chat, 'Bilmiyorum', suggest)
         self.assertEqual(chat['triage'][dizziness_safety.KEY], 'bilmiyorum')
         self.assertIn('112', message['text'])
@@ -125,11 +124,14 @@ class DizzinessConversationTests(unittest.TestCase):
     def test_yes_to_documented_discriminator_reaches_existing_glucose_safety(self):
         chat = new_conversation()
         respond(chat, EXAMPLE, suggest)
+        respond(chat, 'Hayır', suggest)  # merged dizziness/blood-sugar red-flag question (step C)
         self.assertEqual(chat['pending'], 'trembling')
         message = respond(chat, 'Evet', suggest)
         self.assertEqual(chat['facts']['trembling'], 'var')
-        # Dizziness + trembling is the existing hypoglycaemia safety cluster.
-        self.assertEqual(message['questions'][0]['id'], 'hypo_red_flags')
+        # Dizziness + trembling is the existing hypoglycaemia safety cluster; its red flags were
+        # answered in the merged question, so the glucose sequence starts with the diabetes question.
+        self.assertEqual(chat['triage']['hypo_red_flags'], 'yok')
+        self.assertEqual(message['questions'][0]['id'], 'hypo_diabetes')
 
 
 if __name__ == '__main__':

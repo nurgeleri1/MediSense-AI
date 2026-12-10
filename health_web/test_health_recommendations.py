@@ -110,7 +110,9 @@ class RecommendationTests(unittest.TestCase):
 
     def test_followup_answer_recomputes_even_when_candidate_list_is_stable(self):
         client=create_app().test_client();csrf=client.get('/api/bootstrap').json['csrf_token']
-        first=client.post('/api/chat',json={'message':'Boğazım ağrıyor, ateşim var, halsizim.'},headers={'X-CSRF-Token':csrf}).json
+        client.post('/api/chat',json={'message':'Boğazım ağrıyor, ateşim var, halsizim.'},headers={'X-CSRF-Token':csrf})
+        # Grouped fever red-flag question first (step C); the follow-up question comes after it.
+        first=client.post('/api/chat',json={'message':'Hayır'},headers={'X-CSRF-Token':csrf}).json
         self.assertTrue(first['message']['questions'])
         q=first['chat']['active_question']
         second=client.post('/api/chat',json={'message':'Emin değilim'},headers={'X-CSRF-Token':csrf}).json

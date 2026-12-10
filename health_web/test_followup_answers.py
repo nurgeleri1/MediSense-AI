@@ -83,13 +83,21 @@ class SharedAnswerFlowTests(unittest.TestCase):
 
     def test_unknown_active_reply_is_clarified_without_increment(self):
         chat=self.pending_cough()
-        for reply in ('Tam anlatamıyorum','Ne diyeceğimi bilemedim','Garip bir şey'):
-            message=respond(chat,reply,suggest)
-            self.assertEqual(message['status'],'clarification')
-            self.assertEqual(chat['pending'],'cough')
-            self.assertEqual(chat['followup_count'],1)
-            self.assertNotIn('cough',chat['facts'])
-            self.assertFalse(snapshot(chat)['assessment_complete'])
+        # One clarification per question: the first unclear reply is clarified...
+        message=respond(chat,'Tam anlatamıyorum',suggest)
+        self.assertEqual(message['status'],'clarification')
+        self.assertEqual(chat['pending'],'cough')
+        self.assertEqual(chat['followup_count'],1)
+        self.assertNotIn('cough',chat['facts'])
+        self.assertFalse(snapshot(chat)['assessment_complete'])
+        # ...the second is recorded as unknown (never "yok") and the next question follows.
+        message=respond(chat,'Ne diyeceğimi bilemedim',suggest)
+        self.assertNotEqual(message['status'],'clarification')
+        self.assertEqual(chat['facts']['cough'],'bilmiyorum')
+        self.assertNotEqual(chat['pending'],'cough')
+        self.assertNotIn('cough',[q.get('id') for q in message['questions']])
+        self.assertEqual(chat['followup_count'],2)
+        self.assertFalse(snapshot(chat)['assessment_complete'])
 
     def test_unanswered_question_does_not_drop_additional_fever(self):
         chat=self.pending_cough()

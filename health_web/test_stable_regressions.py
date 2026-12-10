@@ -93,7 +93,10 @@ class StableChatRegressions(unittest.TestCase):
         result = self.send(GI_MESSAGE)
         facts = self.observations(result)
         expected = {'abdominal_pain', 'diarrhoea', 'nausea', 'vomiting'}
-        self.assertEqual({k for k, v in facts.items() if v == 'var'}, expected)
+        # 2026-12-09: the reported abdominal pain lasts "since last night", so the catalog's
+        # "pain longer than half an hour" anchor is answered from that duration (never asked).
+        self.assertEqual({k for k, v in facts.items() if v == 'var'}, expected | {'pain_over_half_hour'})
+        expected = expected | {'pain_over_half_hour'}
         self.engine.assert_called_once_with(sorted(expected), negative=[], uncertain=[],
                                             model_name='logistic_regression')
         raw = self.assert_consistent_assessment(result)
@@ -231,7 +234,8 @@ class StableChatRegressions(unittest.TestCase):
             result = self.send('Hayır')
             self.assertEqual(self.observations(result)[token], 'yok')
         self.assertTrue(result['message']['assessment_complete'])
-        self.assertLessEqual(result['chat']['followup_count'], 2)
+        # 2026-12-08 (user approved): a reported cough adds the key questions fever + breathlessness.
+        self.assertLessEqual(result['chat']['followup_count'], 3)
         self.assertLessEqual(result['chat']['followup_count'], 5)
 
 

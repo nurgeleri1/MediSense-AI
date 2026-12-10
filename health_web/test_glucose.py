@@ -22,6 +22,9 @@ class GlucoseContextTests(unittest.TestCase):
     def start(self):
         chat=new_conversation()
         message=respond(chat,FIRST,suggest)
+        # Step C: the merged dizziness/blood-sugar red-flag question comes first (not counted).
+        self.assertEqual(message['questions'][0]['id'],'dizziness_red_flags')
+        message=respond(chat,'Hayır yok',suggest)
         self.assertEqual(message['questions'][0]['id'],'trembling')
         return chat
 
@@ -43,23 +46,22 @@ class GlucoseContextTests(unittest.TestCase):
         message=respond(chat,'Ayrıca terliyorum ve kendimi çok halsiz hissediyorum.',suggest)
         for token in ('dizziness','nausea','trembling','sweating','fatigue'):
             self.assertEqual(chat['facts'][token],'var')
-        self.assertEqual(message['questions'][0]['id'],'hypo_red_flags')
+        # The red flags were answered in the merged first question; the pending glucose question stays.
+        self.assertEqual(message['questions'][0]['id'],'hypo_diabetes')
         self.assertEqual(chat['followup_count'],count)
         self.assertFalse(snapshot(chat)['assessment_complete'])
 
     def test_context_precedes_respiratory_questions_and_is_not_model_input(self):
         chat=self.start()
         respond(chat,'Evet var',suggest)
-        respond(chat,'Terliyorum ve halsizim.',suggest)
         engine=Mock(wraps=suggest)
-        message=respond(chat,'Hayır yok',engine)
+        message=respond(chat,'Terliyorum ve halsizim.',engine)
         for key,answer in [('hypo_diabetes','Hayır yok'),('hypo_meal','Evet var'),
                            ('hypo_glucose','Bilmiyorum')]:
             self.assertEqual(message['questions'][0]['id'],key)
             message=respond(chat,answer,engine)
             self.assertIn(key,chat['context'])
-        # Dizziness red-flag safety question follows the glucose sequence (not counted).
-        message=respond(chat,'Hayır',engine)
+        # The dizziness red-flag question was answered first (step C), so nothing follows the reading.
         for call in engine.call_args_list:
             supplied=set(call.args[0])|set(call.kwargs['negative'])|set(call.kwargs['uncertain'])
             self.assertFalse(any(t.startswith('hypo_') for t in supplied))
@@ -96,17 +98,19 @@ class GlucoseContextTests(unittest.TestCase):
         engine.assert_not_called()
 
     def test_uncertain_red_flags_remain_unresolved_not_positive(self):
-        chat=self.start()
-        respond(chat,'Evet var',suggest)
-        message=respond(chat,'Bilmiyorum',suggest)
+        chat=new_conversation()
+        respond(chat,FIRST,suggest)
+        message=respond(chat,'Bilmiyorum',suggest)  # to the merged red-flag question
         self.assertEqual(chat['triage']['hypo_red_flags'],'bilmiyorum')
-        self.assertEqual(message['status'],'safety_clarification')
-        self.assertEqual(message['questions'][0]['id'],'hypo_red_flags')
+        self.assertNotEqual(message['status'],'emergency')  # unresolved, never positive
+        # Step C rule: the 112 advice is shown once and the question is not re-asked.
+        self.assertIn('112',message['text'])
+        self.assertNotIn('hypo_red_flags',[q['id'] for q in message['questions']])
         self.assertFalse(snapshot(chat)['assessment_complete'])
 
     def test_measured_value_kept_with_units_without_fabricating_feature(self):
         chat=self.start()
-        for answer in ('Evet var','Hayır yok','Hayır yok','Hayır yok'):
+        for answer in ('Evet var','Hayır yok','Hayır yok'):  # trembling, diabetes, meal
             respond(chat,answer,suggest)
         self.assertEqual(chat['pending'],'hypo_glucose')
         respond(chat,'Kan şekerim 90 mg/dl',suggest)
@@ -133,20 +137,20 @@ class GlucoseFinalSafetyTests(unittest.TestCase):
     def start(self):
         chat=new_conversation()
         respond(chat,'Başım dönüyor ve midem bulanıyor.',suggest)
-        respond(chat,'Evet var',suggest)
-        message=respond(chat,'Hayır yok',suggest)
+        respond(chat,'Hayır yok',suggest)  # merged red-flag question first (step C)
+        message=respond(chat,'Evet var',suggest)  # trembling
         self.assertEqual(chat['pending'],'hypo_diabetes')
         return chat,message
 
     def test_full_flow_separates_history_and_keeps_unknown_measurement_in_final(self):
         chat,_=self.start()
         message=respond(chat,'Evet var',suggest)
-        self.assertEqual(chat['pending'],'hypo_medication')
+        # With diabetes the reading is asked next, before medicine and meal.
+        self.assertEqual(chat['pending'],'hypo_glucose')
         self.assertNotIn('hypo_medication',chat['context'])
-        for answer in ('Evet var','Evet var','Bilmiyorum'):
+        for answer in ('Bilmiyorum','Evet var','Evet var'):
             message=respond(chat,answer,suggest)
-        # Dizziness red-flag safety question follows the glucose sequence (not counted).
-        message=respond(chat,'Hayır',suggest)
+        # The dizziness red-flag question was answered first (step C): the meal answer ends it.
         self.assertEqual(chat['followup_count'],5)
         self.assertEqual(chat['context']['hypo_meal'],'var')
         self.assertEqual(chat['context']['hypo_glucose'],'bilmiyorum')
@@ -188,7 +192,7 @@ class GlucoseFinalSafetyTests(unittest.TestCase):
 
     def test_denied_meal_is_preserved_without_erasing_diabetes_risk(self):
         chat,_=self.start()
-        for answer in ('Evet var','Hayır yok','Hayır yok','Bilmiyorum'):
+        for answer in ('Evet var','Bilmiyorum','Hayır yok','Hayır yok'):
             message=respond(chat,answer,suggest)
         self.assertEqual(chat['context']['hypo_medication'],'yok')
         self.assertEqual(chat['context']['hypo_meal'],'yok')

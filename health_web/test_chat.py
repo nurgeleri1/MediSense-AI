@@ -123,7 +123,8 @@ class ChatTests(unittest.TestCase):
     def test_unknown_expression_asks_clarification_without_fact(self):
         data=self.send('İçimde garip bir pırpır var.')
         self.assertEqual(data['chat']['observations'],[])
-        self.assertIn('kastediyorsunuz',data['message']['text'])
+        # 2026-12-09: "anlayamadım, biraz açar mısınız" with a question about the body area.
+        self.assertIn('anlayamadım',data['message']['text'])
 
     def test_refresh_and_reset(self):
         data=self.send('Başım ağrıyor.')

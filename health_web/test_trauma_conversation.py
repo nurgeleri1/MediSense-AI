@@ -186,8 +186,11 @@ class TraumaConversationTests(unittest.TestCase):
         message = respond(chat, 'Pardon, düşmedim', suggest)
         self.assertEqual(chat['facts']['recent_injury'], 'yok')
         self.assertFalse(trauma_safety.active(chat['facts'], chat['context']))
-        # Outside the injury flow the existing generic line is unchanged.
-        self.assertIn(NO_CARE, message['text'])
+        # Outside the injury flow no injury self-care or injury questions remain. (2026-12-08, user
+        # approved: ankle pain now also counts as joint pain, so joint candidates and a joint question
+        # may follow instead of the former generic "no verified home care" line.)
+        self.assertNotIn(trauma_safety.self_care(), message['text'])
+        self.assertNotIn(trauma_safety.candidate_note(), message['text'])
         self.assertFalse(any((q.get('context_key') or '').startswith('trauma_') for q in message['questions']))
 
     def test_followup_limit_is_kept(self):
