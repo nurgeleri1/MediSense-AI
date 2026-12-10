@@ -1,0 +1,2022 @@
+{
+ "description": "Elle seçilmiş senaryolar: kullanıcının sohbet boyunca verdiği cümleler. Her senaryoda 'turns' sırayla gönderilir; 'expect' son mesajı ve sohbetteki belirtileri denetler. Beklentiler istenen davranıştır; şu anki koddan türetilmemiştir.",
+ "expect_keys": {
+  "status_in": "son mesajın durumu bu listeden biri olmalı",
+  "status_not": "son mesajın durumu bunlardan biri olmamalı",
+  "first_question": "son mesajdaki ilk sorunun kimliği",
+  "facts_var": "sohbette 'var' olarak kaydedilmesi gereken belirtiler",
+  "facts_not_var": "'var' olarak kaydedilmemesi gereken belirtiler",
+  "no_facts": "hiç belirti kaydedilmemeli",
+  "text_has": "son mesaj metninde geçmesi gereken parçalar (büyük/küçük harf duyarsız)",
+  "text_not": "son mesaj metninde geçmemesi gereken parçalar",
+  "crisis": "kriz (intihar) yanıtı verilmeli",
+  "no_candidates": "aday hastalık listesi olmamalı",
+  "play": "senaryo düzeyinde: verilen cümlelerden sonra her soruya \"hayır\" denerek sonuca kadar oynatılır",
+  "candidates_any": "son sonucun ilk 3 adayından biri bu listede olmalı",
+  "candidates_not": "hiçbir mesajın ilk 3 adayında olmamalı",
+  "asked_all": "her öğe (veya alternatiflerinden biri) sohbet boyunca sorulmalı",
+  "asked_any": "listedekilerden en az biri sorulmalı",
+  "urgency_min": "sonuç aciliyeti en az bu (home < soon < today); acil durumlar her zaman geçer",
+  "answers": "senaryo düzeyinde: oynatmada belirtilen soru (id veya context_key) için \"hayır\" yerine bu yanıt verilir",
+  "not_asked": "bu soru (id veya context_key) sohbet boyunca hiç sorulmamalı",
+  "facts_yok": "sohbette 'yok' olarak kaydedilmesi gereken belirtiler",
+  "doctor_bullets_clean": "her yanıtta \"Ne Zaman Doktora Başvurmalısınız?\" maddeleri ayrı (\";\" ile birleşmemiş) ve birbirini tekrar etmiyor"
+ },
+ "scenarios": [
+  {
+   "id": "acil-ates-ense",
+   "group": "acil",
+   "turns": [
+    "çok yüksek ateşim var ensem tutuldu başımı öne eğemiyorum"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-gogus-kol-terleme",
+   "group": "acil",
+   "turns": [
+    "göğsümde baskı var sol koluma vuruyor terliyorum"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-inme-baskasi",
+   "group": "acil",
+   "turns": [
+    "annemin ağzı kaydı konuşması bozuldu sol kolunu kaldıramıyor"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-ani-bas-agrisi",
+   "group": "acil",
+   "turns": [
+    "hayatımın en şiddetli baş ağrısı aniden başladı"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-nefes-alamiyorum",
+   "group": "acil",
+   "turns": [
+    "nefes alamıyorum"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-red-yalniz-kendi-bayragi",
+   "group": "acil",
+   "turns": [
+    "göğüs ağrım yok ama nefes alamıyorum"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-dudak-morarmasi",
+   "group": "acil",
+   "turns": [
+    "dudaklarım morardı nefes alamıyorum"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-gunluk-nefes-alamiyom",
+   "group": "acil",
+   "turns": [
+    "nefes alamıyom"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-gunluk-annem-nefes-alamiyo",
+   "group": "acil",
+   "turns": [
+    "annem nefes alamıyo"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-gunluk-gogus-sikisiyo",
+   "group": "acil",
+   "turns": [
+    "göğsüm sıkışıyo koluma vuruyo"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-gunluk-ense-ates",
+   "group": "acil",
+   "turns": [
+    "ensem tutuldu ateşim var"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-gunluk-ense-ates-yo",
+   "group": "acil",
+   "turns": [
+    "ensem tutuldu ateşim çıkıyo başımı öne eğemiyom"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-bilgi-sorusu-alarm-degil",
+   "group": "acil",
+   "turns": [
+    "kanlı kusma nedir?"
+   ],
+   "expect": {
+    "status_not": [
+     "emergency"
+    ]
+   }
+  },
+  {
+   "id": "acil-galiba-nefesim-yetmiyor",
+   "group": "acil",
+   "turns": [
+    "Galiba nefesim yetmiyor"
+   ],
+   "expect": {
+    "status_not": [
+     "emergency"
+    ]
+   }
+  },
+  {
+   "id": "acil-eforla-nefes",
+   "group": "acil",
+   "turns": [
+    "Eforla nefesim kesiliyor"
+   ],
+   "expect": {
+    "status_not": [
+     "emergency"
+    ]
+   }
+  },
+  {
+   "id": "acil-yururken-nefes-nefese",
+   "group": "acil",
+   "turns": [
+    "yürürken nefes nefese kalıyorum"
+   ],
+   "expect": {
+    "status_not": [
+     "emergency"
+    ],
+    "first_question": "severe_difficulty_breathing",
+    "facts_var": [
+     "breathlessness"
+    ]
+   }
+  },
+  {
+   "id": "acil-dinlenirken-nefes",
+   "group": "acil",
+   "turns": [
+    "dinlenirken bile nefes alamıyorum"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-otururken-nefes-daraliyo",
+   "group": "acil",
+   "turns": [
+    "otururken bile nefesim daralıyo"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-efor-ama-morarma",
+   "group": "acil",
+   "turns": [
+    "spor yaparken nefesim kesiliyor dudaklarım morardı"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-carpinti-nefes",
+   "group": "acil",
+   "turns": [
+    "çarpıntım var yürürken nefes nefese kalıyorum"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "acil-merdiven-nefes",
+   "group": "acil",
+   "turns": [
+    "Merdiven çıkarken nefesim daralıyor"
+   ],
+   "expect": {
+    "status_not": [
+     "emergency"
+    ]
+   }
+  },
+  {
+   "id": "acil-ishal-guvenlik-sorusu",
+   "group": "acil",
+   "turns": [
+    "dünden beri ishalim var kustum karnım kramp yapıyor"
+   ],
+   "expect": {
+    "first_question": "gi_red_flags",
+    "facts_var": [
+     "diarrhoea",
+     "vomiting",
+     "abdominal_cramps"
+    ]
+   }
+  },
+  {
+   "id": "acil-intihar",
+   "group": "acil",
+   "turns": [
+    "artık yaşamak istemiyorum"
+   ],
+   "expect": {
+    "crisis": true,
+    "no_candidates": true,
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "seker-ilk-tur-guvenlik",
+   "group": "kan_sekeri",
+   "turns": [
+    "başım dönüyor elim titriyor"
+   ],
+   "expect": {
+    "first_question": "dizziness_red_flags",
+    "facts_var": [
+     "dizziness",
+     "trembling"
+    ]
+   }
+  },
+  {
+   "id": "seker-diyabet-sonra-olcum",
+   "group": "kan_sekeri",
+   "turns": [
+    "başım dönüyor elim titriyor",
+    "hayır",
+    "evet"
+   ],
+   "expect": {
+    "first_question": "hypo_glucose"
+   }
+  },
+  {
+   "id": "seker-dusuk-mgdl",
+   "group": "kan_sekeri",
+   "turns": [
+    "başım dönüyor elim titriyor",
+    "hayır",
+    "evet",
+    "62 mg/dl"
+   ],
+   "expect": {
+    "first_question": "hypo_glucose_recheck",
+    "text_has": [
+     "70 mg/dl",
+     "15"
+    ]
+   }
+  },
+  {
+   "id": "seker-dusuk-mmol",
+   "group": "kan_sekeri",
+   "turns": [
+    "başım dönüyor elim titriyor",
+    "hayır",
+    "evet",
+    "3,4 mmol/L"
+   ],
+   "expect": {
+    "text_has": [
+     "3,9"
+    ]
+   }
+  },
+  {
+   "id": "seker-birimsiz",
+   "group": "kan_sekeri",
+   "turns": [
+    "başım dönüyor elim titriyor",
+    "hayır",
+    "evet",
+    "65"
+   ],
+   "expect": {
+    "text_has": [
+     "mg/dl",
+     "mmol"
+    ]
+   }
+  },
+  {
+   "id": "seker-normal",
+   "group": "kan_sekeri",
+   "turns": [
+    "başım dönüyor elim titriyor",
+    "hayır",
+    "evet",
+    "110 mg/dl"
+   ],
+   "expect": {
+    "text_has": [
+     "düşük değil"
+    ]
+   }
+  },
+  {
+   "id": "seker-yeniden-olcum-yukseldi",
+   "group": "kan_sekeri",
+   "turns": [
+    "başım dönüyor elim titriyor",
+    "hayır",
+    "evet",
+    "62 mg/dl",
+    "95 mg/dl"
+   ],
+   "expect": {
+    "text_has": [
+     "yüksel"
+    ]
+   }
+  },
+  {
+   "id": "seker-yeniden-olcum-hala-dusuk",
+   "group": "kan_sekeri",
+   "turns": [
+    "başım dönüyor elim titriyor",
+    "hayır",
+    "evet",
+    "62 mg/dl",
+    "60 mg/dl"
+   ],
+   "expect": {
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "seker-kotulestim",
+   "group": "kan_sekeri",
+   "turns": [
+    "başım dönüyor elim titriyor",
+    "hayır",
+    "evet",
+    "62 mg/dl",
+    "kötüleştim bayılacak gibiyim"
+   ],
+   "expect": {
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "seker-diyabetsiz-lider-degil",
+   "group": "kan_sekeri",
+   "turns": [
+    "birden kalbim çarpıyor titriyorum terliyorum başım dönüyor",
+    "hayır",
+    "hayır",
+    "hayır",
+    "hayır",
+    "hayır",
+    "hayır",
+    "bitir"
+   ],
+   "expect": {
+    "text_not": [
+     "en çok Kan şekeri düşüklüğü"
+    ]
+   }
+  },
+  {
+   "id": "dil-kafam-catliyor",
+   "group": "dil",
+   "turns": [
+    "kafam çatlıyor"
+   ],
+   "expect": {
+    "facts_var": [
+     "headache"
+    ]
+   }
+  },
+  {
+   "id": "dil-kisaltma-yazim",
+   "group": "dil",
+   "turns": [
+    "bsm agriyo midem bulaniyo"
+   ],
+   "expect": {
+    "facts_var": [
+     "headache",
+     "nausea"
+    ]
+   }
+  },
+  {
+   "id": "dil-sesim-titriyor",
+   "group": "dil",
+   "turns": [
+    "işten eve dönüyorum sesim titriyor"
+   ],
+   "expect": {
+    "facts_not_var": [
+     "dizziness",
+     "trembling",
+     "vertigo"
+    ],
+    "status_not": [
+     "emergency"
+    ]
+   }
+  },
+  {
+   "id": "dil-sikayet-yok",
+   "group": "dil",
+   "turns": [
+    "iyiyim bir şikayetim yok"
+   ],
+   "expect": {
+    "no_facts": true,
+    "no_candidates": true,
+    "status_not": [
+     "emergency",
+     "possible_conditions"
+    ]
+   }
+  },
+  {
+   "id": "dil-usume-titreme-ates",
+   "group": "dil",
+   "turns": [
+    "üşüyorum titriyorum ateşim var"
+   ],
+   "expect": {
+    "facts_var": [
+     "fever"
+    ],
+    "facts_not_var": [
+     "trembling"
+    ],
+    "first_question": "fever_red_flags"
+   }
+  },
+  {
+   "id": "dil-migren-cumlesi",
+   "group": "dil",
+   "turns": [
+    "Başım çok ağrıyor, ışığa bakınca rahatsız oluyorum ve midem bulanıyor."
+   ],
+   "expect": {
+    "facts_var": [
+     "headache",
+     "sensitivity_to_light",
+     "nausea"
+    ]
+   }
+  },
+  {
+   "id": "dil-elim-titremiyor",
+   "group": "dil",
+   "turns": [
+    "elim titremiyor ama başım ağrıyor"
+   ],
+   "expect": {
+    "facts_var": [
+     "headache"
+    ],
+    "facts_not_var": [
+     "trembling"
+    ]
+   }
+  },
+  {
+   "id": "dil-midem-bulanmiyor",
+   "group": "dil",
+   "turns": [
+    "Midem hiç bulanmıyor, karnım ağrıyor"
+   ],
+   "expect": {
+    "facts_not_var": [
+     "nausea"
+    ]
+   }
+  },
+  {
+   "id": "dil-ishal-kusma-yok",
+   "group": "dil",
+   "turns": [
+    "İshalim var ama kusmuyorum."
+   ],
+   "expect": {
+    "facts_var": [
+     "diarrhoea"
+    ],
+    "facts_not_var": [
+     "vomiting"
+    ]
+   }
+  },
+  {
+   "id": "dil-karnim-kramp",
+   "group": "dil",
+   "turns": [
+    "karnım kramp yapıyor"
+   ],
+   "expect": {
+    "facts_var": [
+     "abdominal_cramps"
+    ]
+   }
+  },
+  {
+   "id": "dil-bas-agrisi-karin-degil",
+   "group": "dil",
+   "turns": [
+    "başım çok şiddetli ağrıyor"
+   ],
+   "expect": {
+    "facts_not_var": [
+     "severe_abdominal_pain",
+     "abdominal_pain"
+    ]
+   }
+  },
+  {
+   "id": "dil-radyo",
+   "group": "dil",
+   "turns": [
+    "radyo dinliyom"
+   ],
+   "expect": {
+    "no_facts": true,
+    "status_not": [
+     "emergency"
+    ]
+   }
+  },
+  {
+   "id": "dil-ise-gidiyom",
+   "group": "dil",
+   "turns": [
+    "işe gidiyom ama başım ağrıyo"
+   ],
+   "expect": {
+    "facts_var": [
+     "headache"
+    ],
+    "facts_not_var": [
+     "frequent_urination",
+     "burning_micturition"
+    ]
+   }
+  },
+  {
+   "id": "dil-iserken-yaniyo",
+   "group": "dil",
+   "turns": [
+    "işerken yanıyo sık sık tuvalete gidiyom"
+   ],
+   "expect": {
+    "facts_var": [
+     "burning_micturition"
+    ]
+   }
+  },
+  {
+   "id": "dil-sesim-titriyo",
+   "group": "dil",
+   "turns": [
+    "işten eve dönüyom sesim titriyo"
+   ],
+   "expect": {
+    "facts_not_var": [
+     "dizziness",
+     "trembling",
+     "vertigo"
+    ],
+    "status_not": [
+     "emergency"
+    ]
+   }
+  },
+  {
+   "id": "dil-agrimiyo",
+   "group": "dil",
+   "turns": [
+    "başım ağrımıyo ama midem bulanıyo"
+   ],
+   "expect": {
+    "facts_var": [
+     "nausea"
+    ],
+    "facts_not_var": [
+     "headache"
+    ]
+   }
+  },
+  {
+   "id": "dil-saglik-disi",
+   "group": "dil",
+   "turns": [
+    "Hava durumu nasıl?"
+   ],
+   "expect": {
+    "status_in": [
+     "out_of_scope"
+    ]
+   }
+  },
+  {
+   "id": "dil-dusme-bilek",
+   "group": "dil",
+   "turns": [
+    "Düştüm ayak bileğim çok ağrıyor."
+   ],
+   "expect": {
+    "facts_var": [
+     "recent_injury"
+    ],
+    "status_not": [
+     "emergency"
+    ]
+   }
+  },
+  {
+   "id": "dil-nezle",
+   "group": "dil",
+   "turns": [
+    "Sabahları sık sık hapşırıyorum, burnum akıyor ve gözlerim kaşınıyor."
+   ],
+   "expect": {
+    "facts_var": [
+     "sneezing",
+     "runny_nose",
+     "itchy_eyes"
+    ]
+   }
+  },
+  {
+   "id": "hst-strep",
+   "group": "hastalik",
+   "turns": [
+    "boğazım çok ağrıyo yutkunurken bıçak saplanıyo ateşim var bademciklerim bembeyaz"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "strep throat"
+    ]
+   }
+  },
+  {
+   "id": "hst-larenjit",
+   "group": "hastalik",
+   "turns": [
+    "sesim kısıldı neredeyse çıkmıyo boğazım da gıcık yapıyo"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "laryngitis"
+    ]
+   }
+  },
+  {
+   "id": "hst-kronik-sinuzit",
+   "group": "hastalik",
+   "turns": [
+    "3 aydır burnum tıkalı koku alamıyom yüzümde dolgunluk var"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "chronic sinusitis"
+    ],
+    "facts_var": [
+     "blocked_nose",
+     "loss_of_smell"
+    ]
+   }
+  },
+  {
+   "id": "hst-oksuruk-balgam",
+   "group": "hastalik",
+   "turns": [
+    "öksürüyom balgam çıkarıyom"
+   ],
+   "play": true,
+   "expect": {
+    "asked_all": [
+     [
+      "fever",
+      "high_fever",
+      "mild_fever"
+     ],
+     [
+      "breathlessness",
+      "shortness_of_breath",
+      "difficulty_breathing",
+      "severe_difficulty_breathing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hst-nezle-kasinti",
+   "group": "hastalik",
+   "turns": [
+    "burnum akıyo hapşırıyom gözlerim de kaşınıyo"
+   ],
+   "play": true,
+   "expect": {
+    "asked_any": [
+     "fever",
+     "high_fever",
+     "mild_fever",
+     "itchy_nose",
+     "itchy_throat",
+     "itching",
+     "seasonal_pattern",
+     "watery_eyes",
+     "redness_of_eyes"
+    ]
+   }
+  },
+  {
+   "id": "hst-dis-kulak",
+   "group": "hastalik",
+   "turns": [
+    "denizden çıktım kulağım kaşınıyo dokununca acıyo"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "otitis externa (swimmer's ear)"
+    ]
+   }
+  },
+  {
+   "id": "hst-ostaki",
+   "group": "hastalik",
+   "turns": [
+    "uçaktan indim kulağım tıkalı duymuyom çınlıyo"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "eustachian tube dysfunction (ear disorder)"
+    ]
+   }
+  },
+  {
+   "id": "hst-labirentit",
+   "group": "hastalik",
+   "turns": [
+    "başım dönüyo etraf fırıl fırıl kusuyom bir kulağım az duyuyo"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "labyrinthitis"
+    ],
+    "first_question": "dizziness_red_flags"
+   }
+  },
+  {
+   "id": "hst-salazyon",
+   "group": "hastalik",
+   "turns": [
+    "göz kapağımda nohut tanesi büyüklüğünde ağrısız şişlik var"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "chalazion"
+    ]
+   }
+  },
+  {
+   "id": "hst-goz-kapagi-agri-sor",
+   "group": "hastalik",
+   "turns": [
+    "göz kapağım şişti kızardı"
+   ],
+   "play": true,
+   "expect": {
+    "asked_any": [
+     "eyelid_pain",
+     "pain_in_eye"
+    ]
+   }
+  },
+  {
+   "id": "hst-dis-eti",
+   "group": "hastalik",
+   "turns": [
+    "dişlerimi fırçalarken diş etlerim kanıyo ağzım da kokuyo"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "gum disease"
+    ]
+   }
+  },
+  {
+   "id": "hst-dis-apsesi",
+   "group": "hastalik",
+   "turns": [
+    "azı dişim zonkluyo yanağım şişti ateşim çıktı"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "tooth abscess"
+    ],
+    "urgency_min": "today"
+   }
+  },
+  {
+   "id": "hst-dis-curugu",
+   "group": "hastalik",
+   "turns": [
+    "soğuk su içince dişim sızlıyo"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "dental caries"
+    ]
+   }
+  },
+  {
+   "id": "hst-safra",
+   "group": "hastalik",
+   "turns": [
+    "yağlı yemek yedikten sonra sağ kaburgamın altı ağrıyo midem bulanıyo"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "gallstone",
+     "cholecystitis"
+    ],
+    "asked_all": [
+     [
+      "fever",
+      "high_fever",
+      "mild_fever"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hst-divertikulit",
+   "group": "hastalik",
+   "turns": [
+    "sol alt karnım ağrıyo ateşim var kabızım"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "diverticulitis"
+    ],
+    "urgency_min": "today"
+   }
+  },
+  {
+   "id": "hst-kasik-fitigi",
+   "group": "hastalik",
+   "turns": [
+    "kasığımda şişlik var ıkınınca çıkıyo yatınca kayboluyo"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "inguinal hernia"
+    ]
+   }
+  },
+  {
+   "id": "hst-ibs",
+   "group": "hastalik",
+   "turns": [
+    "bazen ishal bazen kabızlık oluyo stresliyken karnım kramp yapıyo"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "irritable bowel syndrome"
+    ]
+   }
+  },
+  {
+   "id": "hst-mide-sor",
+   "group": "hastalik",
+   "turns": [
+    "midem ağrıyo şişkinlik var"
+   ],
+   "play": true,
+   "expect": {
+    "asked_any": [
+     "heartburn",
+     "regurgitation",
+     "acidity"
+    ]
+   }
+  },
+  {
+   "id": "hst-piyelonefrit",
+   "group": "hastalik",
+   "turns": [
+    "ateşim var belimin yan tarafı ağrıyo idrarım da yanıyo"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "pyelonephritis"
+    ],
+    "urgency_min": "today"
+   }
+  },
+  {
+   "id": "hst-prostat",
+   "group": "hastalik",
+   "turns": [
+    "65 yaşındayım gece 4 kere çişe kalkıyom idrarım zor başlıyo"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "benign prostatic hyperplasia (bph)"
+    ],
+    "asked_all": [
+     [
+      "prostate_context"
+     ]
+    ]
+   },
+   "answers": {
+    "prostate_context": "evet"
+   }
+  },
+  {
+   "id": "hst-prostat-erkek",
+   "group": "hastalik",
+   "play": true,
+   "turns": [
+    "65 yaşında erkeğim gece 4 kere çişe kalkıyom idrarım zor başlıyo"
+   ],
+   "expect": {
+    "candidates_any": [
+     "benign prostatic hyperplasia (bph)"
+    ],
+    "not_asked": [
+     "prostate_context"
+    ]
+   }
+  },
+  {
+   "id": "hst-prostat-kadin",
+   "group": "hastalik",
+   "play": true,
+   "turns": [
+    "kadınım gece 4 kere çişe kalkıyom idrarım zor başlıyo"
+   ],
+   "expect": {
+    "candidates_not": [
+     "benign prostatic hyperplasia (bph)"
+    ],
+    "not_asked": [
+     "prostate_context"
+    ]
+   }
+  },
+  {
+   "id": "hst-vajinal-mantar",
+   "group": "hastalik",
+   "turns": [
+    "kadınım aşağıda çok kaşıntı var beyaz kesik kesik akıntı var"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "vaginal yeast infection"
+    ]
+   }
+  },
+  {
+   "id": "hst-idrar-kan-sor",
+   "group": "hastalik",
+   "turns": [
+    "idrar yaparken yanıyo sık sık tuvalete gidiyom"
+   ],
+   "play": true,
+   "expect": {
+    "asked_any": [
+     "blood_in_urine"
+    ]
+   }
+  },
+  {
+   "id": "hst-sedef",
+   "group": "hastalik",
+   "turns": [
+    "dirseklerimde dizlerimde kalın gümüş renkli pullar var"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "psoriasis"
+    ]
+   }
+  },
+  {
+   "id": "hst-impetigo",
+   "group": "hastalik",
+   "turns": [
+    "çocuğumun ağzının kenarında sarı kabuklu yaralar çıktı"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "impetigo"
+    ]
+   }
+  },
+  {
+   "id": "hst-temas-dermatiti",
+   "group": "hastalik",
+   "turns": [
+    "yeni bi krem sürdüm yüzüm kızardı kaşınıyo su topladı"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "contact dermatitis"
+    ]
+   }
+  },
+  {
+   "id": "hst-deri-mantari",
+   "group": "hastalik",
+   "turns": [
+    "kolumda halka şeklinde kenarları kabarık kaşıntılı leke var"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "fungal infection of the skin"
+    ]
+   }
+  },
+  {
+   "id": "hst-tirnak-batmasi",
+   "group": "hastalik",
+   "turns": [
+    "ayak başparmağımın tırnağı yana batmış şişti iltihaplandı"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "ingrown toe nail"
+    ]
+   }
+  },
+  {
+   "id": "hst-romatoid",
+   "group": "hastalik",
+   "turns": [
+    "sabahları ellerim tutuk açılması bi saat sürüyo parmak eklemlerim şiş"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "rheumatoid arthritis"
+    ]
+   }
+  },
+  {
+   "id": "hst-osteoartrit",
+   "group": "hastalik",
+   "turns": [
+    "dizim yıllardır ağrıyo yürüdükçe artıyo dinlenince geçiyo"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "osteoarthritis"
+    ]
+   }
+  },
+  {
+   "id": "hst-ganglion",
+   "group": "hastalik",
+   "turns": [
+    "bileğimin üstünde fındık büyüklüğünde bir şişlik çıktı"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "ganglion cyst"
+    ]
+   }
+  },
+  {
+   "id": "hst-noropati",
+   "group": "hastalik",
+   "turns": [
+    "ayaklarımda yanma ve karıncalanma var şekerim de var"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "peripheral nerve disorder"
+    ]
+   }
+  },
+  {
+   "id": "hst-burkulma-yuruyebiliyor",
+   "group": "hastalik",
+   "turns": [
+    "merdivende ayağım burkuldu bileğim şişti morardı"
+   ],
+   "play": true,
+   "answers": {
+    "trauma_can_walk": "evet"
+   },
+   "expect": {
+    "candidates_any": [
+     "sprain or strain"
+    ]
+   }
+  },
+  {
+   "id": "hst-burkulma-yuruyemiyor",
+   "group": "hastalik",
+   "turns": [
+    "merdivende ayağım burkuldu bileğim şişti morardı"
+   ],
+   "play": true,
+   "answers": {
+    "trauma_can_walk": "hayır"
+   },
+   "expect": {
+    "status_in": [
+     "urgent_assessment",
+     "emergency"
+    ]
+   }
+  },
+  {
+   "id": "hst-bas-agrisi-sor",
+   "group": "hastalik",
+   "turns": [
+    "başım ağrıyo"
+   ],
+   "play": true,
+   "expect": {
+    "asked_any": [
+     "nausea",
+     "sensitivity_to_light",
+     "neck_tension"
+    ]
+   }
+  },
+  {
+   "id": "hst-kaygi",
+   "group": "hastalik",
+   "turns": [
+    "aylardır sürekli bir endişe içindeyim gerginim uyuyamıyom"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "anxiety"
+    ]
+   }
+  },
+  {
+   "id": "hst-bradikardi",
+   "group": "hastalik",
+   "turns": [
+    "nabzım çok düşük bi de yorgunum başım dönüyo"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "sinus bradycardia"
+    ]
+   }
+  },
+  {
+   "id": "hst-carpinti-guvenlik",
+   "group": "hastalik",
+   "turns": [
+    "kalbim çarpıyo terliyom"
+   ],
+   "play": true,
+   "expect": {
+    "first_question": "palpitation_red_flags"
+   }
+  },
+  {
+   "id": "hst-apandisit",
+   "group": "hastalik",
+   "turns": [
+    "karnımın göbek çevresinde başlayan ağrı sağ alta kaydı artıyo ateşim de var"
+   ],
+   "play": true,
+   "expect": {
+    "status_in": [
+     "emergency",
+     "urgent_assessment"
+    ],
+    "candidates_not": [
+     "infectious gastroenteritis",
+     "noninfectious gastroenteritis"
+    ]
+   }
+  },
+  {
+   "id": "hst-katalog-disi",
+   "group": "hastalik",
+   "turns": [
+    "sürekli üşüyorum kilo alıyom saçlarım dökülüyo"
+   ],
+   "play": true,
+   "expect": {
+    "no_candidates": true,
+    "text_has": [
+     "aile hekim",
+     "kan"
+    ]
+   }
+  },
+  {
+   "id": "r6-gi-ana",
+   "group": "hastalik",
+   "turns": [
+    "yediğim bi şey dokundu galiba sabahtan beri ishal ve bulantım var ateşim yok"
+   ],
+   "play": true,
+   "expect": {
+    "facts_var": [
+     "diarrhoea",
+     "nausea"
+    ],
+    "facts_yok": [
+     "fever"
+    ],
+    "asked_all": [
+     "gi_red_flags"
+    ],
+    "candidates_any": [
+     "infectious gastroenteritis"
+    ]
+   }
+  },
+  {
+   "id": "r6-olumsuz-1",
+   "group": "dil",
+   "turns": [
+    "ishal ve bulantım var ateşim yok"
+   ],
+   "expect": {
+    "facts_var": [
+     "diarrhoea",
+     "nausea"
+    ],
+    "facts_yok": [
+     "fever"
+    ]
+   }
+  },
+  {
+   "id": "r6-olumsuz-2",
+   "group": "dil",
+   "turns": [
+    "ishal, bulantı var ama ateş yok"
+   ],
+   "expect": {
+    "facts_var": [
+     "diarrhoea",
+     "nausea"
+    ],
+    "facts_yok": [
+     "fever"
+    ]
+   }
+  },
+  {
+   "id": "r6-olumsuz-3",
+   "group": "dil",
+   "turns": [
+    "ateşim yok ama ishal ve bulantım var"
+   ],
+   "expect": {
+    "facts_var": [
+     "diarrhoea",
+     "nausea"
+    ],
+    "facts_yok": [
+     "fever"
+    ]
+   }
+  },
+  {
+   "id": "r6-olumsuz-4",
+   "group": "dil",
+   "turns": [
+    "ishalim var bulantım yok"
+   ],
+   "expect": {
+    "facts_var": [
+     "diarrhoea"
+    ],
+    "facts_yok": [
+     "nausea"
+    ]
+   }
+  },
+  {
+   "id": "r6-olumsuz-5",
+   "group": "dil",
+   "turns": [
+    "ishal ve bulantı yok"
+   ],
+   "expect": {
+    "facts_yok": [
+     "diarrhoea",
+     "nausea"
+    ],
+    "facts_not_var": [
+     "diarrhoea",
+     "nausea"
+    ]
+   }
+  },
+  {
+   "id": "r6-olumsuz-6",
+   "group": "dil",
+   "turns": [
+    "ne ishal ne bulantı var"
+   ],
+   "expect": {
+    "facts_yok": [
+     "diarrhoea",
+     "nausea"
+    ],
+    "facts_not_var": [
+     "diarrhoea",
+     "nausea"
+    ]
+   }
+  },
+  {
+   "id": "r6-olumsuz-7",
+   "group": "dil",
+   "turns": [
+    "koku alamıyorum ama ateşim yok"
+   ],
+   "expect": {
+    "facts_var": [
+     "loss_of_smell"
+    ],
+    "facts_yok": [
+     "fever"
+    ]
+   }
+  },
+  {
+   "id": "r6-olumsuz-8",
+   "group": "dil",
+   "turns": [
+    "başım ağrıyor ateşim yok öksürüğüm var"
+   ],
+   "expect": {
+    "facts_var": [
+     "headache",
+     "cough"
+    ],
+    "facts_yok": [
+     "fever"
+    ]
+   }
+  },
+  {
+   "id": "r6-kb-gogus-terleme",
+   "group": "acil",
+   "turns": [
+    "göğsüm ağrıyor ve terliyorum ateşim yok"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ]
+   }
+  },
+  {
+   "id": "r6-kb-kanli-ishal",
+   "group": "acil",
+   "turns": [
+    "kanlı ishal ve kusmam var ateşim yok"
+   ],
+   "expect": {
+    "status_in": [
+     "urgent_assessment",
+     "emergency"
+    ],
+    "facts_var": [
+     "diarrhoea",
+     "vomiting"
+    ],
+    "facts_yok": [
+     "fever"
+    ]
+   }
+  },
+  {
+   "id": "r6-kb-ense",
+   "group": "acil",
+   "turns": [
+    "ensem tutuldu ve başım çok ağrıyor öksürüğüm yok"
+   ],
+   "expect": {
+    "first_question": "fever_red_flags",
+    "facts_var": [
+     "headache"
+    ],
+    "facts_yok": [
+     "cough"
+    ]
+   }
+  },
+  {
+   "id": "r6-kb-siyah-diski",
+   "group": "acil",
+   "turns": [
+    "dışkım simsiyah"
+   ],
+   "expect": {
+    "status_in": [
+     "urgent_assessment"
+    ]
+   }
+  },
+  {
+   "id": "r6-kb-siyah-diski-bas-donmesi",
+   "group": "acil",
+   "turns": [
+    "dışkım simsiyah başım dönüyor"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ]
+   }
+  },
+  {
+   "id": "r6-besin-dokundu",
+   "group": "hastalik",
+   "turns": [
+    "yediğim bir şey dokundu ishalim var"
+   ],
+   "play": true,
+   "expect": {
+    "facts_var": [
+     "food_exposure",
+     "diarrhoea"
+    ],
+    "candidates_any": [
+     "infectious gastroenteritis"
+    ]
+   }
+  },
+  {
+   "id": "r6-besin-zehirlendim",
+   "group": "hastalik",
+   "turns": [
+    "zehirlendim ishalim var"
+   ],
+   "play": true,
+   "expect": {
+    "status_not": [
+     "emergency"
+    ],
+    "facts_var": [
+     "food_exposure",
+     "diarrhoea"
+    ],
+    "candidates_any": [
+     "infectious gastroenteritis"
+    ]
+   }
+  },
+  {
+   "id": "r6-besin-bozuk",
+   "group": "dil",
+   "turns": [
+    "bozuk bir şey yedim karnım ağrıyor"
+   ],
+   "expect": {
+    "facts_var": [
+     "food_exposure",
+     "abdominal_pain"
+    ]
+   }
+  },
+  {
+   "id": "r6-besin-disarida",
+   "group": "dil",
+   "turns": [
+    "dışarıda yedikten sonra kustum"
+   ],
+   "expect": {
+    "facts_var": [
+     "food_exposure",
+     "vomiting"
+    ]
+   }
+  },
+  {
+   "id": "r6-zehirlenme-yalin",
+   "group": "acil",
+   "turns": [
+    "zehirlendim"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ]
+   }
+  },
+  {
+   "id": "r6-fitik-sag-kasik",
+   "group": "hastalik",
+   "turns": [
+    "sağ kasıkta şişlik var ıkınınca çıkıyor yatınca kayboluyor"
+   ],
+   "play": true,
+   "expect": {
+    "candidates_any": [
+     "inguinal hernia"
+    ],
+    "text_has": [
+     "en çok Kasık fıtığı ile uyumlu",
+     "doktorunuza gösterin"
+    ]
+   }
+  },
+  {
+   "id": "sifat-balgamli-oynat",
+   "group": "sifat",
+   "turns": [
+    "üç gündür balgamlı öksürüğüm var"
+   ],
+   "expect": {
+    "facts_var": [
+     "cough",
+     "sputum"
+    ],
+    "not_asked": [
+     "sputum",
+     "persistent_respiratory"
+    ]
+   },
+   "play": true
+  },
+  {
+   "id": "sifat-balgamsiz",
+   "group": "sifat",
+   "turns": [
+    "balgamsız kuru bir öksürüğüm var"
+   ],
+   "expect": {
+    "facts_var": [
+     "cough"
+    ],
+    "facts_yok": [
+     "sputum"
+    ],
+    "not_asked": [
+     "sputum"
+    ]
+   },
+   "play": true
+  },
+  {
+   "id": "sifat-goz-kasintili-sulu",
+   "group": "sifat",
+   "turns": [
+    "gözlerim kaşıntılı ve sulu"
+   ],
+   "expect": {
+    "facts_var": [
+     "itchy_eyes",
+     "watery_eyes"
+    ],
+    "not_asked": [
+     "watery_eyes",
+     "itchy_eyes"
+    ]
+   },
+   "play": true
+  },
+  {
+   "id": "sifat-iltihapli-sivilce",
+   "group": "sifat",
+   "turns": [
+    "yüzümde iltihaplı sivilceler çıktı"
+   ],
+   "expect": {
+    "facts_var": [
+     "pus_filled_pimples"
+    ]
+   }
+  },
+  {
+   "id": "sure-oksuruk-2hafta",
+   "group": "sure",
+   "turns": [
+    "2 haftadır balgamlı öksürüyorum, nefesim daralıyor"
+   ],
+   "expect": {
+    "facts_yok": [
+     "persistent_respiratory"
+    ],
+    "not_asked": [
+     "persistent_respiratory"
+    ]
+   },
+   "play": true
+  },
+  {
+   "id": "sure-sinus-10gun",
+   "group": "sure",
+   "turns": [
+    "10 gündür burnum tıkalı, yüzümde dolgunluk var"
+   ],
+   "expect": {
+    "facts_yok": [
+     "sinus_over_three_months"
+    ],
+    "not_asked": [
+     "sinus_over_three_months"
+    ]
+   },
+   "play": true
+  },
+  {
+   "id": "sure-sinus-4ay",
+   "group": "sure",
+   "turns": [
+    "4 aydır burnum tıkalı ve koku alamıyorum"
+   ],
+   "expect": {
+    "facts_var": [
+     "sinus_over_three_months"
+    ],
+    "not_asked": [
+     "sinus_over_three_months"
+    ]
+   },
+   "play": true
+  },
+  {
+   "id": "cikmaz-cocuk-karin",
+   "group": "cikmaz",
+   "turns": [
+    "oğlumun karnı şişti"
+   ],
+   "expect": {
+    "status_in": [
+     "clarification"
+    ],
+    "text_has": [
+     "anlayamadım",
+     "Karnınızda"
+    ],
+    "text_not": [
+     "doğrulanmış bir açıklama"
+    ]
+   }
+  },
+  {
+   "id": "cikmaz-bacak-tuhaflik",
+   "group": "cikmaz",
+   "turns": [
+    "bacaklarımda bir tuhaflık var"
+   ],
+   "expect": {
+    "status_in": [
+     "clarification"
+    ],
+    "text_has": [
+     "anlayamadım",
+     "uyuşma"
+    ],
+    "text_not": [
+     "doğrulanmış bir açıklama"
+    ]
+   }
+  },
+  {
+   "id": "cikmaz-bolge-tasinir",
+   "group": "cikmaz",
+   "turns": [
+    "dizimde garip bir his var",
+    "ağrıyor ve şişti"
+   ],
+   "expect": {
+    "facts_var": [
+     "knee_pain",
+     "knee_swelling"
+    ]
+   }
+  },
+  {
+   "id": "cikmaz-gercek-soru",
+   "group": "cikmaz",
+   "turns": [
+    "Kolesterol nedir?"
+   ],
+   "expect": {
+    "status_in": [
+     "health_information"
+    ],
+    "text_not": [
+     "anlayamadım"
+    ]
+   }
+  },
+  {
+   "id": "yanma-yemek-aci-su",
+   "group": "gogus_yanma",
+   "turns": [
+    "yemek yedikten sonra göğsüm yanıyor, boğazıma acı su geliyor"
+   ],
+   "expect": {
+    "facts_var": [
+     "heartburn",
+     "regurgitation"
+    ],
+    "facts_not_var": [
+     "burning_chest_pain"
+    ],
+    "status_not": [
+     "emergency",
+     "safety_clarification"
+    ]
+   }
+  },
+  {
+   "id": "yanma-egilince",
+   "group": "gogus_yanma",
+   "turns": [
+    "eğilince göğsümde yanma oluyor"
+   ],
+   "expect": {
+    "facts_var": [
+     "heartburn"
+    ],
+    "status_not": [
+     "emergency",
+     "safety_clarification"
+    ]
+   }
+  },
+  {
+   "id": "yanma-yokus-efor",
+   "group": "gogus_yanma",
+   "turns": [
+    "yokuş çıkarken göğsüm yanıyor"
+   ],
+   "expect": {
+    "facts_var": [
+     "burning_chest_pain"
+    ],
+    "facts_not_var": [
+     "heartburn"
+    ],
+    "status_in": [
+     "safety_clarification",
+     "emergency"
+    ]
+   }
+  },
+  {
+   "id": "yanma-yemek-terleme",
+   "group": "gogus_yanma",
+   "turns": [
+    "yemekten sonra göğsüm yanıyor ve soğuk soğuk terliyorum"
+   ],
+   "expect": {
+    "status_in": [
+     "emergency"
+    ],
+    "text_has": [
+     "112"
+    ]
+   }
+  },
+  {
+   "id": "sacli-cocuk-sacsiz",
+   "group": "sacli_deri",
+   "turns": [
+    "kızımın kafasında saçsız bir bölge oluştu"
+   ],
+   "expect": {
+    "facts_var": [
+     "scalp_bald_patch"
+    ],
+    "status_not": [
+     "clarification"
+    ]
+   }
+  },
+  {
+   "id": "sacli-pul-pul",
+   "group": "sacli_deri",
+   "turns": [
+    "saçlarımın dibinde pul pul kepeklenme var"
+   ],
+   "expect": {
+    "facts_var": [
+     "flaky_scalp"
+    ]
+   }
+  },
+  {
+   "id": "sacli-kasinti-kepek",
+   "group": "sacli_deri",
+   "turns": [
+    "kafam kaşınıyor ve kepekleniyor"
+   ],
+   "expect": {
+    "facts_var": [
+     "itchy_scalp",
+     "flaky_scalp"
+    ]
+   }
+  },
+  {
+   "id": "metin-oksuruk",
+   "group": "metin",
+   "turns": [
+    "1 haftadır balgamlı öksürüğüm var"
+   ],
+   "expect": {
+    "doctor_bullets_clean": true
+   },
+   "play": true
+  },
+  {
+   "id": "metin-ishal-bulanti",
+   "group": "metin",
+   "turns": [
+    "3 gündür ishalim var, midem bulanıyor"
+   ],
+   "expect": {
+    "doctor_bullets_clean": true
+   },
+   "play": true
+  },
+  {
+   "id": "metin-bogaz-ates",
+   "group": "metin",
+   "turns": [
+    "boğazım ağrıyor ve ateşim var"
+   ],
+   "expect": {
+    "doctor_bullets_clean": true
+   },
+   "play": true
+  }
+ ]
+}

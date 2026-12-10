@@ -1,0 +1,1608 @@
+{
+ "description": "MediSense etiket senaryoları: her model hastalık etiketi için tek mesajlık senaryo. Belirtiler symptom_compatibility.json kaynaklı destek listelerinden üretilir.",
+ "generated": "2026-12-07",
+ "scenario_count": 102,
+ "expression_gaps": {},
+ "scenarios": [
+  {
+   "id": "acne-1",
+   "disease": "acne",
+   "display_name": "Akne",
+   "kind": "tek_mesaj",
+   "truth": [
+    "acne_or_pimples",
+    "oily_skin",
+    "painful_skin_lump"
+   ],
+   "turns": [
+    "Sivilce var, ciltte yağlanma var ve ciltte ağrılı derin şişlik var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "actinic_keratosis-1",
+   "disease": "actinic keratosis",
+   "display_name": "Aktinik keratoz",
+   "kind": "tek_mesaj",
+   "truth": [
+    "sun_exposed_patch",
+    "skin_dryness_peeling",
+    "itching",
+    "skin_lesion"
+   ],
+   "turns": [
+    "Güneş gören ciltte pürtüklü yama var, ciltte kuruluk veya pullanma var, kaşıntı var ve deride lezyon var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "acute_bronchiolitis-1",
+   "disease": "acute bronchiolitis",
+   "display_name": "Akut bronşiolit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "under_two_age",
+    "cough",
+    "breathing_fast",
+    "wheezing"
+   ],
+   "turns": [
+    "Hastanın iki yaşından küçük olması var, öksürük var, hızlı nefes alıp verme var ve hırıltılı solunum var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "acute_bronchitis-1",
+   "disease": "acute bronchitis",
+   "display_name": "Akut bronşit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "cough",
+    "phlegm"
+   ],
+   "turns": [
+    "Öksürük var ve balgam çıkarma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "acute_otitis_media-1",
+   "disease": "acute otitis media",
+   "display_name": "Akut orta kulak iltihabı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "ear_pain",
+    "fever",
+    "hearing_difficulty",
+    "ear_discharge"
+   ],
+   "turns": [
+    "Kulak ağrısı var, ateş var, işitme güçlüğü var ve kulak akıntısı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "acute_sinusitis-1",
+   "disease": "acute sinusitis",
+   "display_name": "Akut sinüzit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "facial_pain",
+    "blocked_nose",
+    "loss_of_smell"
+   ],
+   "turns": [
+    "Yüz ağrısı var, burun tıkanıklığı var ve koku alamama var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "allergy-1",
+   "disease": "allergy",
+   "display_name": "Alerji",
+   "kind": "tek_mesaj",
+   "truth": [
+    "known_allergen_exposure",
+    "sneezing",
+    "runny_nose",
+    "eye_tearing"
+   ],
+   "turns": [
+    "Yakınma öncesinde bilinen alerjenle temas var, hapşırma var, burun akıntısı var ve göz yaşarması var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "anxiety-1",
+   "disease": "anxiety",
+   "display_name": "Kaygı bozukluğu",
+   "kind": "tek_mesaj",
+   "truth": [
+    "anxiety",
+    "persistent_worry",
+    "insomnia",
+    "palpitations"
+   ],
+   "turns": [
+    "Kaygı ve sinirlilik var, sürekli endişe var, uykusuzluk var ve çarpıntı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "asthma-1",
+   "disease": "asthma",
+   "display_name": "Astım",
+   "kind": "tek_mesaj",
+   "truth": [
+    "wheezing",
+    "cough",
+    "shortness_of_breath",
+    "chest_tightness"
+   ],
+   "turns": [
+    "Hırıltılı solunum var, öksürük var, soluk almada güçlük var ve göğüste sıkışma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "benign_prostatic_hyperplasia_(bph)-1",
+   "disease": "benign prostatic hyperplasia (bph)",
+   "display_name": "İyi huylu prostat büyümesi",
+   "kind": "tek_mesaj",
+   "truth": [
+    "prostate_context",
+    "urinary_hesitancy",
+    "weak_urine_stream",
+    "nocturia"
+   ],
+   "turns": [
+    "Prostat anatomisinin bulunması var, idrara başlamada güçlük var, idrar akımında zayıflama var ve geceleri sık idrara çıkma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "blepharitis-1",
+   "disease": "blepharitis",
+   "display_name": "Göz kapağı iltihabı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "eyelash_crusts",
+    "itchy_eyes",
+    "gritty_eyes",
+    "eyelid_swelling"
+   ],
+   "turns": [
+    "Kirpik diplerinde kabuklanma var, gözlerde kaşıntı var, gözde kumlanma hissi var ve göz kapağında şişlik var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "bursitis-1",
+   "disease": "bursitis",
+   "display_name": "Bursit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "joint_pain",
+    "swelling_joints",
+    "joint_warmth",
+    "pain_worse_movement"
+   ],
+   "turns": [
+    "Eklem ağrısı var, eklemlerde şişlik var, eklem çevresinde sıcaklık ve hassasiyet var ve ağrının ilgili bölgeyi hareket ettirmekle artması var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "carpal_tunnel_syndrome-1",
+   "disease": "carpal tunnel syndrome",
+   "display_name": "Karpal tünel sendromu",
+   "kind": "tek_mesaj",
+   "truth": [
+    "hand_numbness",
+    "hand_or_finger_pain",
+    "tingling",
+    "hand_weakness"
+   ],
+   "turns": [
+    "Parmaklarım uyuşuyor, el veya parmak ağrısı var, karıncalanma var ve el veya parmakta güçsüzlük var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "chalazion-1",
+   "disease": "chalazion",
+   "display_name": "Şalazyon",
+   "kind": "tek_mesaj",
+   "truth": [
+    "eyelid_mass",
+    "eyelid_swelling",
+    "eye_tearing",
+    "blurred_vision"
+   ],
+   "turns": [
+    "Göz kapağında kitle var, göz kapağında şişlik var, göz yaşarması var ve bulanık görme var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "cholecystitis-1",
+   "disease": "cholecystitis",
+   "display_name": "Safra kesesi iltihabı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "right_upper_abdominal_pain",
+    "upper_abdominal_pain",
+    "fever",
+    "nausea"
+   ],
+   "turns": [
+    "Sağ üst karın ağrısı var, üst karın ağrısı var, ateş var ve bulantı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "chronic_back_pain-1",
+   "disease": "chronic back pain",
+   "display_name": "Kronik sırt ağrısı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "persistent_back_pain",
+    "back_pain",
+    "lower_back_pain"
+   ],
+   "turns": [
+    "Uzun süren veya tekrarlayan sırt-bel ağrısı var, sırt ağrısı var ve bel ağrısı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "chronic_constipation-1",
+   "disease": "chronic constipation",
+   "display_name": "Kronik kabızlık",
+   "kind": "tek_mesaj",
+   "truth": [
+    "persistent_constipation",
+    "constipation",
+    "hard_stools",
+    "straining"
+   ],
+   "turns": [
+    "Sürekli veya tekrarlayan kabızlık var, kabızlık var, sert dışkı var ve dışkılarken ıkınma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "chronic_obstructive_pulmonary_disease_(copd)-1",
+   "disease": "chronic obstructive pulmonary disease (copd)",
+   "display_name": "KOAH",
+   "kind": "tek_mesaj",
+   "truth": [
+    "persistent_respiratory",
+    "cough",
+    "sputum",
+    "wheezing"
+   ],
+   "turns": [
+    "Uzun süredir devam eden solunum yakınmaları var, öksürük var, balgam var ve hırıltılı solunum var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "chronic_otitis_media-1",
+   "disease": "chronic otitis media",
+   "display_name": "Kronik orta kulak iltihabı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "recurrent_ear_symptoms",
+    "ear_pain",
+    "plugged_ear",
+    "pus_draining_from_ear"
+   ],
+   "turns": [
+    "Geçmeyen veya tekrarlayan kulak yakınmaları var, kulak ağrısı var, kulakta tıkanıklık hissi var ve kulaktan irinli akıntı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "chronic_sinusitis-1",
+   "disease": "chronic sinusitis",
+   "display_name": "Kronik sinüzit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "sinus_over_three_months",
+    "blocked_nose",
+    "facial_pain",
+    "loss_of_smell"
+   ],
+   "turns": [
+    "Sinüs yakınmalarının üç aydan uzun sürmesi var, burun tıkanıklığı var, yüz ağrısı var ve koku alamama var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "common_cold-1",
+   "disease": "common cold",
+   "display_name": "Soğuk algınlığı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "blocked_nose",
+    "runny_nose",
+    "sneezing"
+   ],
+   "turns": [
+    "Burun tıkanıklığı var, burun akıntısı var ve hapşırma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "conjunctivitis-1",
+   "disease": "conjunctivitis",
+   "display_name": "Konjonktivit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "redness_of_eyes",
+    "itchy_eyes",
+    "watering_from_eyes",
+    "eye_burning"
+   ],
+   "turns": [
+    "Gözlerde kızarıklık var, gözlerde kaşıntı var, gözlerden yaş gelmesi var ve gözde yanma veya batma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "conjunctivitis_due_to_allergy-1",
+   "disease": "conjunctivitis due to allergy",
+   "display_name": "Alerjik konjonktivit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "itchy_eyes",
+    "redness_of_eyes",
+    "watering_from_eyes"
+   ],
+   "turns": [
+    "Gözlerde kaşıntı var, gözlerde kızarıklık var ve gözlerden yaş gelmesi var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "conjunctivitis_due_to_virus-1",
+   "disease": "conjunctivitis due to virus",
+   "display_name": "Viral konjonktivit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "redness_of_eyes",
+    "eye_tearing",
+    "eye_burning",
+    "eye_one_then_other"
+   ],
+   "turns": [
+    "Gözlerde kızarıklık var, göz yaşarması var, gözde yanma veya batma var ve göz yakınmasının bir gözden diğerine geçmesi var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "contact_dermatitis-1",
+   "disease": "contact dermatitis",
+   "display_name": "Temas dermatiti",
+   "kind": "tek_mesaj",
+   "truth": [
+    "contact_exposure",
+    "itching",
+    "skin_redness",
+    "skin_dryness_peeling"
+   ],
+   "turns": [
+    "Yakınmadan önce yeni ürün veya maddeyle cilt teması var, kaşıntı var, ciltte kızarıklık var ve ciltte kuruluk veya pullanma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "cystitis-1",
+   "disease": "cystitis",
+   "display_name": "Sistit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "painful_urination",
+    "burning_micturition",
+    "frequent_urination",
+    "lower_abdominal_pain"
+   ],
+   "turns": [
+    "Idrar yaparken ağrı var, idrar yaparken yanma var, sık idrara çıkma var ve alt karın ağrısı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "degenerative_disc_disease-1",
+   "disease": "degenerative disc disease",
+   "display_name": "Dejeneratif disk hastalığı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "neck_pain",
+    "lower_back_pain",
+    "back_pain",
+    "pain_worse_sitting"
+   ],
+   "turns": [
+    "Boyun ağrısı var, bel ağrısı var, sırt ağrısı var ve bel veya boyun ağrısının oturmakla ya da eğilmekle artması var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "dental_caries-1",
+   "disease": "dental caries",
+   "display_name": "Diş çürüğü",
+   "kind": "tek_mesaj",
+   "truth": [
+    "toothache",
+    "tooth_sensitivity",
+    "tooth_discoloration"
+   ],
+   "turns": [
+    "Diş ağrısı var, sıcak, soğuk veya tatlıyla diş hassasiyeti var ve dişte renk değişikliği var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "depression-1",
+   "disease": "depression",
+   "display_name": "Depresyon",
+   "kind": "tek_mesaj",
+   "truth": [
+    "depression",
+    "loss_of_interest",
+    "insomnia",
+    "fatigue"
+   ],
+   "turns": [
+    "Depresif hissetme var, önceden sevilen etkinliklere ilgi veya haz kaybı var, uykusuzluk var ve yorgunluk var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "diaper_rash-1",
+   "disease": "diaper rash",
+   "display_name": "Pişik",
+   "kind": "tek_mesaj",
+   "truth": [
+    "nappy_area",
+    "diaper_rash",
+    "skin_redness",
+    "skin_irritation"
+   ],
+   "turns": [
+    "Döküntünün bez bölgesinde olması var, pişik var, ciltte kızarıklık var ve ciltte tahriş var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "diverticulitis-1",
+   "disease": "diverticulitis",
+   "display_name": "Divertikülit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "lower_abdominal_pain",
+    "left_lower_abdominal_pain",
+    "fever",
+    "constipation"
+   ],
+   "turns": [
+    "Alt karın ağrısı var, sol alt karın ağrısı var, ateş var ve kabızlık var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "diverticulosis-1",
+   "disease": "diverticulosis",
+   "display_name": "Divertiküloz",
+   "kind": "tek_mesaj",
+   "truth": [
+    "known_diverticula",
+    "bloating",
+    "constipation",
+    "lower_abdominal_pain"
+   ],
+   "turns": [
+    "Daha önce tetkikte divertikül saptanması var, şişkinlik var, kabızlık var ve alt karın ağrısı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "dry_eye_of_unknown_cause-1",
+   "disease": "dry eye of unknown cause",
+   "display_name": "Nedeni belirlenmemiş göz kuruluğu",
+   "kind": "tek_mesaj",
+   "truth": [
+    "dry_eyes",
+    "gritty_eyes",
+    "itchy_eyes",
+    "blurred_vision"
+   ],
+   "turns": [
+    "Göz kuruluğu var, gözde kumlanma hissi var, gözlerde kaşıntı var ve bulanık görme var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "ear_wax_impaction-1",
+   "disease": "ear wax impaction",
+   "display_name": "Kulak kiri tıkanıklığı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "plugged_ear",
+    "hearing_difficulty",
+    "ear_pain",
+    "ringing_in_ear"
+   ],
+   "turns": [
+    "Kulakta tıkanıklık hissi var, işitme güçlüğü var, kulak ağrısı var ve kulak çınlaması var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "eczema-1",
+   "disease": "eczema",
+   "display_name": "Egzama",
+   "kind": "tek_mesaj",
+   "truth": [
+    "skin_dryness_peeling",
+    "itching",
+    "cracked_skin",
+    "skin_redness"
+   ],
+   "turns": [
+    "Ciltte kuruluk veya pullanma var, kaşıntı var, deride çatlama var ve ciltte kızarıklık var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "esophagitis-1",
+   "disease": "esophagitis",
+   "display_name": "Yemek borusu iltihabı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "difficulty_swallowing",
+    "heartburn",
+    "painful_swallowing",
+    "regurgitation"
+   ],
+   "turns": [
+    "Yutma güçlüğü var, mide yanması var, yutarken ağrı var ve mide içeriğinin ağza geri gelmesi var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "eustachian_tube_dysfunction_(ear_disorder)-1",
+   "disease": "eustachian tube dysfunction (ear disorder)",
+   "display_name": "Östaki tüpü işlev bozukluğu",
+   "kind": "tek_mesaj",
+   "truth": [
+    "plugged_ear",
+    "hearing_difficulty",
+    "ear_pain",
+    "ringing_in_ear"
+   ],
+   "turns": [
+    "Kulakta tıkanıklık hissi var, işitme güçlüğü var, kulak ağrısı var ve kulak çınlaması var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "fibromyalgia-1",
+   "disease": "fibromyalgia",
+   "display_name": "Fibromiyalji",
+   "kind": "tek_mesaj",
+   "truth": [
+    "widespread_pain",
+    "fatigue",
+    "stiffness_all_over",
+    "insomnia"
+   ],
+   "turns": [
+    "Yaygın ağrı var, yorgunluk var, tüm vücutta sertlik var ve uykusuzluk var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "flu-1",
+   "disease": "flu",
+   "display_name": "Grip",
+   "kind": "tek_mesaj",
+   "truth": [
+    "fever",
+    "fatigue",
+    "cough"
+   ],
+   "turns": [
+    "Ateş var, yorgunluk var ve öksürük var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "fungal_infection_of_the_hair-1",
+   "disease": "fungal infection of the hair",
+   "display_name": "Saç mantarı enfeksiyonu",
+   "kind": "tek_mesaj",
+   "truth": [
+    "scalp_bald_patch",
+    "itchy_scalp",
+    "hair_loss",
+    "flaky_scalp"
+   ],
+   "turns": [
+    "Saçlı deride bölgesel saçsız ve pullu alan var, saçlı deride kaşıntı var, saçlarda azalma var ve saçlı deride kuruluk veya kepek var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "fungal_infection_of_the_skin-1",
+   "disease": "fungal infection of the skin",
+   "display_name": "Deri mantarı enfeksiyonu",
+   "kind": "tek_mesaj",
+   "truth": [
+    "ring_shaped_rash",
+    "itching",
+    "skin_rash",
+    "skin_dryness_peeling"
+   ],
+   "turns": [
+    "Halka biçimli kaşıntılı döküntü var, kaşıntı var, deri döküntüsü var ve ciltte kuruluk veya pullanma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "gallstone-1",
+   "disease": "gallstone",
+   "display_name": "Safra taşı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "upper_abdominal_pain",
+    "right_upper_abdominal_pain",
+    "nausea",
+    "vomiting"
+   ],
+   "turns": [
+    "Üst karın ağrısı var, sağ üst karın ağrısı var, bulantı var ve kusma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "ganglion_cyst-1",
+   "disease": "ganglion cyst",
+   "display_name": "Ganglion kisti",
+   "kind": "tek_mesaj",
+   "truth": [
+    "wrist_mass",
+    "hand_mass",
+    "wrist_pain"
+   ],
+   "turns": [
+    "El bileğinde kitle var, el veya parmakta kitle var ve el bileği ağrısı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "gastritis-1",
+   "disease": "gastritis",
+   "display_name": "Gastrit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "stomach_pain",
+    "abdominal_pain",
+    "indigestion",
+    "bloating"
+   ],
+   "turns": [
+    "Mide ağrısı var, karın ağrısı var, hazımsızlık var ve şişkinlik var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "gastroesophageal_reflux_disease_(gerd)-1",
+   "disease": "gastroesophageal reflux disease (gerd)",
+   "display_name": "Gastroözofageal reflü",
+   "kind": "tek_mesaj",
+   "truth": [
+    "heartburn",
+    "regurgitation",
+    "hoarse_voice",
+    "cough"
+   ],
+   "turns": [
+    "Mide yanması var, mide içeriğinin ağza geri gelmesi var, ses kısıklığı var ve öksürük var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "gout-1",
+   "disease": "gout",
+   "display_name": "Gut",
+   "kind": "tek_mesaj",
+   "truth": [
+    "sudden_joint_attack",
+    "joint_pain",
+    "foot_or_toe_pain",
+    "swelling_joints"
+   ],
+   "turns": [
+    "Eklemde ani şiddetli ağrı atağı var, eklem ağrısı var, ayak veya ayak parmağı ağrısı var ve eklemlerde şişlik var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "gum_disease-1",
+   "disease": "gum disease",
+   "display_name": "Diş eti hastalığı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "bleeding_gums",
+    "gum_pain",
+    "swollen_gums",
+    "bad_breath"
+   ],
+   "turns": [
+    "Diş eti kanaması var, diş eti ağrısı var, diş etinde şişlik var ve ağız kokusu var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "hemorrhoids-1",
+   "disease": "hemorrhoids",
+   "display_name": "Hemoroid",
+   "kind": "tek_mesaj",
+   "truth": [
+    "anal_mass",
+    "rectal_bleeding",
+    "itching_of_anus",
+    "pain_in_anal_region"
+   ],
+   "turns": [
+    "Makat çevresinde şişlik veya kitle var, makattan kanama var, makatta kaşıntı var ve makat bölgesinde ağrı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "herniated_disk-1",
+   "disease": "herniated disk",
+   "display_name": "Disk fıtığı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "lower_back_pain",
+    "neck_pain",
+    "tingling",
+    "muscle_weakness"
+   ],
+   "turns": [
+    "Bel ağrısı var, boyun ağrısı var, karıncalanma var ve kas güçsüzlüğü var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "hiatal_hernia-1",
+   "disease": "hiatal hernia",
+   "display_name": "Mide fıtığı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "heartburn",
+    "regurgitation",
+    "bloating",
+    "nausea"
+   ],
+   "turns": [
+    "Mide yanması var, mide içeriğinin ağza geri gelmesi var, şişkinlik var ve bulantı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "hypoglycemia-1",
+   "disease": "hypoglycemia",
+   "display_name": "Kan şekeri düşüklüğü",
+   "kind": "tek_mesaj",
+   "truth": [
+    "dizziness",
+    "sweating",
+    "palpitations"
+   ],
+   "turns": [
+    "Baş dönmesi var, terleme var ve çarpıntı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "impetigo-1",
+   "disease": "impetigo",
+   "display_name": "İmpetigo",
+   "kind": "tek_mesaj",
+   "truth": [
+    "yellow_crust_ooze",
+    "skin_lesion",
+    "blisters",
+    "itching"
+   ],
+   "turns": [
+    "Sarı kabuklanma ve sızıntı var, deride lezyon var, deride su kabarcıkları var ve kaşıntı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "infectious_gastroenteritis-1",
+   "disease": "infectious gastroenteritis",
+   "display_name": "Enfeksiyöz gastroenterit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "diarrhoea",
+    "abdominal_cramps",
+    "nausea",
+    "vomiting"
+   ],
+   "turns": [
+    "Ishal var, karında kramp var, bulantı var ve kusma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "ingrown_toe_nail-1",
+   "disease": "ingrown toe nail",
+   "display_name": "Tırnak batması",
+   "kind": "tek_mesaj",
+   "truth": [
+    "ingrowing_nail",
+    "foot_or_toe_pain",
+    "foot_or_toe_swelling"
+   ],
+   "turns": [
+    "Tırnak kenarının parmak derisine batması var, ayak veya ayak parmağı ağrısı var ve ayak veya ayak parmağında şişlik var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "inguinal_hernia-1",
+   "disease": "inguinal hernia",
+   "display_name": "Kasık fıtığı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "groin_mass",
+    "groin_pain"
+   ],
+   "turns": [
+    "Kasıkta kitle var ve kasık ağrısı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "iron_deficiency_anemia-1",
+   "disease": "iron deficiency anemia",
+   "display_name": "Demir eksikliği anemisi",
+   "kind": "tek_mesaj",
+   "truth": [
+    "fatigue",
+    "shortness_of_breath",
+    "palpitations"
+   ],
+   "turns": [
+    "Yorgunluk var, soluk almada güçlük var ve çarpıntı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "irritable_bowel_syndrome-1",
+   "disease": "irritable bowel syndrome",
+   "display_name": "İrritabl bağırsak sendromu",
+   "kind": "tek_mesaj",
+   "truth": [
+    "recurrent_bowel_symptoms",
+    "abdominal_cramps",
+    "abdominal_pain",
+    "bloating"
+   ],
+   "turns": [
+    "Bağırsaklarım sürekli bozuk, karında kramp var, karın ağrısı var ve şişkinlik var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "itching_of_unknown_cause-1",
+   "disease": "itching of unknown cause",
+   "display_name": "Nedeni belirlenmemiş kaşıntı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "itching",
+    "skin_dryness_peeling"
+   ],
+   "turns": [
+    "Kaşıntı var ve ciltte kuruluk veya pullanma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "kidney_stone-1",
+   "disease": "kidney stone",
+   "display_name": "Böbrek taşı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "flank_pain",
+    "lower_back_pain",
+    "groin_pain",
+    "nausea"
+   ],
+   "turns": [
+    "Böğür ağrısı var, bel ağrısı var, kasık ağrısı var ve bulantı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "labyrinthitis-1",
+   "disease": "labyrinthitis",
+   "display_name": "İç kulak iltihabı (labirentit)",
+   "kind": "tek_mesaj",
+   "truth": [
+    "vertigo",
+    "dizziness",
+    "nausea",
+    "vomiting"
+   ],
+   "turns": [
+    "Dönme hissi var, baş dönmesi var, bulantı var ve kusma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "laryngitis-1",
+   "disease": "laryngitis",
+   "display_name": "Larenjit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "hoarse_voice",
+    "sore_throat",
+    "cough"
+   ],
+   "turns": [
+    "Ses kısıklığı var, boğaz ağrısı var ve öksürük var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "lipoma-1",
+   "disease": "lipoma",
+   "display_name": "Lipom",
+   "kind": "tek_mesaj",
+   "truth": [
+    "soft_mobile_lump",
+    "skin_growth",
+    "slow_growing_lump"
+   ],
+   "turns": [
+    "Cilt altında yumuşak ve hareketli kitle var, deride büyüyen oluşum var ve kitlenin yavaş büyümesi var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "migraine-1",
+   "disease": "migraine",
+   "display_name": "Migren",
+   "kind": "tek_mesaj",
+   "truth": [
+    "headache",
+    "nausea",
+    "sensitivity_to_light",
+    "sensitivity_to_sound"
+   ],
+   "turns": [
+    "Baş ağrısı var, bulantı var, ışığa hassasiyet var ve sese hassasiyet var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "molluscum_contagiosum-1",
+   "disease": "molluscum contagiosum",
+   "display_name": "Molluskum kontagiozum",
+   "kind": "tek_mesaj",
+   "truth": [
+    "umbilicated_spots",
+    "skin_lesion",
+    "skin_growth"
+   ],
+   "turns": [
+    "Ortası çökük küçük kubbemsi kabarıklıklar var, deride lezyon var ve deride büyüyen oluşum var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "muscle_spasm-1",
+   "disease": "muscle spasm",
+   "display_name": "Kas spazmı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "muscle_spasm",
+    "cramps",
+    "leg_cramps",
+    "muscle_pain"
+   ],
+   "turns": [
+    "Kas spazmı var, kramplar var, bacakta kramp var ve kas ağrısı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "neuralgia-1",
+   "disease": "neuralgia",
+   "display_name": "Nevralji",
+   "kind": "tek_mesaj",
+   "truth": [
+    "electric_shock_pain",
+    "burning_pain",
+    "touch_triggered_pain"
+   ],
+   "turns": [
+    "Sinir yolu boyunca elektrik çarpar gibi ağrı var, yanma şeklinde ağrı var ve hafif dokunmayla tetiklenen ağrı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "noninfectious_gastroenteritis-1",
+   "disease": "noninfectious gastroenteritis",
+   "display_name": "Enfeksiyon dışı gastroenterit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "noninfectious_exposure",
+    "diarrhoea",
+    "abdominal_cramps",
+    "nausea"
+   ],
+   "turns": [
+    "Yakınma öncesinde bildirilen ilaç veya kimyasal maruziyeti var, ishal var, karında kramp var ve bulantı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "onychomycosis-1",
+   "disease": "onychomycosis",
+   "display_name": "Tırnak mantarı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "thick_discolored_nails",
+    "irregular_nails",
+    "brittle_nails"
+   ],
+   "turns": [
+    "Tırnakta kalınlaşma ve renk değişikliği var, tırnak görünümünde değişiklik var ve tırnakta kırılganlık var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "oral_thrush_(yeast_infection)-1",
+   "disease": "oral thrush (yeast infection)",
+   "display_name": "Ağızda pamukçuk",
+   "kind": "tek_mesaj",
+   "truth": [
+    "white_mouth_patches",
+    "mouth_pain"
+   ],
+   "turns": [
+    "Ağız içinde beyaz plaklar var ve ağız içinde ağrı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "osteoarthritis-1",
+   "disease": "osteoarthritis",
+   "display_name": "Osteoartrit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "joint_pain",
+    "joint_stiffness",
+    "swelling_joints",
+    "pain_worse_movement"
+   ],
+   "turns": [
+    "Eklem ağrısı var, eklemde sertlik ve tutukluk var, eklemlerde şişlik var ve ağrının ilgili bölgeyi hareket ettirmekle artması var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "otitis_externa_(swimmer's_ear)-1",
+   "disease": "otitis externa (swimmer's ear)",
+   "display_name": "Dış kulak iltihabı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "ear_pain",
+    "ear_itching",
+    "ear_discharge",
+    "hearing_difficulty"
+   ],
+   "turns": [
+    "Kulak ağrısı var, kulakta kaşıntı var, kulak akıntısı var ve işitme güçlüğü var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "otitis_media-1",
+   "disease": "otitis media",
+   "display_name": "Orta kulak iltihabı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "ear_pain",
+    "fever",
+    "plugged_ear",
+    "hearing_difficulty"
+   ],
+   "turns": [
+    "Kulak ağrısı var, ateş var, kulakta tıkanıklık hissi var ve işitme güçlüğü var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "panic_disorder-1",
+   "disease": "panic disorder",
+   "display_name": "Panik bozukluğu",
+   "kind": "tek_mesaj",
+   "truth": [
+    "recurrent_panic_concern",
+    "palpitations",
+    "dizziness",
+    "sweating"
+   ],
+   "turns": [
+    "Panik ataklarım tekrarlıyor, çarpıntı var, baş dönmesi var ve terleme var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "peripheral_nerve_disorder-1",
+   "disease": "peripheral nerve disorder",
+   "display_name": "Periferik sinir bozukluğu",
+   "kind": "tek_mesaj",
+   "truth": [
+    "tingling",
+    "loss_of_sensation",
+    "burning_pain",
+    "muscle_weakness"
+   ],
+   "turns": [
+    "Karıncalanma var, duyu kaybı var, yanma şeklinde ağrı var ve kas güçsüzlüğü var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "pneumonia-1",
+   "disease": "pneumonia",
+   "display_name": "Zatürre",
+   "kind": "tek_mesaj",
+   "truth": [
+    "cough",
+    "fever",
+    "shortness_of_breath"
+   ],
+   "turns": [
+    "Öksürük var, ateş var ve soluk almada güçlük var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "prostatitis-1",
+   "disease": "prostatitis",
+   "display_name": "Prostatit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "prostate_context",
+    "painful_urination",
+    "burning_micturition",
+    "frequent_urination"
+   ],
+   "turns": [
+    "Prostat anatomisinin bulunması var, idrar yaparken ağrı var, idrar yaparken yanma var ve sık idrara çıkma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "psoriasis-1",
+   "disease": "psoriasis",
+   "display_name": "Sedef hastalığı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "silvery_scales",
+    "skin_dryness_peeling",
+    "itching",
+    "nail_pitting"
+   ],
+   "turns": [
+    "Gümüşi beyaz pullanma var, ciltte kuruluk veya pullanma var, kaşıntı var ve tırnak yüzeyinde çukurlaşma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "pyelonephritis-1",
+   "disease": "pyelonephritis",
+   "display_name": "Böbrek enfeksiyonu (piyelonefrit)",
+   "kind": "tek_mesaj",
+   "truth": [
+    "flank_pain",
+    "lower_back_pain",
+    "fever",
+    "nausea"
+   ],
+   "turns": [
+    "Böğür ağrısı var, bel ağrısı var, ateş var ve bulantı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "rheumatoid_arthritis-1",
+   "disease": "rheumatoid arthritis",
+   "display_name": "Romatoid artrit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "swelling_joints",
+    "joint_pain",
+    "hand_stiffness",
+    "morning_joint_stiffness"
+   ],
+   "turns": [
+    "Eklemlerde şişlik var, eklem ağrısı var, el veya parmakta sertlik var ve sabah belirgin eklem tutukluğu var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "rosacea-1",
+   "disease": "rosacea",
+   "display_name": "Rozasea",
+   "kind": "tek_mesaj",
+   "truth": [
+    "facial_flushing",
+    "skin_redness",
+    "skin_irritation"
+   ],
+   "turns": [
+    "Yüzde tekrarlayan kızarma ve sıcaklık hissi var, ciltte kızarıklık var ve ciltte tahriş var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "sciatica-1",
+   "disease": "sciatica",
+   "display_name": "Siyatik",
+   "kind": "tek_mesaj",
+   "truth": [
+    "pain_down_back_leg",
+    "leg_pain",
+    "tingling",
+    "loss_of_sensation"
+   ],
+   "turns": [
+    "Kalçadan bacağın arkasına yayılan ağrı var, bacak ağrısı var, karıncalanma var ve duyu kaybı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "seasonal_allergies_(hay_fever)-1",
+   "disease": "seasonal allergies (hay fever)",
+   "display_name": "Mevsimsel alerji (saman nezlesi)",
+   "kind": "tek_mesaj",
+   "truth": [
+    "sneezing",
+    "itchy_eyes",
+    "redness_of_eyes",
+    "watering_from_eyes"
+   ],
+   "turns": [
+    "Hapşırma var, gözlerde kaşıntı var, gözlerde kızarıklık var ve gözlerden yaş gelmesi var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "sebaceous_cyst-1",
+   "disease": "sebaceous cyst",
+   "display_name": "Sebase kist",
+   "kind": "tek_mesaj",
+   "truth": [
+    "skin_growth",
+    "slow_growing_lump",
+    "central_punctum"
+   ],
+   "turns": [
+    "Deride büyüyen oluşum var, kitlenin yavaş büyümesi var ve cilt kitlesinin ortasında küçük koyu nokta var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "seborrheic_dermatitis-1",
+   "disease": "seborrheic dermatitis",
+   "display_name": "Seboreik dermatit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "flaky_scalp",
+    "itchy_scalp",
+    "skin_dryness_peeling",
+    "greasy_scales"
+   ],
+   "turns": [
+    "Saçlı deride kuruluk veya kepek var, saçlı deride kaşıntı var, ciltte kuruluk veya pullanma var ve ciltte yağlı beyaz veya sarı pullanma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "seborrheic_keratosis-1",
+   "disease": "seborrheic keratosis",
+   "display_name": "Seboreik keratoz",
+   "kind": "tek_mesaj",
+   "truth": [
+    "waxy_stuck_on_patch",
+    "skin_growth",
+    "itching"
+   ],
+   "turns": [
+    "Cilde yapışmış gibi duran mumsu veya pullu oluşum var, deride büyüyen oluşum var ve kaşıntı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "sinus_bradycardia-1",
+   "disease": "sinus bradycardia",
+   "display_name": "Sinüs bradikardisi",
+   "kind": "tek_mesaj",
+   "truth": [
+    "decreased_heart_rate",
+    "dizziness",
+    "fatigue",
+    "palpitations"
+   ],
+   "turns": [
+    "Kalp hızında azalma var, baş dönmesi var, yorgunluk var ve çarpıntı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "spinal_stenosis-1",
+   "disease": "spinal stenosis",
+   "display_name": "Omurga kanalında daralma",
+   "kind": "tek_mesaj",
+   "truth": [
+    "neck_pain",
+    "lower_back_pain",
+    "tingling",
+    "leg_weakness"
+   ],
+   "turns": [
+    "Boyun ağrısı var, bel ağrısı var, karıncalanma var ve bacakta güçsüzlük var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "spondylosis-1",
+   "disease": "spondylosis",
+   "display_name": "Spondiloz",
+   "kind": "tek_mesaj",
+   "truth": [
+    "neck_pain",
+    "shoulder_pain",
+    "neck_tension",
+    "headache"
+   ],
+   "turns": [
+    "Boyun ağrısı var, omuz ağrısı var, boyunda gerginlik var ve baş ağrısı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "sprain_or_strain-1",
+   "disease": "sprain or strain",
+   "display_name": "Burkulma veya zorlanma",
+   "kind": "tek_mesaj",
+   "truth": [
+    "recent_injury",
+    "joint_pain",
+    "muscle_pain",
+    "bruising"
+   ],
+   "turns": [
+    "Yakınma öncesinde yaralanma veya zorlanma var, eklem ağrısı var, kas ağrısı var ve morarma var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "strep_throat-1",
+   "disease": "strep throat",
+   "display_name": "Streptokokal boğaz enfeksiyonu",
+   "kind": "tek_mesaj",
+   "truth": [
+    "sore_throat",
+    "fever",
+    "painful_swallowing",
+    "swollen_tonsils"
+   ],
+   "turns": [
+    "Boğaz ağrısı var, ateş var, yutarken ağrı var ve bademciklerde şişlik veya kızarıklık var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "stye-1",
+   "disease": "stye",
+   "display_name": "Arpacık",
+   "kind": "tek_mesaj",
+   "truth": [
+    "eyelid_mass",
+    "eyelid_pain",
+    "eyelid_swelling",
+    "eye_tearing"
+   ],
+   "turns": [
+    "Göz kapağında kitle var, göz kapağında ağrı var, göz kapağında şişlik var ve göz yaşarması var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "tendinitis-1",
+   "disease": "tendinitis",
+   "display_name": "Tendinit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "pain_worse_movement",
+    "joint_pain",
+    "swelling_joints",
+    "tendon_creaking"
+   ],
+   "turns": [
+    "Ağrının ilgili bölgeyi hareket ettirmekle artması var, eklem ağrısı var, eklemlerde şişlik var ve hareket sırasında tendon boyunca gıcırtı hissi var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "tension_headache-1",
+   "disease": "tension headache",
+   "display_name": "Gerilim tipi baş ağrısı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "headache",
+    "neck_tension"
+   ],
+   "turns": [
+    "Baş ağrısı var ve boyunda gerginlik var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "tooth_abscess-1",
+   "disease": "tooth abscess",
+   "display_name": "Diş apsesi",
+   "kind": "tek_mesaj",
+   "truth": [
+    "toothache",
+    "gum_pain",
+    "facial_swelling",
+    "fever"
+   ],
+   "turns": [
+    "Diş ağrısı var, diş eti ağrısı var, yüz veya çenede şişlik var ve ateş var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "tooth_disorder-1",
+   "disease": "tooth disorder",
+   "display_name": "Diş hastalığı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "toothache",
+    "tooth_discoloration",
+    "abnormal_tooth_shape"
+   ],
+   "turns": [
+    "Diş ağrısı var, dişte renk değişikliği var ve dişin biçiminde değişiklik var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "urinary_tract_infection-1",
+   "disease": "urinary tract infection",
+   "display_name": "İdrar yolu enfeksiyonu",
+   "kind": "tek_mesaj",
+   "truth": [
+    "painful_urination",
+    "burning_micturition",
+    "frequent_urination",
+    "blood_in_urine"
+   ],
+   "turns": [
+    "Idrar yaparken ağrı var, idrar yaparken yanma var, sık idrara çıkma var ve idrarda kan var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "urinary_tract_obstruction-1",
+   "disease": "urinary tract obstruction",
+   "display_name": "İdrar yolu tıkanıklığı",
+   "kind": "tek_mesaj",
+   "truth": [
+    "urinary_hesitancy",
+    "weak_urine_stream",
+    "retention_of_urine",
+    "lower_abdominal_pain"
+   ],
+   "turns": [
+    "Idrara başlamada güçlük var, idrar akımında zayıflama var, idrar yapamama var ve alt karın ağrısı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "vaginal_yeast_infection-1",
+   "disease": "vaginal yeast infection",
+   "display_name": "Vajinal mantar enfeksiyonu",
+   "kind": "tek_mesaj",
+   "truth": [
+    "vaginal_itching",
+    "thick_white_vaginal_discharge",
+    "painful_urination",
+    "pain_during_intercourse"
+   ],
+   "turns": [
+    "Vajinada kaşıntı var, yoğun beyaz vajinal akıntı var, idrar yaparken ağrı var ve cinsel ilişkide ağrı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "vaginitis-1",
+   "disease": "vaginitis",
+   "display_name": "Vajinit",
+   "kind": "tek_mesaj",
+   "truth": [
+    "vaginal_itching",
+    "vaginal_discharge",
+    "vaginal_dryness",
+    "pain_during_intercourse"
+   ],
+   "turns": [
+    "Vajinada kaşıntı var, vajinal akıntı var, vajinada kuruluk var ve cinsel ilişkide ağrı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "varicocele_of_the_testicles-1",
+   "disease": "varicocele of the testicles",
+   "display_name": "Varikosel",
+   "kind": "tek_mesaj",
+   "truth": [
+    "testicular_pain",
+    "scrotal_swelling",
+    "scrotal_mass"
+   ],
+   "turns": [
+    "Testis ağrısı var, testis torbasında şişlik var ve testis torbasında kitle var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "viral_exanthem-1",
+   "disease": "viral exanthem",
+   "display_name": "Viral döküntü",
+   "kind": "tek_mesaj",
+   "truth": [
+    "skin_rash",
+    "fever",
+    "fatigue",
+    "muscle_pain"
+   ],
+   "turns": [
+    "Deri döküntüsü var, ateş var, yorgunluk var ve kas ağrısı var."
+   ],
+   "unexpressed": []
+  },
+  {
+   "id": "vulvodynia-1",
+   "disease": "vulvodynia",
+   "display_name": "Vulvodini",
+   "kind": "tek_mesaj",
+   "truth": [
+    "vulvar_pain_over_three_months",
+    "vulvar_pain",
+    "pain_during_intercourse",
+    "vulvar_irritation"
+   ],
+   "turns": [
+    "Dış genital bölge ağrısının en az üç aydır sürmesi var, dış genital bölgede ağrı var, cinsel ilişkide ağrı var ve dış genital bölgede tahriş var."
+   ],
+   "unexpressed": []
+  }
+ ]
+}
